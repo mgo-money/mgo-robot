@@ -1,0 +1,1251 @@
+# MGO YouTube Robotu v3 - Shorts video yapici
+# Kullanim:  python robot.py money    (MGO Money icin)
+#            python robot.py finans   (MGO Finans icin)
+#
+# Format: arka plan videolari + hareketli yazilar + sayaclar + gercek fiyat grafikleri + altyazi
+
+import base64
+import json
+import os
+import subprocess
+import sys
+import time
+
+import requests
+from PIL import Image, ImageDraw, ImageFont
+
+KLASOR = os.path.dirname(os.path.abspath(__file__))
+VIDEO_KLASORU = os.path.join(KLASOR, "videolar")
+GECICI_KLASOR = os.path.join(KLASOR, "gecici")
+
+KANALLAR = {
+    "money": {
+        "ad": "MGO MONEY",
+        "renk": (47, 191, 113),
+        "uyari": "For educational purposes only. Not financial advice.",
+        "ses_id": "nPczCjzI2devNBz1zQrb",  # Brian
+        "model": "eleven_multilingual_v2",
+        "ayarlar": {"stability": 0.45, "similarity_boost": 0.8, "style": 0.3, "speed": 1.1},
+        "turkce": False,
+    },
+    "finans": {
+        "ad": "MGO FİNANS",
+        "renk": (227, 179, 65),
+        "uyari": "Sadece eğitim amaçlıdır. Yatırım tavsiyesi değildir.",
+        "ses_id": "7VqWGAWwo2HMrylfKrcm",  # Fatih Yildirim (Turkce)
+        "model": "eleven_v3",
+        "turkce": True,
+    },
+}
+
+# Grafik icin Binance sembolleri (ucretsiz, anahtar gerekmez)
+GRAFIKLER = {
+    "BTC": {"sembol": "BTCUSDT", "money": "Bitcoin (USD)", "finans": "Bitcoin (USD)", "on": "$"},
+    "ALTIN": {"sembol": "PAXGUSDT", "money": "Gold (USD / oz)", "finans": "Altın (USD / ons)", "on": "$"},
+    "DOLAR": {"sembol": "USDTTRY", "money": "USD / TRY", "finans": "Dolar / TL", "on": "₺"},
+    "EURO": {"sembol": "EURUSDT", "money": "EUR / USD", "finans": "Euro / Dolar", "on": "$"},
+}
+
+SES_MODELI = "eleven_multilingual_v2"
+G, Y = 1080, 1920
+FPS = 30
+ZEMIN = (11, 22, 18)
+IZGARA = (19, 33, 27)
+PANEL = (17, 31, 25)
+YAZI = (244, 241, 232)
+SOLUK = (150, 160, 150)
+KIRMIZI = (226, 72, 61)
+
+
+def mesaj(yazi):
+    print(">> " + yazi, flush=True)
+
+
+# ---------------------------------------------------------------- yardimcilar
+
+_font_onbellek = {}
+
+
+def font(boyut, kalin=True):
+    anahtar = (boyut, kalin)
+    if anahtar in _font_onbellek:
+        return _font_onbellek[anahtar]
+    if kalin:
+        adaylar = [r"C:\Windows\Fonts\seguibl.ttf", r"C:\Windows\Fonts\segoeuib.ttf",
+                   r"C:\Windows\Fonts\arialbd.ttf",
+                   "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"]
+    else:
+        adaylar = [r"C:\Windows\Fonts\segoeui.ttf", r"C:\Windows\Fonts\arial.ttf",
+                   "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"]
+    f = None
+    for yol in adaylar:
+        if os.path.exists(yol):
+            f = ImageFont.truetype(yol, boyut)
+            break
+    if f is None:
+        f = ImageFont.load_default(boyut)
+    _font_onbellek[anahtar] = f
+    return f
+
+
+def buyuk_harf(yazi, turkce):
+    if turkce:
+        yazi = yazi.replace("i", "İ").replace("ı", "I")
+    return yazi.upper()
+
+
+def satirlara_bol(cizim, yazi, f, en_fazla):
+    satirlar, satir = [], ""
+    for kelime in yazi.split():
+        deneme = (satir + " " + kelime).strip()
+        if cizim.textlength(deneme, font=f) <= en_fazla:
+            satir = deneme
+        else:
+            if satir:
+                satirlar.append(satir)
+            satir = kelime
+    if satir:
+        satirlar.append(satir)
+    return satirlar
+
+
+def karistir(a, b, oran):
+    return tuple(int(x * oran + y * (1 - oran)) for x, y in zip(a, b))
+
+
+def yumusak(x):
+    x = max(0.0, min(1.0, x))
+    return 1 - (1 - x) ** 3
+
+
+def saydamlik(katman, oran):
+    if oran >= 1:
+        return katman
+    k = katman.copy()
+    k.putalpha(k.getchannel("A").point(lambda a: int(a * oran)))
+    return k
+
+
+def ffmpeg_yolu():
+    import imageio_ffmpeg
+    return imageio_ffmpeg.get_ffmpeg_exe()
+
+
+# ---------------------------------------------------------------- dosyalar
+
+def anahtar_oku():
+    yol = os.path.join(KLASOR, "anahtar.txt")
+    if not os.path.exists(yol):
+        mesaj("HATA: anahtar.txt bulunamadi.")
+        sys.exit(1)
+    with open(yol, encoding="utf-8-sig") as f:
+        return f.read().strip()
+
+
+def metinleri_oku():
+    with open(os.path.join(KLASOR, "metinler.json"), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def metinleri_kaydet(metinler):
+    with open(os.path.join(KLASOR, "metinler.json"), "w", encoding="utf-8") as f:
+        json.dump(metinler, f, ensure_ascii=False, indent=2)
+
+
+# ---------------------------------------------------------------- ses
+
+def sesi_olustur(metin, kanal, ses_yolu):
+    """ElevenLabs: ses + her harfin zamani (altyazi icin)."""
+    ses_id = kanal["ses_id"]
+    govde = {"text": metin, "model_id": kanal.get("model", SES_MODELI)}
+    if kanal.get("ayarlar"):
+        govde["voice_settings"] = kanal["ayarlar"]
+    basliklar = {"xi-api-key": anahtar_oku(), "Content-Type": "application/json"}
+
+    yanit = requests.post(
+        f"https://api.elevenlabs.io/v1/text-to-speech/{ses_id}/with-timestamps",
+        params={"output_format": "mp3_44100_128"}, headers=basliklar, json=govde, timeout=180,
+    )
+    if yanit.status_code == 200:
+        veri = yanit.json()
+        with open(ses_yolu, "wb") as f:
+            f.write(base64.b64decode(veri["audio_base64"]))
+        hiza = veri.get("alignment") or veri.get("normalized_alignment")
+        if hiza and hiza.get("characters"):
+            return {
+                "harfler": hiza["characters"],
+                "baslar": hiza["character_start_times_seconds"],
+                "bitisler": hiza["character_end_times_seconds"],
+            }
+    else:
+        mesaj(f"Not: zamanli ses alinamadi ({yanit.status_code}), normal ses deneniyor.")
+
+    # Yedek: zaman bilgisi olmadan ses al, zamanlari tahmin et
+    yanit = requests.post(
+        f"https://api.elevenlabs.io/v1/text-to-speech/{ses_id}",
+        params={"output_format": "mp3_44100_128"}, headers=basliklar, json=govde, timeout=180,
+    )
+    if yanit.status_code != 200:
+        mesaj(f"HATA: ElevenLabs ses yapamadi ({yanit.status_code}): {yanit.text[:300]}")
+        sys.exit(1)
+    with open(ses_yolu, "wb") as f:
+        f.write(yanit.content)
+    sure = ses_suresi(ses_yolu)
+    agirlik = [0.4 if h.isspace() else (3.0 if h in ".?!:" else (1.8 if h in ",;" else 1.0)) for h in metin]
+    toplam = sum(agirlik)
+    baslar, bitisler, t = [], [], 0.05
+    for a in agirlik:
+        d = (sure - 0.1) * a / toplam
+        baslar.append(t)
+        bitisler.append(t + d)
+        t += d
+    return {"harfler": list(metin), "baslar": baslar, "bitisler": bitisler}
+
+
+def ses_suresi(ses_yolu):
+    import re
+    sonuc = subprocess.run([ffmpeg_yolu(), "-i", ses_yolu], capture_output=True, text=True, errors="ignore")
+    b = re.search(r"Duration: (\d+):(\d+):([\d.]+)", sonuc.stderr)
+    s, d, sn = b.groups()
+    return int(s) * 3600 + int(d) * 60 + float(sn)
+
+
+# ---------------------------------------------------------------- fiyat verisi
+
+COINGECKO = {"BTC": "bitcoin", "ALTIN": "pax-gold"}
+FRANKFURTER = {"DOLAR": ("USD", "TRY"), "EURO": ("EUR", "USD")}
+
+
+def _gunluk_kayit(yazi):
+    try:
+        with open(os.path.join(GECICI_KLASOR, "grafik_kayit.txt"), "a", encoding="utf-8") as f:
+            f.write(time.strftime("%Y-%m-%d %H:%M:%S ") + yazi + "\n")
+    except Exception:
+        pass
+
+
+def fiyatlari_getir(kod, gun=90):
+    import datetime
+    bilgi = GRAFIKLER[kod]
+    basliklar = {"User-Agent": "Mozilla/5.0 (MGO robot)"}
+
+    # 1) Binance
+    for adres in ["https://api.binance.com", "https://data-api.binance.vision"]:
+        try:
+            yanit = requests.get(adres + "/api/v3/klines",
+                                 params={"symbol": bilgi["sembol"], "interval": "1d", "limit": gun},
+                                 headers=basliklar, timeout=20)
+            if yanit.status_code == 200 and isinstance(yanit.json(), list) and len(yanit.json()) > 5:
+                return [float(m[4]) for m in yanit.json()]
+            _gunluk_kayit(f"{kod} {adres}: {yanit.status_code} {yanit.text[:200]}")
+        except Exception as e:
+            _gunluk_kayit(f"{kod} {adres}: {e}")
+
+    # 1b) Yahoo Finance (altin vadeli, bitcoin, kurlar)
+    yahoo = {"BTC": "BTC-USD", "ALTIN": "GC=F", "DOLAR": "TRY=X", "EURO": "EURUSD=X"}.get(kod)
+    if yahoo:
+        for sunucu in ["query1", "query2"]:
+            try:
+                yanit = requests.get(f"https://{sunucu}.finance.yahoo.com/v8/finance/chart/{yahoo}",
+                                     params={"range": "3mo", "interval": "1d"}, headers=basliklar, timeout=20)
+                if yanit.status_code == 200:
+                    kapanis = yanit.json()["chart"]["result"][0]["indicators"]["quote"][0]["close"]
+                    kapanis = [k for k in kapanis if k]
+                    if len(kapanis) > 5:
+                        return kapanis[-gun:]
+                _gunluk_kayit(f"{kod} yahoo-{sunucu}: {yanit.status_code} {yanit.text[:200]}")
+            except Exception as e:
+                _gunluk_kayit(f"{kod} yahoo-{sunucu}: {e}")
+
+    # 1c) Coinbase ve Kraken (kripto / tokenize altin)
+    coinbase = {"BTC": "BTC-USD", "ALTIN": "PAXG-USD"}.get(kod)
+    if coinbase:
+        try:
+            yanit = requests.get(f"https://api.exchange.coinbase.com/products/{coinbase}/candles",
+                                 params={"granularity": 86400}, headers=basliklar, timeout=20)
+            if yanit.status_code == 200 and len(yanit.json()) > 5:
+                return [m[4] for m in reversed(yanit.json())][-gun:]
+            _gunluk_kayit(f"{kod} coinbase: {yanit.status_code} {yanit.text[:200]}")
+        except Exception as e:
+            _gunluk_kayit(f"{kod} coinbase: {e}")
+    kraken = {"BTC": "XBTUSD", "ALTIN": "PAXGUSD"}.get(kod)
+    if kraken:
+        try:
+            yanit = requests.get("https://api.kraken.com/0/public/OHLC",
+                                 params={"pair": kraken, "interval": 1440}, headers=basliklar, timeout=20)
+            if yanit.status_code == 200 and not yanit.json().get("error"):
+                sonuc = yanit.json()["result"]
+                anahtar = [k for k in sonuc if k != "last"][0]
+                return [float(m[4]) for m in sonuc[anahtar]][-gun:]
+            _gunluk_kayit(f"{kod} kraken: {yanit.status_code} {yanit.text[:200]}")
+        except Exception as e:
+            _gunluk_kayit(f"{kod} kraken: {e}")
+
+    # 2) Doviz: Avrupa Merkez Bankasi verisi (Frankfurter)
+    if kod in FRANKFURTER:
+        baz, hedef = FRANKFURTER[kod]
+        bas = (datetime.date.today() - datetime.timedelta(days=gun)).isoformat()
+        try:
+            yanit = requests.get(f"https://api.frankfurter.app/{bas}..",
+                                 params={"from": baz, "to": hedef}, headers=basliklar, timeout=20)
+            if yanit.status_code == 200:
+                oranlar = yanit.json()["rates"]
+                return [oranlar[g][hedef] for g in sorted(oranlar)]
+            _gunluk_kayit(f"{kod} frankfurter: {yanit.status_code} {yanit.text[:200]}")
+        except Exception as e:
+            _gunluk_kayit(f"{kod} frankfurter: {e}")
+
+    # 3) Kripto / altin: CoinGecko
+    if kod in COINGECKO:
+        try:
+            yanit = requests.get(f"https://api.coingecko.com/api/v3/coins/{COINGECKO[kod]}/market_chart",
+                                 params={"vs_currency": "usd", "days": gun, "interval": "daily"},
+                                 headers=basliklar, timeout=20)
+            if yanit.status_code == 200:
+                return [p[1] for p in yanit.json()["prices"]]
+            _gunluk_kayit(f"{kod} coingecko: {yanit.status_code} {yanit.text[:200]}")
+        except Exception as e:
+            _gunluk_kayit(f"{kod} coingecko: {e}")
+
+    mesaj(f"Uyari: {kod} fiyatlari alinamadi, grafiksiz devam ediliyor.")
+    return None
+
+
+def fiyat_yaz(deger, on):
+    if deger >= 1000:
+        metin = f"{deger:,.0f}"
+    elif deger >= 10:
+        metin = f"{deger:,.2f}"
+    else:
+        metin = f"{deger:,.4f}"
+    return on + metin
+
+
+# ---------------------------------------------------------------- zamanlama
+
+def zamanlamayi_hesapla(sahneler, hiza, toplam_sure):
+    """Her sahnenin baslangici ve altyazi parcalari."""
+    harfler, baslar, bitisler = hiza["harfler"], hiza["baslar"], hiza["bitisler"]
+
+    kelimeler, mevcut = [], None
+    for i, h in enumerate(harfler):
+        if h.isspace():
+            if mevcut:
+                kelimeler.append(mevcut)
+                mevcut = None
+            continue
+        if mevcut is None:
+            mevcut = {"yazi": "", "bas": baslar[i], "bit": bitisler[i]}
+        mevcut["yazi"] += h
+        mevcut["bit"] = bitisler[i]
+    if mevcut:
+        kelimeler.append(mevcut)
+
+    # Sahne baslangiclari (metin " " ile birlestirildi)
+    sahne_baslari, konum = [], 0
+    for s in sahneler:
+        sahne_baslari.append(0.0 if konum == 0 else baslar[min(konum, len(baslar) - 1)])
+        konum += len(s["konusma"]) + 1
+    sahne_bitisleri = sahne_baslari[1:] + [toplam_sure]
+
+    # Altyazi parcalari (en fazla 3 kelime)
+    ham, parca = [], []
+    for k in kelimeler:
+        parca.append(k)
+        uzunluk = sum(len(x["yazi"]) for x in parca)
+        if len(parca) >= 3 or uzunluk >= 16 or k["yazi"][-1] in ".,?!:;":
+            ham.append(parca)
+            parca = []
+    if parca:
+        ham.append(parca)
+    parcalar = []
+    for i, p in enumerate(ham):
+        p_bit = ham[i + 1][0]["bas"] if i + 1 < len(ham) else toplam_sure
+        parcalar.append({"kelimeler": p, "bas": p[0]["bas"], "bit": p_bit})
+
+    return sahne_baslari, sahne_bitisleri, parcalar
+
+
+# ---------------------------------------------------------------- cizim
+
+# ---------------------------------------------------------------- arka plan videolari (Pixabay)
+
+def pixabay_anahtari():
+    yol = os.path.join(KLASOR, "pixabay.txt")
+    if not os.path.exists(yol):
+        return None
+    with open(yol, encoding="utf-8-sig") as f:
+        return f.read().strip() or None
+
+
+def _kullanilanlar_yolu():
+    return os.path.join(KLASOR, "kullanilan_videolar.json")
+
+
+def _kullanilanlar():
+    try:
+        with open(_kullanilanlar_yolu(), encoding="utf-8") as f:
+            return set(json.load(f))
+    except Exception:
+        return set()
+
+
+def _kullanilan_ekle(vid):
+    k = _kullanilanlar()
+    k.add(vid)
+    with open(_kullanilanlar_yolu(), "w", encoding="utf-8") as f:
+        json.dump(sorted(k, key=str), f)
+
+
+_ARAMA_ONBELLEK = {}
+_KOTU_VIDEOLAR = set()
+EN_AZ_PARLAKLIK = 55   # 0-255; bundan karanlik videolar kullanilmaz
+# Sorguda acikca istenmedikce bu etiketli videolar kullanilmaz
+YASAK_ETIKETLER = {"bitcoin", "crypto", "cryptocurrency", "blockchain", "euro", "euros", "rupee",
+                   "rupees", "yen", "yuan", "ruble", "pound", "pounds", "dinar", "peso", "baht",
+                   "dirham", "riyal", "naira", "shekel", "forint", "zloty",
+                   "koruna", "krone", "kronor", "india", "indian"}
+
+
+def kare_parlakliklari(video_yolu, saniyeler):
+    """Verilen saniyelerdeki karelerin ortalama parlakligi (0-255)."""
+    sonuc = []
+    for t in saniyeler:
+        r = subprocess.run([ffmpeg_yolu(), "-loglevel", "error", "-ss", f"{t:.2f}", "-i", video_yolu,
+                            "-frames:v", "1", "-vf", "scale=48:85", "-f", "rawvideo", "-pix_fmt", "gray", "-"],
+                           capture_output=True)
+        if r.returncode == 0 and r.stdout:
+            sonuc.append(sum(r.stdout) / len(r.stdout))
+        else:
+            sonuc.append(None)
+    return sonuc
+
+
+def video_parlakligi(yol):
+    degerler = [d for d in kare_parlakliklari(yol, [0.5, 2.0, 4.0]) if d is not None]
+    return sum(degerler) / len(degerler) if degerler else None
+
+
+_DOLGU = {"a", "an", "the", "of", "and", "on", "in", "with", "close", "up", "for", "to"}
+
+
+def etiket_uyar(arama, etiketler):
+    """Arama kelimelerinin etiketlerde gercekten gecip gecmedigini kontrol eder."""
+    kelimeler = [k for k in arama.lower().split() if k not in _DOLGU and len(k) >= 3]
+    if not kelimeler:
+        return True
+    metin = etiketler.lower()
+    eslesen = sum(1 for k in kelimeler if k[:5] in metin)
+    gereken = len(kelimeler) if len(kelimeler) <= 2 else len(kelimeler) - 1
+    return eslesen >= gereken
+
+
+def _yasakli(arama, etiketler):
+    kelimeler = {k for e in etiketler.lower().split(",") for k in e.split()}
+    return bool((kelimeler & YASAK_ETIKETLER) - set(arama.lower().split()))
+
+
+def _pixabay_ara(tur, arama, anahtar):
+    anahtar_kelime = (tur, arama)
+    if anahtar_kelime in _ARAMA_ONBELLEK:
+        return _ARAMA_ONBELLEK[anahtar_kelime]
+    if tur == "video":
+        url = "https://pixabay.com/api/videos/"
+        params = {"key": anahtar, "q": arama, "per_page": 50, "safesearch": "true", "video_type": "film"}
+    else:
+        url = "https://pixabay.com/api/"
+        params = {"key": anahtar, "q": arama, "per_page": 50, "safesearch": "true", "image_type": "photo",
+                  "min_width": 1000}
+    try:
+        yanit = requests.get(url, params=params, timeout=30)
+        if yanit.status_code != 200:
+            _gunluk_kayit(f"pixabay {tur} '{arama}': {yanit.status_code} {yanit.text[:200]}")
+            return []
+        sonuclar = yanit.json().get("hits", [])
+    except Exception as e:
+        _gunluk_kayit(f"pixabay {tur} '{arama}': {e}")
+        return []
+    _ARAMA_ONBELLEK[anahtar_kelime] = sonuclar
+    return sonuclar
+
+
+def _indir(url, yol):
+    if os.path.exists(yol) and os.path.getsize(yol) > 10000:
+        return True
+    r = requests.get(url, timeout=120, headers={"User-Agent": "Mozilla/5.0"})
+    if r.status_code != 200:
+        return False
+    with open(yol, "wb") as f:
+        f.write(r.content)
+    return True
+
+
+def foto_klibi_yap(foto_yolu, sure, cikis, yon):
+    """Fotografi yavasca kayan/yakinlasan bir video klibine cevirir (Ken Burns)."""
+    gw, gy = int(G * 1.08), int(Y * 1.08)
+    x = f"(in_w-out_w)*t/{sure:.2f}" if yon % 2 == 0 else f"(in_w-out_w)*(1-t/{sure:.2f})"
+    vf = (f"scale={gw}:{gy}:force_original_aspect_ratio=increase,crop={gw}:{gy},"
+          f"crop={G}:{Y}:x='{x}':y='(in_h-out_h)/2',fps={FPS},format=yuv420p")
+    r = subprocess.run([ffmpeg_yolu(), "-y", "-loglevel", "error", "-loop", "1", "-i", foto_yolu,
+                        "-t", f"{sure:.2f}", "-vf", vf, "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+                        cikis], capture_output=True, text=True, errors="ignore")
+    if r.returncode != 0:
+        _gunluk_kayit("foto klibi hatasi: " + r.stderr[-300:])
+        return False
+    return True
+
+
+def foto_parlakligi(yol):
+    try:
+        with Image.open(yol) as im:
+            k = im.convert("L").resize((48, 85))
+            veri = list(k.getdata())
+            return sum(veri) / len(veri)
+    except Exception:
+        return None
+
+
+def arka_plan_bul(arama, gerekli_sure, bu_videoda):
+    """Konuya uygun arka plan: once etiketi eslesen video, yoksa hareketlendirilmis fotograf."""
+    anahtar = pixabay_anahtari()
+    if not anahtar or not arama:
+        return None
+    onbellek = os.path.join(GECICI_KLASOR, "pixabay")
+    os.makedirs(onbellek, exist_ok=True)
+    eski = _kullanilanlar()
+
+    # 1) Video
+    videolar = [h for h in _pixabay_ara("video", arama, anahtar)
+                if etiket_uyar(arama, h.get("tags", "")) and not _yasakli(arama, h.get("tags", ""))
+                and h["id"] not in _KOTU_VIDEOLAR and h["id"] not in bu_videoda]
+    videolar.sort(key=lambda h: (h["id"] in eski, -(h.get("downloads", 0) + 20 * h.get("likes", 0))))
+    for h in videolar[:5]:
+        secim = None
+        for boy in ["large", "medium", "small"]:
+            v = (h.get("videos") or {}).get(boy) or {}
+            if v.get("url") and 0 < v.get("size", 0) < 40_000_000:
+                secim = v
+                break
+        if not secim:
+            continue
+        yol = os.path.join(onbellek, f"{h['id']}.mp4")
+        try:
+            if not _indir(secim["url"], yol):
+                continue
+            parlaklik = video_parlakligi(yol)
+            if parlaklik is not None and parlaklik < EN_AZ_PARLAKLIK:
+                _KOTU_VIDEOLAR.add(h["id"])
+                _gunluk_kayit(f"karanlik video atlandi {h['id']} ({parlaklik:.0f}) '{arama}'")
+                continue
+            bu_videoda.add(h["id"])
+            _kullanilan_ekle(h["id"])
+            return yol
+        except Exception as e:
+            _gunluk_kayit(f"pixabay video indirme {h['id']}: {e}")
+
+    # 2) Fotograf (hareketlendirilmis)
+    fotolar = [h for h in _pixabay_ara("foto", arama, anahtar)
+               if etiket_uyar(arama, h.get("tags", "")) and not _yasakli(arama, h.get("tags", ""))
+               and ("f" + str(h["id"])) not in bu_videoda and h["id"] not in _KOTU_VIDEOLAR]
+    # Yatay fotograflar dikey ekranda cok buyutulup bulaniklasiyor: once dikey olanlar
+    dikey = [h for h in fotolar if h.get("imageHeight", 0) >= h.get("imageWidth", 1) * 1.1]
+    if dikey:
+        fotolar = dikey
+    else:
+        fotolar = [h for h in fotolar if h.get("imageHeight", 0) >= h.get("imageWidth", 1) * 0.75]
+    fotolar.sort(key=lambda h: ("f" + str(h["id"]) in eski,
+                                -(h.get("downloads", 0) + 20 * h.get("likes", 0))))
+    for h in fotolar[:6]:
+        url = h.get("largeImageURL") or h.get("webformatURL")
+        if not url:
+            continue
+        foto = os.path.join(onbellek, f"foto_{h['id']}.jpg")
+        try:
+            if not _indir(url, foto):
+                continue
+            parlaklik = foto_parlakligi(foto)
+            if parlaklik is not None and parlaklik < EN_AZ_PARLAKLIK:
+                _KOTU_VIDEOLAR.add(h["id"])
+                continue
+            klip = os.path.join(onbellek, f"foto_{h['id']}_{int(gerekli_sure * 10)}.mp4")
+            if not os.path.exists(klip) and not foto_klibi_yap(foto, gerekli_sure + 0.5, klip, h["id"]):
+                continue
+            bu_videoda.add("f" + str(h["id"]))
+            _kullanilan_ekle("f" + str(h["id"]))
+            return klip
+        except Exception as e:
+            _gunluk_kayit(f"pixabay foto {h['id']}: {e}")
+    _gunluk_kayit(f"uygun gorsel bulunamadi: '{arama}'")
+    return None
+
+
+def arka_plan_videosu_yap(sahne_videolari, sureler, cikis):
+    """Sahne videolarini 1080x1920 kesip, karartip art arda ekler."""
+    girdiler, filtreler = [], []
+    for i, (yol, sure) in enumerate(zip(sahne_videolari, sureler)):
+        if yol:
+            atla = 0.0 if os.path.basename(yol).startswith("foto_") else 1.0
+            girdiler += ["-stream_loop", "-1", "-i", yol]
+            filtreler.append(
+                f"[{i}:v]scale={G}:{Y}:force_original_aspect_ratio=increase,crop={G}:{Y},"
+                f"setsar=1,fps={FPS},trim=start={atla}:duration={sure:.3f},setpts=PTS-STARTPTS,"
+                f"eq=brightness=-0.10:saturation=0.85[v{i}]")
+        else:
+            girdiler += ["-f", "lavfi", "-i", f"color=c=0x0B1612:s={G}x{Y}:r={FPS}:d={sure:.3f}"]
+            filtreler.append(f"[{i}:v]setsar=1,fps={FPS},trim=duration={sure:.3f},setpts=PTS-STARTPTS[v{i}]")
+    birlestir = "".join(f"[v{i}]" for i in range(len(sureler)))
+    filtreler.append(f"{birlestir}concat=n={len(sureler)}:v=1:a=0[cikis]")
+    komut = [ffmpeg_yolu(), "-y", "-loglevel", "error"] + girdiler + [
+        "-filter_complex", ";".join(filtreler), "-map", "[cikis]",
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", cikis]
+    sonuc = subprocess.run(komut, capture_output=True, text=True, errors="ignore")
+    if sonuc.returncode != 0:
+        mesaj("Uyari: arka plan videosu yapilamadi, sade arka plan kullaniliyor.")
+        _gunluk_kayit("arka plan hatasi: " + sonuc.stderr[-800:])
+        return None
+    return cikis
+
+
+# ---------------------------------------------------------------- cizim
+
+def vurgulu_kelimeler(yazi):
+    """'*kelime*' isaretli kelimeler vurgulu. [(kelime, vurgulu_mu), ...]"""
+    sonuc, vurgu = [], False
+    for k in yazi.split():
+        bas = k.startswith("*")
+        if bas:
+            vurgu = True
+            k = k[1:]
+        son = k.endswith("*") or k.rstrip(".,?!:;").endswith("*")
+        if son:
+            k = k.replace("*", "")
+        sonuc.append((k, vurgu))
+        if son:
+            vurgu = False
+    return sonuc
+
+
+class Cizici:
+    def __init__(self, kanal, kanal_kodu):
+        self.k = kanal
+        self.kod = kanal_kodu
+        self.renk = kanal["renk"]
+        self.golge = self._golge_yap()
+        self.ust = self._ust_yap()
+
+    def _golge_yap(self):
+        """Yazilar okunsun diye ust ve alt kisimlari karartan katman."""
+        katman = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
+        d = ImageDraw.Draw(katman)
+        for y in range(Y):
+            if y < 420:
+                a = int(170 * (1 - y / 420)) + 60
+            elif y > 1250:
+                a = int(60 + 175 * min(1, (y - 1250) / 400))
+            else:
+                a = 60
+            d.line([(0, y), (G, y)], fill=(5, 12, 9, a))
+        return katman
+
+    def _ust_yap(self):
+        katman = Image.new("RGBA", (G, 300), (0, 0, 0, 0))
+        d = ImageDraw.Draw(katman)
+        d.rounded_rectangle([90, 150, 180, 240], radius=22, fill=self.renk)
+        d.line([(106, 218), (126, 200), (141, 209), (164, 177)], fill=ZEMIN, width=9, joint="curve")
+        d.line([(148, 175), (166, 175), (166, 193)], fill=ZEMIN, width=9, joint="curve")
+        d.text((205, 195), self.k["ad"], font=font(54), fill=YAZI, anchor="lm",
+               stroke_width=4, stroke_fill=(5, 10, 8))
+        return katman
+
+    # --- sahne katmanlari (bir kere cizilir)
+    def yazi_karti(self, yazi, ilk):
+        """Buyuk yazi; *vurgulu* kelimeler renkli kutu icinde."""
+        katman = Image.new("RGBA", (G, 900), (0, 0, 0, 0))
+        d = ImageDraw.Draw(katman)
+        kelimeler = vurgulu_kelimeler(yazi)
+        boyut = 128 if ilk else 104
+        while True:
+            f = font(boyut)
+            bosluk = d.textlength(" ", font=f)
+            satirlar, satir, gen = [], [], 0
+            for k, v in kelimeler:
+                w = d.textlength(k, font=f)
+                ek = w if not satir else gen + bosluk + w
+                if satir and ek > G - 180:
+                    satirlar.append(satir)
+                    satir, gen = [(k, v, w)], w
+                else:
+                    satir.append((k, v, w))
+                    gen = ek
+            if satir:
+                satirlar.append(satir)
+            if len(satirlar) <= 5 or boyut <= 64:
+                break
+            boyut -= 6
+        sy = int(boyut * 1.22)
+        y0 = (900 - sy * len(satirlar)) // 2
+        for i, satir in enumerate(satirlar):
+            x = 90
+            y = y0 + i * sy
+            for k, v, w in satir:
+                if v:
+                    d.rounded_rectangle([x - 14, y + int(boyut * 0.12), x + w + 14, y + int(boyut * 1.14)],
+                                        radius=14, fill=self.renk)
+                    d.text((x, y), k, font=f, fill=ZEMIN)
+                else:
+                    d.text((x, y), k, font=f, fill=YAZI, stroke_width=6, stroke_fill=(5, 10, 8))
+                x += w + bosluk
+        return katman
+
+    def grafik_bilgisi(self, sahne):
+        kod = sahne.get("grafik")
+        if not kod or kod not in GRAFIKLER:
+            return None
+        fiyatlar = fiyatlari_getir(kod)
+        if not fiyatlar or len(fiyatlar) < 5:
+            return None
+        bilgi = GRAFIKLER[kod]
+        baslik = Image.new("RGBA", (G, 220), (0, 0, 0, 0))
+        d = ImageDraw.Draw(baslik)
+        f = font(72)
+        for i, s in enumerate(satirlara_bol(d, sahne["ekran"].replace("*", ""), f, G - 180)[:2]):
+            d.text((90, 20 + i * 86), s, font=f, fill=YAZI, stroke_width=5, stroke_fill=(5, 10, 8))
+        return {
+            "fiyatlar": fiyatlar,
+            "etiket": bilgi[self.kod],
+            "on": bilgi["on"],
+            "degisim": (fiyatlar[-1] / fiyatlar[0] - 1) * 100,
+            "baslik": baslik,
+            "donem": "3 ay" if self.k["turkce"] else "3 months",
+        }
+
+    # --- her kare (seffaf katman; arka plan videonun ustune biner)
+    def kare(self, t, sahne_no, sahne_t, sahne_sure, sahne, sahne_katman, grafik, parca, toplam_sure):
+        img = self.golge.copy()
+        img.alpha_composite(self.ust, (0, 0))
+
+        # Ilk kare tam gorunsun (kapak): ilk sahnede giris animasyonu yok
+        giris = 1.0 if sahne_no == 0 else yumusak(sahne_t / 0.3)
+        if grafik:
+            self._grafik_ciz(img, grafik, sahne_t, giris)
+        elif sahne.get("sayac"):
+            self._sayac_ciz(img, sahne, sahne_t, giris)
+        else:
+            nabiz = 1 + 0.04 * min(1, sahne_t / max(sahne_sure, 0.1))
+            olcek = (0.88 + 0.12 * giris) * nabiz
+            w, h = sahne_katman.size
+            k = sahne_katman.resize((int(w * olcek), int(h * olcek)), Image.BILINEAR)
+            k = saydamlik(k, giris)
+            x = (G - k.size[0]) // 2
+            y = 300 + (900 - k.size[1]) // 2 - int(50 * (1 - giris))
+            img.alpha_composite(k, (max(x, 0), y))
+
+        d = ImageDraw.Draw(img)
+        if parca:
+            self._altyazi_ciz(d, parca, t)
+
+        d.rounded_rectangle([90, 1740, G - 90, 1750], radius=5, fill=(255, 255, 255, 60))
+        dolu = 90 + int((G - 180) * min(1, t / toplam_sure))
+        d.rounded_rectangle([90, 1740, max(dolu, 100), 1750], radius=5, fill=self.renk)
+        return img
+
+    def _sayac_ciz(self, img, sahne, sahne_t, giris):
+        s = sahne["sayac"]
+        d = ImageDraw.Draw(img)
+        baslik = sahne.get("ekran", "").replace("*", "")
+        f = font(76)
+        for i, satir in enumerate(satirlara_bol(d, baslik, f, G - 180)[:2]):
+            d.text((G // 2, 470 + i * 92), satir, font=f, fill=YAZI, anchor="mm",
+                   stroke_width=6, stroke_fill=(5, 10, 8))
+        ilerleme = yumusak((sahne_t - 0.2) / 1.3)
+        deger = s["bas"] + (s["bit"] - s["bas"]) * ilerleme
+        ondalik = s.get("ondalik", 0)
+        sayi = f"{deger:,.{ondalik}f}".replace(",", ".") if self.k["turkce"] else f"{deger:,.{ondalik}f}"
+        yazi = f"{s.get('on', '')}{sayi}{s.get('son', '')}"
+        boyut = 230
+        while d.textlength(yazi, font=font(boyut)) > G - 140 and boyut > 90:
+            boyut -= 10
+        renk = self.renk if s["bit"] >= s["bas"] else KIRMIZI
+        olcek_renk = renk + (int(255 * giris),)
+        d.text((G // 2, 860), yazi, font=font(boyut), fill=olcek_renk, anchor="mm",
+               stroke_width=10, stroke_fill=(5, 10, 8))
+        if s.get("etiket"):
+            d.text((G // 2, 1040), s["etiket"], font=font(56), fill=YAZI, anchor="mm",
+                   stroke_width=5, stroke_fill=(5, 10, 8))
+
+    def _grafik_ciz(self, img, g, sahne_t, giris):
+        img.alpha_composite(saydamlik(g["baslik"], giris), (0, 330 + int(30 * (1 - giris))))
+        katman = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
+        d = ImageDraw.Draw(katman, "RGBA")  # yari saydam dolgu altindaki paneli silmesin
+        x0, y0, x1, y1 = 90, 560, G - 90, 1250
+        d.rounded_rectangle([x0, y0, x1, y1], radius=36, fill=PANEL + (255,), outline=(60, 80, 70, 255), width=2)
+        artis = g["degisim"] >= 0
+        cizgi = self.renk if artis else KIRMIZI
+        d.text((x0 + 40, y0 + 40), g["etiket"], font=font(38, kalin=False), fill=SOLUK)
+        d.text((x0 + 40, y0 + 90), fiyat_yaz(g["fiyatlar"][-1], g["on"]), font=font(76), fill=YAZI)
+        rozet = f"{'+' if artis else ''}{g['degisim']:.1f}%  ·  {g['donem']}"
+        rf = font(32)
+        rw = d.textlength(rozet, font=rf)
+        d.rounded_rectangle([x1 - 40 - rw - 36, y0 + 44, x1 - 40, y0 + 100], radius=28,
+                            fill=karistir(cizgi, PANEL, 0.22))
+        d.text((x1 - 40 - rw - 18, y0 + 72), rozet, font=rf, fill=cizgi, anchor="lm")
+        f = g["fiyatlar"]
+        en_az, en_cok = min(f), max(f)
+        aralik = (en_cok - en_az) or 1
+        gx0, gy0, gx1, gy1 = x0 + 40, y0 + 230, x1 - 40, y1 - 50
+        noktalar = [(gx0 + (gx1 - gx0) * i / (len(f) - 1),
+                     gy1 - (gy1 - gy0) * (v - en_az) / aralik) for i, v in enumerate(f)]
+        son = max(2, int(len(noktalar) * yumusak((sahne_t - 0.15) / 1.4)))
+        gorunen = noktalar[:son]
+        dolgu = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
+        ImageDraw.Draw(dolgu).polygon([(gorunen[0][0], gy1)] + gorunen + [(gorunen[-1][0], gy1)],
+                                      fill=cizgi + (45,))
+        katman.alpha_composite(dolgu)
+        d = ImageDraw.Draw(katman)
+        d.line(gorunen, fill=cizgi + (255,), width=7, joint="curve")
+        px, py = gorunen[-1]
+        d.ellipse([px - 13, py - 13, px + 13, py + 13], fill=cizgi + (255,))
+        d.ellipse([px - 6, py - 6, px + 6, py + 6], fill=PANEL + (255,))
+        img.alpha_composite(saydamlik(katman, giris))
+
+    def _altyazi_ciz(self, d, parca, t):
+        turkce = self.k["turkce"]
+        boyut = 88
+        yazilar = [buyuk_harf(k["yazi"], turkce) for k in parca["kelimeler"]]
+        while True:
+            f = font(boyut)
+            bosluk = d.textlength(" ", font=f)
+            genislikler = [d.textlength(y, font=f) for y in yazilar]
+            toplam = sum(genislikler) + bosluk * (len(yazilar) - 1)
+            if toplam <= G - 140 or boyut <= 50:
+                break
+            boyut -= 4
+        x = (G - toplam) / 2
+        kelimeler = parca["kelimeler"]
+        for i, (yz, gw) in enumerate(zip(yazilar, genislikler)):
+            sonraki = kelimeler[i + 1]["bas"] if i + 1 < len(kelimeler) else parca["bit"]
+            aktif = kelimeler[i]["bas"] <= t < sonraki
+            d.text((x, 1450), yz, font=f, fill=self.renk if aktif else YAZI,
+                   stroke_width=9, stroke_fill=(5, 10, 8), anchor="lm")
+            x += gw + bosluk
+
+
+# ---------------------------------------------------------------- muzik ve ses efektleri
+
+MUZIK_SESI = 0.30          # muzigin temel sesi; konusma basladiginda ayrica otomatik kisilir
+EFEKT_SESI = 0.45
+VARSAYILAN_MUZIK = {"finans": "gerilim", "money": "merak"}
+
+
+def kutuphane_indir():
+    """indir_gorevi.json'daki muzik ve efektleri indirir (bir kereye mahsus kurulum)."""
+    yol = os.path.join(KLASOR, "indir_gorevi.json")
+    with open(yol, encoding="utf-8") as f:
+        liste = json.load(f)
+    kayit_yolu = os.path.join(KLASOR, "kutuphane.json")
+    try:
+        with open(kayit_yolu, encoding="utf-8") as f:
+            kayit = json.load(f)
+    except Exception:
+        kayit = []
+    tamam = 0
+    for x in liste:
+        klasor = os.path.join(KLASOR, x["tur"], x["grup"])
+        os.makedirs(klasor, exist_ok=True)
+        hedef = os.path.join(klasor, f"{x['id']}.mp3")
+        if not os.path.exists(hedef):
+            try:
+                r = requests.get(x["src"], timeout=120, headers={"User-Agent": "Mozilla/5.0"})
+                if r.status_code != 200 or len(r.content) < 1000:
+                    mesaj(f"HATA {x['ad']}: {r.status_code}")
+                    continue
+                with open(hedef, "wb") as f:
+                    f.write(r.content)
+            except Exception as e:
+                mesaj(f"HATA {x['ad']}: {e}")
+                continue
+        tamam += 1
+        if not any(k["id"] == x["id"] for k in kayit):
+            kayit.append({k: x[k] for k in ("tur", "grup", "id", "ad")} | {"kaynak": "Pixabay"})
+        mesaj(f"Indirildi: [{x['tur']}/{x['grup']}] {x['ad']}")
+    with open(kayit_yolu, "w", encoding="utf-8") as f:
+        json.dump(kayit, f, ensure_ascii=False, indent=2)
+    os.remove(yol)
+    mesaj(f"Kutuphane hazir: {tamam}/{len(liste)} dosya")
+
+
+def _dosyalar(tur, grup):
+    klasor = os.path.join(KLASOR, tur, grup)
+    if not os.path.isdir(klasor):
+        return []
+    return [os.path.join(klasor, f) for f in sorted(os.listdir(klasor))
+            if f.lower().endswith((".mp3", ".wav", ".m4a", ".ogg"))]
+
+
+def muzik_sec(grup):
+    """Konunun havasina uygun muzik secer; bir onceki videodakini tekrar etmez."""
+    import random
+    secenekler = _dosyalar("muzik", grup) or [y for g in ("merak", "gerilim", "haber", "olumlu")
+                                              for y in _dosyalar("muzik", g)]
+    if not secenekler:
+        return None
+    son_yol = os.path.join(GECICI_KLASOR, "son_muzik.txt")
+    try:
+        with open(son_yol, encoding="utf-8") as f:
+            son = f.read().strip()
+    except Exception:
+        son = ""
+    farkli = [x for x in secenekler if os.path.basename(x) != son] or secenekler
+    secim = random.choice(farkli)
+    with open(son_yol, "w", encoding="utf-8") as f:
+        f.write(os.path.basename(secim))
+    return secim
+
+
+def efekt_olaylari(sahneler, sahne_baslari):
+    """Efektler sadece onemli anlarda: acilis, buyuk rakam/grafik ortaya cikisi,
+    ve metinde ozellikle istenen yerler."""
+    import random
+    olaylar = []
+
+    def ekle(grup, an):
+        dosyalar = _dosyalar("efekt", grup)
+        if dosyalar:
+            olaylar.append((max(0.0, an), random.choice(dosyalar)))
+
+    ekle("vurus", 0.0)
+    for i, (s, bas) in enumerate(zip(sahneler, sahne_baslari)):
+        if i > 0 and (s.get("grafik") or s.get("sayac")):
+            ekle("vuus", bas - 0.2)
+        istenen = s.get("efekt")
+        if istenen:
+            ekle(istenen, bas + float(s.get("efekt_gecikme", 0.0)))
+    return olaylar
+
+
+def ses_filtresi(muzik_var, olay_sayisi, toplam_sure, ilk_efekt_girdisi):
+    """Konusma + otomatik kisilan muzik + efektler."""
+    stereo = "aformat=sample_rates=44100:channel_layouts=stereo"
+    parcalar = [f"[2:a]{stereo},apad,asplit=2[ses][yan]"]
+    karisim = ["[ses]"]
+    if muzik_var:
+        parcalar.append(
+            f"[3:a]{stereo},volume={MUZIK_SESI},afade=t=in:d=0.8,"
+            f"afade=t=out:st={max(0, toplam_sure - 1.6):.2f}:d=1.6[m0]")
+        parcalar.append("[m0][yan]sidechaincompress=threshold=0.015:ratio=12:attack=10:release=450[muzik]")
+        karisim.append("[muzik]")
+    else:
+        parcalar.append("[yan]anullsink")
+    for k, (an, _) in enumerate(olay_sayisi):
+        gecikme = int(an * 1000)
+        parcalar.append(f"[{ilk_efekt_girdisi + k}:a]{stereo},volume={EFEKT_SESI},"
+                        f"adelay={gecikme}|{gecikme}[e{k}]")
+        karisim.append(f"[e{k}]")
+    parcalar.append("".join(karisim) + f"amix=inputs={len(karisim)}:duration=first:normalize=0,"
+                    "alimiter=limit=0.95[a]")
+    return ";".join(parcalar)
+
+
+def cumle_kesimleri(kelimeler, bas, bit, en_az=1.6, en_cok=3.4):
+    """Arka plan goruntusunu cumle/virgul bitislerinde degistir; cok uzun kalirsa kelime arasinda."""
+    adaylar = [w["bit"] + 0.05 for w in kelimeler
+               if bas + en_az < w["bit"] < bit - 1.2 and w["yazi"][-1] in ".,?!:;"]
+    kesimler, son = [], bas
+    for c in adaylar:
+        if c - son >= en_az:
+            kesimler.append(c)
+            son = c
+    # Hala cok uzun parcalar varsa kelime baslangicinda bol
+    sinirlar = [bas] + kesimler + [bit]
+    sonuc = []
+    for x, y in zip(sinirlar, sinirlar[1:]):
+        while y - x > en_cok:
+            aday = [w["bas"] for w in kelimeler if x + en_az < w["bas"] < min(y - en_az, x + en_cok)]
+            if not aday:
+                break
+            x = aday[-1]
+            sonuc.append(x)
+        if y != bit:
+            sonuc.append(y)
+    return sorted(set(sonuc))
+
+
+# ---------------------------------------------------------------- video
+
+def video_yap(kanal_kodu, metin, ses_yolu, hiza, video_yolu):
+    kanal = KANALLAR[kanal_kodu]
+    sahneler = metin["sahneler"]
+    toplam_sure = ses_suresi(ses_yolu) + 0.7
+    sahne_baslari, sahne_bitisleri, parcalar = zamanlamayi_hesapla(sahneler, hiza, toplam_sure)
+    sureler = [b - a for a, b in zip(sahne_baslari, sahne_bitisleri)]
+
+    # Arka plan videolari
+    mesaj("   arka plan videolari araniyor (Pixabay)...")
+    kelimeler = [w for p in parcalar for w in p["kelimeler"]]
+    bu_videoda = set()
+    parca_yollari, parca_sureleri = [], []
+    for s, bas, sure in zip(sahneler, sahne_baslari, sureler):
+        if s.get("grafik"):
+            aramalar = s.get("gorsel") or ["stock market screen", "trading charts", "finance chart"]
+            if isinstance(aramalar, str):
+                aramalar = [aramalar]
+            klip = None
+            for a in aramalar:
+                klip = arka_plan_bul(a, sure, bu_videoda)
+                if klip:
+                    break
+            parca_yollari.append(klip)
+            parca_sureleri.append(sure)
+            continue
+        aramalar = s.get("gorsel") or []
+        if isinstance(aramalar, str):
+            aramalar = [aramalar]
+        sinirlar = [bas] + cumle_kesimleri(kelimeler, bas, bas + sure) + [bas + sure]
+        sahne_klipleri = []
+        for j, (x, y) in enumerate(zip(sinirlar, sinirlar[1:])):
+            klip = None
+            for k in range(len(aramalar)):  # once sirasi gelen arama, olmazsa digerleri
+                klip = arka_plan_bul(aramalar[(j + k) % len(aramalar)], y - x, bu_videoda)
+                if klip:
+                    break
+            sahne_klipleri.append(klip)
+            parca_sureleri.append(y - x)
+        bulunan = [k for k in sahne_klipleri if k]
+        if not bulunan:  # hic bulunamazsa genel bir finans gorseli
+            for genel in ["money", "finance", "city skyline"]:
+                k = arka_plan_bul(genel, sure, bu_videoda)
+                if k:
+                    bulunan = [k]
+                    break
+        # bos kalan parcalari sahnedeki diger gorsellerle doldur (siyah ekran olmasin)
+        for j, k in enumerate(sahne_klipleri):
+            parca_yollari.append(k or (bulunan[j % len(bulunan)] if bulunan else None))
+    mesaj(f"   {len(set(k for k in parca_yollari if k))} farkli video, {len(parca_yollari)} kesim")
+    arka_plan = arka_plan_videosu_yap(parca_yollari, parca_sureleri, os.path.join(GECICI_KLASOR, "arka_plan.mp4"))
+
+    # Muzik (konuya gore) ve efektler (sadece onemli anlarda)
+    muzik = muzik_sec(metin.get("muzik") or VARSAYILAN_MUZIK.get(kanal_kodu, "merak"))
+    olaylar = efekt_olaylari(sahneler, sahne_baslari)
+    mesaj(f"   muzik: {os.path.basename(muzik) if muzik else 'yok'}, efekt: {len(olaylar)}")
+
+    c = Cizici(kanal, kanal_kodu)
+    katmanlar, grafikler = [], []
+    for i, s in enumerate(sahneler):
+        g = c.grafik_bilgisi(s)
+        grafikler.append(g)
+        katmanlar.append(None if (g or s.get("sayac")) else c.yazi_karti(s["ekran"], i == 0))
+
+    if arka_plan:
+        arka = ["-i", arka_plan]
+    else:
+        arka = ["-f", "lavfi", "-i", f"color=c=0x0B1612:s={G}x{Y}:r={FPS}:d={toplam_sure:.3f}"]
+    komut = [ffmpeg_yolu(), "-y", "-loglevel", "error"] + arka + [
+        "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{G}x{Y}", "-r", str(FPS), "-i", "-",
+        "-i", ses_yolu,
+    ] + (["-stream_loop", "-1", "-i", muzik] if muzik else ["-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo"])
+    for _, efekt in olaylar:
+        komut += ["-i", efekt]
+    komut += [
+        "-filter_complex",
+        "[0:v][1:v]overlay=format=auto:shortest=1,format=yuv420p[v];"
+        + ses_filtresi(bool(muzik), olaylar, toplam_sure, 4),
+        "-map", "[v]", "-map", "[a]",
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+        "-c:a", "aac", "-b:a", "160k",
+        "-t", f"{toplam_sure:.3f}", "-movflags", "+faststart",
+        video_yolu,
+    ]
+    hata_yolu = os.path.join(GECICI_KLASOR, "ffmpeg_hata.txt")
+    with open(hata_yolu, "wb") as hata_dosyasi:
+        islem = subprocess.Popen(komut, stdin=subprocess.PIPE, stderr=hata_dosyasi)
+        kare_sayisi = int(toplam_sure * FPS)
+        sahne_no, parca_no = 0, 0
+        try:
+            for n in range(kare_sayisi):
+                t = n / FPS
+                while sahne_no + 1 < len(sahneler) and t >= sahne_baslari[sahne_no + 1]:
+                    sahne_no += 1
+                while parca_no + 1 < len(parcalar) and t >= parcalar[parca_no + 1]["bas"]:
+                    parca_no += 1
+                parca = parcalar[parca_no] if parcalar and t >= parcalar[0]["bas"] else None
+                img = c.kare(t, sahne_no, t - sahne_baslari[sahne_no], sureler[sahne_no],
+                             sahneler[sahne_no], katmanlar[sahne_no], grafikler[sahne_no], parca, toplam_sure)
+                islem.stdin.write(img.tobytes())
+                if n % (FPS * 5) == 0:
+                    mesaj(f"   video %{int(100 * n / kare_sayisi)}")
+        except BrokenPipeError:
+            pass
+        islem.stdin.close()
+        donus = islem.wait()
+    video_yap.grafik_araliklari = [(a, b) for a, b, g in zip(sahne_baslari, sahne_bitisleri, grafikler) if g]
+    if donus != 0:
+        mesaj("HATA: Video birlestirilemedi:")
+        with open(hata_yolu, encoding="utf-8", errors="ignore") as f:
+            print(f.read()[-1500:])
+        sys.exit(1)
+
+
+ACIKLAMA_SABLONU = {
+    "finans": ("{ozet}\n\n"
+               "MGO Finans: piyasalar, para ve yatırım — sade ve anlaşılır.\n"
+               "Her gün kısa ve net finans videoları için abone ol.\n\n"
+               "⚠️ Bu video sadece eğitim amaçlıdır. Yatırım tavsiyesi değildir.\n"
+               "Görseller ve müzik: Pixabay. Fiyat verileri: halka açık piyasa verileri.\n\n"
+               "{hashtagler}"),
+    "money": ("{ozet}\n\n"
+              "MGO Money: markets, money & smart moves — explained simply.\n"
+              "Subscribe for short, clear finance videos.\n\n"
+              "⚠️ For educational purposes only. Not financial advice.\n"
+              "Visuals & music: Pixabay. Price data: public market data.\n\n"
+              "{hashtagler}"),
+}
+VARSAYILAN_ETIKETLER = {
+    "finans": ["finans", "ekonomi", "para", "yatırım", "enflasyon", "altın", "dolar", "borsa", "shorts"],
+    "money": ["finance", "money", "investing", "economy", "gold", "stocks", "personal finance", "shorts"],
+}
+
+
+def youtube_bilgisi_yaz(kanal_kodu, metin, video_yolu):
+    """Videonun yanina YouTube basligi, aciklamasi ve etiketlerini yazar."""
+    etiketler = list(dict.fromkeys(metin.get("etiketler", []) + VARSAYILAN_ETIKETLER[kanal_kodu]))
+    hashtagler = " ".join("#" + e.replace(" ", "") for e in etiketler[:5])
+    ozet = metin.get("aciklama") or metin["sahneler"][0]["konusma"]
+    baslik = metin["baslik"]
+    if "#shorts" not in baslik.lower():
+        baslik += " #shorts"
+    bilgi = {
+        "baslik": baslik[:100],
+        "aciklama": ACIKLAMA_SABLONU[kanal_kodu].format(ozet=ozet, hashtagler=hashtagler),
+        "etiketler": etiketler,
+        "kanal": kanal_kodu,
+        "dil": "tr" if kanal_kodu == "finans" else "en",
+    }
+    with open(os.path.splitext(video_yolu)[0] + ".json", "w", encoding="utf-8") as f:
+        json.dump(bilgi, f, ensure_ascii=False, indent=2)
+    with open(os.path.splitext(video_yolu)[0] + "_youtube.txt", "w", encoding="utf-8") as f:
+        f.write(f"BASLIK:\n{bilgi['baslik']}\n\nACIKLAMA:\n{bilgi['aciklama']}\n\n"
+                f"ETIKETLER:\n{', '.join(etiketler)}\n")
+
+
+def kalite_kontrolu(video_yolu, ses_yolu, haric=()):
+    """Videoyu otomatik kontrol eder; bulunan sorunlarin listesini dondurur."""
+    sorunlar = []
+    sure = ses_suresi(video_yolu)
+    konusma = ses_suresi(ses_yolu)
+    if sure < konusma:
+        sorunlar.append(f"video ({sure:.1f}s) konusmadan ({konusma:.1f}s) kisa")
+    if not 12 <= sure <= 60:
+        sorunlar.append(f"sure uygun degil: {sure:.1f}s")
+    anlar = [0.1] + [x * 1.0 for x in range(1, int(sure))]
+    parlaklik = kare_parlakliklari(video_yolu, anlar)
+    if parlaklik[0] is not None and parlaklik[0] < 45:
+        sorunlar.append(f"ilk kare (kapak) karanlik: {parlaklik[0]:.0f}")
+    karanlik_seri = 0
+    for t, p in zip(anlar, parlaklik):
+        if any(a <= t <= b for a, b in haric):
+            karanlik_seri = 0
+            continue  # grafik sahneleri bilerek koyu zeminli
+        karanlik_seri = karanlik_seri + 1 if (p is not None and p < 30) else 0
+        if karanlik_seri >= 3:
+            sorunlar.append(f"{t - 2:.0f}. saniyede 3 sn'den uzun karanlik ekran")
+            break
+    try:
+        with open(os.path.join(GECICI_KLASOR, "kalite_raporu.json"), "w", encoding="utf-8") as f:
+            json.dump({"video": os.path.basename(video_yolu), "sure": sure, "parlaklik": parlaklik,
+                       "sorunlar": sorunlar}, f, ensure_ascii=False, indent=1)
+    except Exception:
+        pass
+    return sorunlar
+
+
+def grafik_testi():
+    os.makedirs(GECICI_KLASOR, exist_ok=True)
+    for kod in GRAFIKLER:
+        f = fiyatlari_getir(kod)
+        mesaj(f"{kod}: {'OK ' + str(len(f)) + ' gun, son ' + str(round(f[-1], 4)) if f else 'ALINAMADI'}")
+        _gunluk_kayit(f"TEST {kod}: {'OK' if f else 'YOK'}")
+
+
+def ses_testi():
+    """test_gorevi.json varsa: ayni metni farkli model/hiz ayarlariyla seslendirir."""
+    yol = os.path.join(KLASOR, "test_gorevi.json")
+    with open(yol, encoding="utf-8") as f:
+        gorev = json.load(f)
+    os.remove(yol)
+    cikis = os.path.join(KLASOR, "ses_denemeleri")
+    os.makedirs(cikis, exist_ok=True)
+    for d in gorev["denemeler"]:
+        govde = {"text": gorev["metin"], "model_id": d["model"]}
+        if d.get("ayarlar"):
+            govde["voice_settings"] = d["ayarlar"]
+        try:
+            yanit = requests.post(
+                f"https://api.elevenlabs.io/v1/text-to-speech/{d['ses_id']}",
+                params={"output_format": "mp3_44100_128"},
+                headers={"xi-api-key": anahtar_oku(), "Content-Type": "application/json"},
+                json=govde, timeout=120,
+            )
+            if yanit.status_code == 200:
+                with open(os.path.join(cikis, d["ad"] + ".mp3"), "wb") as f:
+                    f.write(yanit.content)
+                mesaj(f"Hazir: {d['ad']}")
+            else:
+                mesaj(f"HATA {d['ad']}: {yanit.status_code} {yanit.text[:300]}")
+        except Exception as e:
+            mesaj(f"HATA {d['ad']}: {e}")
+
+
+def main():
+    if len(sys.argv) >= 2 and sys.argv[1] == "grafik":
+        if os.path.exists(os.path.join(KLASOR, "youtube_gorevi.json")):
+            sys.path.insert(0, KLASOR)
+            import youtube_yukle
+            youtube_yukle.gorevi_calistir()
+        elif os.path.exists(os.path.join(KLASOR, "indir_gorevi.json")):
+            kutuphane_indir()
+        elif os.path.exists(os.path.join(KLASOR, "test_gorevi.json")):
+            ses_testi()
+        else:
+            grafik_testi()
+        return
+    if len(sys.argv) < 2 or sys.argv[1] not in KANALLAR:
+        mesaj("Kullanim: python robot.py money   veya   python robot.py finans")
+        sys.exit(1)
+    kanal_kodu = sys.argv[1]
+    os.makedirs(VIDEO_KLASORU, exist_ok=True)
+    os.makedirs(GECICI_KLASOR, exist_ok=True)
+
+    metinler = metinleri_oku()
+    sira = next((i for i, m in enumerate(metinler) if m["kanal"] == kanal_kodu and not m.get("yapildi")), None)
+    if sira is None:
+        mesaj(f"{kanal_kodu} icin hazir metin kalmadi. Claude'dan yeni metin iste.")
+        sys.exit(0)
+    metin = metinler[sira]
+    baslangic = time.time()
+
+    mesaj(f"Video hazirlaniyor: {metin['baslik']}")
+    tam_metin = " ".join(s["konusma"] for s in metin["sahneler"])
+    ses_yolu = os.path.join(GECICI_KLASOR, "ses.mp3")
+    mesaj("1/2 Ses olusturuluyor (ElevenLabs)...")
+    hiza = sesi_olustur(tam_metin, KANALLAR[kanal_kodu], ses_yolu)
+
+    video_adi = f"{kanal_kodu}_{metin['id']}.mp4"
+    video_yolu = os.path.join(VIDEO_KLASORU, video_adi)
+    mesaj("2/2 Video hazirlaniyor (grafikler + altyazi)...")
+    video_yap(kanal_kodu, metin, ses_yolu, hiza, video_yolu)
+
+    youtube_bilgisi_yaz(kanal_kodu, metin, video_yolu)
+    sorunlar = kalite_kontrolu(video_yolu, ses_yolu, getattr(video_yap, "grafik_araliklari", ()))
+    if sorunlar:
+        mesaj("KALITE UYARISI: " + " | ".join(sorunlar))
+    else:
+        mesaj("Kalite kontrolu: sorun bulunmadi")
+
+    metinler[sira]["yapildi"] = True
+    metinleri_kaydet(metinler)
+    mesaj(f"BITTI! ({int(time.time() - baslangic)} saniye) Video: videolar\\{video_adi}")
+    mesaj(f"YouTube basligi: {metin['baslik']}")
+
+
+if __name__ == "__main__":
+    main()
