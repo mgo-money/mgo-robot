@@ -1,0 +1,334 @@
+[
+  {
+    "id": "004",
+    "kanal": "money",
+    "muzik": "merak",
+    "baslik": "Why Does Gold Keep Going Up? #shorts",
+    "aciklama": "Central banks, inflation and fear: the three forces behind gold's rise — and why gold can fall too.",
+    "etiketler": [
+      "gold",
+      "gold price",
+      "central banks",
+      "inflation",
+      "investing basics"
+    ],
+    "yapildi": true,
+    "sahneler": [
+      {
+        "ekran": "Why does gold keep going *up*?",
+        "gorsel": [
+          "gold bars",
+          "gold bullion"
+        ],
+        "konusma": "Gold has been climbing for months. So why does it keep going up?"
+      },
+      {
+        "ekran": "Gold price",
+        "grafik": "ALTIN",
+        "gorsel": [
+          "gold bars"
+        ],
+        "konusma": "Here's gold over the last three months. Three big forces are pushing it."
+      },
+      {
+        "ekran": "1. Central banks are *buying*",
+        "gorsel": [
+          "bank vault",
+          "gold bars vault"
+        ],
+        "konusma": "First, central banks around the world have been buying gold in huge amounts, to depend less on the US dollar."
+      },
+      {
+        "ekran": "2. Money is losing *value*",
+        "gorsel": [
+          "money printing",
+          "dollar bills"
+        ],
+        "konusma": "Second, inflation. When your money buys less every year, people want something nobody can print."
+      },
+      {
+        "ekran": "3. Fear drives *demand*",
+        "gorsel": [
+          "stock market screen",
+          "trading charts"
+        ],
+        "konusma": "Third, fear. When wars, crises or market crashes hit the news, investors rush into gold."
+      },
+      {
+        "ekran": "But gold can *fall* too",
+        "gorsel": [
+          "stock market crash",
+          "falling chart"
+        ],
+        "konusma": "But remember, gold can fall too. In 2013, it dropped almost thirty percent in a single year."
+      },
+      {
+        "ekran": "Follow for *smart money*",
+        "gorsel": [
+          "city skyline night",
+          "gold coins"
+        ],
+        "konusma": "Follow MGO Money to understand money in under a minute."
+      }
+    ]
+  },
+  {
+    "id": "004",
+    "kanal": "finans",
+    "muzik": "merak",
+    "baslik": "Warren Buffett'ın 2 Altın Kuralı #shorts",
+    "aciklama": "Dünyanın en ünlü yatırımcısı Warren Buffett'ın iki kuralı ve arkasındaki basit matematik.",
+    "etiketler": [
+      "warren buffett",
+      "yatırım",
+      "borsa",
+      "para yönetimi",
+      "yatırım kuralları"
+    ],
+    "yapildi": true,
+    "sahneler": [
+      {
+        "ekran": "Warren Buffett'ın *2 kuralı*",
+        "gorsel": [
+          "trading charts",
+          "stock chart screen"
+        ],
+        "konusma": "Dünyanın en ünlü yatırımcısı Warren Buffett'ın sadece iki kuralı var."
+      },
+      {
+        "ekran": "Kural 1: *Para kaybetme*",
+        "gorsel": [
+          "money cash",
+          "wallet money"
+        ],
+        "konusma": "Birinci kural: Asla para kaybetme."
+      },
+      {
+        "ekran": "Kural 2: *1. kuralı unutma*",
+        "gorsel": [
+          "thinking man",
+          "businessman thinking"
+        ],
+        "konusma": "İkinci kural: Birinci kuralı asla unutma."
+      },
+      {
+        "ekran": "%50 kaybedersen",
+        "sayac": {
+          "bas": 100,
+          "bit": 50,
+          "on": "₺",
+          "son": " bin",
+          "etiket": "Elinde kalan"
+        },
+        "gorsel": [
+          "stock market crash",
+          "falling chart"
+        ],
+        "konusma": "Neden bu kadar önemli? Çünkü yüz bin liranın yarısını kaybedersen, elinde elli bin kalır."
+      },
+      {
+        "ekran": "Geri dönmek için",
+        "sayac": {
+          "bas": 0,
+          "bit": 100,
+          "on": "%",
+          "son": " kazanç",
+          "etiket": "gerekir!"
+        },
+        "gorsel": [
+          "growth chart",
+          "rising graph",
+          "stock chart screen"
+        ],
+        "konusma": "Eski yerine dönmek için ise o elli bini ikiye katlaman, yani yüzde yüz kazanman gerekir."
+      },
+      {
+        "ekran": "Önce *korumak*, sonra kazanmak",
+        "gorsel": [
+          "piggy bank",
+          "savings jar coins"
+        ],
+        "konusma": "Bu yüzden akıllı yatırımcı önce parasını korumayı düşünür, sonra kazanmayı."
+      },
+      {
+        "ekran": "Takip et: *MGO Finans*",
+        "gorsel": [
+          "city skyline night"
+        ],
+        "konusma": "Parayı daha iyi anlamak için MGO Finans'ı takip et."
+      }
+    ]
+  },
+  {
+    "id": "005",
+    "kanal": "money",
+    "muzik": "gerilim",
+    "baslik": "97% of Day Traders Lost Money. Here's Why #shorts",
+    "aciklama": "A study of Brazilian day traders found almost all of them lost money. The simple reasons why.",
+    "etiketler": [
+      "day trading",
+      "trading",
+      "stock market",
+      "investing",
+      "money mistakes"
+    ],
+    "yapildi": true,
+    "sahneler": [
+      {
+        "ekran": "*97%* lost money",
+        "sayac": {
+          "bas": 0,
+          "bit": 97,
+          "on": "",
+          "son": "%",
+          "etiket": "of day traders lost money"
+        },
+        "gorsel": [
+          "trading charts",
+          "stock chart screen"
+        ],
+        "konusma": "Ninety seven percent of day traders lost money. That's not a guess. It's from a real study."
+      },
+      {
+        "ekran": "300 days of *real data*",
+        "gorsel": [
+          "computer screen data",
+          "laptop charts"
+        ],
+        "konusma": "Researchers followed people in Brazil who day traded for at least three hundred days."
+      },
+      {
+        "ekran": "Only *1%* earned a wage",
+        "gorsel": [
+          "businessman thinking",
+          "thinking man"
+        ],
+        "konusma": "Almost all of them lost money, and only around one percent earned more than minimum wage."
+      },
+      {
+        "ekran": "Reason 1: *fees*",
+        "gorsel": [
+          "calculator money",
+          "bills calculator"
+        ],
+        "konusma": "Why? First, every trade costs a small fee, and hundreds of trades add up fast."
+      },
+      {
+        "ekran": "Reason 2: *emotions*",
+        "gorsel": [
+          "stressed businessman",
+          "stress office"
+        ],
+        "konusma": "Second, fear and greed. People sell winners too early and hold losers too long."
+      },
+      {
+        "ekran": "Reason 3: *the pros*",
+        "gorsel": [
+          "city skyline",
+          "office building"
+        ],
+        "konusma": "And third, you're competing against professionals with faster tools and more information."
+      },
+      {
+        "ekran": "Know the *odds*",
+        "gorsel": [
+          "city skyline night"
+        ],
+        "konusma": "Some traders do win, but know the odds before you start. Follow MGO Money for more."
+      }
+    ]
+  },
+  {
+    "id": "005",
+    "kanal": "finans",
+    "muzik": "merak",
+    "baslik": "Paran Kaç Yılda İkiye Katlanır? 72 Kuralı #shorts",
+    "aciklama": "Basit bir hesapla paranın kaç yılda ikiye katlandığını ve enflasyonun onu kaç yılda yarıya indirdiğini gör.",
+    "etiketler": [
+      "72 kuralı",
+      "bileşik faiz",
+      "enflasyon",
+      "yatırım",
+      "para yönetimi"
+    ],
+    "yapildi": true,
+    "sahneler": [
+      {
+        "ekran": "Paran kaç yılda *ikiye katlanır*?",
+        "gorsel": [
+          "money cash",
+          "stack of money"
+        ],
+        "konusma": "Paran kaç yılda ikiye katlanır? Bunu hesap makinesi olmadan bulmanın basit bir yolu var."
+      },
+      {
+        "ekran": "*72 kuralı*",
+        "gorsel": [
+          "calculator money",
+          "bills calculator"
+        ],
+        "konusma": "Adı yetmiş iki kuralı. Yetmiş ikiyi yıllık getiriye bölüyorsun, o kadar."
+      },
+      {
+        "ekran": "Yıllık %8 getiri",
+        "sayac": {
+          "bas": 0,
+          "bit": 9,
+          "on": "",
+          "son": " yıl",
+          "etiket": "72 ÷ 8 = 9 yıl"
+        },
+        "gorsel": [
+          "growth chart",
+          "rising graph"
+        ],
+        "konusma": "Mesela yılda yüzde sekiz kazanıyorsan, paran yaklaşık dokuz yılda ikiye katlanır."
+      },
+      {
+        "ekran": "Yıllık %24 getiri",
+        "sayac": {
+          "bas": 0,
+          "bit": 3,
+          "on": "",
+          "son": " yıl",
+          "etiket": "72 ÷ 24 = 3 yıl"
+        },
+        "gorsel": [
+          "stock chart screen",
+          "trading charts"
+        ],
+        "konusma": "Yüzde yirmi dört kazanıyorsan, sadece üç yılda ikiye katlanır."
+      },
+      {
+        "ekran": "Ama *ters yönde* de çalışır",
+        "sayac": {
+          "bas": 100,
+          "bit": 50,
+          "on": "₺",
+          "son": " bin",
+          "etiket": "%36 enflasyonda 2 yıl sonra"
+        },
+        "gorsel": [
+          "supermarket shopping",
+          "grocery prices"
+        ],
+        "konusma": "Ama bu kural ters yönde de çalışır. Enflasyon yüzde otuz altıysa, paranın alım gücü iki yılda yarıya iner."
+      },
+      {
+        "ekran": "Getiri *enflasyonu* geçmeli",
+        "gorsel": [
+          "piggy bank",
+          "savings jar coins"
+        ],
+        "konusma": "Yani önemli olan sadece kazanmak değil, enflasyondan fazlasını kazanmak. Hiçbir getiri de garanti değildir."
+      },
+      {
+        "ekran": "Takip et: *MGO Finans*",
+        "gorsel": [
+          "city skyline night"
+        ],
+        "konusma": "Parayı daha iyi anlamak için MGO Finans'ı takip et."
+      }
+    ]
+  }
+]
