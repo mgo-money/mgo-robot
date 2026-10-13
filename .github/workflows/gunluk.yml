@@ -1,0 +1,63 @@
+name: Gunluk video
+on:
+  schedule:
+    - cron: "15 13 * * *"   # 16:15 Turkiye saati
+  workflow_dispatch:
+    inputs:
+      yayin_saati:
+        description: "Yayin saati (TR)"
+        default: "18:00"
+permissions:
+  contents: write
+concurrency: gunluk
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kurulum
+        run: |
+          pip install -q requests pillow imageio-ffmpeg google-api-python-client google-auth-oauthlib
+          sudo apt-get install -y -q fonts-dejavu-core >/dev/null
+      - name: Anahtarlar
+        env:
+          ELEVENLABS_KEY: ${{ secrets.ELEVENLABS_KEY }}
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_IZIN_MONEY: ${{ secrets.YT_IZIN_MONEY }}
+          YT_IZIN_FINANS: ${{ secrets.YT_IZIN_FINANS }}
+          IG_MONEY: ${{ secrets.IG_MONEY }}
+          IG_FINANS: ${{ secrets.IG_FINANS }}
+        run: |
+          printf '%s' "$ELEVENLABS_KEY" > anahtar.txt
+          printf '%s' "$PIXABAY_KEY" > pixabay.txt
+          printf '%s' "$YT_CLIENT_SECRET" > client_secret.json
+          printf '%s' "$YT_IZIN_MONEY" > youtube_izin_money.json
+          printf '%s' "$YT_IZIN_FINANS" > youtube_izin_finans.json
+          printf '%s' "$IG_MONEY" > instagram_money.json
+          printf '%s' "$IG_FINANS" > instagram_finans.json
+          for f in anahtar.txt pixabay.txt client_secret.json youtube_izin_money.json youtube_izin_finans.json instagram_money.json instagram_finans.json; do
+            test -s "$f" && echo "$f hazir" || echo "UYARI: $f bos"
+          done
+      - name: Videolar ve yayin
+        env:
+          YAYIN_SAATI: ${{ github.event.inputs.yayin_saati || '18:00' }}
+        run: python gunluk.py
+      - name: Durumu kaydet
+        if: always()
+        run: |
+          git config user.name "MGO Robot"
+          git config user.email "robot@users.noreply.github.com"
+          git add metinler.json yuklenenler.json kullanilan_videolar.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "gunluk kayit $(date +%F)" && git push)
+      - name: Videolari sakla
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: videolar
+          path: videolar/*.mp4
+          retention-days: 7
