@@ -1,0 +1,2 @@
+Bu klasore Pixabay'dan indirdigin muzikleri (.mp3) koy.
+Robot her videoda bunlardan birini rastgele, kisik sesle kullanir.
