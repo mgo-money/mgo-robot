@@ -396,6 +396,16 @@ def gorevi_calistir():
     with open(yol, encoding="utf-8") as f:
         gorev = json.load(f)
     os.remove(yol)
+    if gorev["islem"] == "coklu":
+        for adim in gorev["adimlar"]:
+            if adim.get("islem") == "bekle":
+                time.sleep(adim.get("saniye", 60)); continue
+            islem_yap(adim)
+    else:
+        islem_yap(gorev)
+
+
+def islem_yap(gorev):
     if gorev["islem"] == "baglan":
         baglan(gorev["kanal"])
     elif gorev["islem"] == "kanal_analizi":
@@ -405,6 +415,18 @@ def gorevi_calistir():
     elif gorev["islem"] == "github_kur":
         import github_kur
         github_kur.main()
+    elif gorev["islem"] == "gh_gonder":
+        import github_kur
+        github_kur.dosya_gonder(gorev["dosyalar"])
+    elif gorev["islem"] == "gh_calistir":
+        import github_kur
+        github_kur.calistir(gorev.get("girdiler", {}))
+    elif gorev["islem"] == "gh_indir":
+        import github_kur
+        github_kur.video_indir()
+    elif gorev["islem"] == "gh_durum":
+        import github_kur
+        github_kur.durum()
     elif gorev["islem"] == "ig_yukle":
         ig_yukle(gorev["video"], gorev.get("kanal"))
     elif gorev["islem"] == "ig_kaydet":
