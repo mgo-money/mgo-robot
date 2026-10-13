@@ -16,15 +16,33 @@ def mesaj(y):
     print(">> " + y, flush=True)
 
 
-def video_yap(kanal):
-    once = set(glob.glob(os.path.join(KLASOR, "videolar", f"{kanal}_*.mp4")))
-    r = subprocess.run([sys.executable, os.path.join(KLASOR, "robot.py"), kanal], capture_output=True, text=True)
-    print(r.stdout[-3000:], r.stderr[-2000:], flush=True)
-    yeni = set(glob.glob(os.path.join(KLASOR, "videolar", f"{kanal}_*.mp4"))) - once
-    if not yeni or "KALITE UYARISI" in r.stdout:
-        mesaj(f"{kanal}: video yok ya da kalite uyarisi var, yuklenmeyecek")
-        return None
-    return os.path.basename(sorted(yeni)[-1])
+def _yeniden_ac(kanal):
+    yol = os.path.join(KLASOR, "metinler.json")
+    with open(yol, encoding="utf-8") as f:
+        m = json.load(f)
+    son = [e for e in m if e["kanal"] == kanal and e.get("yapildi")][-1]
+    son["yapildi"] = False
+    with open(yol, "w", encoding="utf-8") as f:
+        json.dump(m, f, ensure_ascii=False, indent=2)
+
+
+def video_yap(kanal, deneme=2):
+    for i in range(deneme):
+        once = {p: os.path.getmtime(p) for p in glob.glob(os.path.join(KLASOR, "videolar", f"{kanal}_*.mp4"))}
+        r = subprocess.run([sys.executable, os.path.join(KLASOR, "robot.py"), kanal], capture_output=True, text=True)
+        print(r.stdout[-3000:], r.stderr[-2000:], flush=True)
+        yeni = [p for p in glob.glob(os.path.join(KLASOR, "videolar", f"{kanal}_*.mp4"))
+                if os.path.getmtime(p) != once.get(p)]
+        if not yeni:
+            mesaj(f"{kanal}: video olusmadi")
+            return None
+        if "KALITE UYARISI" not in r.stdout:
+            return os.path.basename(sorted(yeni)[-1])
+        if i < deneme - 1:
+            mesaj(f"{kanal}: kalite uyarisi, farkli goruntulerle tekrar deneniyor")
+            _yeniden_ac(kanal)
+    mesaj(f"{kanal}: kalite uyarisi devam ediyor, yuklenmeyecek")
+    return None
 
 
 def main():
