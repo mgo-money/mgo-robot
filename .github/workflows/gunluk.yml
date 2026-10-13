@@ -7,6 +7,9 @@ on:
       yayin_saati:
         description: "Yayin saati (TR)"
         default: "18:00"
+      test:
+        description: "1 = sadece test"
+        default: "0"
 permissions:
   contents: write
 concurrency: gunluk
@@ -46,18 +49,22 @@ jobs:
       - name: Videolar ve yayin
         env:
           YAYIN_SAATI: ${{ github.event.inputs.yayin_saati || '18:00' }}
+          TEST: ${{ github.event.inputs.test || '0' }}
         run: python gunluk.py
       - name: Durumu kaydet
-        if: always()
+        if: always() && github.event.inputs.test != '1'
         run: |
           git config user.name "MGO Robot"
           git config user.email "robot@users.noreply.github.com"
-          git add metinler.json yuklenenler.json kullanilan_videolar.json 2>/dev/null || true
+          git add metinler.json yuklenenler.json kullanilan_videolar.json ig_plan.json 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "gunluk kayit $(date +%F)" && git push)
       - name: Videolari sakla
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: videolar
-          path: videolar/*.mp4
+          path: |
+            videolar/*.mp4
+            gecici/*.png
+          if-no-files-found: ignore
           retention-days: 7
