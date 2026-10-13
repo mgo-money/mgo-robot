@@ -474,5 +474,453 @@
         "konusma": "Parayı daha iyi anlamak için MGO Finans'ı takip et."
       }
     ]
+  },
+  {
+    "id": "007",
+    "kanal": "money",
+    "muzik": "merak",
+    "baslik": "Shrinkflation: Same Price, Less Product #shorts",
+    "aciklama": "Why many products quietly get smaller while the price stays the same.",
+    "etiketler": [
+      "shrinkflation",
+      "inflation",
+      "prices",
+      "money tips",
+      "economy"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "Your snacks are *shrinking*",
+        "konusma": "Have you noticed your favorite snacks getting smaller, but the price staying the same?",
+        "gorsel": [
+          "chips snack",
+          "snack food"
+        ]
+      },
+      {
+        "ekran": "It has a name: *shrinkflation*",
+        "konusma": "That has a name. It's called shrinkflation.",
+        "gorsel": [
+          "supermarket shelves",
+          "grocery store"
+        ]
+      },
+      {
+        "ekran": "Less product, *same* price",
+        "konusma": "Companies make the package a little smaller instead of raising the price.",
+        "gorsel": [
+          "shopping cart supermarket",
+          "woman shopping"
+        ]
+      },
+      {
+        "ekran": "A *hidden* price rise",
+        "konusma": "Pay the same, get ten percent less, and you've just paid about eleven percent more per gram.",
+        "gorsel": [
+          "grocery store shelves"
+        ],
+        "sayac": {
+          "bas": 0,
+          "bit": 11,
+          "on": "+",
+          "son": "%",
+          "etiket": "more per gram"
+        }
+      },
+      {
+        "ekran": "Why they do it",
+        "konusma": "Most people check the price, not the weight. So it's easy to miss.",
+        "gorsel": [
+          "woman shopping",
+          "shopping cart supermarket"
+        ]
+      },
+      {
+        "ekran": "Check the *unit price*",
+        "konusma": "The simple fix: look at the price per kilo or per liter on the shelf label.",
+        "gorsel": [
+          "supermarket shelves"
+        ]
+      },
+      {
+        "ekran": "Follow *MGO Money*",
+        "konusma": "Follow MGO Money to understand money in under a minute.",
+        "gorsel": [
+          "city skyline sunset"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "007",
+    "kanal": "finans",
+    "muzik": "merak",
+    "baslik": "Paketler Küçülüyor, Fiyat Aynı: Gizli Zam #shorts",
+    "aciklama": "Fiyatı değiştirmeden paketi küçültmek: shrinkflation ve nasıl fark edeceğin.",
+    "etiketler": [
+      "enflasyon",
+      "gizli zam",
+      "market fiyatları",
+      "shrinkflation",
+      "tasarruf"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "Paketler *küçülüyor*",
+        "konusma": "Sevdiğin atıştırmalıkların paketi küçülüyor ama fiyatı aynı kalıyor, fark ettin mi?",
+        "gorsel": [
+          "chips snack",
+          "snack food"
+        ]
+      },
+      {
+        "ekran": "Adı: *gizli zam*",
+        "konusma": "Buna dünyada shrinkflation, bizde gizli zam deniyor.",
+        "gorsel": [
+          "supermarket shelves",
+          "grocery store"
+        ]
+      },
+      {
+        "ekran": "Daha az ürün, *aynı* fiyat",
+        "konusma": "Şirketler fiyatı artırmak yerine paketi biraz küçültüyor.",
+        "gorsel": [
+          "shopping cart supermarket",
+          "woman shopping"
+        ]
+      },
+      {
+        "ekran": "Aslında *zam*",
+        "konusma": "Aynı parayı verip yüzde on az ürün alırsan, gram başına yaklaşık yüzde on bir fazla ödemiş olursun.",
+        "gorsel": [
+          "grocery store shelves"
+        ],
+        "sayac": {
+          "bas": 0,
+          "bit": 11,
+          "on": "+%",
+          "son": "",
+          "etiket": "gram başına zam"
+        }
+      },
+      {
+        "ekran": "Neden fark etmiyoruz?",
+        "konusma": "Çoğumuz fiyata bakıyoruz, gramaja bakmıyoruz.",
+        "gorsel": [
+          "woman shopping"
+        ]
+      },
+      {
+        "ekran": "*Birim fiyata* bak",
+        "konusma": "Çözüm basit: raf etiketindeki kilo ya da litre fiyatına bak.",
+        "gorsel": [
+          "supermarket shelves"
+        ]
+      },
+      {
+        "ekran": "Takip et: *MGO Finans*",
+        "konusma": "Parayı daha iyi anlamak için MGO Finans'ı takip et.",
+        "gorsel": [
+          "city skyline sunset"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "008",
+    "kanal": "money",
+    "muzik": "gerilim",
+    "baslik": "Charlie Munger's Simple Rule: Invert #shorts",
+    "aciklama": "Warren Buffett's partner Charlie Munger had one simple thinking trick: invert.",
+    "etiketler": [
+      "charlie munger",
+      "warren buffett",
+      "investing",
+      "mindset",
+      "money lessons"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "Munger's *one* trick",
+        "konusma": "Warren Buffett's partner Charlie Munger had one simple thinking trick.",
+        "gorsel": [
+          "businessman thinking",
+          "thinking man"
+        ]
+      },
+      {
+        "ekran": "*Invert*, always invert",
+        "konusma": "Invert. Always invert.",
+        "gorsel": [
+          "notes writing",
+          "writing notebook"
+        ]
+      },
+      {
+        "ekran": "Don't ask how to get *rich*",
+        "konusma": "Instead of asking how to get rich, ask: what would make me poor?",
+        "gorsel": [
+          "office desk laptop",
+          "laptop work"
+        ]
+      },
+      {
+        "ekran": "Then *avoid* it",
+        "konusma": "Too much debt, chasing hype, panic selling. Then simply avoid those things.",
+        "gorsel": [
+          "stressed businessman",
+          "stress office"
+        ]
+      },
+      {
+        "ekran": "Avoiding mistakes *wins*",
+        "konusma": "He said they got rich mostly by avoiding stupid mistakes, not by being brilliant.",
+        "gorsel": [
+          "growth chart",
+          "rising graph"
+        ]
+      },
+      {
+        "ekran": "Try it *today*",
+        "konusma": "Try it with any money decision: first list how it could go wrong.",
+        "gorsel": [
+          "thinking man"
+        ]
+      },
+      {
+        "ekran": "Follow *MGO Money*",
+        "konusma": "Follow MGO Money to understand money in under a minute.",
+        "gorsel": [
+          "city skyline sunset"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "008",
+    "kanal": "finans",
+    "muzik": "gerilim",
+    "baslik": "Charlie Munger'ın Tek Kuralı: Tersine Çevir #shorts",
+    "aciklama": "Buffett'ın ortağı Charlie Munger'ın basit düşünme yöntemi: tersine çevir.",
+    "etiketler": [
+      "charlie munger",
+      "warren buffett",
+      "yatırım",
+      "para dersleri",
+      "borsa"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "Munger'ın *tek* hilesi",
+        "konusma": "Warren Buffett'ın ortağı Charlie Munger'ın çok basit bir düşünme hilesi vardı.",
+        "gorsel": [
+          "businessman thinking",
+          "thinking man"
+        ]
+      },
+      {
+        "ekran": "*Tersine* çevir",
+        "konusma": "Tersine çevir. Her zaman tersine çevir.",
+        "gorsel": [
+          "notes writing",
+          "writing notebook"
+        ]
+      },
+      {
+        "ekran": "Nasıl *zengin* olurum değil",
+        "konusma": "Nasıl zengin olurum diye sorma. Beni ne fakir yapar, onu sor.",
+        "gorsel": [
+          "office desk laptop",
+          "laptop work"
+        ]
+      },
+      {
+        "ekran": "Sonra ondan *kaç*",
+        "konusma": "Fazla borç, herkesin koştuğu şeye koşmak, panikle satmak. Sonra bunlardan uzak dur.",
+        "gorsel": [
+          "stressed businessman",
+          "stress office"
+        ]
+      },
+      {
+        "ekran": "Hata yapmamak *kazandırır*",
+        "konusma": "Munger, zekalarından çok aptalca hatalardan kaçındıkları için kazandıklarını söylerdi.",
+        "gorsel": [
+          "growth chart",
+          "rising graph"
+        ]
+      },
+      {
+        "ekran": "Bugün *dene*",
+        "konusma": "Herhangi bir para kararında önce şunu yaz: bu iş nasıl kötü gidebilir?",
+        "gorsel": [
+          "thinking man"
+        ]
+      },
+      {
+        "ekran": "Takip et: *MGO Finans*",
+        "konusma": "Parayı daha iyi anlamak için MGO Finans'ı takip et.",
+        "gorsel": [
+          "city skyline sunset"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "009",
+    "kanal": "money",
+    "muzik": "merak",
+    "baslik": "Why a Raise Doesn't Make You Richer #shorts",
+    "aciklama": "Lifestyle creep: when spending rises with every raise, savings stay the same.",
+    "etiketler": [
+      "lifestyle creep",
+      "saving money",
+      "personal finance",
+      "salary",
+      "money tips"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "Got a raise, still *broke*?",
+        "konusma": "Ever get a raise and somehow still feel broke?",
+        "gorsel": [
+          "young man thinking",
+          "thinking man"
+        ]
+      },
+      {
+        "ekran": "*Lifestyle creep*",
+        "konusma": "That's called lifestyle creep.",
+        "gorsel": [
+          "shopping bags",
+          "woman shopping"
+        ]
+      },
+      {
+        "ekran": "Earn more, *spend* more",
+        "konusma": "When income goes up, spending quietly goes up too. A nicer car, more takeout, new phone.",
+        "gorsel": [
+          "new car",
+          "restaurant food"
+        ]
+      },
+      {
+        "ekran": "Savings stay at *zero*",
+        "konusma": "So even with a bigger paycheck, the amount you save doesn't change.",
+        "gorsel": [
+          "piggy bank"
+        ],
+        "sayac": {
+          "bas": 0,
+          "bit": 0,
+          "on": "$",
+          "son": "",
+          "etiket": "saved each month"
+        }
+      },
+      {
+        "ekran": "The simple *rule*",
+        "konusma": "One simple idea: save at least half of every raise before you get used to it.",
+        "gorsel": [
+          "notes writing"
+        ]
+      },
+      {
+        "ekran": "Your *choice*",
+        "konusma": "Spending isn't wrong. Just decide on purpose, not by habit.",
+        "gorsel": [
+          "businessman thinking"
+        ]
+      },
+      {
+        "ekran": "Follow *MGO Money*",
+        "konusma": "Follow MGO Money to understand money in under a minute.",
+        "gorsel": [
+          "city skyline sunset"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "009",
+    "kanal": "finans",
+    "muzik": "merak",
+    "baslik": "Kredi Kartında Asgari Ödeme Tuzağı #shorts",
+    "aciklama": "Sadece asgari ödemeyi yatırınca borcun neden bitmediğini basitçe anlatıyoruz.",
+    "etiketler": [
+      "kredi kartı",
+      "asgari ödeme",
+      "borç",
+      "faiz",
+      "para yönetimi"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "Asgari ödeme *tuzağı*",
+        "konusma": "Kredi kartında sadece asgari ödemeyi yatırıyorsan bu videoyu izle.",
+        "gorsel": [
+          "credit card payment",
+          "credit card"
+        ]
+      },
+      {
+        "ekran": "Kalan borca *faiz* işler",
+        "konusma": "Asgari ödeme borcun sadece bir kısmı. Kalan tutara her ay faiz işlemeye devam eder.",
+        "gorsel": [
+          "bills paperwork",
+          "paperwork office"
+        ]
+      },
+      {
+        "ekran": "Borç *yavaş* azalır",
+        "konusma": "Bu yüzden her ay ödesen bile borç çok yavaş azalır.",
+        "gorsel": [
+          "woman stressed",
+          "stressed businessman"
+        ],
+        "sayac": {
+          "bas": 10,
+          "bit": 9,
+          "on": "₺",
+          "son": " bin",
+          "etiket": "örnek: aylar sonra kalan borç"
+        }
+      },
+      {
+        "ekran": "Bazen *hiç* azalmaz",
+        "konusma": "Bir de yeni harcama yaparsan borç azalmak yerine büyüyebilir.",
+        "gorsel": [
+          "shopping bags"
+        ]
+      },
+      {
+        "ekran": "Ne *yapmalı*?",
+        "konusma": "Mümkünse borcun tamamını kapat. Olmuyorsa asgariden fazlasını öde.",
+        "gorsel": [
+          "notes writing",
+          "writing notebook"
+        ]
+      },
+      {
+        "ekran": "Önce *pahalı* borç",
+        "konusma": "Birden fazla borcun varsa önce faizi en yüksek olanı kapatmak genelde daha az maliyetlidir.",
+        "gorsel": [
+          "businessman thinking"
+        ]
+      },
+      {
+        "ekran": "Takip et: *MGO Finans*",
+        "konusma": "Parayı daha iyi anlamak için MGO Finans'ı takip et.",
+        "gorsel": [
+          "city skyline sunset"
+        ]
+      }
+    ]
   }
 ]

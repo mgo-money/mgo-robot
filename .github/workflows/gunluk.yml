@@ -24,7 +24,7 @@ jobs:
           python-version: "3.12"
       - name: Kurulum
         run: |
-          pip install -q requests pillow imageio-ffmpeg google-api-python-client google-auth-oauthlib
+          pip install -q requests pillow imageio-ffmpeg google-api-python-client google-auth-oauthlib cryptography
           sudo apt-get install -y -q fonts-dejavu-core >/dev/null
       - name: Anahtarlar
         env:
@@ -46,6 +46,9 @@ jobs:
           for f in anahtar.txt pixabay.txt client_secret.json youtube_izin_money.json youtube_izin_finans.json instagram_money.json instagram_finans.json; do
             test -s "$f" && echo "$f hazir" || echo "UYARI: $f bos"
           done
+      - name: Bakim ve istatistik
+        continue-on-error: true
+        run: python bakim.py
       - name: Videolar ve yayin
         env:
           YAYIN_SAATI: ${{ github.event.inputs.yayin_saati || '18:00' }}
@@ -56,8 +59,8 @@ jobs:
         run: |
           git config user.name "MGO Robot"
           git config user.email "robot@users.noreply.github.com"
-          git add metinler.json yuklenenler.json kullanilan_videolar.json ig_plan.json 2>/dev/null || true
-          git diff --cached --quiet || (git commit -m "gunluk kayit $(date +%F)" && git push)
+          for f in metinler.json yuklenenler.json kullanilan_videolar.json ig_plan.json istatistik.json ig_money.enc ig_finans.enc; do if [ -e "$f" ]; then git add "$f"; fi; done
+          git diff --cached --quiet || (git commit -m "gunluk kayit $(date +%F)" && git pull --rebase -X theirs && git push)
       - name: Videolari sakla
         if: always()
         uses: actions/upload-artifact@v4

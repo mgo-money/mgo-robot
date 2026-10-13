@@ -1,12 +1,5 @@
 [
   {
-    "video": "money_003.mp4",
-    "youtube_id": "I4NoYMiR74k",
-    "kanal": "money",
-    "zaman": "2026-10-13 15:52",
-    "durum": "gizli"
-  },
-  {
     "video": "money_004.mp4",
     "youtube_id": "XsrXbOTH38E",
     "kanal": "money",
@@ -21,10 +14,17 @@
     "durum": "gizli"
   },
   {
-    "video": "money_004.mp4",
-    "instagram_id": "18156283387466904",
+    "video": "money_005.mp4",
+    "youtube_id": "y1B-JlVgBbY",
     "kanal": "money",
-    "zaman": "2026-10-14 00:13",
-    "link": "https://www.instagram.com/reel/DecvyNbk0GM/"
+    "zaman": "2026-10-14 00:50",
+    "durum": "planli 2026-10-14 18:00"
+  },
+  {
+    "video": "finans_005.mp4",
+    "youtube_id": "3GPNYQHIXtA",
+    "kanal": "finans",
+    "zaman": "2026-10-14 00:50",
+    "durum": "planli 2026-10-14 18:00"
   }
 ]
