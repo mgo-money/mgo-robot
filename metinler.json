@@ -329,5 +329,150 @@
         "konusma": "Parayı daha iyi anlamak için MGO Finans'ı takip et."
       }
     ]
+  },
+  {
+    "id": "006",
+    "kanal": "money",
+    "muzik": "merak",
+    "baslik": "Why Rich People Borrow Instead of Selling #shorts",
+    "aciklama": "How the wealthy use loans against their assets instead of selling them, and the risks that come with it.",
+    "etiketler": [
+      "rich habits",
+      "wealth",
+      "investing",
+      "taxes",
+      "money tips"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "Why the rich *borrow*",
+        "gorsel": [
+          "luxury house",
+          "mansion"
+        ],
+        "konusma": "Why do so many rich people borrow money instead of selling what they own?"
+      },
+      {
+        "ekran": "Selling = *taxes*",
+        "gorsel": [
+          "tax documents",
+          "paperwork office"
+        ],
+        "konusma": "Because when you sell stocks that went up, you usually pay tax on the profit."
+      },
+      {
+        "ekran": "So they *borrow* against it",
+        "gorsel": [
+          "bank building",
+          "bank office"
+        ],
+        "konusma": "So instead, they take a loan and use their stocks as security."
+      },
+      {
+        "ekran": "Assets keep *growing*",
+        "sayac": {
+          "bas": 1,
+          "bit": 2,
+          "on": "$",
+          "son": "M",
+          "etiket": "if the assets keep rising"
+        },
+        "gorsel": [
+          "growth chart",
+          "rising graph"
+        ],
+        "konusma": "Their assets can keep growing, and they still get cash to spend."
+      },
+      {
+        "ekran": "The *risk*",
+        "gorsel": [
+          "stock market falling",
+          "falling chart"
+        ],
+        "konusma": "But it's risky. If markets crash, the bank can demand money back at the worst time."
+      },
+      {
+        "ekran": "Debt is a *tool*",
+        "gorsel": [
+          "businessman thinking",
+          "thinking man"
+        ],
+        "konusma": "Debt is a tool. It can build wealth or destroy it, depending on who uses it."
+      },
+      {
+        "ekran": "Follow *MGO Money*",
+        "gorsel": [
+          "city skyline sunset"
+        ],
+        "konusma": "Follow MGO Money to understand money in under a minute."
+      }
+    ]
+  },
+  {
+    "id": "006",
+    "kanal": "finans",
+    "muzik": "merak",
+    "baslik": "Gram Altın Neden Ons Altından Farklı Hareket Eder? #shorts",
+    "aciklama": "Gram altının fiyatını belirleyen iki şey: dünyadaki ons altın fiyatı ve dolar/TL kuru.",
+    "etiketler": [
+      "gram altın",
+      "ons altın",
+      "altın fiyatları",
+      "dolar",
+      "yatırım"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "Gram altın neden *farklı* hareket eder?",
+        "gorsel": [
+          "gold bars",
+          "gold coins"
+        ],
+        "konusma": "Dünyada altın düşerken gram altın neden bazen yükselir?"
+      },
+      {
+        "ekran": "*2 şey* belirler",
+        "gorsel": [
+          "calendar",
+          "notes writing"
+        ],
+        "konusma": "Çünkü gram altının fiyatını iki şey belirler."
+      },
+      {
+        "ekran": "1: Ons altın",
+        "grafik": "ALTIN",
+        "konusma": "Birincisi dünyadaki ons altın fiyatı. Bu dolar cinsindendir."
+      },
+      {
+        "ekran": "2: Dolar / TL",
+        "grafik": "DOLAR",
+        "konusma": "İkincisi dolar kuru. Dolar yükselirse gram altın da Türk lirası olarak pahalanır."
+      },
+      {
+        "ekran": "Ons düşse bile",
+        "gorsel": [
+          "gold jewelry",
+          "gold necklace"
+        ],
+        "konusma": "Yani ons altın biraz düşse bile, dolar daha çok yükselirse gram altın artabilir."
+      },
+      {
+        "ekran": "İki *risk* birden",
+        "gorsel": [
+          "businessman thinking",
+          "thinking man"
+        ],
+        "konusma": "Tersi de olabilir. İkisi birden düşerse gram altın sert düşer. Kimse yönü kesin bilemez."
+      },
+      {
+        "ekran": "Takip et: *MGO Finans*",
+        "gorsel": [
+          "city skyline sunset"
+        ],
+        "konusma": "Parayı daha iyi anlamak için MGO Finans'ı takip et."
+      }
+    ]
   }
 ]
