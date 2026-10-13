@@ -208,8 +208,9 @@
       {
         "ekran": "Reason 1: *fees*",
         "gorsel": [
-          "calculator money",
-          "bills calculator"
+          "calculator",
+          "accounting calculator",
+          "receipt calculator"
         ],
         "konusma": "Why? First, every trade costs a small fee, and hundreds of trades add up fast."
       },
@@ -264,8 +265,9 @@
       {
         "ekran": "*72 kuralı*",
         "gorsel": [
-          "calculator money",
-          "bills calculator"
+          "writing notebook",
+          "notes writing",
+          "student writing"
         ],
         "konusma": "Adı yetmiş iki kuralı. Yetmiş ikiyi yıllık getiriye bölüyorsun, o kadar."
       },
@@ -279,8 +281,8 @@
           "etiket": "72 ÷ 8 = 9 yıl"
         },
         "gorsel": [
-          "growth chart",
-          "rising graph"
+          "calendar",
+          "clock time"
         ],
         "konusma": "Mesela yılda yüzde sekiz kazanıyorsan, paran yaklaşık dokuz yılda ikiye katlanır."
       },
@@ -309,18 +311,15 @@
           "etiket": "%36 enflasyonda 2 yıl sonra"
         },
         "gorsel": [
-          "supermarket shopping",
-          "grocery prices"
+          "shopping cart supermarket",
+          "grocery store shelves"
         ],
         "konusma": "Ama bu kural ters yönde de çalışır. Enflasyon yüzde otuz altıysa, paranın alım gücü iki yılda yarıya iner."
       },
       {
         "ekran": "Getiri *enflasyonu* geçmeli",
-        "gorsel": [
-          "piggy bank",
-          "savings jar coins"
-        ],
-        "konusma": "Yani önemli olan sadece kazanmak değil, enflasyondan fazlasını kazanmak. Hiçbir getiri de garanti değildir."
+        "konusma": "Yani önemli olan sadece kazanmak değil, enflasyondan fazlasını kazanmak. Hiçbir getiri de garanti değildir.",
+        "grafik": "DOLAR"
       },
       {
         "ekran": "Takip et: *MGO Finans*",
