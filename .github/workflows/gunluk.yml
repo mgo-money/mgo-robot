@@ -67,7 +67,7 @@ jobs:
         run: |
           git config user.name "MGO Robot"
           git config user.email "robot@users.noreply.github.com"
-          for f in metinler.json yuklenenler.json kullanilan_videolar.json ig_plan.json istatistik.json ig_money.enc ig_finans.enc; do if [ -e "$f" ]; then git add "$f"; fi; done
+          for f in metinler.json yuklenenler.json kullanilan_videolar.json ig_plan.json son_durum.json istatistik.json ig_money.enc ig_finans.enc; do if [ -e "$f" ]; then git add "$f"; fi; done
           git diff --cached --quiet || (git commit -m "gunluk kayit $(date +%F)" && git pull --rebase -X theirs && git push)
       - name: Videolari sakla
         if: always()

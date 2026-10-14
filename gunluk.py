@@ -85,16 +85,35 @@ def main():
             yy.yukle(v, gelecek.isoformat() if gelecek else None)
     if not hazir:
         mesaj("Bugun yayinlanacak video yok")
-        return
+        with open(os.path.join(KLASOR, "son_durum.json"), "w", encoding="utf-8") as f:
+            json.dump({"tarih": bugun.isoformat(), "not": "video yok (metin bitti ya da kalite sorunu)"}, f)
+        sys.exit(1)
     bekle = (yayin - dt.datetime.now(TR)).total_seconds()
     if bekle > 0:
         mesaj(f"Instagram icin {int(bekle // 60)} dakika bekleniyor...")
         time.sleep(bekle)
+    durum = {"tarih": bugun.isoformat(), "youtube": {}, "instagram": {}}
+    def kayitta(anahtar, video):
+        try:
+            with open(os.path.join(KLASOR, "yuklenenler.json"), encoding="utf-8") as f:
+                return any(x.get("video") == video and x.get(anahtar) for x in json.load(f))
+        except Exception:
+            return False
     for kanal, v in hazir.items():
         try:
             yy.ig_yukle(v, kanal)
         except Exception as e:
             mesaj(f"Instagram hatasi ({kanal}): {e}")
+        durum["instagram"][kanal] = "tamam" if kayitta("instagram_id", v) else "HATA"
+        durum["youtube"][kanal] = "tamam" if kayitta("youtube_id", v) else "HATA"
+    for kanal in ("money", "finans"):
+        if kanal not in hazir:
+            durum["youtube"][kanal] = "HATA (video yapilamadi)"
+    with open(os.path.join(KLASOR, "son_durum.json"), "w", encoding="utf-8") as f:
+        json.dump(durum, f, ensure_ascii=False, indent=2)
+    if "HATA" in json.dumps(durum):
+        mesaj("SORUN VAR: " + json.dumps(durum, ensure_ascii=False))
+        sys.exit(1)
 
 
 if __name__ == "__main__":
