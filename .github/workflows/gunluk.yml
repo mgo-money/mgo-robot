@@ -1,7 +1,7 @@
 name: Gunluk video
 on:
   schedule:
-    - cron: "15 13 * * *"   # 16:15 Turkiye saati
+    - cron: "35 14 * * *"   # 17:35 Turkiye saati (bekleme kisa = GitHub dakikasi az harcanir)
   workflow_dispatch:
     inputs:
       yayin_saati:
@@ -18,8 +18,8 @@ permissions:
 concurrency: gunluk
 jobs:
   video:
-    runs-on: ubuntu-latest
-    timeout-minutes: 150
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
