@@ -15,7 +15,8 @@ TR = dt.timezone(dt.timedelta(hours=3))
 
 
 def mesaj(y):
-    print(">> " + y, flush=True)
+    onemli = any(k in y for k in ("HATA", "SORUN", "DENEME", "hazir ->", "kalite", "bulunamadi", "olusmadi"))
+    print(("::notice::" if onemli and os.environ.get("GITHUB_ACTIONS") else "") + ">> " + y, flush=True)
 
 
 def _yeniden_ac(kanal):
