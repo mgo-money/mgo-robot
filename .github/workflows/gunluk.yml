@@ -10,6 +10,9 @@ on:
       test:
         description: "1 = sadece test"
         default: "0"
+      mod:
+        description: "ig_test = Instagram baglanti testi"
+        default: ""
 permissions:
   contents: write
 concurrency: gunluk
@@ -46,16 +49,21 @@ jobs:
           for f in anahtar.txt pixabay.txt client_secret.json youtube_izin_money.json youtube_izin_finans.json instagram_money.json instagram_finans.json; do
             test -s "$f" && echo "$f hazir" || echo "UYARI: $f bos"
           done
+      - name: Instagram testi
+        if: github.event.inputs.mod == 'ig_test'
+        run: python ig_test.py
       - name: Bakim ve istatistik
+        if: github.event.inputs.mod != 'ig_test'
         continue-on-error: true
         run: python bakim.py
       - name: Videolar ve yayin
+        if: github.event.inputs.mod != 'ig_test'
         env:
           YAYIN_SAATI: ${{ github.event.inputs.yayin_saati || '18:00' }}
           TEST: ${{ github.event.inputs.test || '0' }}
         run: python gunluk.py
       - name: Durumu kaydet
-        if: always() && github.event.inputs.test != '1'
+        if: always() && github.event.inputs.test != '1' && github.event.inputs.mod != 'ig_test'
         run: |
           git config user.name "MGO Robot"
           git config user.email "robot@users.noreply.github.com"
