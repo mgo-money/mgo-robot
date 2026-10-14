@@ -1,4 +1,14 @@
 [
-  {"tarih": "2026-10-14", "kanal": "money", "video": "money_005.mp4", "yapildi": false},
-  {"tarih": "2026-10-14", "kanal": "finans", "video": "finans_005.mp4", "yapildi": false}
+  {
+    "tarih": "2026-10-14",
+    "kanal": "money",
+    "video": "money_005.mp4",
+    "yapildi": true
+  },
+  {
+    "tarih": "2026-10-14",
+    "kanal": "finans",
+    "video": "finans_005.mp4",
+    "yapildi": true
+  }
 ]
