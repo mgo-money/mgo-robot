@@ -1,25 +1,32 @@
 name: Gunluk video
 on:
   schedule:
-    - cron: "35 14 * * *"   # 17:35 Turkiye saati (bekleme kisa = GitHub dakikasi az harcanir)
+    - cron: "0 10 * * *"    # 13:00 TR: videolari hazirla (yayinlama yok)
+    - cron: "35 14 * * *"   # 17:35 TR: kontrolden gecenleri yayinla
   workflow_dispatch:
     inputs:
+      mod:
+        description: "hazirla / yayinla / ig_test"
+        default: "hazirla"
+      kanal:
+        description: "bos = ikisi, ya da money / finans"
+        default: ""
       yayin_saati:
         description: "Yayin saati (TR)"
         default: "18:00"
-      test:
-        description: "1 = sadece test"
-        default: "0"
-      mod:
-        description: "ig_test = Instagram baglanti testi"
-        default: ""
 permissions:
   contents: write
+  actions: read
 concurrency: gunluk
 jobs:
   video:
     runs-on: ubuntu-24.04
     timeout-minutes: 90
+    env:
+      MOD: ${{ github.event.inputs.mod || (github.event.schedule == '0 10 * * *' && 'hazirla' || 'yayinla') }}
+      KANAL: ${{ github.event.inputs.kanal || '' }}
+      YAYIN_SAATI: ${{ github.event.inputs.yayin_saati || '18:00' }}
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,6 +36,7 @@ jobs:
         run: |
           pip install -q requests pillow imageio-ffmpeg google-api-python-client google-auth-oauthlib cryptography
           sudo apt-get install -y -q fonts-dejavu-core >/dev/null
+          echo "TARIH=$(TZ=Europe/Istanbul date +%F)" >> $GITHUB_ENV
       - name: Anahtarlar
         env:
           ELEVENLABS_KEY: ${{ secrets.ELEVENLABS_KEY }}
@@ -46,36 +54,37 @@ jobs:
           printf '%s' "$YT_IZIN_FINANS" > youtube_izin_finans.json
           printf '%s' "$IG_MONEY" > instagram_money.json
           printf '%s' "$IG_FINANS" > instagram_finans.json
-          for f in anahtar.txt pixabay.txt client_secret.json youtube_izin_money.json youtube_izin_finans.json instagram_money.json instagram_finans.json; do
-            test -s "$f" && echo "$f hazir" || echo "UYARI: $f bos"
-          done
       - name: Instagram testi
-        if: github.event.inputs.mod == 'ig_test'
+        if: env.MOD == 'ig_test'
         run: python ig_test.py
       - name: Bakim ve istatistik
-        if: github.event.inputs.mod != 'ig_test'
+        if: env.MOD == 'hazirla'
         continue-on-error: true
         run: python bakim.py
-      - name: Videolar ve yayin
-        if: github.event.inputs.mod != 'ig_test'
-        env:
-          YAYIN_SAATI: ${{ github.event.inputs.yayin_saati || '18:00' }}
-          TEST: ${{ github.event.inputs.test || '0' }}
+      - name: Calistir
+        if: env.MOD == 'hazirla' || env.MOD == 'yayinla'
         run: python gunluk.py
       - name: Durumu kaydet
-        if: always() && github.event.inputs.test != '1' && github.event.inputs.mod != 'ig_test'
+        if: always() && env.MOD != 'ig_test'
         run: |
           git config user.name "MGO Robot"
           git config user.email "robot@users.noreply.github.com"
-          for f in metinler.json yuklenenler.json kullanilan_videolar.json ig_plan.json son_durum.json istatistik.json ig_money.enc ig_finans.enc; do if [ -e "$f" ]; then git add "$f"; fi; done
-          git diff --cached --quiet || (git commit -m "gunluk kayit $(date +%F)" && git pull --rebase -X theirs && git push)
-      - name: Videolari sakla
-        if: always()
+          for f in metinler.json yuklenenler.json kullanilan_videolar.json son_durum.json istatistik.json hazir_money.json hazir_finans.json ig_money.enc ig_finans.enc; do if [ -e "$f" ]; then git add "$f"; fi; done
+          git add -A kontrol 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "$MOD $TARIH" && git pull --rebase -X theirs && git push)
+      - name: Video sakla (money)
+        if: env.MOD == 'hazirla' && hashFiles('cikti/money/*.mp4') != ''
         uses: actions/upload-artifact@v4
         with:
-          name: videolar
-          path: |
-            videolar/*.mp4
-            gecici/*.png
-          if-no-files-found: ignore
-          retention-days: 7
+          name: hazir-${{ env.TARIH }}-money
+          path: cikti/money/
+          retention-days: 3
+          overwrite: true
+      - name: Video sakla (finans)
+        if: env.MOD == 'hazirla' && hashFiles('cikti/finans/*.mp4') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: hazir-${{ env.TARIH }}-finans
+          path: cikti/finans/
+          retention-days: 3
+          overwrite: true
