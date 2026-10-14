@@ -343,7 +343,7 @@
       "taxes",
       "money tips"
     ],
-    "yapildi": true,
+    "yapildi": false,
     "sahneler": [
       {
         "ekran": "Why the rich *borrow*",
@@ -356,7 +356,8 @@
       {
         "ekran": "Selling = *taxes*",
         "gorsel": [
-          "tax documents",
+          "tax documents desk",
+          "signing documents",
           "paperwork office"
         ],
         "konusma": "Because when you sell stocks that went up, you usually pay tax on the profit."
@@ -387,16 +388,16 @@
       {
         "ekran": "The *risk*",
         "gorsel": [
-          "stock market falling",
-          "falling chart"
+          "worried businessman",
+          "stressed man laptop"
         ],
         "konusma": "But it's risky. If markets crash, the bank can demand money back at the worst time."
       },
       {
         "ekran": "Debt is a *tool*",
         "gorsel": [
-          "businessman thinking",
-          "thinking man"
+          "businessman thinking office",
+          "man thinking window"
         ],
         "konusma": "Debt is a tool. It can build wealth or destroy it, depending on who uses it."
       },

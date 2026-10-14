@@ -154,6 +154,9 @@ def yayinla():
             durum["youtube"][kanal] = "HATA (video dosyasi bulunamadi)"
             continue
         v = h["video"]
+        if os.environ.get("DENEME") == "1":
+            mesaj(f"DENEME: {kanal} indirildi, yukleme yapilmadi: " + str(os.path.exists(os.path.join(KLASOR, "videolar", v))))
+            continue
         if not kayitta("youtube_id", v):
             gelecek = yayin if yayin > dt.datetime.now(TR) + dt.timedelta(minutes=15) else None
             yy.yukle(v, gelecek.isoformat() if gelecek else None)

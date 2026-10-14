@@ -14,6 +14,9 @@ on:
       yayin_saati:
         description: "Yayin saati (TR)"
         default: "18:00"
+      deneme:
+        description: "1 = yayinla adimini yukleme yapmadan dene"
+        default: "0"
 permissions:
   contents: write
   actions: read
@@ -27,6 +30,7 @@ jobs:
       KANAL: ${{ github.event.inputs.kanal || '' }}
       YAYIN_SAATI: ${{ github.event.inputs.yayin_saati || '18:00' }}
       GH_TOKEN: ${{ github.token }}
+      DENEME: ${{ github.event.inputs.deneme || '0' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -65,7 +69,7 @@ jobs:
         if: env.MOD == 'hazirla' || env.MOD == 'yayinla'
         run: python gunluk.py
       - name: Durumu kaydet
-        if: always() && env.MOD != 'ig_test'
+        if: always() && env.MOD != 'ig_test' && env.DENEME != '1'
         run: |
           git config user.name "MGO Robot"
           git config user.email "robot@users.noreply.github.com"
