@@ -423,7 +423,7 @@
       "dolar",
       "yatırım"
     ],
-    "yapildi": false,
+    "yapildi": true,
     "sahneler": [
       {
         "ekran": "Gram altın neden *farklı* hareket eder?",
@@ -491,7 +491,7 @@
       "money tips",
       "economy"
     ],
-    "yapildi": false,
+    "yapildi": true,
     "sahneler": [
       {
         "ekran": "Your snacks are *shrinking*",
