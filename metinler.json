@@ -423,13 +423,14 @@
       "dolar",
       "yatırım"
     ],
-    "yapildi": true,
+    "yapildi": false,
     "sahneler": [
       {
         "ekran": "Gram altın neden *farklı* hareket eder?",
         "gorsel": [
           "gold bars",
-          "gold coins"
+          "gold bullion bars",
+          "gold ingots"
         ],
         "konusma": "Dünyada altın düşerken gram altın neden bazen yükselir?"
       },
@@ -454,8 +455,9 @@
       {
         "ekran": "Ons düşse bile",
         "gorsel": [
-          "gold jewelry",
-          "gold necklace"
+          "gold jewelry shop window",
+          "gold rings display",
+          "gold bracelet closeup"
         ],
         "konusma": "Yani ons altın biraz düşse bile, dolar daha çok yükselirse gram altın artabilir."
       },
