@@ -476,6 +476,78 @@
     ]
   },
   {
+    "id": "010",
+    "kanal": "money",
+    "muzik": "olumlu",
+    "baslik": "Side Hustle #1: Get Paid to Teach What You Know #shorts",
+    "aciklama": "Side Hustle #1: turning something you already know into online lessons. Takes effort, no guarantees.",
+    "etiketler": [
+      "side hustle",
+      "make money online",
+      "online tutoring",
+      "extra income",
+      "money tips"
+    ],
+    "yapildi": false,
+    "seri": "B",
+    "sahneler": [
+      {
+        "ekran": "Your skill = *extra income*",
+        "konusma": "You already know something people would pay to learn.",
+        "gorsel": [
+          "woman teaching laptop",
+          "online class laptop"
+        ]
+      },
+      {
+        "ekran": "Teach it *online*",
+        "konusma": "Guitar, Excel, a language. Tutoring sites connect you with students worldwide.",
+        "gorsel": [
+          "video call laptop",
+          "man online meeting laptop"
+        ]
+      },
+      {
+        "ekran": "Step 1: pick *one* skill",
+        "konusma": "Step one: pick one skill you're genuinely good at.",
+        "gorsel": [
+          "notes writing",
+          "writing notebook"
+        ]
+      },
+      {
+        "ekran": "Step 2: *profile*",
+        "konusma": "Step two: make a simple profile and set a low starting price.",
+        "gorsel": [
+          "woman typing laptop",
+          "laptop desk bright"
+        ]
+      },
+      {
+        "ekran": "Step 3: *reviews*",
+        "konusma": "Step three: get your first reviews, then raise your price.",
+        "gorsel": [
+          "happy woman laptop",
+          "smiling man laptop"
+        ]
+      },
+      {
+        "ekran": "Real talk: *it's work*",
+        "konusma": "It's real work and income isn't guaranteed. But it grows with every student.",
+        "gorsel": [
+          "businessman thinking office"
+        ]
+      },
+      {
+        "ekran": "Which skill could *you* teach?",
+        "konusma": "Which skill could you teach? Tell me below. Tomorrow: a money lesson most people learn too late.",
+        "gorsel": [
+          "city skyline daytime"
+        ]
+      }
+    ]
+  },
+  {
     "id": "007",
     "kanal": "money",
     "muzik": "merak",
@@ -558,6 +630,151 @@
     ]
   },
   {
+    "id": "011",
+    "kanal": "money",
+    "muzik": "olumlu",
+    "baslik": "Side Hustle #2: Turn Clutter Into Cash #shorts",
+    "aciklama": "Side Hustle #2: selling things you don't use. Simple, real, and it adds up.",
+    "etiketler": [
+      "side hustle",
+      "sell online",
+      "declutter",
+      "extra cash",
+      "money tips"
+    ],
+    "yapildi": false,
+    "seri": "B",
+    "sahneler": [
+      {
+        "ekran": "Cash is sitting in your *closet*",
+        "konusma": "There's probably money sitting in your closet right now.",
+        "gorsel": [
+          "closet clothes",
+          "wardrobe clothes"
+        ]
+      },
+      {
+        "ekran": "Sell what you *don't use*",
+        "konusma": "Old phones, clothes, games. Resale apps make it easy to sell them locally.",
+        "gorsel": [
+          "smartphone photo product",
+          "taking photo phone"
+        ]
+      },
+      {
+        "ekran": "Tip 1: *good photos*",
+        "konusma": "Tip one: take bright photos in daylight. They sell faster.",
+        "gorsel": [
+          "product photography",
+          "taking photo phone"
+        ]
+      },
+      {
+        "ekran": "Tip 2: *fair price*",
+        "konusma": "Tip two: check what similar items sold for and price a bit lower.",
+        "gorsel": [
+          "woman using smartphone",
+          "man using smartphone"
+        ]
+      },
+      {
+        "ekran": "Tip 3: *meet safely*",
+        "konusma": "Tip three: meet in public places and get paid before you hand it over.",
+        "gorsel": [
+          "cafe meeting",
+          "coffee shop people"
+        ]
+      },
+      {
+        "ekran": "Small, but *real*",
+        "konusma": "It won't make you rich, but it's real money and it clears space.",
+        "gorsel": [
+          "clean room",
+          "tidy living room"
+        ]
+      },
+      {
+        "ekran": "What would *you* sell first?",
+        "konusma": "What would you sell first? Comment below. Side Hustle number three is coming.",
+        "gorsel": [
+          "city skyline daytime"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "010",
+    "kanal": "finans",
+    "muzik": "olumlu",
+    "baslik": "Yan Gelir #1: Bildiğin Şeyi Öğreterek Kazan #shorts",
+    "aciklama": "Yan Gelir #1: bildiğin bir konuyu online ders olarak anlatmak. Emek ister, garanti yoktur.",
+    "etiketler": [
+      "yan gelir",
+      "ek gelir",
+      "online ders",
+      "evden para kazanmak",
+      "para"
+    ],
+    "yapildi": false,
+    "seri": "B",
+    "sahneler": [
+      {
+        "ekran": "Bildiğin şey = *ek gelir*",
+        "konusma": "Bildiğin bir şeyi öğrenmek için para verecek biri mutlaka var.",
+        "gorsel": [
+          "woman teaching laptop",
+          "online class laptop"
+        ]
+      },
+      {
+        "ekran": "*Online* ders ver",
+        "konusma": "Gitar, Excel, İngilizce, matematik. Özel ders siteleri seni öğrenciyle buluşturur.",
+        "gorsel": [
+          "video call laptop",
+          "man online meeting laptop"
+        ]
+      },
+      {
+        "ekran": "1: *Tek* konu seç",
+        "konusma": "Birinci adım: gerçekten iyi bildiğin tek bir konu seç.",
+        "gorsel": [
+          "notes writing",
+          "writing notebook"
+        ]
+      },
+      {
+        "ekran": "2: *Profil* aç",
+        "konusma": "İkinci adım: basit bir profil aç ve başlangıçta uygun fiyat koy.",
+        "gorsel": [
+          "woman typing laptop",
+          "laptop desk bright"
+        ]
+      },
+      {
+        "ekran": "3: *Yorum* topla",
+        "konusma": "Üçüncü adım: ilk yorumları topla, sonra fiyatını yükselt.",
+        "gorsel": [
+          "happy woman laptop",
+          "smiling man laptop"
+        ]
+      },
+      {
+        "ekran": "Gerçek: *emek ister*",
+        "konusma": "Emek ister ve kazanç garanti değildir. Ama her öğrenciyle büyür.",
+        "gorsel": [
+          "businessman thinking office"
+        ]
+      },
+      {
+        "ekran": "Sen ne *öğretebilirsin*?",
+        "konusma": "Sen hangi konuyu öğretebilirsin? Yoruma yaz. Yarın: çoğu insanın geç öğrendiği bir para dersi.",
+        "gorsel": [
+          "city skyline daytime"
+        ]
+      }
+    ]
+  },
+  {
     "id": "007",
     "kanal": "finans",
     "muzik": "merak",
@@ -630,6 +847,79 @@
         "gorsel": [
           "city skyline daytime",
           "modern office buildings blue sky"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "011",
+    "kanal": "finans",
+    "muzik": "olumlu",
+    "baslik": "Yan Gelir #2: Dolabındaki Para #shorts",
+    "aciklama": "Yan Gelir #2: kullanmadığın eşyaları satmak. Basit, gerçek ve birikiyor.",
+    "etiketler": [
+      "yan gelir",
+      "ikinci el",
+      "ek gelir",
+      "evden para kazanmak",
+      "tasarruf"
+    ],
+    "yapildi": false,
+    "seri": "B",
+    "sahneler": [
+      {
+        "ekran": "Dolabında *para* var",
+        "konusma": "Şu an dolabında, farkında olmadığın para duruyor olabilir.",
+        "gorsel": [
+          "closet clothes",
+          "wardrobe clothes"
+        ]
+      },
+      {
+        "ekran": "Kullanmadığını *sat*",
+        "konusma": "Eski telefon, kıyafet, oyun. İkinci el uygulamaları satmayı çok kolaylaştırıyor.",
+        "gorsel": [
+          "smartphone photo product",
+          "taking photo phone"
+        ]
+      },
+      {
+        "ekran": "1: *Güzel* fotoğraf",
+        "konusma": "Birinci ipucu: gün ışığında, aydınlık fotoğraf çek. Daha hızlı satılır.",
+        "gorsel": [
+          "product photography",
+          "taking photo phone"
+        ]
+      },
+      {
+        "ekran": "2: *Doğru* fiyat",
+        "konusma": "İkinci ipucu: benzerlerinin kaça satıldığına bak, biraz altında fiyat koy.",
+        "gorsel": [
+          "woman using smartphone",
+          "man using smartphone"
+        ]
+      },
+      {
+        "ekran": "3: *Güvenli* buluş",
+        "konusma": "Üçüncü ipucu: kalabalık yerde buluş, ödemeyi almadan ürünü verme.",
+        "gorsel": [
+          "cafe meeting",
+          "coffee shop people"
+        ]
+      },
+      {
+        "ekran": "Küçük ama *gerçek*",
+        "konusma": "Seni zengin etmez ama gerçek para ve evde yer açılır.",
+        "gorsel": [
+          "clean room",
+          "tidy living room"
+        ]
+      },
+      {
+        "ekran": "İlk neyi *satardın*?",
+        "konusma": "Sen ilk neyi satardın? Yoruma yaz. Yan Gelir üç geliyor.",
+        "gorsel": [
+          "city skyline daytime"
         ]
       }
     ]

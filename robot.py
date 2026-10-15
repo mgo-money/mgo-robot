@@ -404,7 +404,10 @@ EN_AZ_PARLAKLIK = 55   # 0-255; bundan karanlik videolar kullanilmaz
 YASAK_ETIKETLER = {"bitcoin", "crypto", "cryptocurrency", "blockchain", "euro", "euros", "rupee",
                    "rupees", "yen", "yuan", "ruble", "pound", "pounds", "dinar", "peso", "baht",
                    "dirham", "riyal", "naira", "shekel", "forint", "zloty",
-                   "koruna", "krone", "kronor", "india", "indian"}
+                   "koruna", "krone", "kronor", "india", "indian",
+                   "australian", "australia", "canadian", "aud", "cad", "costume", "vintage", "retro",
+                   "dance", "dancing", "dancer", "escalator", "pushpin", "pushpins", "thumbtack", "thumbtacks",
+                   "carnival", "halloween", "fur", "traffic", "nightlife", "night", "darkness"}
 
 
 def kare_parlakliklari(video_yolu, saniyeler):
@@ -946,7 +949,7 @@ def ses_filtresi(muzik_var, olay_sayisi, toplam_sure, ilk_efekt_girdisi):
     return ";".join(parcalar)
 
 
-def cumle_kesimleri(kelimeler, bas, bit, en_az=1.6, en_cok=3.4):
+def cumle_kesimleri(kelimeler, bas, bit, en_az=1.3, en_cok=2.4):
     """Arka plan goruntusunu cumle/virgul bitislerinde degistir; cok uzun kalirsa kelime arasinda."""
     adaylar = [w["bit"] + 0.05 for w in kelimeler
                if bas + en_az < w["bit"] < bit - 1.2 and w["yazi"][-1] in ".,?!:;"]
