@@ -15,7 +15,7 @@ KAPSAM = ["https://www.googleapis.com/auth/youtube.upload",
 
 
 def mesaj(yazi):
-    onemli = any(k in yazi for k in ("HATA", "YUKLENDI", "INSTAGRAM", "litterbox", "tmpfiles", "gecici", "dogrudan", "uguu"))
+    onemli = any(k in yazi for k in ("HATA", "YUKLENDI", "INSTAGRAM", "litterbox", "tmpfiles", "gecici", "Instagram bu linki"))
     print(("::notice::" if onemli and os.environ.get("GITHUB_ACTIONS") else "") + ">> " + yazi, flush=True)
 
 
@@ -306,46 +306,70 @@ def ig_hazirla(video_yolu):
     return cikis
 
 
-def gecici_link(video_yolu):
-    """Videoyu 1 saat sonra kendiliginden silinen gecici bir adrese koyar (Instagram oradan alir)."""
+def _link_calisiyor(link):
+    """Linkin gercekten videoyu verdigini kontrol eder."""
+    import requests
+    try:
+        r = requests.get(link, headers={"Range": "bytes=0-1023"}, timeout=30, stream=True)
+        tur = r.headers.get("Content-Type", "")
+        r.close()
+        return r.status_code in (200, 206) and ("video" in tur or "octet" in tur)
+    except Exception:
+        return False
+
+
+def gecici_linkler(video_yolu):
+    """Videoyu sirayla farkli gecici sitelere koyar; her calisan linki verir (Instagram oradan alir)."""
     import requests
     ad = os.path.basename(video_yolu)
-    try:
-        with open(video_yolu, "rb") as f:
-            r = requests.post("https://uguu.se/upload", files={"files[]": (ad, f, "video/mp4")},
-                              timeout=300).json()
-        link = r["files"][0]["url"]
-        mesaj("   gecici link hazir (uguu)")
-        return link
-    except Exception as e:
-        mesaj(f"   uguu olmadi: {e}")
-    try:
-        with open(video_yolu, "rb") as f:
-            r = requests.post("https://litterbox.catbox.moe/resources/internals/api.php",
-                              data={"reqtype": "fileupload", "time": "1h"},
-                              files={"fileToUpload": (ad, f, "video/mp4")}, timeout=300,
-                              headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"})
-        link = r.text.strip()
-        if link.startswith("https://"):
-            mesaj("   gecici link hazir (1 saat sonra silinir)")
-            return link
-        mesaj("   litterbox cevabi: " + link[:120])
-    except Exception as e:
-        mesaj(f"   litterbox olmadi: {e}")
-    try:
-        with open(video_yolu, "rb") as f:
-            r = requests.post("https://tmpfiles.org/api/v1/upload",
-                              files={"file": (ad, f, "video/mp4")}, timeout=300).json()
-        link = r["data"]["url"].replace("tmpfiles.org/", "tmpfiles.org/dl/", 1).replace("http://", "https://")
-        mesaj("   gecici link hazir (tmpfiles, 1 saat sonra silinir)")
-        return link
-    except Exception as e:
-        mesaj(f"   tmpfiles olmadi: {e}")
-    return None
+    UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
+
+    def uguu(f):
+        return requests.post("https://uguu.se/upload", files={"files[]": (ad, f, "video/mp4")},
+                             timeout=300, headers=UA).json()["files"][0]["url"]
+
+    def litterbox(f):
+        return requests.post("https://litterbox.catbox.moe/resources/internals/api.php",
+                             data={"reqtype": "fileupload", "time": "12h"},
+                             files={"fileToUpload": (ad, f, "video/mp4")}, timeout=300, headers=UA).text.strip()
+
+    def catbox(f):
+        return requests.post("https://catbox.moe/user/api.php", data={"reqtype": "fileupload"},
+                             files={"fileToUpload": (ad, f, "video/mp4")}, timeout=300, headers=UA).text.strip()
+
+    def sifirx(f):
+        return requests.post("https://0x0.st", data={"expires": "6"}, files={"file": (ad, f, "video/mp4")},
+                             timeout=300, headers={"User-Agent": "mgo-robot/1.0"}).text.strip()
+
+    def tmpfiles(f):
+        u = requests.post("https://tmpfiles.org/api/v1/upload",
+                          files={"file": (ad, f, "video/mp4")}, timeout=300).json()["data"]["url"]
+        return u.replace("tmpfiles.org/", "tmpfiles.org/dl/", 1).replace("http://", "https://")
+
+    for isim, fn in (("uguu", uguu), ("litterbox", litterbox), ("catbox", catbox),
+                     ("0x0", sifirx), ("tmpfiles", tmpfiles)):
+        try:
+            with open(video_yolu, "rb") as f:
+                link = fn(f)
+        except Exception as e:
+            mesaj(f"   gecici site {isim} olmadi: {str(e)[:100]}")
+            continue
+        if not link.startswith("https://"):
+            mesaj(f"   gecici site {isim} cevabi: {link[:100]}")
+            continue
+        if not _link_calisiyor(link):
+            mesaj(f"   gecici site {isim} linki acilmiyor")
+            continue
+        mesaj(f"   gecici link hazir ({isim})")
+        yield link
+
+
+def gecici_link(video_yolu):
+    return next(gecici_linkler(video_yolu), None)
 
 
 def ig_yukle(video_adi, kanal=None):
-    """Videoyu Instagram'a Reels olarak yukler (dogrudan dosya yukleme, link gerekmez)."""
+    """Videoyu Instagram'a Reels olarak yukler (gecici link uzerinden, 5 yedek site)."""
     import requests
     video_yolu = os.path.join(KLASOR, "videolar", video_adi)
     with open(os.path.splitext(video_yolu)[0] + ".json", encoding="utf-8") as f:
@@ -361,31 +385,29 @@ def ig_yukle(video_adi, kanal=None):
     yazi = f"{baslik}\n\n{uyari}\n\n{etiket}"
     mesaj(f"Instagram (@{ig['kullanici']}) icin hazirlaniyor...")
     hazir = ig_hazirla(video_yolu)
-    r = {}
-    # Instagram videoyu gecici bir linkten alir
-    if "id" not in r:
-        adres = gecici_link(hazir)
-        if not adres:
-            mesaj("HATA: Video gecici adrese konamadi.")
-            return
+    kutu = None
+    for adres in gecici_linkler(hazir):
         r = requests.post(f"{IG_API}/{uid}/media", data={
             "media_type": "REELS", "video_url": adres, "caption": yazi,
             "share_to_feed": "true", "access_token": token}, timeout=60).json()
-    if "id" not in r:
-        mesaj("HATA (kutu): " + json.dumps(r.get("error", r), ensure_ascii=False))
-        return
-    kutu = r["id"]
-    mesaj("   video gonderildi, Instagram isliyor...")
-    durum = ""
-    for _ in range(60):
-        time.sleep(10)
-        d = requests.get(f"{IG_API}/{kutu}", params={"fields": "status_code,status",
-                                                      "access_token": token}, timeout=30).json()
-        durum = d.get("status_code", "")
-        if durum in ("FINISHED", "ERROR", "EXPIRED"):
+        if "id" not in r:
+            mesaj("HATA (kutu): " + json.dumps(r.get("error", r), ensure_ascii=False))
+            continue
+        mesaj("   video gonderildi, Instagram isliyor...")
+        durum, d = "", {}
+        for _ in range(60):
+            time.sleep(10)
+            d = requests.get(f"{IG_API}/{r['id']}", params={"fields": "status_code,status",
+                                                           "access_token": token}, timeout=30).json()
+            durum = d.get("status_code", "")
+            if durum in ("FINISHED", "ERROR", "EXPIRED"):
+                break
+        if durum == "FINISHED":
+            kutu = r["id"]
             break
-    if durum != "FINISHED":
-        mesaj("HATA (isleme): " + json.dumps(d, ensure_ascii=False) + " | link: " + adres)
+        mesaj("   Instagram bu linki alamadi, siradaki site deneniyor: " + json.dumps(d, ensure_ascii=False)[:150])
+    if not kutu:
+        mesaj("HATA: Instagram hicbir gecici siteden videoyu alamadi.")
         return
     p = requests.post(f"{IG_API}/{uid}/media_publish", data={
         "creation_id": kutu, "access_token": token}, timeout=60).json()

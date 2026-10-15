@@ -3,6 +3,7 @@ on:
   schedule:
     - cron: "0 10 * * *"    # 13:00 TR: videolari hazirla (yayinlama yok)
     - cron: "47 14 * * *"   # 17:47 TR: kontrolden gecenleri yayinla (gecikirse hemen herkese acik)
+    - cron: "17 17 * * *"   # 20:17 TR: eksik kalan paylasim varsa tekrar dene
   workflow_dispatch:
     inputs:
       mod:

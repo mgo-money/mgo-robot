@@ -34,6 +34,9 @@ def video_yap(kanal, deneme=2, uyariyi_kabul=False):
         once = {p: os.path.getmtime(p) for p in glob.glob(os.path.join(KLASOR, "videolar", f"{kanal}_*.mp4"))}
         r = subprocess.run([sys.executable, os.path.join(KLASOR, "robot.py"), kanal], capture_output=True, text=True)
         print(r.stdout[-3000:], r.stderr[-2000:], flush=True)
+        for satir in r.stdout.splitlines():
+            if "KALITE UYARISI" in satir:
+                mesaj(f"{kanal}: {satir.strip()[:250]}")
         yeni = [p for p in glob.glob(os.path.join(KLASOR, "videolar", f"{kanal}_*.mp4"))
                 if os.path.getmtime(p) != once.get(p)]
         if not yeni:
