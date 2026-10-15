@@ -61,6 +61,7 @@ jobs:
           printf '%s' "$YT_IZIN_FINANS" > youtube_izin_finans.json
           printf '%s' "$IG_MONEY" > instagram_money.json
           printf '%s' "$IG_FINANS" > instagram_finans.json
+          python yt_kasa.py coz || true
       - name: Instagram testi
         if: env.MOD == 'ig_test'
         run: python ig_test.py

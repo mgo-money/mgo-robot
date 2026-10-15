@@ -451,6 +451,9 @@ def gorevi_calistir():
 def islem_yap(gorev):
     if gorev["islem"] == "baglan":
         baglan(gorev["kanal"])
+    elif gorev["islem"] == "yt_sifrele":
+        import yt_kasa
+        yt_kasa.sifrele()
     elif gorev["islem"] == "kanal_analizi":
         kanal_analizi(gorev.get("kanal", "money"))
     elif gorev["islem"] == "analiz":
