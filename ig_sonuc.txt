@@ -1,0 +1,35 @@
+22:19:40 Instagram (@mgo.finans) icin hazirlaniyor...
+22:19:41    video bilgisi: Duration: 00:00:31.81, start: 0.000000, bitrate: 134 kb/s | Stream #0:0[0x1](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 132 kb/s (default)
+22:19:42    gecici link hazir (uguu)
+22:19:44    gecici link hazir (uguu)
+22:19:45    video gonderildi, Instagram isliyor...
+22:20:15    Instagram isleyemedi: {"status_code": "ERROR", "status": "ERROR", "id": "17964443082000620"}
+22:20:15    KAPAK ile olmadi, ayni video kapaksiz deneniyor
+22:20:16    video gonderildi, Instagram isliyor...
+22:20:26    Instagram isleyemedi: {"status_code": "ERROR", "status": "ERROR", "id": "17964443187000620"}
+22:20:26    siradaki gecici site deneniyor
+22:20:27    gecici link hazir (x0)
+22:20:28    video gonderildi, Instagram isliyor...
+22:20:58    Instagram isleyemedi: {"status_code": "ERROR", "status": "ERROR", "id": "17964443301000620"}
+22:20:58    KAPAK ile olmadi, ayni video kapaksiz deneniyor
+22:20:59    video gonderildi, Instagram isliyor...
+22:21:29    Instagram isleyemedi: {"status_code": "ERROR", "status": "ERROR", "id": "17964443418000620"}
+22:21:29    siradaki gecici site deneniyor
+22:21:30    gecici site envs cevabi: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=
+22:21:32    gecici link hazir (pomf)
+22:21:32    video gonderildi, Instagram isliyor...
+22:21:52    Instagram isleyemedi: {"status_code": "ERROR", "status": "ERROR", "id": "17964443673000620"}
+22:21:52    KAPAK ile olmadi, ayni video kapaksiz deneniyor
+22:21:53    video gonderildi, Instagram isliyor...
+22:22:23    Instagram isleyemedi: {"status_code": "ERROR", "status": "ERROR", "id": "17964443901000620"}
+22:22:23    siradaki gecici site deneniyor
+22:22:24    gecici site litterbox cevabi: <!doctype html><html lang="en"><meta charset="UTF-8"><meta content="nofollow,noarchive,noindex" name
+22:22:25    gecici site catbox cevabi: Invalid uploader
+22:22:27    gecici site tmpfiles linki acilmiyor
+22:22:27 HATA: Instagram hicbir gecici siteden videoyu alamadi.
+22:22:58 Instagram kontrol ornegi amplelib.com/mp4/sample-5s.mp4: {'status_code': 'FINISHED', 'status': 'FINISHED', 'id': '17964444207000620'}
+22:23:08 Instagram kontrol ornegi ket/sample/ForBiggerBlazes.mp4: {'status_code': 'ERROR', 'status': 'ERROR', 'id': '17964444663000620'}
