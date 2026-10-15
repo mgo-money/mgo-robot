@@ -12,6 +12,10 @@ KLASOR = os.path.dirname(os.path.abspath(__file__))
 CHAT_DOSYA = os.path.join(KLASOR, "telegram_chat.txt")
 
 
+def not_yaz(yazi):
+    print(("::notice::" if os.environ.get("GITHUB_ACTIONS") else "") + ">> " + yazi, flush=True)
+
+
 def _token():
     return os.environ.get("TELEGRAM_TOKEN", "").strip()
 
@@ -26,6 +30,8 @@ def _chat():
         return None
     try:
         r = requests.get(f"https://api.telegram.org/bot{t}/getUpdates", timeout=30).json()
+        if not r.get("ok"):
+            not_yaz(f"Telegram anahtari kabul edilmedi: {r.get('description')}")
         for u in reversed(r.get("result", [])):
             sohbet = (u.get("message") or {}).get("chat") or {}
             if sohbet.get("type") == "private":
@@ -33,7 +39,7 @@ def _chat():
                     f.write(str(sohbet["id"]))
                 return str(sohbet["id"])
     except Exception as e:
-        print(f">> Telegram sohbet bulunamadi: {e}")
+        not_yaz(f"Telegram sohbet bulunamadi: {e}")
     return None
 
 
@@ -41,7 +47,7 @@ def gonder(yazi, foto=None):
     """Hata verirse robotu durdurmaz."""
     t, c = _token(), _chat()
     if not t or not c:
-        print(">> Telegram ayarli degil, mesaj atlanidi")
+        not_yaz("Telegram ayarli degil: " + ("anahtar yok" if not t else "bota henuz merhaba yazilmamis"))
         return False
     try:
         if foto and os.path.exists(foto):
@@ -98,4 +104,4 @@ if __name__ == "__main__":
     if islem == "rapor":
         rapor()
     else:
-        print(">> Telegram test:", gonder("Merhaba Mustafa! MGO Robot bağlandı. Bundan sonra videolar hazır olunca, yayınlanınca ya da bir sorun olursa buradan haber vereceğim."))
+        not_yaz("Telegram test: " + str(gonder("Merhaba Mustafa! MGO Robot bağlandı. Bundan sonra videolar hazır olunca, yayınlanınca ya da bir sorun olursa buradan haber vereceğim.")))
