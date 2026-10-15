@@ -365,8 +365,8 @@
       {
         "ekran": "So they *borrow* against it",
         "gorsel": [
-          "bank building",
-          "bank office"
+          "bank counter customer",
+          "bank employee meeting"
         ],
         "konusma": "So instead, they take a loan and use their stocks as security."
       },
@@ -404,7 +404,8 @@
       {
         "ekran": "Follow *MGO Money*",
         "gorsel": [
-          "city skyline sunset"
+          "city skyline daytime",
+          "modern office buildings blue sky"
         ],
         "konusma": "Follow MGO Money to understand money in under a minute."
       }
@@ -550,7 +551,8 @@
         "ekran": "Follow *MGO Money*",
         "konusma": "Follow MGO Money to understand money in under a minute.",
         "gorsel": [
-          "city skyline sunset"
+          "city skyline daytime",
+          "modern office buildings blue sky"
         ]
       }
     ]
@@ -626,7 +628,8 @@
         "ekran": "Takip et: *MGO Finans*",
         "konusma": "Parayı daha iyi anlamak için MGO Finans'ı takip et.",
         "gorsel": [
-          "city skyline sunset"
+          "city skyline daytime",
+          "modern office buildings blue sky"
         ]
       }
     ]
@@ -697,7 +700,8 @@
         "ekran": "Follow *MGO Money*",
         "konusma": "Follow MGO Money to understand money in under a minute.",
         "gorsel": [
-          "city skyline sunset"
+          "city skyline daytime",
+          "modern office buildings blue sky"
         ]
       }
     ]
@@ -768,7 +772,8 @@
         "ekran": "Takip et: *MGO Finans*",
         "konusma": "Parayı daha iyi anlamak için MGO Finans'ı takip et.",
         "gorsel": [
-          "city skyline sunset"
+          "city skyline daytime",
+          "modern office buildings blue sky"
         ]
       }
     ]
@@ -844,7 +849,8 @@
         "ekran": "Follow *MGO Money*",
         "konusma": "Follow MGO Money to understand money in under a minute.",
         "gorsel": [
-          "city skyline sunset"
+          "city skyline daytime",
+          "modern office buildings blue sky"
         ]
       }
     ]
@@ -921,7 +927,8 @@
         "ekran": "Takip et: *MGO Finans*",
         "konusma": "Parayı daha iyi anlamak için MGO Finans'ı takip et.",
         "gorsel": [
-          "city skyline sunset"
+          "city skyline daytime",
+          "modern office buildings blue sky"
         ]
       }
     ]
