@@ -47,8 +47,21 @@ def font(boyut):
     return ImageFont.load_default()
 
 
-def _buyuk(s):
-    return s.replace("i", "İ").replace("ı", "I").upper()
+def _buyuk(s, kanal="finans"):
+    if kanal == "finans":
+        s = s.replace("i", "İ").replace("ı", "I")
+    return s.upper()
+
+
+KAPAK_YASAK = {"shirtless", "naked", "nude", "bare", "chest", "sexy", "erotic", "underwear", "lingerie", "bikini",
+               "swimsuit", "body", "muscle", "fitness", "model", "fashion", "stress", "stressed", "headache", "tired",
+               "sad", "depression", "crying", "angry", "frustrated", "worried", "problem", "night", "dark", "darkness",
+               "halloween", "costume", "blood", "gun", "weapon", "smoking", "alcohol", "beer", "wine", "drunk"}
+
+
+def _uygun(h):
+    etiket = {k.strip() for e in h.get("tags", "").lower().split(",") for k in e.split()}
+    return not (etiket & KAPAK_YASAK)
 
 
 def pixabay_foto(aramalar, hedef):
@@ -64,8 +77,9 @@ def pixabay_foto(aramalar, hedef):
                     "min_width": 1000, "per_page": 20, "order": "popular"}, timeout=30).json().get("hits", [])
             except Exception:
                 hits = []
+            hits = [h for h in hits if _uygun(h)]
             if hits:
-                h = random.choice(hits[:6])
+                h = random.choice(hits[:5])
                 r = requests.get(h.get("largeImageURL") or h["webformatURL"], timeout=60)
                 if r.ok:
                     open(hedef, "wb").write(r.content)
@@ -131,7 +145,7 @@ def kapak_yap(kanal, metin, cikis, foto=None):
     parcalar = []
     for i, p in enumerate(yazi.split("*")):
         for w in p.split():
-            parcalar.append((_buyuk(w), i % 2 == 1))
+            parcalar.append((_buyuk(w, kanal), i % 2 == 1))
     boyut = 190
     while boyut > 90:
         f = font(boyut)
