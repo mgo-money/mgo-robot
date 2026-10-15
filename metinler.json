@@ -423,7 +423,7 @@
       "dolar",
       "yatırım"
     ],
-    "yapildi": true,
+    "yapildi": false,
     "sahneler": [
       {
         "ekran": "Gram altın neden *farklı* hareket eder?",
@@ -454,12 +454,8 @@
       },
       {
         "ekran": "Ons düşse bile",
-        "gorsel": [
-          "gold jewelry shop window",
-          "gold rings display",
-          "gold bracelet closeup"
-        ],
-        "konusma": "Yani ons altın biraz düşse bile, dolar daha çok yükselirse gram altın artabilir."
+        "konusma": "Yani ons altın biraz düşse bile, dolar daha çok yükselirse gram altın artabilir.",
+        "grafik": "DOLAR"
       },
       {
         "ekran": "İki *risk* birden",
@@ -491,14 +487,15 @@
       "money tips",
       "economy"
     ],
-    "yapildi": true,
+    "yapildi": false,
     "sahneler": [
       {
         "ekran": "Your snacks are *shrinking*",
         "konusma": "Have you noticed your favorite snacks getting smaller, but the price staying the same?",
         "gorsel": [
-          "chips snack",
-          "snack food"
+          "potato chips bag",
+          "snack bag chips",
+          "cookies package"
         ]
       },
       {
@@ -513,8 +510,8 @@
         "ekran": "Less product, *same* price",
         "konusma": "Companies make the package a little smaller instead of raising the price.",
         "gorsel": [
-          "shopping cart supermarket",
-          "woman shopping"
+          "supermarket aisle products",
+          "grocery shelves products"
         ]
       },
       {
@@ -535,15 +532,17 @@
         "ekran": "Why they do it",
         "konusma": "Most people check the price, not the weight. So it's easy to miss.",
         "gorsel": [
-          "woman shopping",
-          "shopping cart supermarket"
+          "woman reading food label",
+          "supermarket shopper basket"
         ]
       },
       {
         "ekran": "Check the *unit price*",
         "konusma": "The simple fix: look at the price per kilo or per liter on the shelf label.",
         "gorsel": [
-          "supermarket shelves"
+          "price tag supermarket shelf",
+          "grocery price labels",
+          "shelf price label"
         ]
       },
       {
