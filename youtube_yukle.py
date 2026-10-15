@@ -324,6 +324,9 @@ def ig_hazirla(video_yolu):
                                text=True).stderr
         mesaj("   video bilgisi: " + " | ".join(l.strip() for l in bilgi.splitlines()
                                                   if "Stream" in l or "Duration" in l)[:400])
+        if "Video:" not in bilgi:
+            mesaj("HATA: Instagram icin hazirlanan dosyada goruntu yok, orijinal video kullaniliyor")
+            return video_yolu
     except Exception:
         pass
     return cikis

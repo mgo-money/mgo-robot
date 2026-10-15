@@ -102,18 +102,38 @@ def metin_bul(video):
     return {"kanal": kanal, "id": mid, "baslik": "", "sahneler": []}
 
 
+def _video_bilgisi(yol):
+    import imageio_ffmpeg
+    import re
+    r = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-hide_banner", "-i", yol], capture_output=True, text=True)
+    m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", r.stderr)
+    sure = int(m.group(1)) * 3600 + int(m.group(2)) * 60 + float(m.group(3)) if m else 0
+    boyut = re.search(r"Video: .*? (\d{3,4})x(\d{3,4})", r.stderr)
+    return sure, ("Video:" in r.stderr), (int(boyut.group(1)), int(boyut.group(2))) if boyut else (1080, 1920)
+
+
 def ilk_kareye_koy(video, kapak_yolu, sure=0.45):
-    """Kapagi videonun ilk anina koyar (Shorts akisinda ilk gorulen kare kapak olur)."""
+    """Kapagi videonun ilk anina koyar (Shorts akisinda ilk gorulen kare kapak olur).
+    Sonuc kontrol edilir; bir sorun varsa orijinal video aynen kalir."""
     import imageio_ffmpeg
     gecici = video + ".tmp.mp4"
-    r = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", video, "-i", kapak_yolu,
-                        "-filter_complex", f"[1:v][0:v]scale2ref[k][v];[v][k]overlay=0:0:enable='lt(t,{sure})',setsar=1",
-                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p",
-                        "-c:a", "copy", "-movflags", "+faststart", gecici], capture_output=True, text=True)
-    if r.returncode == 0 and os.path.getsize(gecici) > 100000:
-        os.replace(gecici, video)
-    else:
-        mesaj("SORUN kapak videoya eklenemedi: " + r.stderr[-200:])
+    eski_sure, _, (g, y) = _video_bilgisi(video)
+    r = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", video,
+                        "-loop", "1", "-t", "1", "-i", kapak_yolu, "-filter_complex",
+                        f"[1:v]scale={g}:{y},setsar=1,format=yuv420p[k];[0:v]setsar=1[v];"
+                        f"[v][k]overlay=0:0:enable='lt(t,{sure})':eof_action=pass[out]",
+                        "-map", "[out]", "-map", "0:a?", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19",
+                        "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", gecici],
+                       capture_output=True, text=True)
+    if r.returncode == 0 and os.path.exists(gecici):
+        yeni_sure, video_var, _ = _video_bilgisi(gecici)
+        if video_var and abs(yeni_sure - eski_sure) < 0.5:
+            os.replace(gecici, video)
+            return True
+    mesaj("SORUN kapak videoya eklenemedi, video kapaksiz kullaniliyor: " + r.stderr[-200:])
+    if os.path.exists(gecici):
+        os.remove(gecici)
+    return False
 
 
 def kontrol_gorseli(video_yolu, hedef):
