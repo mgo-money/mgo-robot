@@ -2,7 +2,7 @@ name: Gunluk video
 on:
   schedule:
     - cron: "0 10 * * *"    # 13:00 TR: videolari hazirla (yayinlama yok)
-    - cron: "35 14 * * *"   # 17:35 TR: kontrolden gecenleri yayinla
+    - cron: "47 14 * * *"   # 17:47 TR: kontrolden gecenleri yayinla (gecikirse hemen herkese acik)
   workflow_dispatch:
     inputs:
       mod:

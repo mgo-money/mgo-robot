@@ -312,6 +312,15 @@ def gecici_link(video_yolu):
     ad = os.path.basename(video_yolu)
     try:
         with open(video_yolu, "rb") as f:
+            r = requests.post("https://uguu.se/upload", files={"files[]": (ad, f, "video/mp4")},
+                              timeout=300).json()
+        link = r["files"][0]["url"]
+        mesaj("   gecici link hazir (uguu)")
+        return link
+    except Exception as e:
+        mesaj(f"   uguu olmadi: {e}")
+    try:
+        with open(video_yolu, "rb") as f:
             r = requests.post("https://litterbox.catbox.moe/resources/internals/api.php",
                               data={"reqtype": "fileupload", "time": "1h"},
                               files={"fileToUpload": (ad, f, "video/mp4")}, timeout=300,
@@ -323,15 +332,6 @@ def gecici_link(video_yolu):
         mesaj("   litterbox cevabi: " + link[:120])
     except Exception as e:
         mesaj(f"   litterbox olmadi: {e}")
-    try:
-        with open(video_yolu, "rb") as f:
-            r = requests.post("https://uguu.se/upload", files={"files[]": (ad, f, "video/mp4")},
-                              timeout=300).json()
-        link = r["files"][0]["url"]
-        mesaj("   gecici link hazir (uguu)")
-        return link
-    except Exception as e:
-        mesaj(f"   uguu olmadi: {e}")
     try:
         with open(video_yolu, "rb") as f:
             r = requests.post("https://tmpfiles.org/api/v1/upload",
@@ -361,24 +361,8 @@ def ig_yukle(video_adi, kanal=None):
     yazi = f"{baslik}\n\n{uyari}\n\n{etiket}"
     mesaj(f"Instagram (@{ig['kullanici']}) icin hazirlaniyor...")
     hazir = ig_hazirla(video_yolu)
-    adres = "dogrudan"
-    # 1) Dogrudan dosya yukleme (aradaki siteye gerek yok)
-    r = requests.post(f"{IG_API}/{uid}/media", data={
-        "media_type": "REELS", "upload_type": "resumable", "caption": yazi,
-        "share_to_feed": "true", "access_token": token}, timeout=60).json()
-    if "id" in r:
-        boyut = os.path.getsize(hazir)
-        with open(hazir, "rb") as f:
-            u = requests.post(f"https://rupload.facebook.com/ig-api-upload/v21.0/{r['id']}",
-                              data=f, timeout=600, headers={
-                                  "Authorization": f"OAuth {token}", "offset": "0",
-                                  "file_size": str(boyut), "Content-Type": "application/octet-stream"})
-        if u.status_code != 200 or '"success":true' not in u.text.replace(" ", ""):
-            mesaj("   dogrudan yukleme olmadi: " + u.text[:200])
-            r = {}
-    else:
-        mesaj("   dogrudan yukleme acilmadi: " + json.dumps(r.get("error", r), ensure_ascii=False)[:200])
-    # 2) Olmazsa gecici link ile
+    r = {}
+    # Instagram videoyu gecici bir linkten alir
     if "id" not in r:
         adres = gecici_link(hazir)
         if not adres:

@@ -189,7 +189,7 @@ def yayinla():
         for deneme in range(3):
             if kayitta("youtube_id", v):
                 break
-            gelecek = yayin if yayin > dt.datetime.now(TR) + dt.timedelta(minutes=15) else None
+            gelecek = yayin if yayin > dt.datetime.now(TR) + dt.timedelta(minutes=3) else None
             try:
                 yy.yukle(v, gelecek.isoformat() if gelecek else None)
             except Exception as e:
