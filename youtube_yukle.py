@@ -21,7 +21,7 @@ def mesaj(yazi):
     if os.environ.get("MOD") == "ig_kuru":
         with open(os.path.join(KLASOR, "ig_sonuc.txt"), "a", encoding="utf-8") as f:
             f.write(time.strftime("%H:%M:%S ") + yazi + "\n")
-    onemli = any(k in yazi for k in ("HATA", "YUKLENDI", "INSTAGRAM", "litterbox", "tmpfiles", "gecici", "Instagram", "KAPAK", "dogrudan"))
+    onemli = any(k in yazi for k in ("HATA", "YUKLENDI", "INSTAGRAM", "litterbox", "tmpfiles", "gecici", "Instagram", "KAPAK", "dogrudan", "KANAL", "oynatma"))
     print(("::notice::" if onemli and os.environ.get("GITHUB_ACTIONS") else "") + ">> " + yazi, flush=True)
 
 
@@ -114,6 +114,10 @@ def yukle(video_adi, yayin=None):
             mesaj("   KAPAK yuklendi")
         except Exception as e:
             mesaj(f"KAPAK: YouTube kapagi yuklenemedi: {str(e)[:250]}")
+    try:
+        oynatma_listesine_ekle(yt, kanal, video_adi, vid)
+    except Exception as e:
+        mesaj(f"   oynatma listesi eklenemedi: {str(e)[:150]}")
     kayit = os.path.join(KLASOR, "yuklenenler.json")
     try:
         with open(kayit, encoding="utf-8") as f:
@@ -127,6 +131,72 @@ def yukle(video_adi, yayin=None):
     durum = cevap.get("status", {})
     mesaj(f"YUKLENDI: https://youtu.be/{vid} | durum: {durum.get('privacyStatus')} | planli yayin: {durum.get('publishAt', 'yok')}")
     mesaj("YouTube Studio'da kontrol edip 'Herkese acik' yapabilirsin.")
+
+
+LISTE_ADLARI = {
+    ("finans", "B"): ("Gelir Kapısı", "Ayda 30.000 TL ve üstü ek gelir yolları. Her biri gerçek bir yöntem ve 3 net adım."),
+    ("finans", "A"): ("Para Dersi", "Zenginlerin düşünme şekli, birikim ve paranın kuralları. 1 dakikada bir ders."),
+    ("finans", "C"): ("Piyasa Okulu", "Bitcoin, borsa, Nasdaq, altın ve dolar: ne oluyor, neden oluyor? Eğitim amaçlıdır."),
+    ("money", "B"): ("Income Unlocked", "Real ways to make an extra $5K+ a month. One method, three clear steps."),
+    ("money", "A"): ("Money Lessons", "How the rich think, save and avoid mistakes. One lesson in under a minute."),
+    ("money", "C"): ("Market School", "Bitcoin, stocks, the Fed and gold: what's happening and why. Educational only."),
+}
+
+
+def oynatma_listesine_ekle(yt, kanal, video_adi, vid):
+    """Videoyu serisinin oynatma listesine ekler (liste yoksa acar)."""
+    mid = os.path.splitext(video_adi)[0].split("_", 1)[1]
+    with open(os.path.join(KLASOR, "metinler.json"), encoding="utf-8") as f:
+        seri = next((m.get("seri", "A") for m in json.load(f) if m.get("kanal") == kanal and m.get("id") == mid), "A")
+    if (kanal, seri) not in LISTE_ADLARI:
+        return
+    yol = os.path.join(KLASOR, "oynatma_listeleri.json")
+    try:
+        with open(yol, encoding="utf-8") as f:
+            listeler = json.load(f)
+    except Exception:
+        listeler = {}
+    anahtar = f"{kanal}_{seri}"
+    if anahtar not in listeler:
+        ad, aciklama = LISTE_ADLARI[(kanal, seri)]
+        r = yt.playlists().insert(part="snippet,status", body={
+            "snippet": {"title": ad, "description": aciklama},
+            "status": {"privacyStatus": "public"}}).execute()
+        listeler[anahtar] = r["id"]
+        with open(yol, "w", encoding="utf-8") as f:
+            json.dump(listeler, f, indent=2)
+        mesaj(f"   yeni oynatma listesi acildi: {ad}")
+    yt.playlistItems().insert(part="snippet", body={"snippet": {
+        "playlistId": listeler[anahtar], "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
+    mesaj(f"   oynatma listesine eklendi ({anahtar})")
+
+
+KANAL_ACIKLAMA = {
+    "finans": ("Her gün 1 dakikada para. 💰\n\n"
+               "🚪 Gelir Kapısı: Ayda 30.000 TL ve üstü ek gelir yolları\n"
+               "📘 Para Dersi: Zenginler nasıl düşünür, nasıl biriktirir\n"
+               "📈 Piyasa Okulu: Bitcoin, borsa, altın, dolar — ne oluyor, neden oluyor\n\n"
+               "Her gün 18:00'de yeni video. Abone ol, hiçbirini kaçırma.\n"
+               "Eğitim amaçlıdır, yatırım tavsiyesi değildir.",
+               "para finans \"ek gelir\" \"finansal özgürlük\" bitcoin borsa altın \"gelir kapısı\" \"piyasa okulu\""),
+    "money": ("Money explained in under a minute, every day. 💰\n\n"
+              "🚪 Income Unlocked: real ways to make an extra $5K+ a month\n"
+              "📘 Money Lessons: how the rich think, save and win\n"
+              "📈 Market School: Bitcoin, stocks, the Fed — what's happening and why\n\n"
+              "New video every day. Subscribe so you don't miss one.\n"
+              "Educational only, not financial advice.",
+              "money finance \"side hustle\" \"financial freedom\" bitcoin stocks investing \"income unlocked\""),
+}
+
+
+def kanal_guncelle(kanal):
+    yt = servis(kanal)
+    k = yt.channels().list(part="brandingSettings", mine=True).execute()["items"][0]
+    b = k.get("brandingSettings", {})
+    b.setdefault("channel", {})
+    b["channel"]["description"], b["channel"]["keywords"] = KANAL_ACIKLAMA[kanal]
+    yt.channels().update(part="brandingSettings", body={"id": k["id"], "brandingSettings": b}).execute()
+    mesaj(f"KANAL aciklamasi guncellendi ({kanal})")
 
 
 def _sure_sn(iso):

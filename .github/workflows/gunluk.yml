@@ -3,8 +3,10 @@ on:
   schedule:
     - cron: "7 6 * * *"     # 09:07 TR: istatistik + Telegram sabah raporu
     - cron: "0 10 * * *"    # 13:00 TR: videolari hazirla (yayinlama yok)
-    - cron: "47 14 * * *"   # 17:47 TR: kontrolden gecenleri yayinla (gecikirse hemen herkese acik)
-    - cron: "17 17 * * *"   # 20:17 TR: eksik kalan paylasim varsa tekrar dene
+    - cron: "47 14 * * *"   # 17:47 TR: MGO Finans yayini (18:00)
+    - cron: "17 17 * * *"   # 20:17 TR: MGO Finans eksik kaldiysa tekrar
+    - cron: "47 18 * * *"   # 21:47 TR: MGO Money yayini (22:00, ABD ogleden sonra)
+    - cron: "17 21 * * *"   # 00:17 TR: MGO Money eksik kaldiysa tekrar
   workflow_dispatch:
     inputs:
       mod:
@@ -14,8 +16,8 @@ on:
         description: "bos = ikisi, ya da money / finans"
         default: ""
       yayin_saati:
-        description: "Yayin saati (TR)"
-        default: "18:00"
+        description: "Yayin saati (TR), bos = kanalin kendi saati (Finans 18:00, Money 22:00)"
+        default: ""
       deneme:
         description: "1 = yayinla adimini yukleme yapmadan dene"
         default: "0"
@@ -29,8 +31,8 @@ jobs:
     timeout-minutes: 90
     env:
       MOD: ${{ github.event.inputs.mod || (github.event.schedule == '0 10 * * *' && 'hazirla' || (github.event.schedule == '7 6 * * *' && 'istatistik' || 'yayinla')) }}
-      KANAL: ${{ github.event.inputs.kanal || '' }}
-      YAYIN_SAATI: ${{ github.event.inputs.yayin_saati || '18:00' }}
+      KANAL: ${{ github.event.inputs.kanal || ((github.event.schedule == '47 14 * * *' || github.event.schedule == '17 17 * * *') && 'finans') || ((github.event.schedule == '47 18 * * *' || github.event.schedule == '17 21 * * *') && 'money') || '' }}
+      YAYIN_SAATI: ${{ github.event.inputs.yayin_saati || '' }}
       GH_TOKEN: ${{ github.token }}
       DENEME: ${{ github.event.inputs.deneme || '0' }}
       TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
@@ -81,14 +83,14 @@ jobs:
         if: env.MOD == 'telegram_test'
         run: python telegram.py test
       - name: Calistir
-        if: env.MOD == 'hazirla' || env.MOD == 'yayinla' || env.MOD == 'ig_kuru'
+        if: env.MOD == 'hazirla' || env.MOD == 'yayinla' || env.MOD == 'ig_kuru' || env.MOD == 'kanal_guncelle'
         run: python gunluk.py
       - name: Durumu kaydet
         if: always() && env.MOD != 'ig_test' && env.DENEME != '1'
         run: |
           git config user.name "MGO Robot"
           git config user.email "robot@users.noreply.github.com"
-          for f in metinler.json yuklenenler.json kullanilan_videolar.json son_durum.json istatistik.json istatistik_gecmis.json hazir_money.json hazir_finans.json ig_money.enc ig_finans.enc telegram_chat.txt ig_sonuc.txt; do if [ -e "$f" ]; then git add "$f"; fi; done
+          for f in metinler.json yuklenenler.json kullanilan_videolar.json son_durum.json istatistik.json istatistik_gecmis.json hazir_money.json hazir_finans.json ig_money.enc ig_finans.enc telegram_chat.txt ig_sonuc.txt oynatma_listeleri.json kapak_ayar.json; do if [ -e "$f" ]; then git add "$f"; fi; done
           git add -A kontrol fontlar 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "$MOD $TARIH" && git pull --rebase -X theirs && git push)
       - name: Video sakla (money)

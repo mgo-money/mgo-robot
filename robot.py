@@ -929,7 +929,8 @@ def efekt_olaylari(sahneler, sahne_baslari):
 def ses_filtresi(muzik_var, olay_sayisi, toplam_sure, ilk_efekt_girdisi):
     """Konusma + otomatik kisilan muzik + efektler."""
     stereo = "aformat=sample_rates=44100:channel_layouts=stereo"
-    parcalar = [f"[2:a]{stereo},apad,asplit=2[ses][yan]"]
+    # Konusma her videoda ayni seviyeye getirilir (bazi seslendirmeler kisik geliyordu)
+    parcalar = [f"[2:a]loudnorm=I=-16:TP=-2:LRA=7,aresample=44100,{stereo},apad,asplit=2[ses][yan]"]
     karisim = ["[ses]"]
     if muzik_var:
         parcalar.append(
@@ -945,7 +946,7 @@ def ses_filtresi(muzik_var, olay_sayisi, toplam_sure, ilk_efekt_girdisi):
                         f"adelay={gecikme}|{gecikme}[e{k}]")
         karisim.append(f"[e{k}]")
     parcalar.append("".join(karisim) + f"amix=inputs={len(karisim)}:duration=first:normalize=0,"
-                    "alimiter=limit=0.95[a]")
+                    "loudnorm=I=-14:TP=-1.5:LRA=9,aresample=44100,alimiter=limit=0.95[a]")
     return ";".join(parcalar)
 
 

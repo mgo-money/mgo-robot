@@ -477,639 +477,1067 @@
   },
   {
     "id": "010",
-    "kanal": "money",
-    "muzik": "olumlu",
-    "baslik": "Side Hustle #1: Get Paid to Teach What You Know #shorts",
-    "aciklama": "Side Hustle #1: turning something you already know into online lessons. Takes effort, no guarantees.",
-    "etiketler": [
-      "side hustle",
-      "make money online",
-      "online tutoring",
-      "extra income",
-      "money tips"
-    ],
-    "yapildi": false,
-    "seri": "B",
-    "sahneler": [
-      {
-        "ekran": "Your skill = *extra income*",
-        "konusma": "You already know something people would pay to learn.",
-        "gorsel": [
-          "woman teaching laptop",
-          "online class laptop"
-        ]
-      },
-      {
-        "ekran": "Teach it *online*",
-        "konusma": "Guitar, Excel, a language. Tutoring sites connect you with students worldwide.",
-        "gorsel": [
-          "video call laptop",
-          "man online meeting laptop"
-        ]
-      },
-      {
-        "ekran": "Step 1: pick *one* skill",
-        "konusma": "Step one: pick one skill you're genuinely good at.",
-        "gorsel": [
-          "notes writing",
-          "writing notebook"
-        ]
-      },
-      {
-        "ekran": "Step 2: *profile*",
-        "konusma": "Step two: make a simple profile and set a low starting price.",
-        "gorsel": [
-          "woman typing laptop",
-          "laptop desk bright"
-        ]
-      },
-      {
-        "ekran": "Step 3: *reviews*",
-        "konusma": "Step three: get your first reviews, then raise your price.",
-        "gorsel": [
-          "happy woman laptop",
-          "smiling man laptop"
-        ]
-      },
-      {
-        "ekran": "Real talk: *it's work*",
-        "konusma": "It's real work and income isn't guaranteed. But it grows with every student.",
-        "gorsel": [
-          "businessman thinking office"
-        ]
-      },
-      {
-        "ekran": "Which skill could *you* teach?",
-        "konusma": "Which skill could you teach? Tell me below. Tomorrow: a money lesson most people learn too late.",
-        "gorsel": [
-          "city skyline daytime"
-        ]
-      }
-    ],
-    "kapak": "Your skill = *CASH*",
-    "kapak_gorsel": [
-      "woman teaching online laptop smiling",
-      "tutor student laptop"
-    ]
-  },
-  {
-    "id": "007",
-    "kanal": "money",
-    "muzik": "merak",
-    "baslik": "Shrinkflation: Same Price, Less Product #shorts",
-    "aciklama": "Why many products quietly get smaller while the price stays the same.",
-    "etiketler": [
-      "shrinkflation",
-      "inflation",
-      "prices",
-      "money tips",
-      "economy"
-    ],
-    "yapildi": false,
-    "sahneler": [
-      {
-        "ekran": "Your snacks are *shrinking*",
-        "konusma": "Have you noticed your favorite snacks getting smaller, but the price staying the same?",
-        "gorsel": [
-          "potato chips bag",
-          "snack bag chips",
-          "cookies package"
-        ]
-      },
-      {
-        "ekran": "It has a name: *shrinkflation*",
-        "konusma": "That has a name. It's called shrinkflation.",
-        "gorsel": [
-          "supermarket shelves",
-          "grocery store"
-        ]
-      },
-      {
-        "ekran": "Less product, *same* price",
-        "konusma": "Companies make the package a little smaller instead of raising the price.",
-        "gorsel": [
-          "supermarket aisle products",
-          "grocery shelves products"
-        ]
-      },
-      {
-        "ekran": "A *hidden* price rise",
-        "konusma": "Pay the same, get ten percent less, and you've just paid about eleven percent more per gram.",
-        "gorsel": [
-          "grocery store shelves"
-        ],
-        "sayac": {
-          "bas": 0,
-          "bit": 11,
-          "on": "+",
-          "son": "%",
-          "etiket": "more per gram"
-        }
-      },
-      {
-        "ekran": "Why they do it",
-        "konusma": "Most people check the price, not the weight. So it's easy to miss.",
-        "gorsel": [
-          "woman reading product label",
-          "shopper checking price tag",
-          "supermarket shelves products"
-        ]
-      },
-      {
-        "ekran": "Check the *unit price*",
-        "konusma": "The simple fix: look at the price per kilo or per liter on the shelf label.",
-        "gorsel": [
-          "price tag supermarket shelf",
-          "grocery price labels",
-          "shelf price label"
-        ]
-      },
-      {
-        "ekran": "What did *you* notice shrink?",
-        "konusma": "What product did you notice shrinking? Comment below. Tomorrow: Side Hustle number two.",
-        "gorsel": [
-          "city skyline daytime",
-          "modern office buildings blue sky"
-        ]
-      }
-    ],
-    "seri": "A",
-    "kapak": "Same price, *LESS* food",
-    "kapak_gorsel": [
-      "chocolate bar package",
-      "supermarket shelf snacks"
-    ]
-  },
-  {
-    "id": "011",
-    "kanal": "money",
-    "muzik": "olumlu",
-    "baslik": "Side Hustle #2: Turn Clutter Into Cash #shorts",
-    "aciklama": "Side Hustle #2: selling things you don't use. Simple, real, and it adds up.",
-    "etiketler": [
-      "side hustle",
-      "sell online",
-      "declutter",
-      "extra cash",
-      "money tips"
-    ],
-    "yapildi": false,
-    "seri": "B",
-    "sahneler": [
-      {
-        "ekran": "Cash is sitting in your *closet*",
-        "konusma": "There's probably money sitting in your closet right now.",
-        "gorsel": [
-          "closet clothes",
-          "wardrobe clothes"
-        ]
-      },
-      {
-        "ekran": "Sell what you *don't use*",
-        "konusma": "Old phones, clothes, games. Resale apps make it easy to sell them locally.",
-        "gorsel": [
-          "smartphone photo product",
-          "taking photo phone"
-        ]
-      },
-      {
-        "ekran": "Tip 1: *good photos*",
-        "konusma": "Tip one: take bright photos in daylight. They sell faster.",
-        "gorsel": [
-          "product photography",
-          "taking photo phone"
-        ]
-      },
-      {
-        "ekran": "Tip 2: *fair price*",
-        "konusma": "Tip two: check what similar items sold for and price a bit lower.",
-        "gorsel": [
-          "woman using smartphone",
-          "man using smartphone"
-        ]
-      },
-      {
-        "ekran": "Tip 3: *meet safely*",
-        "konusma": "Tip three: meet in public places and get paid before you hand it over.",
-        "gorsel": [
-          "cafe meeting",
-          "coffee shop people"
-        ]
-      },
-      {
-        "ekran": "Small, but *real*",
-        "konusma": "It won't make you rich, but it's real money and it clears space.",
-        "gorsel": [
-          "clean room",
-          "tidy living room"
-        ]
-      },
-      {
-        "ekran": "What would *you* sell first?",
-        "konusma": "What would you sell first? Comment below. Side Hustle number three is coming.",
-        "gorsel": [
-          "city skyline daytime"
-        ]
-      }
-    ],
-    "kapak": "*CASH* in your closet",
-    "kapak_gorsel": [
-      "open wardrobe clothes",
-      "old smartphone"
-    ]
-  },
-  {
-    "id": "010",
     "kanal": "finans",
+    "seri": "B",
     "muzik": "olumlu",
-    "baslik": "Yan Gelir #1: Bildiğin Şeyi Öğreterek Kazan #shorts",
-    "aciklama": "Yan Gelir #1: bildiğin bir konuyu online ders olarak anlatmak. Emek ister, garanti yoktur.",
+    "baslik": "Gelir Kapısı #1: Bildiğin Şeyle Ayda 30.000 TL #shorts",
+    "aciklama": "Gelir Kapısı #1: Bildiğin bir konuyu online ders olarak anlatıp ek gelir kazanmak. Emek ister ama mümkün.",
     "etiketler": [
-      "yan gelir",
       "ek gelir",
       "online ders",
       "evden para kazanmak",
-      "para"
+      "gelir kapısı",
+      "finansal özgürlük"
+    ],
+    "kapak": "BİLDİĞİN ŞEY = *30.000 TL*",
+    "kapak_gorsel": [
+      "laptop beach work",
+      "woman laptop sea view"
     ],
     "yapildi": false,
-    "seri": "B",
     "sahneler": [
       {
-        "ekran": "Bildiğin şey = *ek gelir*",
-        "konusma": "Bildiğin bir şeyi öğrenmek için para verecek biri mutlaka var.",
+        "ekran": "Ayda *30.000 TL* ek gelir?",
+        "konusma": "Ayda otuz bin lira ek gelir ister misin? Bildiğin bir şey yeter.",
         "gorsel": [
-          "woman teaching laptop",
-          "online class laptop"
+          "woman laptop beach happy",
+          "laptop sea view terrace"
         ]
       },
       {
         "ekran": "*Online* ders ver",
-        "konusma": "Gitar, Excel, İngilizce. Ders siteleri seni öğrenciyle buluşturur.",
+        "konusma": "İngilizce, matematik, gitar. Online ders saati bin liraya çıkıyor.",
         "gorsel": [
-          "video call laptop",
-          "man online meeting laptop"
+          "online tutoring video call",
+          "teacher laptop headset"
+        ]
+      },
+      {
+        "ekran": "Haftada 8 ders = *30.000 TL*",
+        "konusma": "Haftada sekiz ders, ayda otuz bin lira.",
+        "sayac": {
+          "bas": 0,
+          "bit": 30000,
+          "on": "₺",
+          "son": "",
+          "etiket": "ayda ~32 ders × 1.000 ₺"
+        },
+        "gorsel": [
+          "calendar planner desk"
         ]
       },
       {
         "ekran": "1: *Tek* konu seç",
-        "konusma": "Bir: iyi bildiğin tek konuyu seç.",
+        "konusma": "Bir: en iyi bildiğin konuyu seç.",
         "gorsel": [
-          "notes writing",
-          "writing notebook"
+          "notebook writing desk bright",
+          "woman writing notes"
         ]
       },
       {
         "ekran": "2: *Profil* aç",
-        "konusma": "İki: basit bir profil aç, uygun fiyatla başla.",
+        "konusma": "İki: ders sitesinde profil aç.",
         "gorsel": [
           "woman typing laptop",
           "laptop desk bright"
         ]
       },
       {
-        "ekran": "3: *Yorum* topla",
-        "konusma": "Üç: ilk yorumları topla, sonra fiyatı yükselt.",
+        "ekran": "3: Fiyatı *yükselt*",
+        "konusma": "Üç: yorum toplayıp fiyatını artır.",
         "gorsel": [
           "happy woman laptop",
-          "smiling man laptop"
+          "smiling teacher online"
         ]
       },
       {
-        "ekran": "Gerçek: *emek ister*",
-        "konusma": "Emek ister, kazanç garanti değil. Ama büyür.",
+        "ekran": "Dener *miydin*?",
+        "konusma": "Dener miydin? Evet mi hayır mı, yaz. Yarın: zenginlerin ters kuralı.",
         "gorsel": [
-          "businessman thinking office"
-        ]
-      },
-      {
-        "ekran": "Sen ne *öğretebilirsin*?",
-        "konusma": "Sen ne öğretebilirsin? Yoruma yaz. Yarın: geç öğrenilen bir para dersi.",
-        "gorsel": [
-          "city skyline daytime"
+          "happy man phone smiling",
+          "woman phone smiling sunny"
         ]
       }
+    ]
+  },
+  {
+    "id": "008",
+    "kanal": "finans",
+    "seri": "A",
+    "muzik": "merak",
+    "baslik": "Zenginlerin Ters Kuralı: Munger'ın Sırrı #shorts",
+    "aciklama": "Charlie Munger'ın tersine çevirme kuralı: zengin olmak için önce seni fakir yapacak hatalardan kaç.",
+    "etiketler": [
+      "charlie munger",
+      "warren buffett",
+      "zengin zihniyeti",
+      "para dersi",
+      "finansal özgürlük"
     ],
-    "kapak": "Bildiğin şey = *PARA*",
+    "kapak": "ZENGİNLERİN *TERS* KURALI",
     "kapak_gorsel": [
-      "laptop beach work",
-      "woman laptop cafe happy"
+      "luxury sports car",
+      "luxury villa pool"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "Zenginler *bunu* sormaz",
+        "konusma": "Zenginler nasıl zengin olurum diye sormaz. Tam tersini sorar.",
+        "gorsel": [
+          "luxury villa pool",
+          "luxury sports car"
+        ]
+      },
+      {
+        "ekran": "Munger: *Tersine çevir*",
+        "konusma": "Buffett'ın ortağı Munger'ın kuralı: tersine çevir.",
+        "gorsel": [
+          "old businessman thinking",
+          "man thinking office window"
+        ]
+      },
+      {
+        "ekran": "Beni ne *fakir* yapar?",
+        "konusma": "Beni ne fakir yapar? Önce bunu sor.",
+        "gorsel": [
+          "empty wallet hand",
+          "man counting receipts"
+        ]
+      },
+      {
+        "ekran": "Borç, FOMO, *panik*",
+        "konusma": "Fazla borç, herkesin koştuğuna koşmak, panikle satmak.",
+        "gorsel": [
+          "credit cards pile",
+          "shopping bags credit card"
+        ]
+      },
+      {
+        "ekran": "Sonra *uzak dur*",
+        "konusma": "Sonra bunlardan uzak dur. Zenginlik, hatadan kaçınmakla başlar.",
+        "gorsel": [
+          "businessman success sunny",
+          "man walking city sunny"
+        ]
+      },
+      {
+        "ekran": "Seni hangisi *yakar*?",
+        "konusma": "Seni hangisi yakar: borç mu, FOMO mu? Yaz. Yarın: Bitcoin neden bir günde çöker?",
+        "gorsel": [
+          "happy man phone smiling",
+          "woman phone smiling sunny"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "012",
+    "kanal": "finans",
+    "seri": "C",
+    "muzik": "gerilim",
+    "baslik": "Bitcoin Bir Günde Neden %10 Çöker? #shorts",
+    "aciklama": "Piyasa Okulu: Bitcoin'in bir günde sert düşmesinin iki büyük sebebi. Eğitim amaçlıdır, yatırım tavsiyesi değildir.",
+    "etiketler": [
+      "bitcoin",
+      "kripto",
+      "piyasa okulu",
+      "kaldıraç",
+      "borsa"
+    ],
+    "kapak": "BİTCOİN BİR GÜNDE *%10*",
+    "kapak_gorsel": [
+      "bitcoin coin",
+      "trader screens charts"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "Bir günde *%10* düşüş",
+        "konusma": "Bitcoin bazen bir günde yüzde on düşer. Peki neden?",
+        "grafik": "BTC"
+      },
+      {
+        "ekran": "1: *Kaldıraç*",
+        "konusma": "Birincisi kaldıraç. Borçla işlem yapanların pozisyonu zorla kapanır.",
+        "gorsel": [
+          "trader screens charts",
+          "stock chart screen"
+        ]
+      },
+      {
+        "ekran": "Zincirleme *satış*",
+        "konusma": "Bu satışlar fiyatı düşürür, düşüş yeni satışları tetikler.",
+        "gorsel": [
+          "dominoes falling",
+          "falling chart screen"
+        ]
+      },
+      {
+        "ekran": "2: *Haber*",
+        "konusma": "İkincisi haberler. Faiz ya da yasak haberi tek başına yeter.",
+        "gorsel": [
+          "news on phone",
+          "man reading news tablet"
+        ]
+      },
+      {
+        "ekran": "Profesyoneller *ne yapar*?",
+        "konusma": "Profesyoneller kaldıracı düşük tutar, parayı kademeli koyar.",
+        "gorsel": [
+          "businessman laptop office bright"
+        ]
+      },
+      {
+        "ekran": "Sen *ne yaparsın*?",
+        "konusma": "Düşüşte sen ne yaparsın: alır mısın, bekler misin? Yaz. Yarın: Gelir Kapısı iki.",
+        "gorsel": [
+          "happy man phone smiling",
+          "woman phone smiling sunny"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "011",
+    "kanal": "finans",
+    "seri": "B",
+    "muzik": "olumlu",
+    "baslik": "Gelir Kapısı #2: Al-Sat ile Ayda 30.000 TL #shorts",
+    "aciklama": "Gelir Kapısı #2: İkinci el al-sat ile ek gelir. Emek ister ama işe dönüşebilir.",
+    "etiketler": [
+      "ek gelir",
+      "al sat",
+      "ikinci el",
+      "gelir kapısı",
+      "finansal özgürlük"
+    ],
+    "kapak": "AL-SAT İLE *30.000 TL*",
+    "kapak_gorsel": [
+      "man phone smiling sunny",
+      "modern living room furniture"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "Telefonla *30.000 TL*",
+        "konusma": "Ayda otuz bin lirayı telefonundan kazananlar var. Nasıl mı?",
+        "gorsel": [
+          "man phone smiling sunny",
+          "woman phone cafe"
+        ]
+      },
+      {
+        "ekran": "Ucuza al, *değerinde* sat",
+        "konusma": "İkinci el al-sat. Ucuza al, temizle, değerinde sat.",
+        "gorsel": [
+          "smartphone repair desk",
+          "used furniture"
+        ]
+      },
+      {
+        "ekran": "15 satış × *2.000 TL*",
+        "konusma": "Ürün başı iki bin lira kâr, ayda on beş satış.",
+        "sayac": {
+          "bas": 0,
+          "bit": 30000,
+          "on": "₺",
+          "son": "",
+          "etiket": "15 satış × 2.000 ₺ kâr"
+        },
+        "gorsel": [
+          "packages boxes"
+        ]
+      },
+      {
+        "ekran": "1: *Tek* alan seç",
+        "konusma": "Bir: tek bir alan seç, telefon ya da mobilya.",
+        "gorsel": [
+          "smartphones on table",
+          "wooden chair furniture"
+        ]
+      },
+      {
+        "ekran": "2: *Fırsatı* yakala",
+        "konusma": "İki: fiyatın altındaki ilanları yakala.",
+        "gorsel": [
+          "woman browsing phone",
+          "man phone sofa"
+        ]
+      },
+      {
+        "ekran": "3: *Güzel* fotoğraf",
+        "konusma": "Üç: aydınlık fotoğrafla sat.",
+        "gorsel": [
+          "product photography bright",
+          "smartphone camera photo"
+        ]
+      },
+      {
+        "ekran": "Telefon mu *mobilya* mı?",
+        "konusma": "Telefon mu, mobilya mı? Yaz. Yarın: market seni nasıl soyuyor?",
+        "gorsel": [
+          "happy man phone smiling",
+          "woman phone smiling sunny"
+        ]
+      }
     ]
   },
   {
     "id": "007",
     "kanal": "finans",
+    "seri": "A",
     "muzik": "merak",
-    "baslik": "Paketler Küçülüyor, Fiyat Aynı: Gizli Zam #shorts",
-    "aciklama": "Fiyatı değiştirmeden paketi küçültmek: shrinkflation ve nasıl fark edeceğin.",
+    "baslik": "Market Seni Her Gün Soyuyor: Gizli Zam #shorts",
+    "aciklama": "Paketler küçülüyor, fiyat aynı kalıyor: gizli zam nedir ve nasıl fark edilir?",
     "etiketler": [
-      "enflasyon",
       "gizli zam",
-      "market fiyatları",
-      "shrinkflation",
+      "enflasyon",
+      "market",
+      "para dersi",
       "tasarruf"
+    ],
+    "kapak": "PAKET KÜÇÜLDÜ, FİYAT *AYNI!*",
+    "kapak_gorsel": [
+      "chocolate bar package",
+      "supermarket shelf snacks"
     ],
     "yapildi": false,
     "sahneler": [
       {
-        "ekran": "Paketler *küçülüyor*",
-        "konusma": "Paketler küçülüyor ama fiyat aynı. Fark ettin mi?",
+        "ekran": "Market seni *soyuyor*",
+        "konusma": "Market seni her gün soyuyor. Ve sen fark etmiyorsun.",
         "gorsel": [
-          "chips snack",
-          "snack food"
+          "supermarket shelf snacks",
+          "woman shopping supermarket"
+        ]
+      },
+      {
+        "ekran": "Paket *küçülüyor*",
+        "konusma": "Paket küçülüyor, fiyat aynı kalıyor.",
+        "gorsel": [
+          "chocolate bar package",
+          "snack packages"
         ]
       },
       {
         "ekran": "Adı: *gizli zam*",
         "konusma": "Bunun adı gizli zam.",
         "gorsel": [
-          "supermarket shelves",
-          "grocery store"
+          "supermarket price tag",
+          "grocery shelf"
         ]
       },
       {
-        "ekran": "Daha az ürün, *aynı* fiyat",
-        "konusma": "Şirketler zam yapmak yerine paketi küçültüyor.",
-        "gorsel": [
-          "shopping cart supermarket",
-          "woman shopping"
-        ]
-      },
-      {
-        "ekran": "Aslında *zam*",
+        "ekran": "Aslında *%11* zam",
         "konusma": "Yüzde on az ürün, aynı fiyat. Aslında yüzde on bir zam.",
         "gorsel": [
-          "grocery store shelves"
-        ],
-        "sayac": {
-          "bas": 0,
-          "bit": 11,
-          "on": "+%",
-          "son": "",
-          "etiket": "gram başına zam"
-        }
-      },
-      {
-        "ekran": "Neden fark etmiyoruz?",
-        "konusma": "Çünkü fiyata bakıyoruz, gramaja bakmıyoruz.",
-        "gorsel": [
-          "woman shopping"
+          "chocolate bar",
+          "kitchen scale food"
         ]
       },
       {
-        "ekran": "*Birim fiyata* bak",
+        "ekran": "*Kilo fiyatına* bak",
         "konusma": "Çözüm: raftaki kilo fiyatına bak.",
         "gorsel": [
-          "supermarket shelves"
+          "price label shelf",
+          "woman reading label supermarket"
         ]
       },
       {
-        "ekran": "Sen hangi üründe *fark ettin*?",
-        "konusma": "Sen hangi üründe fark ettin? Yoruma yaz. Yarın: Yan Gelir iki.",
+        "ekran": "Çikolata mı *deterjan* mı?",
+        "konusma": "Sen hangisinde fark ettin: çikolata mı, deterjan mı? Yaz. Yarın: Fed kararı cebini nasıl vurur?",
         "gorsel": [
-          "city skyline daytime",
-          "modern office buildings blue sky"
+          "happy man phone smiling",
+          "woman phone smiling sunny"
         ]
       }
-    ],
-    "seri": "A",
-    "kapak": "Paket küçüldü, fiyat *AYNI!*",
-    "kapak_gorsel": [
-      "chocolate bar package",
-      "supermarket shelf snacks"
     ]
   },
   {
-    "id": "011",
+    "id": "013",
     "kanal": "finans",
-    "muzik": "olumlu",
-    "baslik": "Yan Gelir #2: Dolabındaki Para #shorts",
-    "aciklama": "Yan Gelir #2: kullanmadığın eşyaları satmak. Basit, gerçek ve birikiyor.",
+    "seri": "C",
+    "muzik": "haber",
+    "baslik": "Fed Faiz Kararı Cebini Nasıl Etkiler? #shorts",
+    "aciklama": "Piyasa Okulu: Amerika'daki faiz kararı dolar, borsa ve Bitcoin'i nasıl etkiler? Eğitim amaçlıdır, yatırım tavsiyesi değildir.",
     "etiketler": [
-      "yan gelir",
-      "ikinci el",
-      "ek gelir",
-      "evden para kazanmak",
-      "tasarruf"
+      "fed",
+      "faiz",
+      "dolar",
+      "piyasa okulu",
+      "borsa"
+    ],
+    "kapak": "FED KARARI *CEBİNİ* VURUR",
+    "kapak_gorsel": [
+      "washington capitol daytime",
+      "stock market chart screen"
     ],
     "yapildi": false,
-    "seri": "B",
     "sahneler": [
       {
-        "ekran": "Dolabında *para* var",
-        "konusma": "Dolabında farkında olmadığın para duruyor olabilir.",
+        "ekran": "Bir karar, *senin* cebin",
+        "konusma": "Amerika'da bir faiz kararı, senin cebini değiştirebilir.",
         "gorsel": [
-          "closet clothes",
-          "wardrobe clothes"
+          "washington capitol daytime",
+          "federal reserve building"
         ]
       },
       {
-        "ekran": "Kullanmadığını *sat*",
-        "konusma": "Eski telefon, kıyafet, oyun. İkinci el uygulamaları işi kolaylaştırıyor.",
+        "ekran": "Faiz ↑ = Dolar *↑*",
+        "konusma": "Fed faizi artırırsa dolar genelde güçlenir.",
+        "grafik": "DOLAR"
+      },
+      {
+        "ekran": "İthal ürün *pahalanır*",
+        "konusma": "Dolar güçlenince bizde ithal ürünler pahalanır.",
         "gorsel": [
-          "smartphone photo product",
-          "taking photo phone"
+          "electronics store phones",
+          "supermarket shelf"
         ]
       },
       {
-        "ekran": "1: *Güzel* fotoğraf",
-        "konusma": "Bir: gün ışığında fotoğraf çek.",
+        "ekran": "Faiz ↓ = Borsa *↑*",
+        "konusma": "Faiz inerse borsa ve Bitcoin genelde sevinir.",
         "gorsel": [
-          "product photography",
-          "taking photo phone"
+          "stock chart screen",
+          "bitcoin coin"
         ]
       },
       {
-        "ekran": "2: *Doğru* fiyat",
-        "konusma": "İki: benzerlerine bak, biraz altında fiyat koy.",
+        "ekran": "Piyasa *önceden* fiyatlar",
+        "konusma": "Ama her zaman değil. Piyasa beklentiyi önceden fiyatlar.",
         "gorsel": [
-          "woman using smartphone",
-          "man using smartphone"
+          "trader screens charts",
+          "businessman newspaper"
         ]
       },
       {
-        "ekran": "3: *Güvenli* buluş",
-        "konusma": "Üç: kalabalık yerde buluş, önce ödemeyi al.",
+        "ekran": "Faiz *iner mi*?",
+        "konusma": "Sence Fed bu yıl faizi indirir mi? Evet mi hayır mı? Yarın: Gelir Kapısı üç.",
         "gorsel": [
-          "cafe meeting",
-          "coffee shop people"
-        ]
-      },
-      {
-        "ekran": "Küçük ama *gerçek*",
-        "konusma": "Zengin etmez ama gerçek para.",
-        "gorsel": [
-          "clean room",
-          "tidy living room"
-        ]
-      },
-      {
-        "ekran": "İlk neyi *satardın*?",
-        "konusma": "İlk neyi satardın? Yoruma yaz. Yarın: Munger'ın tek kuralı.",
-        "gorsel": [
-          "city skyline daytime"
+          "happy man phone smiling",
+          "woman phone smiling sunny"
         ]
       }
+    ]
+  },
+  {
+    "id": "014",
+    "kanal": "finans",
+    "seri": "B",
+    "muzik": "olumlu",
+    "baslik": "Gelir Kapısı #3: Yapay Zekayla Ayda 50.000 TL #shorts",
+    "aciklama": "Gelir Kapısı #3: Yapay zeka araçlarıyla küçük işletmelere hizmet satmak. Emek ister ama hızla büyüyebilir.",
+    "etiketler": [
+      "yapay zeka",
+      "ek gelir",
+      "freelance",
+      "gelir kapısı",
+      "finansal özgürlük"
     ],
-    "kapak": "Dolabında *PARA* var",
+    "kapak": "YAPAY ZEKAYLA *50.000 TL*",
     "kapak_gorsel": [
-      "open wardrobe clothes",
-      "old smartphone"
+      "laptop beach work",
+      "modern office laptop sunny"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "Yapay zeka = *50.000 TL*",
+        "konusma": "Yapay zekayı kullanmayı bilen, ayda elli bin lira kazanabiliyor.",
+        "gorsel": [
+          "laptop beach work",
+          "woman laptop modern office"
+        ]
+      },
+      {
+        "ekran": "Esnaf *ödüyor*",
+        "konusma": "Esnaf ve küçük işletmeler bu işe para ödüyor.",
+        "gorsel": [
+          "small shop owner smiling",
+          "cafe owner smiling"
+        ]
+      },
+      {
+        "ekran": "Dakikalar *içinde*",
+        "konusma": "Logo, reklam metni, paylaşım. Yapay zekayla dakikalar içinde.",
+        "gorsel": [
+          "laptop screen design",
+          "woman laptop creative"
+        ]
+      },
+      {
+        "ekran": "1: *Tek* hizmet",
+        "konusma": "Bir: tek bir hizmet seç.",
+        "gorsel": [
+          "notebook laptop desk"
+        ]
+      },
+      {
+        "ekran": "2: *Örnek* gönder",
+        "konusma": "İki: beş işletmeye örnek iş gönder.",
+        "gorsel": [
+          "man laptop email",
+          "woman typing laptop"
+        ]
+      },
+      {
+        "ekran": "10 müşteri × *5.000 TL*",
+        "konusma": "Üç: aylık paket sat. On müşteri, beşer bin lira.",
+        "sayac": {
+          "bas": 0,
+          "bit": 50000,
+          "on": "₺",
+          "son": "",
+          "etiket": "10 müşteri × 5.000 ₺"
+        },
+        "gorsel": [
+          "handshake office bright"
+        ]
+      },
+      {
+        "ekran": "Logo mu *reklam* mı?",
+        "konusma": "Sen ne satardın: logo mu, reklam mı? Yaz. Yarın: kredi kartı tuzağı.",
+        "gorsel": [
+          "happy man phone smiling",
+          "woman phone smiling sunny"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "010",
+    "kanal": "money",
+    "seri": "B",
+    "muzik": "olumlu",
+    "baslik": "Income Unlocked #1: $5K a Month Teaching Online #shorts",
+    "aciklama": "Income Unlocked #1: turn one skill into online lessons. It takes work, but it's real.",
+    "etiketler": [
+      "side hustle",
+      "online tutoring",
+      "make money online",
+      "income unlocked",
+      "financial freedom"
+    ],
+    "kapak": "YOUR SKILL = *$5K/MONTH*",
+    "kapak_gorsel": [
+      "laptop beach work",
+      "woman laptop sea view"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "Extra *$5K* a month?",
+        "konusma": "Want an extra five thousand dollars a month? You only need one skill.",
+        "gorsel": [
+          "woman laptop beach happy",
+          "laptop sea view terrace"
+        ]
+      },
+      {
+        "ekran": "*$40–80* an hour",
+        "konusma": "English, math, guitar, Excel. Online tutors charge forty to eighty dollars an hour.",
+        "gorsel": [
+          "online tutoring video call",
+          "teacher laptop headset"
+        ]
+      },
+      {
+        "ekran": "15 lessons a week = *$5K*",
+        "konusma": "Fifteen lessons a week gets you there.",
+        "sayac": {
+          "bas": 0,
+          "bit": 5000,
+          "on": "$",
+          "son": "",
+          "etiket": "~60 lessons × $80"
+        },
+        "gorsel": [
+          "calendar planner desk"
+        ]
+      },
+      {
+        "ekran": "Step 1: *one* skill",
+        "konusma": "Step one: pick the one thing you're best at.",
+        "gorsel": [
+          "notebook writing desk bright",
+          "woman writing notes"
+        ]
+      },
+      {
+        "ekran": "Step 2: *profile*",
+        "konusma": "Step two: build a profile on a tutoring site.",
+        "gorsel": [
+          "woman typing laptop",
+          "laptop desk bright"
+        ]
+      },
+      {
+        "ekran": "Step 3: *raise* your price",
+        "konusma": "Step three: collect reviews, then raise your price.",
+        "gorsel": [
+          "happy woman laptop",
+          "smiling teacher online"
+        ]
+      },
+      {
+        "ekran": "Would *you* try it?",
+        "konusma": "Would you try it? Yes or no, comment below. Tomorrow: the reverse rule rich people use.",
+        "gorsel": [
+          "happy man phone smiling",
+          "woman phone smiling sunny"
+        ]
+      }
     ]
   },
   {
     "id": "008",
     "kanal": "money",
-    "muzik": "gerilim",
-    "baslik": "Charlie Munger's Simple Rule: Invert #shorts",
-    "aciklama": "Warren Buffett's partner Charlie Munger had one simple thinking trick: invert.",
+    "seri": "A",
+    "muzik": "merak",
+    "baslik": "The Reverse Rule Rich People Use #shorts",
+    "aciklama": "Charlie Munger's invert rule: to get rich, first avoid what would make you poor.",
     "etiketler": [
       "charlie munger",
       "warren buffett",
-      "investing",
-      "mindset",
-      "money lessons"
+      "rich mindset",
+      "money lesson",
+      "financial freedom"
     ],
-    "yapildi": false,
-    "sahneler": [
-      {
-        "ekran": "Munger's *one* trick",
-        "konusma": "Warren Buffett's partner Charlie Munger had one simple thinking trick.",
-        "gorsel": [
-          "businessman thinking",
-          "thinking man"
-        ]
-      },
-      {
-        "ekran": "*Invert*, always invert",
-        "konusma": "Invert. Always invert.",
-        "gorsel": [
-          "notes writing",
-          "writing notebook"
-        ]
-      },
-      {
-        "ekran": "Don't ask how to get *rich*",
-        "konusma": "Instead of asking how to get rich, ask: what would make me poor?",
-        "gorsel": [
-          "office desk laptop",
-          "laptop work"
-        ]
-      },
-      {
-        "ekran": "Then *avoid* it",
-        "konusma": "Too much debt, chasing hype, panic selling. Then simply avoid those things.",
-        "gorsel": [
-          "stressed businessman",
-          "stress office"
-        ]
-      },
-      {
-        "ekran": "Avoiding mistakes *wins*",
-        "konusma": "He said they got rich mostly by avoiding stupid mistakes, not by being brilliant.",
-        "gorsel": [
-          "growth chart",
-          "rising graph"
-        ]
-      },
-      {
-        "ekran": "Try it *today*",
-        "konusma": "Try it with any money decision: first list how it could go wrong.",
-        "gorsel": [
-          "thinking man"
-        ]
-      },
-      {
-        "ekran": "What would make *you* poor?",
-        "konusma": "What mistake would make you poor? Comment below. Tomorrow: Side Hustle number three.",
-        "gorsel": [
-          "city skyline daytime",
-          "modern office buildings blue sky"
-        ]
-      }
-    ],
-    "seri": "A",
     "kapak": "RICH VS POOR: *1 RULE*",
     "kapak_gorsel": [
       "luxury car",
       "businessman thinking office"
-    ]
-  },
-  {
-    "id": "008",
-    "kanal": "finans",
-    "muzik": "gerilim",
-    "baslik": "Charlie Munger'ın Tek Kuralı: Tersine Çevir #shorts",
-    "aciklama": "Buffett'ın ortağı Charlie Munger'ın basit düşünme yöntemi: tersine çevir.",
-    "etiketler": [
-      "charlie munger",
-      "warren buffett",
-      "yatırım",
-      "para dersleri",
-      "borsa"
     ],
     "yapildi": false,
     "sahneler": [
       {
-        "ekran": "Munger'ın *tek* hilesi",
-        "konusma": "Buffett'ın ortağı Munger'ın tek bir düşünme hilesi vardı.",
+        "ekran": "The rich *don't* ask this",
+        "konusma": "Rich people don't ask how to get rich. They ask the opposite.",
         "gorsel": [
-          "businessman thinking",
-          "thinking man"
+          "luxury villa pool",
+          "luxury sports car"
         ]
       },
       {
-        "ekran": "*Tersine* çevir",
-        "konusma": "Tersine çevir.",
+        "ekran": "Munger: *invert*",
+        "konusma": "Charlie Munger, Buffett's partner, called it: invert, always invert.",
         "gorsel": [
-          "notes writing",
-          "writing notebook"
+          "old businessman thinking",
+          "man thinking office window"
         ]
       },
       {
-        "ekran": "Nasıl *zengin* olurum değil",
-        "konusma": "Nasıl zengin olurum diye sorma. Beni ne fakir yapar, onu sor.",
+        "ekran": "What makes me *poor*?",
+        "konusma": "Ask: what would make me poor? Then avoid it.",
         "gorsel": [
-          "office desk laptop",
-          "laptop work"
+          "empty wallet hand",
+          "man counting receipts"
         ]
       },
       {
-        "ekran": "Sonra ondan *kaç*",
-        "konusma": "Fazla borç, kalabalığa koşmak, panikle satmak. Bunlardan uzak dur.",
+        "ekran": "Debt. Hype. *Panic*.",
+        "konusma": "Too much debt. Chasing hype. Panic selling.",
         "gorsel": [
-          "stressed businessman",
-          "stress office"
+          "credit cards pile",
+          "shopping bags credit card"
         ]
       },
       {
-        "ekran": "Hata yapmamak *kazandırır*",
-        "konusma": "Munger, hata yapmadıkları için kazandıklarını söylerdi.",
+        "ekran": "Avoid *mistakes*",
+        "konusma": "Munger said they got rich mostly by avoiding stupid mistakes.",
         "gorsel": [
-          "growth chart",
-          "rising graph"
+          "businessman success sunny",
+          "man walking city sunny"
         ]
       },
       {
-        "ekran": "Bugün *dene*",
-        "konusma": "Her kararda önce yaz: bu nasıl kötü gider?",
+        "ekran": "Debt or *hype*?",
+        "konusma": "Which one gets you: debt or hype? Comment below. Tomorrow: why Bitcoin can crash ten percent in a day.",
         "gorsel": [
-          "thinking man"
-        ]
-      },
-      {
-        "ekran": "Seni ne *fakir* yapar?",
-        "konusma": "Seni en çok hangi hata fakir yapar? Yoruma yaz. Yarın: Yan Gelir üç.",
-        "gorsel": [
-          "city skyline daytime",
-          "modern office buildings blue sky"
+          "happy man phone smiling",
+          "woman phone smiling sunny"
         ]
       }
+    ]
+  },
+  {
+    "id": "012",
+    "kanal": "money",
+    "seri": "C",
+    "muzik": "gerilim",
+    "baslik": "Why Bitcoin Can Crash 10% in One Day #shorts",
+    "aciklama": "Market School: the two big reasons Bitcoin can fall hard in a single day. Educational only, not financial advice.",
+    "etiketler": [
+      "bitcoin",
+      "crypto",
+      "market school",
+      "leverage",
+      "investing"
     ],
-    "seri": "A",
-    "kapak": "ZENGİNLERİN *TERS* KURALI",
+    "kapak": "BITCOIN *-10%* IN A DAY",
     "kapak_gorsel": [
-      "luxury sports car",
-      "luxury villa pool"
+      "bitcoin coin",
+      "trader screens charts"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "*-10%* in one day",
+        "konusma": "Bitcoin can drop ten percent in a single day. Here's why.",
+        "grafik": "BTC"
+      },
+      {
+        "ekran": "1: *Leverage*",
+        "konusma": "Reason one: leverage. Traders using borrowed money get force-sold.",
+        "gorsel": [
+          "trader screens charts",
+          "stock chart screen"
+        ]
+      },
+      {
+        "ekran": "Chain *reaction*",
+        "konusma": "Those sales push the price lower, which triggers even more forced sales.",
+        "gorsel": [
+          "dominoes falling",
+          "falling chart screen"
+        ]
+      },
+      {
+        "ekran": "2: *Headlines*",
+        "konusma": "Reason two: headlines. One rate decision or ban rumor is enough.",
+        "gorsel": [
+          "news on phone",
+          "man reading news tablet"
+        ]
+      },
+      {
+        "ekran": "What *pros* do",
+        "konusma": "Pros keep leverage low and buy in small steps.",
+        "gorsel": [
+          "businessman laptop office bright"
+        ]
+      },
+      {
+        "ekran": "Buy or *wait*?",
+        "konusma": "When it crashes, do you buy or wait? Comment below. Tomorrow: Income Unlocked number two.",
+        "gorsel": [
+          "happy man phone smiling",
+          "woman phone smiling sunny"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "011",
+    "kanal": "money",
+    "seri": "B",
+    "muzik": "olumlu",
+    "baslik": "Income Unlocked #2: Flipping for $5K a Month #shorts",
+    "aciklama": "Income Unlocked #2: flipping second-hand items. It takes effort, but it can become a real business.",
+    "etiketler": [
+      "side hustle",
+      "flipping",
+      "reselling",
+      "income unlocked",
+      "financial freedom"
+    ],
+    "kapak": "FLIP IT: *$5K/MONTH*",
+    "kapak_gorsel": [
+      "man phone smiling sunny",
+      "modern living room furniture"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "*$5K* from your phone",
+        "konusma": "Some people make five thousand dollars a month from their phone. Here's how.",
+        "gorsel": [
+          "man phone smiling sunny",
+          "woman phone cafe"
+        ]
+      },
+      {
+        "ekran": "Buy low, *sell right*",
+        "konusma": "Flipping. Buy underpriced, clean it up, sell it for what it's worth.",
+        "gorsel": [
+          "smartphone repair desk",
+          "used furniture"
+        ]
+      },
+      {
+        "ekran": "50 sales × *$100*",
+        "konusma": "One hundred dollars profit, fifty sales a month.",
+        "sayac": {
+          "bas": 0,
+          "bit": 5000,
+          "on": "$",
+          "son": "",
+          "etiket": "50 sales × $100 profit"
+        },
+        "gorsel": [
+          "packages boxes"
+        ]
+      },
+      {
+        "ekran": "Step 1: *one* category",
+        "konusma": "Step one: pick one category, like phones or furniture.",
+        "gorsel": [
+          "smartphones on table",
+          "wooden chair furniture"
+        ]
+      },
+      {
+        "ekran": "Step 2: *hunt* deals",
+        "konusma": "Step two: hunt for listings priced below value.",
+        "gorsel": [
+          "woman browsing phone",
+          "man phone sofa"
+        ]
+      },
+      {
+        "ekran": "Step 3: *bright* photos",
+        "konusma": "Step three: bright photos and fast replies.",
+        "gorsel": [
+          "product photography bright",
+          "smartphone camera photo"
+        ]
+      },
+      {
+        "ekran": "Phones or *furniture*?",
+        "konusma": "Phones or furniture? Comment below. Tomorrow: how stores secretly raise prices.",
+        "gorsel": [
+          "happy man phone smiling",
+          "woman phone smiling sunny"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "007",
+    "kanal": "money",
+    "seri": "A",
+    "muzik": "merak",
+    "baslik": "Stores Are Secretly Raising Prices #shorts",
+    "aciklama": "Shrinkflation: smaller packages, same price. Here's how to spot it.",
+    "etiketler": [
+      "shrinkflation",
+      "inflation",
+      "grocery",
+      "money lesson",
+      "saving money"
+    ],
+    "kapak": "SAME PRICE, *LESS* FOOD",
+    "kapak_gorsel": [
+      "chocolate bar package",
+      "supermarket shelf snacks"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "Your store *raises prices*",
+        "konusma": "Your grocery store raises prices every day. And you don't notice.",
+        "gorsel": [
+          "supermarket shelf snacks",
+          "woman shopping supermarket"
+        ]
+      },
+      {
+        "ekran": "Packages *shrink*",
+        "konusma": "Packages get smaller. The price stays the same.",
+        "gorsel": [
+          "chocolate bar package",
+          "snack packages"
+        ]
+      },
+      {
+        "ekran": "It's *shrinkflation*",
+        "konusma": "It's called shrinkflation.",
+        "gorsel": [
+          "supermarket price tag",
+          "grocery shelf"
+        ]
+      },
+      {
+        "ekran": "Really an *11%* hike",
+        "konusma": "Ten percent less product for the same price is an eleven percent price hike.",
+        "gorsel": [
+          "chocolate bar",
+          "kitchen scale food"
+        ]
+      },
+      {
+        "ekran": "Check the *unit price*",
+        "konusma": "The fix: check the unit price on the shelf label.",
+        "gorsel": [
+          "price label shelf",
+          "woman reading label supermarket"
+        ]
+      },
+      {
+        "ekran": "Chips or *chocolate*?",
+        "konusma": "What shrank on you: chips or chocolate? Comment below. Tomorrow: how one Fed decision hits your wallet.",
+        "gorsel": [
+          "happy man phone smiling",
+          "woman phone smiling sunny"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "013",
+    "kanal": "money",
+    "seri": "C",
+    "muzik": "haber",
+    "baslik": "How One Fed Decision Hits Your Wallet #shorts",
+    "aciklama": "Market School: how interest rate decisions move loans, stocks and Bitcoin. Educational only, not financial advice.",
+    "etiketler": [
+      "federal reserve",
+      "interest rates",
+      "market school",
+      "stocks",
+      "bitcoin"
+    ],
+    "kapak": "THE FED VS *YOUR WALLET*",
+    "kapak_gorsel": [
+      "washington capitol daytime",
+      "stock market chart screen"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "One decision, *your* wallet",
+        "konusma": "One decision in Washington can change what's in your wallet.",
+        "gorsel": [
+          "washington capitol daytime",
+          "federal reserve building"
+        ]
+      },
+      {
+        "ekran": "Rates ↑ = loans *cost more*",
+        "konusma": "When the Fed raises rates, loans and credit cards get more expensive.",
+        "gorsel": [
+          "credit cards pile",
+          "bank building daytime"
+        ]
+      },
+      {
+        "ekran": "Savings pay *more*",
+        "konusma": "Mortgages cost more, and savings pay a bit better.",
+        "gorsel": [
+          "house keys family",
+          "piggy bank"
+        ]
+      },
+      {
+        "ekran": "Rates ↓ = stocks *↑*",
+        "konusma": "When rates fall, stocks and Bitcoin often rally.",
+        "gorsel": [
+          "stock chart screen",
+          "bitcoin coin"
+        ]
+      },
+      {
+        "ekran": "Priced in *early*",
+        "konusma": "But not always. Markets price it in before it happens.",
+        "gorsel": [
+          "trader screens charts",
+          "businessman newspaper"
+        ]
+      },
+      {
+        "ekran": "Cut or *not*?",
+        "konusma": "Will the Fed cut rates this year? Yes or no? Tomorrow: Income Unlocked number three.",
+        "gorsel": [
+          "happy man phone smiling",
+          "woman phone smiling sunny"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "014",
+    "kanal": "money",
+    "seri": "B",
+    "muzik": "olumlu",
+    "baslik": "Income Unlocked #3: $8K a Month Selling AI Services #shorts",
+    "aciklama": "Income Unlocked #3: sell simple AI-powered services to small businesses. It takes effort, but it can grow fast.",
+    "etiketler": [
+      "ai side hustle",
+      "make money with ai",
+      "freelance",
+      "income unlocked",
+      "financial freedom"
+    ],
+    "kapak": "AI SKILLS = *$8K/MONTH*",
+    "kapak_gorsel": [
+      "laptop beach work",
+      "modern office laptop sunny"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "AI = *$8K* a month",
+        "konusma": "People who know AI tools are making eight thousand dollars a month.",
+        "gorsel": [
+          "laptop beach work",
+          "woman laptop modern office"
+        ]
+      },
+      {
+        "ekran": "Small businesses *pay*",
+        "konusma": "Small businesses pay for it. Restaurants, gyms, dentists.",
+        "gorsel": [
+          "small shop owner smiling",
+          "cafe owner smiling"
+        ]
+      },
+      {
+        "ekran": "Done in *minutes*",
+        "konusma": "Social posts, logos, ad copy. Done in minutes with AI.",
+        "gorsel": [
+          "laptop screen design",
+          "woman laptop creative"
+        ]
+      },
+      {
+        "ekran": "Step 1: *one* service",
+        "konusma": "Step one: pick one service.",
+        "gorsel": [
+          "notebook laptop desk"
+        ]
+      },
+      {
+        "ekran": "Step 2: *free* samples",
+        "konusma": "Step two: send free samples to five local businesses.",
+        "gorsel": [
+          "man laptop email",
+          "woman typing laptop"
+        ]
+      },
+      {
+        "ekran": "10 clients × *$800*",
+        "konusma": "Step three: sell a monthly package. Ten clients at eight hundred dollars.",
+        "sayac": {
+          "bas": 0,
+          "bit": 8000,
+          "on": "$",
+          "son": "",
+          "etiket": "10 clients × $800"
+        },
+        "gorsel": [
+          "handshake office bright"
+        ]
+      },
+      {
+        "ekran": "Logos or *ads*?",
+        "konusma": "Logos or ads, what would you sell? Comment below. Tomorrow: why a raise doesn't make you richer.",
+        "gorsel": [
+          "happy man phone smiling",
+          "woman phone smiling sunny"
+        ]
+      }
     ]
   },
   {
@@ -1129,7 +1557,7 @@
     "sahneler": [
       {
         "ekran": "Got a raise, still *broke*?",
-        "konusma": "Ever get a raise and somehow still feel broke?",
+        "konusma": "You got a raise. So why are you still broke?",
         "gorsel": [
           "young man thinking",
           "thinking man"
@@ -1181,7 +1609,7 @@
       },
       {
         "ekran": "Did *your* spending creep?",
-        "konusma": "Did your spending creep up after a raise? Comment below. Tomorrow: a new side hustle.",
+        "konusma": "Did your spending go up after a raise? Yes or no? Tomorrow: Market School.",
         "gorsel": [
           "city skyline daytime",
           "modern office buildings blue sky"
@@ -1212,7 +1640,7 @@
     "sahneler": [
       {
         "ekran": "Asgari ödeme *tuzağı*",
-        "konusma": "Kartında sadece asgari ödüyorsan bunu izle.",
+        "konusma": "Kartında sadece asgari ödüyorsan, banka sana gülüyor.",
         "gorsel": [
           "credit card payment",
           "credit card"
@@ -1228,7 +1656,7 @@
       },
       {
         "ekran": "Borç *yavaş* azalır",
-        "konusma": "Bu yüzden her ay ödesen de borç çok yavaş azalır.",
+        "konusma": "Bu yüzden borç çok yavaş azalır.",
         "gorsel": [
           "woman stressed",
           "stressed businessman"
@@ -1265,7 +1693,7 @@
       },
       {
         "ekran": "Sen hiç *asgari* ödedin mi?",
-        "konusma": "Sen asgari ödeme yaptın mı hiç? Yoruma yaz. Yarın: yeni bir yan gelir.",
+        "konusma": "Sen hiç asgari ödedin mi? Evet mi hayır mı, yaz. Yarın: Piyasa Okulu.",
         "gorsel": [
           "city skyline daytime",
           "modern office buildings blue sky"

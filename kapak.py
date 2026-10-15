@@ -18,10 +18,12 @@ FONTLAR = {
 SARI = (255, 212, 0)
 BEYAZ = (255, 255, 255)
 SERI = {
-    ("finans", "B"): ("YAN GELİR", (230, 40, 40)),
+    ("finans", "B"): ("GELİR KAPISI", (230, 40, 40)),
     ("finans", "A"): ("PARA DERSİ", (20, 110, 230)),
-    ("money", "B"): ("SIDE HUSTLE", (230, 40, 40)),
+    ("finans", "C"): ("PİYASA OKULU", (0, 150, 90)),
+    ("money", "B"): ("INCOME UNLOCKED", (230, 40, 40)),
     ("money", "A"): ("MONEY LESSON", (20, 110, 230)),
+    ("money", "C"): ("MARKET SCHOOL", (0, 150, 90)),
 }
 MARKA = {"finans": "MGO FİNANS", "money": "MGO MONEY"}
 
@@ -96,6 +98,8 @@ def tarz(kanal):
 
 
 def varsayilan_gorsel(kanal, seri):
+    if seri == "C":
+        return ["stock market chart screen", "bitcoin gold coin", "trader screens charts"]
     if tarz(kanal) != "luks":
         return []
     if seri == "B":

@@ -1,6 +1,7 @@
 """Bekleyen metinleri kurallara gore olcer. Kullanim: python metin_kontrol.py
 Cikis kodu 1 = kurala uymayan metin var (duzeltilmeli)."""
 import json
+import re
 import os
 import sys
 
@@ -8,6 +9,8 @@ KLASOR = os.path.dirname(os.path.abspath(__file__))
 # Gercek videolardan olculen konusma hizi (kelime/saniye)
 HIZ = {"money": 3.25, "finans": 1.9}
 EN_KISA, EN_UZUN = 20, 32
+DONGU = ["B", "A", "C"]  # B = Gelir Kapisi / Income Unlocked, A = Para Dersi / Money Lesson, C = Piyasa Okulu / Market School
+YASAK_SOZ = ("kesin", "kesinlikle", "garanti", "garantili", "guarantee", "guaranteed", "100%", "%100")
 
 
 def tahmini_sure(metin):
@@ -31,8 +34,11 @@ def main():
             if len(m.get("baslik", "")) > 70:
                 notlar.append("BASLIK UZUN")
             seri = m.get("seri", "A")
-            if onceki == seri:
-                notlar.append("A/B SIRASI BOZUK")
+            if onceki and DONGU[(DONGU.index(onceki) + 1) % 3] != seri if onceki in DONGU and seri in DONGU else False:
+                notlar.append("SERI SIRASI BOZUK (Gelir Kapisi > Para Dersi > Piyasa Okulu)")
+            tum = " ".join(x.get("konusma", "") + " " + x.get("ekran", "") for x in m["sahneler"]).lower()
+            if any(re.search(r"(?<!\w)" + re.escape(k) + r"(?!\w)", tum) for k in YASAK_SOZ):
+                notlar.append("KESINLIK SOZU VAR (kesin/garanti)")
             onceki = seri
             if not m.get("kapak") or not m.get("kapak_gorsel"):
                 notlar.append("KAPAK YOK")

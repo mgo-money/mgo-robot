@@ -14,7 +14,12 @@ sys.path.insert(0, KLASOR)
 TR = dt.timezone(dt.timedelta(hours=3))
 
 
+SORUNLAR = []
+
+
 def mesaj(y):
+    if any(k in y for k in ("HATA", "SORUN", "KALITE", "kalite")):
+        SORUNLAR.append(y[:200])
     onemli = any(k in y for k in ("HATA", "SORUN", "DENEME", "hazir ->", "kalite", "bulunamadi", "olusmadi"))
     print(("::notice::" if onemli and os.environ.get("GITHUB_ACTIONS") else "") + ">> " + y, flush=True)
 
@@ -162,6 +167,11 @@ def hazirla(kanallar):
         except Exception:
             pass
     for kanal in kanallar:
+        SORUNLAR.clear()
+        h = json_oku(f"hazir_{kanal}.json", {}) or {}
+        if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and h.get("tarih") == tarih and h.get("video"):
+            mesaj(f"{kanal}: bugunun videosu zaten hazir ({h['video']}), tekrar yapilmadi")
+            continue
         v = video_yap(kanal)
         if not v:
             # Ilk metin olmadi: onu bugunluk kenara al, siradaki metni dene (metin kaybolmaz)
@@ -192,6 +202,7 @@ def hazirla(kanallar):
             import kapak
             kapak.kapak_yap(kanal, metin_bul(v), kapak_yolu)
             ilk_kareye_koy(yol, kapak_yolu)
+            shutil.copy(kapak_yolu, os.path.join(KLASOR, "kontrol", f"{tarih}_{kanal}_kapak.jpg"))
         except Exception as e:
             mesaj(f"{kanal}: SORUN kapak yapilamadi: {str(e)[:200]}")
         sure = kontrol_gorseli(yol, os.path.join(KLASOR, "kontrol", f"{tarih}_{kanal}.jpg"))
@@ -201,11 +212,12 @@ def hazirla(kanallar):
             if os.path.exists(os.path.splitext(yol)[0] + uz):
                 shutil.copy(os.path.splitext(yol)[0] + uz, cikti)
         bilgi = json_oku(os.path.join("videolar", os.path.splitext(v)[0] + ".json"), {})
-        json_yaz(f"hazir_{kanal}.json", {"tarih": tarih, "video": v, "baslik": bilgi.get("baslik"), "sure": sure})
-        mesaj(f"{kanal}: hazir -> {v} ({sure} sn), kontrol/{tarih}_{kanal}.jpg")
         if sure and sure > 34:
             mesaj(f"{kanal}: SORUN video uzun ({sure} sn, hedef 22-32) - metin kisaltilmali")
-        tg(f"🎬 {KANAL_AD[kanal]} bugünün videosu hazır ({sure} sn):\n{(bilgi.get('baslik') or '').replace(' #shorts', '')}\nYayın: 18:00",
+        json_yaz(f"hazir_{kanal}.json", {"tarih": tarih, "video": v, "baslik": bilgi.get("baslik"), "sure": sure,
+                                          "sorun": list(SORUNLAR)})
+        mesaj(f"{kanal}: hazir -> {v} ({sure} sn), kontrol/{tarih}_{kanal}.jpg")
+        tg(f"🎬 {KANAL_AD[kanal]} bugünün videosu hazır ({sure} sn):\n{(bilgi.get('baslik') or '').replace(' #shorts', '')}\nYayın: {YAYIN_SAATLERI.get(kanal, '18:00')}",
            kapak_yolu if os.path.exists(kapak_yolu) else os.path.join(KLASOR, "kontrol", f"{tarih}_{kanal}.jpg"))
 
 
@@ -233,17 +245,25 @@ def kayitta(anahtar, video):
     return any(x.get("video") == video and x.get(anahtar) for x in json_oku("yuklenenler.json", []))
 
 
-def yayinla():
+YAYIN_SAATLERI = {"finans": "18:00", "money": "22:00"}  # Money: ABD ogleden sonra / Ingiltere aksam
+
+
+def yayinla(kanallar=KANALLAR):
     import youtube_yukle as yy
     tarih = bugun()
-    saat = os.environ.get("YAYIN_SAATI", "18:00")
+    ozel = os.environ.get("YAYIN_SAATI", "").strip()
+    saat = ozel or YAYIN_SAATLERI.get(kanallar[0], "18:00") if len(kanallar) == 1 else (ozel or "18:00")
     yayin = dt.datetime.combine(tarih, dt.time.fromisoformat(saat), TR)
     onay = json_oku("onay.json", {}) or {}
     if onay.get("tarih") != tarih.isoformat():
         onay = {}
-    durum = {"tarih": tarih.isoformat(), "youtube": {}, "instagram": {}, "kontrol": onay}
+    durum = json_oku("son_durum.json", {}) or {}
+    if durum.get("tarih") != tarih.isoformat():
+        durum = {"tarih": tarih.isoformat(), "youtube": {}, "instagram": {}}
+    durum["kontrol"] = onay
     hazir = {}
-    for kanal in KANALLAR:
+    onceden = set()
+    for kanal in kanallar:
         h = json_oku(f"hazir_{kanal}.json", {}) or {}
         hazir_simdi = False
         if h.get("tarih") != tarih.isoformat() or not h.get("video") or str(onay.get(kanal, "")).startswith("red"):
@@ -263,6 +283,7 @@ def yayinla():
                 durum["youtube"][kanal] = "HATA (video yapilamadi)"
                 continue
         v = h["video"]
+        onceden |= {(kanal, a) for a in ("youtube_id", "instagram_id") if kayitta(a, v)}
         if os.environ.get("DENEME") == "1":
             mesaj(f"DENEME: {kanal} indirildi, yukleme yapilmadi: " + str(os.path.exists(os.path.join(KLASOR, "videolar", v))))
             continue
@@ -277,7 +298,6 @@ def yayinla():
                 time.sleep(30)
         durum["youtube"][kanal] = "tamam" if kayitta("youtube_id", v) else "HATA"
         hazir[kanal] = v
-    onceden = {(k, a) for k, v in hazir.items() for a in ("youtube_id", "instagram_id") if kayitta(a, v)}
     if hazir:
         bekle = (yayin - dt.datetime.now(TR)).total_seconds()
         if bekle > 0:
@@ -295,13 +315,15 @@ def yayinla():
                 time.sleep(60)
         durum["instagram"][kanal] = "tamam" if kayitta("instagram_id", v) else "HATA"
     json_yaz("son_durum.json", durum)
-    yayin_bildir(durum, hazir, onceden)
-    if "HATA" in json.dumps(durum["youtube"]) or "HATA" in json.dumps(durum["instagram"]):
+    yayin_bildir({y: {k: d for k, d in durum[y].items() if k in kanallar} for y in ("youtube", "instagram")},
+                 hazir, onceden, dt.datetime.now(TR) < yayin + dt.timedelta(hours=1, minutes=45))
+    bu = {k: (durum["youtube"].get(k), durum["instagram"].get(k)) for k in kanallar}
+    if "HATA" in json.dumps(bu):
         mesaj("SORUN VAR: " + json.dumps(durum, ensure_ascii=False))
         sys.exit(1)
 
 
-def yayin_bildir(durum, hazir, onceden):
+def yayin_bildir(durum, hazir, onceden, tekrar_var=True):
     """Yeni bir sey yayinlandiysa ya da sorun varsa Telegram'a yazar."""
     yeni, sorun = [], []
     for kanal, v in hazir.items():
@@ -321,8 +343,8 @@ def yayin_bildir(durum, hazir, onceden):
     if yeni:
         yazi = "✅ Yayında:\n" + "\n".join(yeni)
     if sorun:
-        saat = dt.datetime.now(TR).hour
-        devam = "20:17'de robot tekrar deneyecek." if saat < 20 else "Robot tekrar denedi ama olmadı, Claude'a yaz."
+        devam = ("2 saat içinde robot tekrar deneyecek." if tekrar_var
+                 else "Robot tekrar denedi ama olmadı, Claude'a yaz.")
         yazi += ("\n\n" if yazi else "") + "⚠️ Yüklenemedi: " + ", ".join(sorun) + "\n" + devam
     if yazi:
         tg(yazi)
@@ -335,7 +357,14 @@ def main():
     if mod == "hazirla":
         hazirla(kanallar)
     elif mod == "yayinla":
-        yayinla()
+        yayinla(kanallar)
+    elif mod == "kanal_guncelle":
+        import youtube_yukle as yy
+        for k in kanallar:
+            try:
+                yy.kanal_guncelle(k)
+            except Exception as e:
+                mesaj(f"HATA kanal aciklamasi ({k}): {str(e)[:200]}")
     elif mod == "ig_kuru":
         # Instagram'i yayinlamadan bastan sona dener (bugunun hazir videosuyla)
         import youtube_yukle as yy
