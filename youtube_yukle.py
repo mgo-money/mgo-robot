@@ -18,7 +18,7 @@ KAPSAM_YENI = KAPSAM + ["https://www.googleapis.com/auth/youtube",
 
 
 def mesaj(yazi):
-    onemli = any(k in yazi for k in ("HATA", "YUKLENDI", "INSTAGRAM", "litterbox", "tmpfiles", "gecici", "Instagram bu linki"))
+    onemli = any(k in yazi for k in ("HATA", "YUKLENDI", "INSTAGRAM", "litterbox", "tmpfiles", "gecici", "Instagram bu linki", "KAPAK"))
     print(("::notice::" if onemli and os.environ.get("GITHUB_ACTIONS") else "") + ">> " + yazi, flush=True)
 
 
@@ -104,6 +104,13 @@ def yukle(video_adi, yayin=None):
         if durum:
             mesaj(f"   yukleniyor %{int(durum.progress() * 100)}")
     vid = cevap["id"]
+    kapak = os.path.splitext(video_yolu)[0] + "_kapak.jpg"
+    if os.path.exists(kapak):
+        try:
+            yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(kapak, mimetype="image/jpeg")).execute()
+            mesaj("   KAPAK yuklendi")
+        except Exception as e:
+            mesaj(f"KAPAK: YouTube kapagi yuklenemedi: {str(e)[:250]}")
     kayit = os.path.join(KLASOR, "yuklenenler.json")
     try:
         with open(kayit, encoding="utf-8") as f:
@@ -318,7 +325,7 @@ def _link_calisiyor(link):
         r = requests.get(link, headers={"Range": "bytes=0-1023"}, timeout=30, stream=True)
         tur = r.headers.get("Content-Type", "")
         r.close()
-        return r.status_code in (200, 206) and ("video" in tur or "octet" in tur)
+        return r.status_code in (200, 206) and ("video" in tur or "octet" in tur or "image" in tur)
     except Exception:
         return False
 
@@ -327,28 +334,29 @@ def gecici_linkler(video_yolu):
     """Videoyu sirayla farkli gecici sitelere koyar; her calisan linki verir (Instagram oradan alir)."""
     import requests
     ad = os.path.basename(video_yolu)
+    tur = "image/jpeg" if ad.lower().endswith((".jpg", ".jpeg")) else "video/mp4"
     UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 
     def uguu(f):
-        return requests.post("https://uguu.se/upload", files={"files[]": (ad, f, "video/mp4")},
+        return requests.post("https://uguu.se/upload", files={"files[]": (ad, f, tur)},
                              timeout=300, headers=UA).json()["files"][0]["url"]
 
     def litterbox(f):
         return requests.post("https://litterbox.catbox.moe/resources/internals/api.php",
                              data={"reqtype": "fileupload", "time": "12h"},
-                             files={"fileToUpload": (ad, f, "video/mp4")}, timeout=300, headers=UA).text.strip()
+                             files={"fileToUpload": (ad, f, tur)}, timeout=300, headers=UA).text.strip()
 
     def catbox(f):
         return requests.post("https://catbox.moe/user/api.php", data={"reqtype": "fileupload"},
-                             files={"fileToUpload": (ad, f, "video/mp4")}, timeout=300, headers=UA).text.strip()
+                             files={"fileToUpload": (ad, f, tur)}, timeout=300, headers=UA).text.strip()
 
     def sifirx(f):
-        return requests.post("https://0x0.st", data={"expires": "6"}, files={"file": (ad, f, "video/mp4")},
+        return requests.post("https://0x0.st", data={"expires": "6"}, files={"file": (ad, f, tur)},
                              timeout=300, headers={"User-Agent": "mgo-robot/1.0"}).text.strip()
 
     def tmpfiles(f):
         u = requests.post("https://tmpfiles.org/api/v1/upload",
-                          files={"file": (ad, f, "video/mp4")}, timeout=300).json()["data"]["url"]
+                          files={"file": (ad, f, tur)}, timeout=300).json()["data"]["url"]
         return u.replace("tmpfiles.org/", "tmpfiles.org/dl/", 1).replace("http://", "https://")
 
     for isim, fn in (("uguu", uguu), ("litterbox", litterbox), ("catbox", catbox),
@@ -390,11 +398,21 @@ def ig_yukle(video_adi, kanal=None):
     yazi = f"{baslik}\n\n{uyari}\n\n{etiket}"
     mesaj(f"Instagram (@{ig['kullanici']}) icin hazirlaniyor...")
     hazir = ig_hazirla(video_yolu)
+    kapak_link = None
+    kapak = os.path.splitext(video_yolu)[0] + "_kapak.jpg"
+    if os.path.exists(kapak):
+        kapak_link = next(gecici_linkler(kapak), None)
     kutu = None
     for adres in gecici_linkler(hazir):
-        r = requests.post(f"{IG_API}/{uid}/media", data={
-            "media_type": "REELS", "video_url": adres, "caption": yazi,
-            "share_to_feed": "true", "access_token": token}, timeout=60).json()
+        veri = {"media_type": "REELS", "video_url": adres, "caption": yazi,
+                "share_to_feed": "true", "access_token": token}
+        if kapak_link:
+            veri["cover_url"] = kapak_link
+        r = requests.post(f"{IG_API}/{uid}/media", data=veri, timeout=60).json()
+        if "id" not in r and kapak_link:
+            mesaj("   KAPAK ile olmadi, kapaksiz deneniyor: " + json.dumps(r.get("error", r), ensure_ascii=False)[:150])
+            veri.pop("cover_url")
+            r = requests.post(f"{IG_API}/{uid}/media", data=veri, timeout=60).json()
         if "id" not in r:
             mesaj("HATA (kutu): " + json.dumps(r.get("error", r), ensure_ascii=False))
             continue

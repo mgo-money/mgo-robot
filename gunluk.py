@@ -93,6 +93,29 @@ def kayit_bul(anahtar, video):
     return None
 
 
+def metin_bul(video):
+    """money_010.mp4 -> metinler.json'daki o metin"""
+    kanal, mid = os.path.splitext(video)[0].split("_", 1)
+    for m in json_oku("metinler.json", []) or []:
+        if m.get("kanal") == kanal and m.get("id") == mid:
+            return m
+    return {"kanal": kanal, "id": mid, "baslik": "", "sahneler": []}
+
+
+def ilk_kareye_koy(video, kapak_yolu, sure=0.45):
+    """Kapagi videonun ilk anina koyar (Shorts akisinda ilk gorulen kare kapak olur)."""
+    import imageio_ffmpeg
+    gecici = video + ".tmp.mp4"
+    r = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", video, "-i", kapak_yolu,
+                        "-filter_complex", f"[1:v][0:v]scale2ref[k][v];[v][k]overlay=0:0:enable='lt(t,{sure})'",
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p",
+                        "-c:a", "copy", "-movflags", "+faststart", gecici], capture_output=True, text=True)
+    if r.returncode == 0 and os.path.getsize(gecici) > 100000:
+        os.replace(gecici, video)
+    else:
+        mesaj("SORUN kapak videoya eklenemedi: " + r.stderr[-200:])
+
+
 def kontrol_gorseli(video_yolu, hedef):
     import imageio_ffmpeg
     ff = imageio_ffmpeg.get_ffmpeg_exe()
@@ -144,18 +167,26 @@ def hazirla(kanallar):
             tg(f"⚠️ {KANAL_AD[kanal]}: bugünün videosu hazırlanamadı. Yayın saatinde robot tekrar deneyecek.")
             continue
         yol = os.path.join(KLASOR, "videolar", v)
+        kapak_yolu = os.path.splitext(yol)[0] + "_kapak.jpg"
+        try:
+            import kapak
+            kapak.kapak_yap(kanal, metin_bul(v), kapak_yolu)
+            ilk_kareye_koy(yol, kapak_yolu)
+        except Exception as e:
+            mesaj(f"{kanal}: SORUN kapak yapilamadi: {str(e)[:200]}")
         sure = kontrol_gorseli(yol, os.path.join(KLASOR, "kontrol", f"{tarih}_{kanal}.jpg"))
         cikti = os.path.join(KLASOR, "cikti", kanal)
         os.makedirs(cikti, exist_ok=True)
-        for uz in (".mp4", ".json"):
-            shutil.copy(os.path.splitext(yol)[0] + uz, cikti)
+        for uz in (".mp4", ".json", "_kapak.jpg"):
+            if os.path.exists(os.path.splitext(yol)[0] + uz):
+                shutil.copy(os.path.splitext(yol)[0] + uz, cikti)
         bilgi = json_oku(os.path.join("videolar", os.path.splitext(v)[0] + ".json"), {})
         json_yaz(f"hazir_{kanal}.json", {"tarih": tarih, "video": v, "baslik": bilgi.get("baslik"), "sure": sure})
         mesaj(f"{kanal}: hazir -> {v} ({sure} sn), kontrol/{tarih}_{kanal}.jpg")
         if sure and sure > 34:
             mesaj(f"{kanal}: SORUN video uzun ({sure} sn, hedef 22-32) - metin kisaltilmali")
         tg(f"🎬 {KANAL_AD[kanal]} bugünün videosu hazır ({sure} sn):\n{(bilgi.get('baslik') or '').replace(' #shorts', '')}\nYayın: 18:00",
-           os.path.join(KLASOR, "kontrol", f"{tarih}_{kanal}.jpg"))
+           kapak_yolu if os.path.exists(kapak_yolu) else os.path.join(KLASOR, "kontrol", f"{tarih}_{kanal}.jpg"))
 
 
 def artifact_indir(kanal):

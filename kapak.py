@@ -87,6 +87,22 @@ def pixabay_foto(aramalar, hedef):
     return None
 
 
+def tarz(kanal):
+    """kapak_ayar.json: {"finans": "luks"|"konu", "money": "luks"|"konu"} (buyume yoneticisi degistirir)"""
+    try:
+        return json.load(open(os.path.join(KLASOR, "kapak_ayar.json"), encoding="utf-8")).get(kanal)
+    except Exception:
+        return "luks" if kanal == "finans" else "konu"
+
+
+def varsayilan_gorsel(kanal, seri):
+    if tarz(kanal) != "luks":
+        return []
+    if seri == "B":
+        return ["laptop beach work", "woman laptop cafe happy", "freelancer laptop sea view"]
+    return ["luxury sports car", "luxury villa pool", "gold bars", "luxury yacht"]
+
+
 def _satirlara_bol(kelimeler, f, genislik, ciz):
     satirlar, satir = [], []
     for k in kelimeler:
@@ -106,6 +122,8 @@ def kapak_yap(kanal, metin, cikis, foto=None):
     seri = metin.get("seri", "A")
     if not foto:
         aramalar = list(metin.get("kapak_gorsel") or [])
+        if not aramalar:
+            aramalar = varsayilan_gorsel(kanal, seri)
         for s in metin.get("sahneler", []):
             aramalar += s.get("gorsel", [])[:1]
         foto = pixabay_foto(aramalar[:4], os.path.join(KLASOR, "gecici_kapak.jpg")) if aramalar else None
