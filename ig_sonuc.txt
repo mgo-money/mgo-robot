@@ -1,0 +1,34 @@
+22:13:51 Instagram (@mgo.finans) icin hazirlaniyor...
+22:13:54    gecici link hazir (uguu)
+22:13:55    gecici link hazir (uguu)
+22:13:56    video gonderildi, Instagram isliyor...
+22:14:06    Instagram isleyemedi: {"status_code": "ERROR", "status": "ERROR", "id": "17964440457000620"}
+22:14:06    KAPAK ile olmadi, ayni video kapaksiz deneniyor
+22:14:07    video gonderildi, Instagram isliyor...
+22:14:59    Instagram isleyemedi: {"status_code": "ERROR", "status": "ERROR", "id": "17964440565000620"}
+22:14:59    siradaki gecici site deneniyor
+22:15:01    gecici link hazir (x0)
+22:15:02    video gonderildi, Instagram isliyor...
+22:15:32    Instagram isleyemedi: {"status_code": "ERROR", "status": "ERROR", "id": "17964440928000620"}
+22:15:32    KAPAK ile olmadi, ayni video kapaksiz deneniyor
+22:15:33    video gonderildi, Instagram isliyor...
+22:15:54    Instagram isleyemedi: {"status_code": "ERROR", "status": "ERROR", "id": "17964441210000620"}
+22:15:54    siradaki gecici site deneniyor
+22:15:54    gecici site envs cevabi: <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=
+22:15:56    gecici link hazir (pomf)
+22:15:57    video gonderildi, Instagram isliyor...
+22:16:59    Instagram isleyemedi: {"status_code": "ERROR", "status": "ERROR", "id": "17964441498000620"}
+22:16:59    KAPAK ile olmadi, ayni video kapaksiz deneniyor
+22:16:59    video gonderildi, Instagram isliyor...
+22:17:41    Instagram isleyemedi: {"status_code": "ERROR", "status": "ERROR", "id": "17964441945000620"}
+22:17:41    siradaki gecici site deneniyor
+22:17:42    gecici site litterbox cevabi: <!doctype html><html lang="en"><meta charset="UTF-8"><meta content="nofollow,noarchive,noindex" name
+22:17:43    gecici site catbox cevabi: Invalid uploader
+22:17:45    gecici site tmpfiles linki acilmiyor
+22:17:45 HATA: Instagram hicbir gecici siteden videoyu alamadi.
+22:18:17 Instagram kontrol ornegi amplelib.com/mp4/sample-5s.mp4: {'status_code': 'FINISHED', 'status': 'FINISHED', 'id': '17964442296000620'}
+22:18:28 Instagram kontrol ornegi ket/sample/ForBiggerBlazes.mp4: {'status_code': 'ERROR', 'status': 'ERROR', 'id': '17964442596000620'}
