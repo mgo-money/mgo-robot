@@ -44,7 +44,8 @@ def video_yap(kanal, deneme=2):
         if i < deneme - 1:
             mesaj(f"{kanal}: kalite uyarisi, farkli goruntulerle tekrar deneniyor")
             _yeniden_ac(kanal)
-    mesaj(f"{kanal}: kalite uyarisi devam ediyor, yuklenmeyecek")
+    mesaj(f"{kanal}: kalite uyarisi devam ediyor, yuklenmeyecek (metin bir sonraki deneme icin geri acildi)")
+    _yeniden_ac(kanal)
     return None
 
 

@@ -343,7 +343,7 @@
       "taxes",
       "money tips"
     ],
-    "yapildi": true,
+    "yapildi": false,
     "sahneler": [
       {
         "ekran": "Why the rich *borrow*",
@@ -487,7 +487,7 @@
       "money tips",
       "economy"
     ],
-    "yapildi": true,
+    "yapildi": false,
     "sahneler": [
       {
         "ekran": "Your snacks are *shrinking*",
@@ -532,8 +532,9 @@
         "ekran": "Why they do it",
         "konusma": "Most people check the price, not the weight. So it's easy to miss.",
         "gorsel": [
-          "woman reading food label",
-          "supermarket shopper basket"
+          "woman reading product label",
+          "shopper checking price tag",
+          "supermarket shelves products"
         ]
       },
       {
