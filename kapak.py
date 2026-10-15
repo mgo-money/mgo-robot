@@ -1,0 +1,195 @@
+"""Her video icin dikkat cekici kapak (1080x1920) uretir.
+Metinde "kapak": "BİLDİĞİN ŞEY = *PARA*" (yildizli kelime sari) ve istege bagli "kapak_gorsel": [arama...] olabilir.
+Kullanim: python kapak.py ornek   -> siradaki metinler icin kontrol/kapak_<kanal>_<id>.jpg"""
+import json
+import os
+import random
+import sys
+
+import requests
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
+
+KLASOR = os.path.dirname(os.path.abspath(__file__))
+FONT_KLASOR = os.path.join(KLASOR, "fontlar")
+G, Y = 1080, 1920
+FONTLAR = {
+    "Anton-Regular.ttf": "https://github.com/google/fonts/raw/main/ofl/anton/Anton-Regular.ttf",
+}
+SARI = (255, 212, 0)
+BEYAZ = (255, 255, 255)
+SERI = {
+    ("finans", "B"): ("YAN GELİR", (230, 40, 40)),
+    ("finans", "A"): ("PARA DERSİ", (20, 110, 230)),
+    ("money", "B"): ("SIDE HUSTLE", (230, 40, 40)),
+    ("money", "A"): ("MONEY LESSON", (20, 110, 230)),
+}
+MARKA = {"finans": "MGO FİNANS", "money": "MGO MONEY"}
+
+
+def mesaj(y):
+    print(">> " + y, flush=True)
+
+
+def font(boyut):
+    os.makedirs(FONT_KLASOR, exist_ok=True)
+    yol = os.path.join(FONT_KLASOR, "Anton-Regular.ttf")
+    if not os.path.exists(yol) or os.path.getsize(yol) < 10000:
+        try:
+            r = requests.get(FONTLAR["Anton-Regular.ttf"], timeout=60)
+            if r.ok and len(r.content) > 10000:
+                open(yol, "wb").write(r.content)
+        except Exception:
+            pass
+    for aday in (yol, "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", r"C:\Windows\Fonts\impact.ttf",
+                 r"C:\Windows\Fonts\arialbd.ttf"):
+        if os.path.exists(aday) and os.path.getsize(aday) > 10000:
+            return ImageFont.truetype(aday, boyut)
+    return ImageFont.load_default()
+
+
+def _buyuk(s):
+    return s.replace("i", "İ").replace("ı", "I").upper()
+
+
+def pixabay_foto(aramalar, hedef):
+    try:
+        anahtar = open(os.path.join(KLASOR, "pixabay.txt"), encoding="utf-8-sig").read().strip()
+    except Exception:
+        return None
+    for arama in aramalar:
+        for yon in ("vertical", "all"):
+            try:
+                hits = requests.get("https://pixabay.com/api/", params={
+                    "key": anahtar, "q": arama, "image_type": "photo", "orientation": yon, "safesearch": "true",
+                    "min_width": 1000, "per_page": 20, "order": "popular"}, timeout=30).json().get("hits", [])
+            except Exception:
+                hits = []
+            if hits:
+                h = random.choice(hits[:6])
+                r = requests.get(h.get("largeImageURL") or h["webformatURL"], timeout=60)
+                if r.ok:
+                    open(hedef, "wb").write(r.content)
+                    return hedef
+    return None
+
+
+def _satirlara_bol(kelimeler, f, genislik, ciz):
+    satirlar, satir = [], []
+    for k in kelimeler:
+        dene = satir + [k]
+        if satir and ciz.textlength(" ".join(w for w, _ in dene), font=f) > genislik:
+            satirlar.append(satir)
+            satir = [k]
+        else:
+            satir = dene
+    if satir:
+        satirlar.append(satir)
+    return satirlar
+
+
+def kapak_yap(kanal, metin, cikis, foto=None):
+    yazi = metin.get("kapak") or metin.get("baslik", "").replace("#shorts", "").replace("#Shorts", "").strip()
+    seri = metin.get("seri", "A")
+    if not foto:
+        aramalar = list(metin.get("kapak_gorsel") or [])
+        for s in metin.get("sahneler", []):
+            aramalar += s.get("gorsel", [])[:1]
+        foto = pixabay_foto(aramalar[:4], os.path.join(KLASOR, "gecici_kapak.jpg")) if aramalar else None
+    # Arka plan
+    if foto and os.path.exists(foto):
+        arka = Image.open(foto).convert("RGB")
+        o = max(G / arka.width, Y / arka.height)
+        arka = arka.resize((int(arka.width * o) + 1, int(arka.height * o) + 1), Image.LANCZOS)
+        x, y = (arka.width - G) // 2, (arka.height - Y) // 2
+        arka = arka.crop((x, y, x + G, y + Y))
+        arka = ImageEnhance.Color(arka).enhance(1.3)
+        arka = ImageEnhance.Contrast(arka).enhance(1.1)
+    else:
+        arka = Image.new("RGB", (G, Y), (15, 25, 45))
+    # Okunurluk icin ust kisimda koyulasan gecis
+    golge = Image.new("L", (G, Y), 0)
+    gc = ImageDraw.Draw(golge)
+    for yy in range(Y):
+        if yy < 1150:
+            a = int(175 * (1 - yy / 1150) ** 0.8) + 30
+        elif yy > 1500:
+            a = int(140 * (yy - 1500) / 420)
+        else:
+            a = 30
+        gc.line([(0, yy), (G, yy)], fill=a)
+    arka = Image.composite(Image.new("RGB", (G, Y), (0, 0, 0)), arka, golge)
+    ciz = ImageDraw.Draw(arka)
+
+    # Marka etiketi
+    f_marka = font(46)
+    m = MARKA[kanal]
+    mg = ciz.textlength(m, font=f_marka)
+    ciz.rounded_rectangle([(G - mg) / 2 - 28, 150, (G + mg) / 2 + 28, 222], 36, fill=(255, 255, 255))
+    ciz.text((G / 2, 186), m, font=f_marka, fill=(10, 10, 10), anchor="mm")
+
+    # Ana yazi: *kelime* sari
+    parcalar = []
+    for i, p in enumerate(yazi.split("*")):
+        for w in p.split():
+            parcalar.append((_buyuk(w), i % 2 == 1))
+    boyut = 190
+    while boyut > 90:
+        f = font(boyut)
+        satirlar = _satirlara_bol(parcalar, f, 940, ciz)
+        if len(satirlar) <= 4 and all(ciz.textlength(" ".join(w for w, _ in s), font=f) <= 980 for s in satirlar):
+            break
+        boyut -= 8
+    f = font(boyut)
+    satir_y = int(boyut * 1.08)
+    toplam = satir_y * len(satirlar)
+
+    # Seri etiketi (ustte, kirmizi/mavi)
+    etiket, renk = SERI.get((kanal, seri), SERI[(kanal, "A")])
+    if seri == "B":
+        import re
+        n = re.search(r"#\s*(\d+)", metin.get("baslik", ""))
+        if n:
+            etiket += f" #{n.group(1)}"
+    f_et = font(64)
+    eg = ciz.textlength(etiket, font=f_et)
+    ust = max(330, 760 - toplam // 2)
+    ciz.rounded_rectangle([(G - eg) / 2 - 34, ust - 120, (G + eg) / 2 + 34, ust - 30], 18, fill=renk)
+    ciz.text((G / 2, ust - 75), etiket, font=f_et, fill=BEYAZ, anchor="mm")
+
+    # Yazi golgesi
+    golge_kat = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
+    gk = ImageDraw.Draw(golge_kat)
+    yy = ust
+    for s in satirlar:
+        cizgi = " ".join(w for w, _ in s)
+        gk.text((G / 2 + 8, yy + 10), cizgi, font=f, fill=(0, 0, 0, 200), anchor="ma")
+        yy += satir_y
+    golge_kat = golge_kat.filter(ImageFilter.GaussianBlur(10))
+    arka = Image.alpha_composite(arka.convert("RGBA"), golge_kat).convert("RGB")
+    ciz = ImageDraw.Draw(arka)
+    yy = ust
+    bosluk = ciz.textlength(" ", font=f)
+    for s in satirlar:
+        gen = sum(ciz.textlength(w, font=f) for w, _ in s) + bosluk * (len(s) - 1)
+        x = (G - gen) / 2
+        for w, vurgu in s:
+            ciz.text((x, yy), w, font=f, fill=SARI if vurgu else BEYAZ, stroke_width=max(6, boyut // 18),
+                     stroke_fill=(0, 0, 0))
+            x += ciz.textlength(w, font=f) + bosluk
+        yy += satir_y
+    arka.save(cikis, "JPEG", quality=92)
+    return cikis
+
+
+def ornek():
+    metinler = json.load(open(os.path.join(KLASOR, "metinler.json"), encoding="utf-8"))
+    os.makedirs(os.path.join(KLASOR, "kontrol"), exist_ok=True)
+    for kanal in ("finans", "money"):
+        for m in [x for x in metinler if x.get("kanal") == kanal and not x.get("yapildi")][:3]:
+            yol = os.path.join(KLASOR, "kontrol", f"kapak_{kanal}_{m['id']}.jpg")
+            kapak_yap(kanal, m, yol)
+            mesaj(f"kapak hazir: {yol}")
+
+
+if __name__ == "__main__":
+    ornek()

@@ -545,6 +545,11 @@
           "city skyline daytime"
         ]
       }
+    ],
+    "kapak": "Your skill = *CASH*",
+    "kapak_gorsel": [
+      "woman teaching online laptop smiling",
+      "tutor student laptop"
     ]
   },
   {
@@ -628,7 +633,12 @@
         ]
       }
     ],
-    "seri": "A"
+    "seri": "A",
+    "kapak": "Same price, *LESS* food",
+    "kapak_gorsel": [
+      "chocolate bar package",
+      "supermarket shelf snacks"
+    ]
   },
   {
     "id": "011",
@@ -701,6 +711,11 @@
           "city skyline daytime"
         ]
       }
+    ],
+    "kapak": "*CASH* in your closet",
+    "kapak_gorsel": [
+      "open wardrobe clothes",
+      "old smartphone"
     ]
   },
   {
@@ -773,6 +788,11 @@
           "city skyline daytime"
         ]
       }
+    ],
+    "kapak": "Bildiğin şey = *PARA*",
+    "kapak_gorsel": [
+      "woman teaching online laptop smiling",
+      "tutor student laptop"
     ]
   },
   {
@@ -851,7 +871,12 @@
         ]
       }
     ],
-    "seri": "A"
+    "seri": "A",
+    "kapak": "Paket küçüldü, fiyat *AYNI!*",
+    "kapak_gorsel": [
+      "chocolate bar package",
+      "supermarket shelf snacks"
+    ]
   },
   {
     "id": "011",
@@ -924,6 +949,11 @@
           "city skyline daytime"
         ]
       }
+    ],
+    "kapak": "Dolabında *PARA* var",
+    "kapak_gorsel": [
+      "open wardrobe clothes",
+      "old smartphone"
     ]
   },
   {
