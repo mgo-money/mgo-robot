@@ -34,6 +34,8 @@ def main():
             if onceki == seri:
                 notlar.append("A/B SIRASI BOZUK")
             onceki = seri
+            if not m.get("kapak") or not m.get("kapak_gorsel"):
+                notlar.append("KAPAK YOK")
             if not m["sahneler"] or "?" not in m["sahneler"][-1].get("konusma", ""):
                 notlar.append("SONDA SORU YOK")
             if notlar:

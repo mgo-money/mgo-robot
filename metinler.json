@@ -791,8 +791,8 @@
     ],
     "kapak": "Bildiğin şey = *PARA*",
     "kapak_gorsel": [
-      "woman teaching online laptop smiling",
-      "tutor student laptop"
+      "laptop beach work",
+      "woman laptop cafe happy"
     ]
   },
   {
@@ -1027,7 +1027,12 @@
         ]
       }
     ],
-    "seri": "A"
+    "seri": "A",
+    "kapak": "RICH VS POOR: *1 RULE*",
+    "kapak_gorsel": [
+      "luxury car",
+      "businessman thinking office"
+    ]
   },
   {
     "id": "008",
@@ -1100,7 +1105,12 @@
         ]
       }
     ],
-    "seri": "A"
+    "seri": "A",
+    "kapak": "ZENGİNLERİN *TERS* KURALI",
+    "kapak_gorsel": [
+      "luxury sports car",
+      "luxury villa pool"
+    ]
   },
   {
     "id": "009",
@@ -1178,7 +1188,12 @@
         ]
       }
     ],
-    "seri": "A"
+    "seri": "A",
+    "kapak": "+$5K RAISE, *$0* SAVED",
+    "kapak_gorsel": [
+      "paycheck salary",
+      "woman shopping bags"
+    ]
   },
   {
     "id": "009",
@@ -1257,6 +1272,11 @@
         ]
       }
     ],
-    "seri": "A"
+    "seri": "A",
+    "kapak": "ASGARİ ÖDEME *TUZAĞI*",
+    "kapak_gorsel": [
+      "credit card shopping",
+      "credit card hand"
+    ]
   }
 ]
