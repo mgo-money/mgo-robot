@@ -1,13 +1,14 @@
 name: Gunluk video
 on:
   schedule:
+    - cron: "7 6 * * *"     # 09:07 TR: istatistik + Telegram sabah raporu
     - cron: "0 10 * * *"    # 13:00 TR: videolari hazirla (yayinlama yok)
     - cron: "47 14 * * *"   # 17:47 TR: kontrolden gecenleri yayinla (gecikirse hemen herkese acik)
     - cron: "17 17 * * *"   # 20:17 TR: eksik kalan paylasim varsa tekrar dene
   workflow_dispatch:
     inputs:
       mod:
-        description: "hazirla / yayinla / istatistik / ig_test"
+        description: "hazirla / yayinla / istatistik / telegram_test / ig_test"
         default: "hazirla"
       kanal:
         description: "bos = ikisi, ya da money / finans"
@@ -27,11 +28,12 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 90
     env:
-      MOD: ${{ github.event.inputs.mod || (github.event.schedule == '0 10 * * *' && 'hazirla' || 'yayinla') }}
+      MOD: ${{ github.event.inputs.mod || (github.event.schedule == '0 10 * * *' && 'hazirla' || (github.event.schedule == '7 6 * * *' && 'istatistik' || 'yayinla')) }}
       KANAL: ${{ github.event.inputs.kanal || '' }}
       YAYIN_SAATI: ${{ github.event.inputs.yayin_saati || '18:00' }}
       GH_TOKEN: ${{ github.token }}
       DENEME: ${{ github.event.inputs.deneme || '0' }}
+      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -66,6 +68,13 @@ jobs:
         if: env.MOD == 'hazirla' || env.MOD == 'istatistik'
         continue-on-error: true
         run: python bakim.py
+      - name: Telegram raporu
+        if: env.MOD == 'istatistik' && github.event_name == 'schedule'
+        continue-on-error: true
+        run: python telegram.py rapor
+      - name: Telegram testi
+        if: env.MOD == 'telegram_test'
+        run: python telegram.py test
       - name: Calistir
         if: env.MOD == 'hazirla' || env.MOD == 'yayinla'
         run: python gunluk.py
@@ -74,7 +83,7 @@ jobs:
         run: |
           git config user.name "MGO Robot"
           git config user.email "robot@users.noreply.github.com"
-          for f in metinler.json yuklenenler.json kullanilan_videolar.json son_durum.json istatistik.json istatistik_gecmis.json hazir_money.json hazir_finans.json ig_money.enc ig_finans.enc; do if [ -e "$f" ]; then git add "$f"; fi; done
+          for f in metinler.json yuklenenler.json kullanilan_videolar.json son_durum.json istatistik.json istatistik_gecmis.json hazir_money.json hazir_finans.json ig_money.enc ig_finans.enc telegram_chat.txt; do if [ -e "$f" ]; then git add "$f"; fi; done
           git add -A kontrol 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "$MOD $TARIH" && git pull --rebase -X theirs && git push)
       - name: Video sakla (money)

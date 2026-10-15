@@ -1,0 +1,101 @@
+"""Mustafa'ya Telegram bildirimi. Anahtar: TELEGRAM_TOKEN (GitHub gizli kasasi).
+Sohbet numarasi ilk "merhaba"dan otomatik bulunur ve telegram_chat.txt'ye yazilir.
+Kullanim: python telegram.py test | rapor"""
+import datetime as dt
+import json
+import os
+import sys
+
+import requests
+
+KLASOR = os.path.dirname(os.path.abspath(__file__))
+CHAT_DOSYA = os.path.join(KLASOR, "telegram_chat.txt")
+
+
+def _token():
+    return os.environ.get("TELEGRAM_TOKEN", "").strip()
+
+
+def _chat():
+    if os.path.exists(CHAT_DOSYA):
+        c = open(CHAT_DOSYA, encoding="utf-8").read().strip()
+        if c:
+            return c
+    t = _token()
+    if not t:
+        return None
+    try:
+        r = requests.get(f"https://api.telegram.org/bot{t}/getUpdates", timeout=30).json()
+        for u in reversed(r.get("result", [])):
+            sohbet = (u.get("message") or {}).get("chat") or {}
+            if sohbet.get("type") == "private":
+                with open(CHAT_DOSYA, "w", encoding="utf-8") as f:
+                    f.write(str(sohbet["id"]))
+                return str(sohbet["id"])
+    except Exception as e:
+        print(f">> Telegram sohbet bulunamadi: {e}")
+    return None
+
+
+def gonder(yazi, foto=None):
+    """Hata verirse robotu durdurmaz."""
+    t, c = _token(), _chat()
+    if not t or not c:
+        print(">> Telegram ayarli degil, mesaj atlanidi")
+        return False
+    try:
+        if foto and os.path.exists(foto):
+            with open(foto, "rb") as f:
+                r = requests.post(f"https://api.telegram.org/bot{t}/sendPhoto",
+                                  data={"chat_id": c, "caption": yazi[:1000]}, files={"photo": f}, timeout=60)
+        else:
+            r = requests.post(f"https://api.telegram.org/bot{t}/sendMessage",
+                              data={"chat_id": c, "text": yazi, "disable_web_page_preview": "true"}, timeout=30)
+        return r.ok
+    except Exception as e:
+        print(f">> Telegram gonderilemedi: {e}")
+        return False
+
+
+KANAL_AD = {"money": "MGO Money", "finans": "MGO Finans"}
+
+
+def rapor():
+    """Sabah raporu: her videonun toplam ve son ~24 saatteki izlenmesi."""
+    try:
+        d = json.load(open(os.path.join(KLASOR, "istatistik.json"), encoding="utf-8"))
+        gecmis = json.load(open(os.path.join(KLASOR, "istatistik_gecmis.json"), encoding="utf-8"))
+    except Exception:
+        return
+    simdi = dt.datetime.utcnow()
+    onceki = None
+    for g in gecmis[:-1]:
+        z = dt.datetime.strptime(g["zaman"], "%Y-%m-%dT%H:%MZ")
+        if simdi - z >= dt.timedelta(hours=20):
+            onceki = g
+    satirlar = ["Günaydın! Dünün rakamları:"]
+    for kanal in ("finans", "money"):
+        yt = [v for v in d["videolar"] if v["platform"] == "youtube" and v["kanal"] == kanal]
+        ig = [v for v in d["videolar"] if v["platform"] == "instagram" and v["kanal"] == kanal]
+        toplam = sum(v.get("izlenme", 0) for v in yt)
+        artis = ""
+        if onceki:
+            once = sum((onceki["v"].get(v["id"]) or {}).get("izlenme", 0) for v in yt)
+            artis = f" (son 24 saatte +{toplam - once})"
+        satirlar.append(f"\n{KANAL_AD[kanal]} YouTube: toplam {toplam} izlenme{artis}, {d.get(kanal + '_abone', '?')} abone")
+        if yt:
+            son = sorted(yt, key=lambda v: v.get("yayin_saat", v["yayin"]))[-1]
+            satirlar.append(f"  Son video: {son['baslik'].replace(' #shorts', '')} – {son.get('izlenme', 0)} izlenme, {son.get('begeni', 0)} beğeni")
+        if ig:
+            son = sorted(ig, key=lambda v: v["yayin"])[-1]
+            sure = f", ort. {son['ort_izleme_ms'] / 1000:.0f} sn izlendi" if son.get("ort_izleme_ms") else ""
+            satirlar.append(f"  Instagram son video: {son.get('goruntulenme', '?')} görüntülenme, {son.get('begeni', 0)} beğeni{sure}")
+    gonder("\n".join(satirlar))
+
+
+if __name__ == "__main__":
+    islem = sys.argv[1] if len(sys.argv) > 1 else "test"
+    if islem == "rapor":
+        rapor()
+    else:
+        print(">> Telegram test:", gonder("Merhaba Mustafa! MGO Robot bağlandı. Bundan sonra videolar hazır olunca, yayınlanınca ya da bir sorun olursa buradan haber vereceğim."))

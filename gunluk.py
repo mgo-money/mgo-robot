@@ -72,6 +72,27 @@ def json_yaz(ad, veri):
         json.dump(veri, f, ensure_ascii=False, indent=2)
 
 
+KANAL_AD = {"money": "MGO Money", "finans": "MGO Finans"}
+
+
+def tg(yazi, foto=None):
+    """Telegram bildirimi (deneme modunda gonderilmez, hata robotu durdurmaz)."""
+    if os.environ.get("DENEME") == "1":
+        return
+    try:
+        import telegram
+        telegram.gonder(yazi, foto)
+    except Exception as e:
+        print(f">> Telegram: {e}")
+
+
+def kayit_bul(anahtar, video):
+    for x in json_oku("yuklenenler.json", []) or []:
+        if x.get("video") == video and x.get(anahtar):
+            return x
+    return None
+
+
 def kontrol_gorseli(video_yolu, hedef):
     import imageio_ffmpeg
     ff = imageio_ffmpeg.get_ffmpeg_exe()
@@ -120,6 +141,7 @@ def hazirla(kanallar):
                     json.dump(m, f, ensure_ascii=False, indent=2)
         if not v:
             json_yaz(f"hazir_{kanal}.json", {"tarih": tarih, "video": None, "not": "video yapilamadi"})
+            tg(f"⚠️ {KANAL_AD[kanal]}: bugünün videosu hazırlanamadı. Yayın saatinde robot tekrar deneyecek.")
             continue
         yol = os.path.join(KLASOR, "videolar", v)
         sure = kontrol_gorseli(yol, os.path.join(KLASOR, "kontrol", f"{tarih}_{kanal}.jpg"))
@@ -132,6 +154,8 @@ def hazirla(kanallar):
         mesaj(f"{kanal}: hazir -> {v} ({sure} sn), kontrol/{tarih}_{kanal}.jpg")
         if sure and sure > 34:
             mesaj(f"{kanal}: SORUN video uzun ({sure} sn, hedef 22-32) - metin kisaltilmali")
+        tg(f"🎬 {KANAL_AD[kanal]} bugünün videosu hazır ({sure} sn):\n{(bilgi.get('baslik') or '').replace(' #shorts', '')}\nYayın: 18:00",
+           os.path.join(KLASOR, "kontrol", f"{tarih}_{kanal}.jpg"))
 
 
 def artifact_indir(kanal):
@@ -202,6 +226,7 @@ def yayinla():
                 time.sleep(30)
         durum["youtube"][kanal] = "tamam" if kayitta("youtube_id", v) else "HATA"
         hazir[kanal] = v
+    onceden = {(k, a) for k, v in hazir.items() for a in ("youtube_id", "instagram_id") if kayitta(a, v)}
     if hazir:
         bekle = (yayin - dt.datetime.now(TR)).total_seconds()
         if bekle > 0:
@@ -219,9 +244,37 @@ def yayinla():
                 time.sleep(60)
         durum["instagram"][kanal] = "tamam" if kayitta("instagram_id", v) else "HATA"
     json_yaz("son_durum.json", durum)
+    yayin_bildir(durum, hazir, onceden)
     if "HATA" in json.dumps(durum["youtube"]) or "HATA" in json.dumps(durum["instagram"]):
         mesaj("SORUN VAR: " + json.dumps(durum, ensure_ascii=False))
         sys.exit(1)
+
+
+def yayin_bildir(durum, hazir, onceden):
+    """Yeni bir sey yayinlandiysa ya da sorun varsa Telegram'a yazar."""
+    yeni, sorun = [], []
+    for kanal, v in hazir.items():
+        yt, ig = kayit_bul("youtube_id", v), kayit_bul("instagram_id", v)
+        if yt and (kanal, "youtube_id") not in onceden:
+            yeni.append(f"▶️ {KANAL_AD[kanal]} YouTube: https://youtube.com/shorts/{yt['youtube_id']}")
+        if ig and (kanal, "instagram_id") not in onceden:
+            yeni.append(f"📸 {KANAL_AD[kanal]} Instagram: {ig.get('link') or 'yayında'}")
+    for yer in ("youtube", "instagram"):
+        for kanal, d in durum[yer].items():
+            if "HATA" in str(d):
+                sorun.append(f"{KANAL_AD[kanal]} {'YouTube' if yer == 'youtube' else 'Instagram'}")
+    for kanal in KANALLAR:
+        if kanal not in hazir and kanal not in durum["youtube"]:
+            pass
+    yazi = ""
+    if yeni:
+        yazi = "✅ Yayında:\n" + "\n".join(yeni)
+    if sorun:
+        saat = dt.datetime.now(TR).hour
+        devam = "20:17'de robot tekrar deneyecek." if saat < 20 else "Robot tekrar denedi ama olmadı, Claude'a yaz."
+        yazi += ("\n\n" if yazi else "") + "⚠️ Yüklenemedi: " + ", ".join(sorun) + "\n" + devam
+    if yazi:
+        tg(yazi)
 
 
 def main():
