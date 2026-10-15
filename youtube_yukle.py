@@ -12,6 +12,9 @@ KLASOR = os.path.dirname(os.path.abspath(__file__))
 SIR_DOSYASI = os.path.join(KLASOR, "client_secret.json")
 KAPSAM = ["https://www.googleapis.com/auth/youtube.upload",
           "https://www.googleapis.com/auth/youtube.readonly"]
+# Yeni izinde istenenler: video yonetimi (baslik/gorunurluk) + izlenme analizi (izleyici ne zaman kaydirdi)
+KAPSAM_YENI = KAPSAM + ["https://www.googleapis.com/auth/youtube",
+                        "https://www.googleapis.com/auth/yt-analytics.readonly"]
 
 
 def mesaj(yazi):
@@ -31,7 +34,7 @@ def kimlik(kanal, yeni_izin=False):
     yol = token_yolu(kanal)
     k = None
     if os.path.exists(yol) and not yeni_izin:
-        k = Credentials.from_authorized_user_file(yol, KAPSAM)
+        k = Credentials.from_authorized_user_file(yol)
     if k and k.valid:
         return k
     if k and k.expired and k.refresh_token:
@@ -39,9 +42,11 @@ def kimlik(kanal, yeni_izin=False):
             k.refresh(Request())
         except Exception:
             k = None
+    if (not k or not k.valid) and os.environ.get("GITHUB_ACTIONS"):
+        raise RuntimeError(f"HATA: YouTube izni gecersiz ({kanal}) - Mustafa'nin PC'den yeniden izin vermesi gerekiyor")
     if not k or not k.valid:
         mesaj("Tarayici aciliyor: Google hesabini sec, sonra DOGRU KANALI sec ve izin ver.")
-        akis = InstalledAppFlow.from_client_secrets_file(SIR_DOSYASI, KAPSAM)
+        akis = InstalledAppFlow.from_client_secrets_file(SIR_DOSYASI, KAPSAM_YENI)
         k = akis.run_local_server(port=0, open_browser=True, prompt="consent", timeout_seconds=900,
                                   authorization_prompt_message="",
                                   success_message="Tamam! MGO robotu kanala baglandi. Bu sekmeyi kapatabilirsin.")

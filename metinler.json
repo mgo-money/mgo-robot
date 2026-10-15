@@ -620,14 +620,15 @@
         ]
       },
       {
-        "ekran": "Follow *MGO Money*",
-        "konusma": "Follow MGO Money to understand money in under a minute.",
+        "ekran": "What did *you* notice shrink?",
+        "konusma": "What product did you notice shrinking? Comment below. Tomorrow: Side Hustle number two.",
         "gorsel": [
           "city skyline daytime",
           "modern office buildings blue sky"
         ]
       }
-    ]
+    ],
+    "seri": "A"
   },
   {
     "id": "011",
@@ -728,7 +729,7 @@
       },
       {
         "ekran": "*Online* ders ver",
-        "konusma": "Gitar, Excel, İngilizce, matematik. Özel ders siteleri seni öğrenciyle buluşturur.",
+        "konusma": "Gitar, Excel, İngilizce. Ders siteleri seni öğrenciyle buluşturur.",
         "gorsel": [
           "video call laptop",
           "man online meeting laptop"
@@ -736,7 +737,7 @@
       },
       {
         "ekran": "1: *Tek* konu seç",
-        "konusma": "Birinci adım: gerçekten iyi bildiğin tek bir konu seç.",
+        "konusma": "Bir: iyi bildiğin tek konuyu seç.",
         "gorsel": [
           "notes writing",
           "writing notebook"
@@ -744,7 +745,7 @@
       },
       {
         "ekran": "2: *Profil* aç",
-        "konusma": "İkinci adım: basit bir profil aç ve başlangıçta uygun fiyat koy.",
+        "konusma": "İki: basit bir profil aç, uygun fiyatla başla.",
         "gorsel": [
           "woman typing laptop",
           "laptop desk bright"
@@ -752,7 +753,7 @@
       },
       {
         "ekran": "3: *Yorum* topla",
-        "konusma": "Üçüncü adım: ilk yorumları topla, sonra fiyatını yükselt.",
+        "konusma": "Üç: ilk yorumları topla, sonra fiyatı yükselt.",
         "gorsel": [
           "happy woman laptop",
           "smiling man laptop"
@@ -760,14 +761,14 @@
       },
       {
         "ekran": "Gerçek: *emek ister*",
-        "konusma": "Emek ister ve kazanç garanti değildir. Ama her öğrenciyle büyür.",
+        "konusma": "Emek ister, kazanç garanti değil. Ama büyür.",
         "gorsel": [
           "businessman thinking office"
         ]
       },
       {
         "ekran": "Sen ne *öğretebilirsin*?",
-        "konusma": "Sen hangi konuyu öğretebilirsin? Yoruma yaz. Yarın: çoğu insanın geç öğrendiği bir para dersi.",
+        "konusma": "Sen ne öğretebilirsin? Yoruma yaz. Yarın: geç öğrenilen bir para dersi.",
         "gorsel": [
           "city skyline daytime"
         ]
@@ -791,7 +792,7 @@
     "sahneler": [
       {
         "ekran": "Paketler *küçülüyor*",
-        "konusma": "Sevdiğin atıştırmalıkların paketi küçülüyor ama fiyatı aynı kalıyor, fark ettin mi?",
+        "konusma": "Paketler küçülüyor ama fiyat aynı. Fark ettin mi?",
         "gorsel": [
           "chips snack",
           "snack food"
@@ -799,7 +800,7 @@
       },
       {
         "ekran": "Adı: *gizli zam*",
-        "konusma": "Buna dünyada shrinkflation, bizde gizli zam deniyor.",
+        "konusma": "Bunun adı gizli zam.",
         "gorsel": [
           "supermarket shelves",
           "grocery store"
@@ -807,7 +808,7 @@
       },
       {
         "ekran": "Daha az ürün, *aynı* fiyat",
-        "konusma": "Şirketler fiyatı artırmak yerine paketi biraz küçültüyor.",
+        "konusma": "Şirketler zam yapmak yerine paketi küçültüyor.",
         "gorsel": [
           "shopping cart supermarket",
           "woman shopping"
@@ -815,7 +816,7 @@
       },
       {
         "ekran": "Aslında *zam*",
-        "konusma": "Aynı parayı verip yüzde on az ürün alırsan, gram başına yaklaşık yüzde on bir fazla ödemiş olursun.",
+        "konusma": "Yüzde on az ürün, aynı fiyat. Aslında yüzde on bir zam.",
         "gorsel": [
           "grocery store shelves"
         ],
@@ -829,27 +830,28 @@
       },
       {
         "ekran": "Neden fark etmiyoruz?",
-        "konusma": "Çoğumuz fiyata bakıyoruz, gramaja bakmıyoruz.",
+        "konusma": "Çünkü fiyata bakıyoruz, gramaja bakmıyoruz.",
         "gorsel": [
           "woman shopping"
         ]
       },
       {
         "ekran": "*Birim fiyata* bak",
-        "konusma": "Çözüm basit: raf etiketindeki kilo ya da litre fiyatına bak.",
+        "konusma": "Çözüm: raftaki kilo fiyatına bak.",
         "gorsel": [
           "supermarket shelves"
         ]
       },
       {
-        "ekran": "Takip et: *MGO Finans*",
-        "konusma": "Parayı daha iyi anlamak için MGO Finans'ı takip et.",
+        "ekran": "Sen hangi üründe *fark ettin*?",
+        "konusma": "Sen hangi üründe fark ettin? Yoruma yaz. Yarın: Yan Gelir iki.",
         "gorsel": [
           "city skyline daytime",
           "modern office buildings blue sky"
         ]
       }
-    ]
+    ],
+    "seri": "A"
   },
   {
     "id": "011",
@@ -869,7 +871,7 @@
     "sahneler": [
       {
         "ekran": "Dolabında *para* var",
-        "konusma": "Şu an dolabında, farkında olmadığın para duruyor olabilir.",
+        "konusma": "Dolabında farkında olmadığın para duruyor olabilir.",
         "gorsel": [
           "closet clothes",
           "wardrobe clothes"
@@ -877,7 +879,7 @@
       },
       {
         "ekran": "Kullanmadığını *sat*",
-        "konusma": "Eski telefon, kıyafet, oyun. İkinci el uygulamaları satmayı çok kolaylaştırıyor.",
+        "konusma": "Eski telefon, kıyafet, oyun. İkinci el uygulamaları işi kolaylaştırıyor.",
         "gorsel": [
           "smartphone photo product",
           "taking photo phone"
@@ -885,7 +887,7 @@
       },
       {
         "ekran": "1: *Güzel* fotoğraf",
-        "konusma": "Birinci ipucu: gün ışığında, aydınlık fotoğraf çek. Daha hızlı satılır.",
+        "konusma": "Bir: gün ışığında fotoğraf çek.",
         "gorsel": [
           "product photography",
           "taking photo phone"
@@ -893,7 +895,7 @@
       },
       {
         "ekran": "2: *Doğru* fiyat",
-        "konusma": "İkinci ipucu: benzerlerinin kaça satıldığına bak, biraz altında fiyat koy.",
+        "konusma": "İki: benzerlerine bak, biraz altında fiyat koy.",
         "gorsel": [
           "woman using smartphone",
           "man using smartphone"
@@ -901,7 +903,7 @@
       },
       {
         "ekran": "3: *Güvenli* buluş",
-        "konusma": "Üçüncü ipucu: kalabalık yerde buluş, ödemeyi almadan ürünü verme.",
+        "konusma": "Üç: kalabalık yerde buluş, önce ödemeyi al.",
         "gorsel": [
           "cafe meeting",
           "coffee shop people"
@@ -909,7 +911,7 @@
       },
       {
         "ekran": "Küçük ama *gerçek*",
-        "konusma": "Seni zengin etmez ama gerçek para ve evde yer açılır.",
+        "konusma": "Zengin etmez ama gerçek para.",
         "gorsel": [
           "clean room",
           "tidy living room"
@@ -917,7 +919,7 @@
       },
       {
         "ekran": "İlk neyi *satardın*?",
-        "konusma": "Sen ilk neyi satardın? Yoruma yaz. Yan Gelir üç geliyor.",
+        "konusma": "İlk neyi satardın? Yoruma yaz. Yarın: Munger'ın tek kuralı.",
         "gorsel": [
           "city skyline daytime"
         ]
@@ -987,14 +989,15 @@
         ]
       },
       {
-        "ekran": "Follow *MGO Money*",
-        "konusma": "Follow MGO Money to understand money in under a minute.",
+        "ekran": "What would make *you* poor?",
+        "konusma": "What mistake would make you poor? Comment below. Tomorrow: Side Hustle number three.",
         "gorsel": [
           "city skyline daytime",
           "modern office buildings blue sky"
         ]
       }
-    ]
+    ],
+    "seri": "A"
   },
   {
     "id": "008",
@@ -1013,7 +1016,7 @@
     "sahneler": [
       {
         "ekran": "Munger'ın *tek* hilesi",
-        "konusma": "Warren Buffett'ın ortağı Charlie Munger'ın çok basit bir düşünme hilesi vardı.",
+        "konusma": "Buffett'ın ortağı Munger'ın tek bir düşünme hilesi vardı.",
         "gorsel": [
           "businessman thinking",
           "thinking man"
@@ -1021,7 +1024,7 @@
       },
       {
         "ekran": "*Tersine* çevir",
-        "konusma": "Tersine çevir. Her zaman tersine çevir.",
+        "konusma": "Tersine çevir.",
         "gorsel": [
           "notes writing",
           "writing notebook"
@@ -1037,7 +1040,7 @@
       },
       {
         "ekran": "Sonra ondan *kaç*",
-        "konusma": "Fazla borç, herkesin koştuğu şeye koşmak, panikle satmak. Sonra bunlardan uzak dur.",
+        "konusma": "Fazla borç, kalabalığa koşmak, panikle satmak. Bunlardan uzak dur.",
         "gorsel": [
           "stressed businessman",
           "stress office"
@@ -1045,7 +1048,7 @@
       },
       {
         "ekran": "Hata yapmamak *kazandırır*",
-        "konusma": "Munger, zekalarından çok aptalca hatalardan kaçındıkları için kazandıklarını söylerdi.",
+        "konusma": "Munger, hata yapmadıkları için kazandıklarını söylerdi.",
         "gorsel": [
           "growth chart",
           "rising graph"
@@ -1053,20 +1056,21 @@
       },
       {
         "ekran": "Bugün *dene*",
-        "konusma": "Herhangi bir para kararında önce şunu yaz: bu iş nasıl kötü gidebilir?",
+        "konusma": "Her kararda önce yaz: bu nasıl kötü gider?",
         "gorsel": [
           "thinking man"
         ]
       },
       {
-        "ekran": "Takip et: *MGO Finans*",
-        "konusma": "Parayı daha iyi anlamak için MGO Finans'ı takip et.",
+        "ekran": "Seni ne *fakir* yapar?",
+        "konusma": "Seni en çok hangi hata fakir yapar? Yoruma yaz. Yarın: Yan Gelir üç.",
         "gorsel": [
           "city skyline daytime",
           "modern office buildings blue sky"
         ]
       }
-    ]
+    ],
+    "seri": "A"
   },
   {
     "id": "009",
@@ -1136,14 +1140,15 @@
         ]
       },
       {
-        "ekran": "Follow *MGO Money*",
-        "konusma": "Follow MGO Money to understand money in under a minute.",
+        "ekran": "Did *your* spending creep?",
+        "konusma": "Did your spending creep up after a raise? Comment below. Tomorrow: a new side hustle.",
         "gorsel": [
           "city skyline daytime",
           "modern office buildings blue sky"
         ]
       }
-    ]
+    ],
+    "seri": "A"
   },
   {
     "id": "009",
@@ -1162,7 +1167,7 @@
     "sahneler": [
       {
         "ekran": "Asgari ödeme *tuzağı*",
-        "konusma": "Kredi kartında sadece asgari ödemeyi yatırıyorsan bu videoyu izle.",
+        "konusma": "Kartında sadece asgari ödüyorsan bunu izle.",
         "gorsel": [
           "credit card payment",
           "credit card"
@@ -1170,7 +1175,7 @@
       },
       {
         "ekran": "Kalan borca *faiz* işler",
-        "konusma": "Asgari ödeme borcun sadece bir kısmı. Kalan tutara her ay faiz işlemeye devam eder.",
+        "konusma": "Kalan borca her ay faiz işler.",
         "gorsel": [
           "bills paperwork",
           "paperwork office"
@@ -1178,7 +1183,7 @@
       },
       {
         "ekran": "Borç *yavaş* azalır",
-        "konusma": "Bu yüzden her ay ödesen bile borç çok yavaş azalır.",
+        "konusma": "Bu yüzden her ay ödesen de borç çok yavaş azalır.",
         "gorsel": [
           "woman stressed",
           "stressed businessman"
@@ -1193,14 +1198,14 @@
       },
       {
         "ekran": "Bazen *hiç* azalmaz",
-        "konusma": "Bir de yeni harcama yaparsan borç azalmak yerine büyüyebilir.",
+        "konusma": "Yeni harcama yaparsan borç büyüyebilir bile.",
         "gorsel": [
           "shopping bags"
         ]
       },
       {
         "ekran": "Ne *yapmalı*?",
-        "konusma": "Mümkünse borcun tamamını kapat. Olmuyorsa asgariden fazlasını öde.",
+        "konusma": "Mümkünse tamamını kapat, olmuyorsa asgariden fazla öde.",
         "gorsel": [
           "notes writing",
           "writing notebook"
@@ -1208,19 +1213,20 @@
       },
       {
         "ekran": "Önce *pahalı* borç",
-        "konusma": "Birden fazla borcun varsa önce faizi en yüksek olanı kapatmak genelde daha az maliyetlidir.",
+        "konusma": "Birden çok borcun varsa önce faizi en yüksek olanı kapat.",
         "gorsel": [
           "businessman thinking"
         ]
       },
       {
-        "ekran": "Takip et: *MGO Finans*",
-        "konusma": "Parayı daha iyi anlamak için MGO Finans'ı takip et.",
+        "ekran": "Sen hiç *asgari* ödedin mi?",
+        "konusma": "Sen asgari ödeme yaptın mı hiç? Yoruma yaz. Yarın: yeni bir yan gelir.",
         "gorsel": [
           "city skyline daytime",
           "modern office buildings blue sky"
         ]
       }
-    ]
+    ],
+    "seri": "A"
   }
 ]

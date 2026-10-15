@@ -130,6 +130,8 @@ def hazirla(kanallar):
         bilgi = json_oku(os.path.join("videolar", os.path.splitext(v)[0] + ".json"), {})
         json_yaz(f"hazir_{kanal}.json", {"tarih": tarih, "video": v, "baslik": bilgi.get("baslik"), "sure": sure})
         mesaj(f"{kanal}: hazir -> {v} ({sure} sn), kontrol/{tarih}_{kanal}.jpg")
+        if sure and sure > 34:
+            mesaj(f"{kanal}: SORUN video uzun ({sure} sn, hedef 22-32) - metin kisaltilmali")
 
 
 def artifact_indir(kanal):

@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       mod:
-        description: "hazirla / yayinla / ig_test"
+        description: "hazirla / yayinla / istatistik / ig_test"
         default: "hazirla"
       kanal:
         description: "bos = ikisi, ya da money / finans"
@@ -63,7 +63,7 @@ jobs:
         if: env.MOD == 'ig_test'
         run: python ig_test.py
       - name: Bakim ve istatistik
-        if: env.MOD == 'hazirla'
+        if: env.MOD == 'hazirla' || env.MOD == 'istatistik'
         continue-on-error: true
         run: python bakim.py
       - name: Calistir
@@ -74,7 +74,7 @@ jobs:
         run: |
           git config user.name "MGO Robot"
           git config user.email "robot@users.noreply.github.com"
-          for f in metinler.json yuklenenler.json kullanilan_videolar.json son_durum.json istatistik.json hazir_money.json hazir_finans.json ig_money.enc ig_finans.enc; do if [ -e "$f" ]; then git add "$f"; fi; done
+          for f in metinler.json yuklenenler.json kullanilan_videolar.json son_durum.json istatistik.json istatistik_gecmis.json hazir_money.json hazir_finans.json ig_money.enc ig_finans.enc; do if [ -e "$f" ]; then git add "$f"; fi; done
           git add -A kontrol 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "$MOD $TARIH" && git pull --rebase -X theirs && git push)
       - name: Video sakla (money)
