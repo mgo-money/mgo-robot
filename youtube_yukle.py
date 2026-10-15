@@ -354,13 +354,25 @@ def gecici_linkler(video_yolu):
         return requests.post("https://0x0.st", data={"expires": "6"}, files={"file": (ad, f, tur)},
                              timeout=300, headers={"User-Agent": "mgo-robot/1.0"}).text.strip()
 
+    def x0(f):
+        return requests.post("https://x0.at", files={"file": (ad, f, tur)}, timeout=300,
+                             headers={"User-Agent": "curl/8.5.0"}).text.strip()
+
+    def envs(f):
+        return requests.post("https://envs.sh", files={"file": (ad, f, tur)}, timeout=300,
+                             headers={"User-Agent": "curl/8.5.0"}).text.strip()
+
+    def pomf(f):
+        return requests.post("https://pomf2.lain.la/upload.php", files={"files[]": (ad, f, tur)},
+                             timeout=300, headers=UA).json()["files"][0]["url"]
+
     def tmpfiles(f):
         u = requests.post("https://tmpfiles.org/api/v1/upload",
                           files={"file": (ad, f, tur)}, timeout=300).json()["data"]["url"]
         return u.replace("tmpfiles.org/", "tmpfiles.org/dl/", 1).replace("http://", "https://")
 
-    for isim, fn in (("uguu", uguu), ("litterbox", litterbox), ("catbox", catbox),
-                     ("0x0", sifirx), ("tmpfiles", tmpfiles)):
+    for isim, fn in (("uguu", uguu), ("x0", x0), ("envs", envs), ("pomf", pomf), ("litterbox", litterbox),
+                     ("catbox", catbox), ("tmpfiles", tmpfiles)):
         try:
             with open(video_yolu, "rb") as f:
                 link = fn(f)
@@ -421,36 +433,6 @@ def ig_yukle(video_adi, kanal=None, kuru=False):
         return None
 
     kutu = None
-    # 1) Dogrudan yukleme (aradaki siteye gerek yok)
-    for surum in ("v23.0", "v22.0"):
-        try:
-            veri = {"media_type": "REELS", "upload_type": "resumable", "caption": yazi,
-                    "share_to_feed": "true", "access_token": token}
-            if kapak_link:
-                veri["cover_url"] = kapak_link
-            r = requests.post(f"https://graph.instagram.com/{surum}/{uid}/media", data=veri, timeout=60).json()
-            if "id" not in r:
-                mesaj(f"   dogrudan ({surum}) acilmadi: " + json.dumps(r.get("error", r), ensure_ascii=False)[:160])
-                continue
-            with open(hazir, "rb") as f:
-                u = requests.post(f"https://rupload.facebook.com/ig-api-upload/{surum}/{r['id']}", data=f,
-                                  timeout=600, headers={"Authorization": f"OAuth {token}", "offset": "0",
-                                                        "file_size": str(os.path.getsize(hazir))})
-            mesaj(f"   dogrudan ({surum}) yukleme cevabi: {u.status_code} {u.text[:120]}")
-            d = {}
-            for _ in range(60):
-                time.sleep(10)
-                d = requests.get(f"{IG_API}/{r['id']}", params={"fields": "status_code,status",
-                                                               "access_token": token}, timeout=30).json()
-                if d.get("status_code") in ("FINISHED", "ERROR", "EXPIRED"):
-                    break
-            if d.get("status_code") == "FINISHED":
-                kutu = r["id"]
-                mesaj(f"   dogrudan yukleme basarili ({surum})")
-                break
-            mesaj("   dogrudan Instagram isleyemedi: " + json.dumps(d, ensure_ascii=False)[:160])
-        except Exception as e:
-            mesaj(f"   dogrudan hata: {str(e)[:150]}")
     # 2) Olmazsa gecici link ile
     for adres in ([] if kutu else gecici_linkler(hazir)):
         veri = {"media_type": "REELS", "video_url": adres, "caption": yazi,
