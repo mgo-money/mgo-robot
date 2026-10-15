@@ -316,6 +316,15 @@ def main():
         hazirla(kanallar)
     elif mod == "yayinla":
         yayinla()
+    elif mod == "ig_kuru":
+        # Instagram'i yayinlamadan bastan sona dener (bugunun hazir videosuyla)
+        import youtube_yukle as yy
+        for k in kanallar:
+            if not artifact_indir(k):
+                continue
+            vids = sorted(glob.glob(os.path.join(KLASOR, "videolar", f"{k}_*.mp4")), key=os.path.getmtime)
+            if vids:
+                yy.ig_yukle(os.path.basename(vids[-1]), k, kuru=True)
     else:
         mesaj("MOD belirtilmedi (hazirla / yayinla)")
         sys.exit(1)

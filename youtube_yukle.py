@@ -381,7 +381,7 @@ def gecici_link(video_yolu):
     return next(gecici_linkler(video_yolu), None)
 
 
-def ig_yukle(video_adi, kanal=None):
+def ig_yukle(video_adi, kanal=None, kuru=False):
     """Videoyu Instagram'a Reels olarak yukler (gecici link uzerinden, 5 yedek site)."""
     import requests
     video_yolu = os.path.join(KLASOR, "videolar", video_adi)
@@ -402,38 +402,51 @@ def ig_yukle(video_adi, kanal=None):
     kapak = os.path.splitext(video_yolu)[0] + "_kapak.jpg"
     if os.path.exists(kapak):
         kapak_link = next(gecici_linkler(kapak), None)
-    kutu = None
-    for adres in gecici_linkler(hazir):
-        veri = {"media_type": "REELS", "video_url": adres, "caption": yazi,
-                "share_to_feed": "true", "access_token": token}
-        if kapak_link:
-            veri["cover_url"] = kapak_link
+    def kutu_dene(veri):
         r = requests.post(f"{IG_API}/{uid}/media", data=veri, timeout=60).json()
-        if "id" not in r and kapak_link:
-            mesaj("   KAPAK ile olmadi, kapaksiz deneniyor: " + json.dumps(r.get("error", r), ensure_ascii=False)[:150])
-            veri.pop("cover_url")
-            r = requests.post(f"{IG_API}/{uid}/media", data=veri, timeout=60).json()
         if "id" not in r:
-            mesaj("HATA (kutu): " + json.dumps(r.get("error", r), ensure_ascii=False))
-            continue
+            mesaj("   Instagram kutu acmadi: " + json.dumps(r.get("error", r), ensure_ascii=False)[:200])
+            return None
         mesaj("   video gonderildi, Instagram isliyor...")
-        durum, d = "", {}
+        d = {}
         for _ in range(60):
             time.sleep(10)
             d = requests.get(f"{IG_API}/{r['id']}", params={"fields": "status_code,status",
                                                            "access_token": token}, timeout=30).json()
-            durum = d.get("status_code", "")
-            if durum in ("FINISHED", "ERROR", "EXPIRED"):
+            if d.get("status_code") in ("FINISHED", "ERROR", "EXPIRED"):
                 break
-        if durum == "FINISHED":
-            kutu = r["id"]
+        if d.get("status_code") == "FINISHED":
+            return r["id"]
+        mesaj("   Instagram isleyemedi: " + json.dumps(d, ensure_ascii=False)[:200])
+        return None
+
+    kutu = None
+    for adres in gecici_linkler(hazir):
+        veri = {"media_type": "REELS", "video_url": adres, "caption": yazi,
+                "share_to_feed": "true", "access_token": token}
+        denemeler = ([dict(veri, cover_url=kapak_link)] if kapak_link else []) + [veri]
+        for i, v in enumerate(denemeler):
+            kutu = kutu_dene(v)
+            if kutu:
+                break
+            if kapak_link and i == 0:
+                mesaj("   KAPAK ile olmadi, ayni video kapaksiz deneniyor")
+        if kutu:
             break
-        mesaj("   Instagram bu linki alamadi, siradaki site deneniyor: " + json.dumps(d, ensure_ascii=False)[:150])
+        mesaj("   siradaki gecici site deneniyor")
     if not kutu:
         mesaj("HATA: Instagram hicbir gecici siteden videoyu alamadi.")
         return
-    p = requests.post(f"{IG_API}/{uid}/media_publish", data={
-        "creation_id": kutu, "access_token": token}, timeout=60).json()
+    if kuru:
+        mesaj("INSTAGRAM KURU TEST TAMAM: video ve kapak hazir, yayinlanmadi")
+        return
+    p = {}
+    for _ in range(4):
+        p = requests.post(f"{IG_API}/{uid}/media_publish", data={
+            "creation_id": kutu, "access_token": token}, timeout=60).json()
+        if "id" in p:
+            break
+        time.sleep(15)
     if "id" not in p:
         mesaj("HATA (yayin): " + json.dumps(p.get("error", p), ensure_ascii=False))
         return

@@ -62,6 +62,7 @@ jobs:
           printf '%s' "$IG_MONEY" > instagram_money.json
           printf '%s' "$IG_FINANS" > instagram_finans.json
           python yt_kasa.py coz || true
+          python -c "import bakim; bakim.ig_yukle_ve_yenile()" || echo "::notice::Instagram anahtar bakimi hatasi"
       - name: Instagram testi
         if: env.MOD == 'ig_test'
         run: python ig_test.py
@@ -80,10 +81,10 @@ jobs:
         if: env.MOD == 'telegram_test'
         run: python telegram.py test
       - name: Calistir
-        if: env.MOD == 'hazirla' || env.MOD == 'yayinla'
+        if: env.MOD == 'hazirla' || env.MOD == 'yayinla' || env.MOD == 'ig_kuru'
         run: python gunluk.py
       - name: Durumu kaydet
-        if: always() && env.MOD != 'ig_test' && env.DENEME != '1'
+        if: always() && env.MOD != 'ig_test' && env.MOD != 'ig_kuru' && env.DENEME != '1'
         run: |
           git config user.name "MGO Robot"
           git config user.email "robot@users.noreply.github.com"
