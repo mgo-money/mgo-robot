@@ -325,6 +325,23 @@ def main():
             vids = sorted(glob.glob(os.path.join(KLASOR, "videolar", f"{k}_*.mp4")), key=os.path.getmtime)
             if vids:
                 yy.ig_yukle(os.path.basename(vids[-1]), k, kuru=True)
+            # Kontrol: herkesin bildigi saglam bir ornek video Instagram'da isleniyor mu?
+            import requests
+            ig = json.load(open(os.path.join(KLASOR, f"instagram_{k}.json"), encoding="utf-8"))
+            for url in ("https://download.samplelib.com/mp4/sample-5s.mp4",
+                        "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"):
+                r = requests.post(f"{yy.IG_API}/{ig['user_id']}/media", data={
+                    "media_type": "REELS", "video_url": url, "access_token": ig["token"]}, timeout=60).json()
+                d = {}
+                for _ in range(30):
+                    if "id" not in r:
+                        break
+                    time.sleep(10)
+                    d = requests.get(f"{yy.IG_API}/{r['id']}", params={"fields": "status_code,status",
+                                                                      "access_token": ig["token"]}, timeout=30).json()
+                    if d.get("status_code") in ("FINISHED", "ERROR"):
+                        break
+                yy.mesaj(f"Instagram kontrol ornegi {url[-30:]}: {r.get('error', d)}")
     else:
         mesaj("MOD belirtilmedi (hazirla / yayinla)")
         sys.exit(1)

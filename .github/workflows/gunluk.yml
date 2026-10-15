@@ -84,11 +84,11 @@ jobs:
         if: env.MOD == 'hazirla' || env.MOD == 'yayinla' || env.MOD == 'ig_kuru'
         run: python gunluk.py
       - name: Durumu kaydet
-        if: always() && env.MOD != 'ig_test' && env.MOD != 'ig_kuru' && env.DENEME != '1'
+        if: always() && env.MOD != 'ig_test' && env.DENEME != '1'
         run: |
           git config user.name "MGO Robot"
           git config user.email "robot@users.noreply.github.com"
-          for f in metinler.json yuklenenler.json kullanilan_videolar.json son_durum.json istatistik.json istatistik_gecmis.json hazir_money.json hazir_finans.json ig_money.enc ig_finans.enc telegram_chat.txt; do if [ -e "$f" ]; then git add "$f"; fi; done
+          for f in metinler.json yuklenenler.json kullanilan_videolar.json son_durum.json istatistik.json istatistik_gecmis.json hazir_money.json hazir_finans.json ig_money.enc ig_finans.enc telegram_chat.txt ig_sonuc.txt; do if [ -e "$f" ]; then git add "$f"; fi; done
           git add -A kontrol fontlar 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "$MOD $TARIH" && git pull --rebase -X theirs && git push)
       - name: Video sakla (money)

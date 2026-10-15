@@ -18,6 +18,9 @@ KAPSAM_YENI = KAPSAM + ["https://www.googleapis.com/auth/youtube",
 
 
 def mesaj(yazi):
+    if os.environ.get("MOD") == "ig_kuru":
+        with open(os.path.join(KLASOR, "ig_sonuc.txt"), "a", encoding="utf-8") as f:
+            f.write(time.strftime("%H:%M:%S ") + yazi + "\n")
     onemli = any(k in yazi for k in ("HATA", "YUKLENDI", "INSTAGRAM", "litterbox", "tmpfiles", "gecici", "Instagram", "KAPAK", "dogrudan"))
     print(("::notice::" if onemli and os.environ.get("GITHUB_ACTIONS") else "") + ">> " + yazi, flush=True)
 
