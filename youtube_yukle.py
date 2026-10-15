@@ -309,15 +309,23 @@ def ig_hazirla(video_yolu):
     cikis = os.path.join(KLASOR, "gecici", "ig_" + os.path.basename(video_yolu))
     os.makedirs(os.path.dirname(cikis), exist_ok=True)
     komut = [imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", video_yolu,
-             "-c:v", "libx264", "-profile:v", "high", "-pix_fmt", "yuv420p", "-r", "30",
+             "-c:v", "libx264", "-profile:v", "main", "-level", "4.0", "-pix_fmt", "yuv420p", "-r", "30",
+             "-g", "60", "-keyint_min", "60", "-sc_threshold", "0", "-color_range", "tv",
              "-b:v", "6M", "-maxrate", "8M", "-bufsize", "12M",
-             "-vf", "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2",
+             "-vf", "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2,setsar=1",
              "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "128k",
              "-movflags", "+faststart", cikis]
     r = subprocess.run(komut, capture_output=True, text=True)
     if r.returncode != 0:
         mesaj("   cevirme hatasi: " + r.stderr[-300:])
         return video_yolu
+    try:
+        bilgi = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-hide_banner", "-i", cikis], capture_output=True,
+                               text=True).stderr
+        mesaj("   video bilgisi: " + " | ".join(l.strip() for l in bilgi.splitlines()
+                                                  if "Stream" in l or "Duration" in l)[:400])
+    except Exception:
+        pass
     return cikis
 
 

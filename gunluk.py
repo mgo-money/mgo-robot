@@ -107,7 +107,7 @@ def ilk_kareye_koy(video, kapak_yolu, sure=0.45):
     import imageio_ffmpeg
     gecici = video + ".tmp.mp4"
     r = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", video, "-i", kapak_yolu,
-                        "-filter_complex", f"[1:v][0:v]scale2ref[k][v];[v][k]overlay=0:0:enable='lt(t,{sure})'",
+                        "-filter_complex", f"[1:v][0:v]scale2ref[k][v];[v][k]overlay=0:0:enable='lt(t,{sure})',setsar=1",
                         "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p",
                         "-c:a", "copy", "-movflags", "+faststart", gecici], capture_output=True, text=True)
     if r.returncode == 0 and os.path.getsize(gecici) > 100000:
