@@ -18,7 +18,7 @@ KAPSAM_YENI = KAPSAM + ["https://www.googleapis.com/auth/youtube",
 
 
 def mesaj(yazi):
-    onemli = any(k in yazi for k in ("HATA", "YUKLENDI", "INSTAGRAM", "litterbox", "tmpfiles", "gecici", "Instagram bu linki", "KAPAK"))
+    onemli = any(k in yazi for k in ("HATA", "YUKLENDI", "INSTAGRAM", "litterbox", "tmpfiles", "gecici", "Instagram", "KAPAK", "dogrudan"))
     print(("::notice::" if onemli and os.environ.get("GITHUB_ACTIONS") else "") + ">> " + yazi, flush=True)
 
 
@@ -421,7 +421,38 @@ def ig_yukle(video_adi, kanal=None, kuru=False):
         return None
 
     kutu = None
-    for adres in gecici_linkler(hazir):
+    # 1) Dogrudan yukleme (aradaki siteye gerek yok)
+    for surum in ("v23.0", "v22.0"):
+        try:
+            veri = {"media_type": "REELS", "upload_type": "resumable", "caption": yazi,
+                    "share_to_feed": "true", "access_token": token}
+            if kapak_link:
+                veri["cover_url"] = kapak_link
+            r = requests.post(f"https://graph.instagram.com/{surum}/{uid}/media", data=veri, timeout=60).json()
+            if "id" not in r:
+                mesaj(f"   dogrudan ({surum}) acilmadi: " + json.dumps(r.get("error", r), ensure_ascii=False)[:160])
+                continue
+            with open(hazir, "rb") as f:
+                u = requests.post(f"https://rupload.facebook.com/ig-api-upload/{surum}/{r['id']}", data=f,
+                                  timeout=600, headers={"Authorization": f"OAuth {token}", "offset": "0",
+                                                        "file_size": str(os.path.getsize(hazir))})
+            mesaj(f"   dogrudan ({surum}) yukleme cevabi: {u.status_code} {u.text[:120]}")
+            d = {}
+            for _ in range(60):
+                time.sleep(10)
+                d = requests.get(f"{IG_API}/{r['id']}", params={"fields": "status_code,status",
+                                                               "access_token": token}, timeout=30).json()
+                if d.get("status_code") in ("FINISHED", "ERROR", "EXPIRED"):
+                    break
+            if d.get("status_code") == "FINISHED":
+                kutu = r["id"]
+                mesaj(f"   dogrudan yukleme basarili ({surum})")
+                break
+            mesaj("   dogrudan Instagram isleyemedi: " + json.dumps(d, ensure_ascii=False)[:160])
+        except Exception as e:
+            mesaj(f"   dogrudan hata: {str(e)[:150]}")
+    # 2) Olmazsa gecici link ile
+    for adres in ([] if kutu else gecici_linkler(hazir)):
         veri = {"media_type": "REELS", "video_url": adres, "caption": yazi,
                 "share_to_feed": "true", "access_token": token}
         denemeler = ([dict(veri, cover_url=kapak_link)] if kapak_link else []) + [veri]
