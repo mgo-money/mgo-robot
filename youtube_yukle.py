@@ -15,7 +15,7 @@ KAPSAM = ["https://www.googleapis.com/auth/youtube.upload",
 
 
 def mesaj(yazi):
-    onemli = any(k in yazi for k in ("HATA", "YUKLENDI", "INSTAGRAM", "litterbox", "tmpfiles", "gecici"))
+    onemli = any(k in yazi for k in ("HATA", "YUKLENDI", "INSTAGRAM", "litterbox", "tmpfiles", "gecici", "dogrudan", "uguu"))
     print(("::notice::" if onemli and os.environ.get("GITHUB_ACTIONS") else "") + ">> " + yazi, flush=True)
 
 
@@ -325,6 +325,15 @@ def gecici_link(video_yolu):
         mesaj(f"   litterbox olmadi: {e}")
     try:
         with open(video_yolu, "rb") as f:
+            r = requests.post("https://uguu.se/upload", files={"files[]": (ad, f, "video/mp4")},
+                              timeout=300).json()
+        link = r["files"][0]["url"]
+        mesaj("   gecici link hazir (uguu)")
+        return link
+    except Exception as e:
+        mesaj(f"   uguu olmadi: {e}")
+    try:
+        with open(video_yolu, "rb") as f:
             r = requests.post("https://tmpfiles.org/api/v1/upload",
                               files={"file": (ad, f, "video/mp4")}, timeout=300).json()
         link = r["data"]["url"].replace("tmpfiles.org/", "tmpfiles.org/dl/", 1).replace("http://", "https://")
@@ -351,13 +360,33 @@ def ig_yukle(video_adi, kanal=None):
              else "Educational only, not financial advice.")
     yazi = f"{baslik}\n\n{uyari}\n\n{etiket}"
     mesaj(f"Instagram (@{ig['kullanici']}) icin hazirlaniyor...")
-    adres = gecici_link(ig_hazirla(video_yolu))
-    if not adres:
-        mesaj("HATA: Video gecici adrese konamadi.")
-        return
+    hazir = ig_hazirla(video_yolu)
+    adres = "dogrudan"
+    # 1) Dogrudan dosya yukleme (aradaki siteye gerek yok)
     r = requests.post(f"{IG_API}/{uid}/media", data={
-        "media_type": "REELS", "video_url": adres, "caption": yazi,
+        "media_type": "REELS", "upload_type": "resumable", "caption": yazi,
         "share_to_feed": "true", "access_token": token}, timeout=60).json()
+    if "id" in r:
+        boyut = os.path.getsize(hazir)
+        with open(hazir, "rb") as f:
+            u = requests.post(f"https://rupload.facebook.com/ig-api-upload/v21.0/{r['id']}",
+                              data=f, timeout=600, headers={
+                                  "Authorization": f"OAuth {token}", "offset": "0",
+                                  "file_size": str(boyut), "Content-Type": "application/octet-stream"})
+        if u.status_code != 200 or '"success":true' not in u.text.replace(" ", ""):
+            mesaj("   dogrudan yukleme olmadi: " + u.text[:200])
+            r = {}
+    else:
+        mesaj("   dogrudan yukleme acilmadi: " + json.dumps(r.get("error", r), ensure_ascii=False)[:200])
+    # 2) Olmazsa gecici link ile
+    if "id" not in r:
+        adres = gecici_link(hazir)
+        if not adres:
+            mesaj("HATA: Video gecici adrese konamadi.")
+            return
+        r = requests.post(f"{IG_API}/{uid}/media", data={
+            "media_type": "REELS", "video_url": adres, "caption": yazi,
+            "share_to_feed": "true", "access_token": token}, timeout=60).json()
     if "id" not in r:
         mesaj("HATA (kutu): " + json.dumps(r.get("error", r), ensure_ascii=False))
         return
