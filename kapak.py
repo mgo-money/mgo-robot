@@ -66,11 +66,24 @@ def _uygun(h):
     return not (etiket & KAPAK_YASAK)
 
 
+def _puan(yol):
+    """Parlak, canli ve net fotograflar one cikar (karanlik kapak istemiyoruz)."""
+    from PIL import ImageStat
+    im = Image.open(yol).convert("RGB")
+    im.thumbnail((300, 300))
+    parlak = ImageStat.Stat(im.convert("L")).mean[0]
+    doy = ImageStat.Stat(im.convert("HSV")).mean[1]
+    if parlak < 85 or parlak > 215:
+        return -1
+    return doy + min(parlak, 170) * 0.6
+
+
 def pixabay_foto(aramalar, hedef):
     try:
         anahtar = open(os.path.join(KLASOR, "pixabay.txt"), encoding="utf-8-sig").read().strip()
     except Exception:
         return None
+    adaylar = []
     for arama in aramalar:
         for yon in ("vertical", "all"):
             try:
@@ -80,13 +93,29 @@ def pixabay_foto(aramalar, hedef):
             except Exception:
                 hits = []
             hits = [h for h in hits if _uygun(h)]
+            ust = hits[:8]
+            random.shuffle(ust)
+            for h in ust[:3]:
+                try:
+                    r = requests.get(h.get("largeImageURL") or h["webformatURL"], timeout=60)
+                    if r.ok:
+                        yol = f"{hedef}.{len(adaylar)}.jpg"
+                        open(yol, "wb").write(r.content)
+                        adaylar.append((_puan(yol), yol))
+                except Exception:
+                    pass
             if hits:
-                h = random.choice(hits[:5])
-                r = requests.get(h.get("largeImageURL") or h["webformatURL"], timeout=60)
-                if r.ok:
-                    open(hedef, "wb").write(r.content)
-                    return hedef
-    return None
+                break
+        if len(adaylar) >= 6:
+            break
+    if not adaylar:
+        return None
+    en_iyi = max(adaylar)[1]
+    os.replace(en_iyi, hedef)
+    for _, y in adaylar:
+        if os.path.exists(y):
+            os.remove(y)
+    return hedef
 
 
 def tarz(kanal):

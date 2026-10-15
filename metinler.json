@@ -491,10 +491,11 @@
     ],
     "kapak": "BİLDİĞİN ŞEY = *30.000 TL*",
     "kapak_gorsel": [
-      "laptop beach work",
-      "woman laptop sea view"
+      "woman laptop beach sunny",
+      "laptop sea view terrace",
+      "man laptop pool villa"
     ],
-    "yapildi": true,
+    "yapildi": false,
     "sahneler": [
       {
         "ekran": "Ayda *30.000 TL* ek gelir?",
@@ -1022,10 +1023,11 @@
     ],
     "kapak": "YOUR SKILL = *$5K/MONTH*",
     "kapak_gorsel": [
-      "laptop beach work",
-      "woman laptop sea view"
+      "woman laptop beach sunny",
+      "laptop sea view terrace",
+      "man laptop pool villa"
     ],
-    "yapildi": true,
+    "yapildi": false,
     "sahneler": [
       {
         "ekran": "Extra *$5K* a month?",
