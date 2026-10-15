@@ -15,7 +15,8 @@ KAPSAM = ["https://www.googleapis.com/auth/youtube.upload",
 
 
 def mesaj(yazi):
-    print(">> " + yazi, flush=True)
+    onemli = any(k in yazi for k in ("HATA", "YUKLENDI", "INSTAGRAM", "litterbox", "tmpfiles", "gecici"))
+    print(("::notice::" if onemli and os.environ.get("GITHUB_ACTIONS") else "") + ">> " + yazi, flush=True)
 
 
 def token_yolu(kanal):
@@ -88,6 +89,8 @@ def yukle(video_adi, yayin=None):
     }
     if yayin:  # ornek: "2026-10-13T18:00:00+03:00" -> o saatte otomatik yayin
         govde["status"]["publishAt"] = yayin
+    else:  # yayin saati gecmisse hemen herkese acik
+        govde["status"]["privacyStatus"] = "public"
     medya = MediaFileUpload(video_yolu, mimetype="video/mp4", chunksize=4 * 1024 * 1024, resumable=True)
     istek = yt.videos().insert(part="snippet,status", body=govde, media_body=medya)
     cevap = None
