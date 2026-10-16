@@ -1157,8 +1157,7 @@ def kalite_kontrolu(video_yolu, ses_yolu, haric=()):
         sorunlar.append(f"sure uygun degil: {sure:.1f}s")
     anlar = [0.1] + [x * 1.0 for x in range(1, int(sure))]
     parlaklik = kare_parlakliklari(video_yolu, anlar)
-    if parlaklik[0] is not None and parlaklik[0] < 45:
-        sorunlar.append(f"ilk kare (kapak) karanlik: {parlaklik[0]:.0f}")
+    # Ilk kare artik ayri hazirlanan kapakla degistiriliyor; burada kontrol edilmez
     karanlik_seri = 0
     for t, p in zip(anlar, parlaklik):
         if any(a <= t <= b for a, b in haric):
