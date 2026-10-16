@@ -21,6 +21,9 @@ on:
       deneme:
         description: "1 = yayinla adimini yukleme yapmadan dene"
         default: "0"
+      video:
+        description: "gizle modu icin video adi (or. finans_010.mp4)"
+        default: ""
 permissions:
   contents: write
   actions: read
@@ -35,6 +38,7 @@ jobs:
       YAYIN_SAATI: ${{ github.event.inputs.yayin_saati || '' }}
       GH_TOKEN: ${{ github.token }}
       DENEME: ${{ github.event.inputs.deneme || '0' }}
+      VIDEO: ${{ github.event.inputs.video || '' }}
       TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
     steps:
       - uses: actions/checkout@v4
@@ -83,7 +87,7 @@ jobs:
         if: env.MOD == 'telegram_test'
         run: python telegram.py test
       - name: Calistir
-        if: env.MOD == 'hazirla' || env.MOD == 'yayinla' || env.MOD == 'ig_kuru' || env.MOD == 'kanal_guncelle'
+        if: env.MOD == 'hazirla' || env.MOD == 'yayinla' || env.MOD == 'ig_kuru' || env.MOD == 'kanal_guncelle' || env.MOD == 'gizle'
         run: python gunluk.py
       - name: Durumu kaydet
         if: always() && env.MOD != 'ig_test' && env.DENEME != '1'

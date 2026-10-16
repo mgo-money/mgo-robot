@@ -189,6 +189,19 @@ KANAL_ACIKLAMA = {
 }
 
 
+def gizle(video_adi):
+    """Yayinlanmis bir YouTube videosunu gizli yapar (silmez; istenirse geri acilabilir)."""
+    with open(os.path.join(KLASOR, "yuklenenler.json"), encoding="utf-8") as f:
+        kayit = next(x for x in json.load(f) if x.get("video") == video_adi and x.get("youtube_id"))
+    yt = servis(kayit["kanal"])
+    v = yt.videos().list(part="status", id=kayit["youtube_id"]).execute()["items"][0]
+    durum = v["status"]
+    durum["privacyStatus"] = "private"
+    durum.pop("publishAt", None)
+    yt.videos().update(part="status", body={"id": kayit["youtube_id"], "status": durum}).execute()
+    mesaj(f"KANAL: {video_adi} YouTube'da gizlendi ({kayit['youtube_id']})")
+
+
 def kanal_guncelle(kanal):
     yt = servis(kanal)
     k = yt.channels().list(part="brandingSettings", mine=True).execute()["items"][0]

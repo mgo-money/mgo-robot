@@ -358,6 +358,14 @@ def main():
         hazirla(kanallar)
     elif mod == "yayinla":
         yayinla(kanallar)
+    elif mod == "gizle":
+        import youtube_yukle as yy
+        for v in os.environ.get("VIDEO", "").split(","):
+            if v.strip():
+                try:
+                    yy.gizle(v.strip())
+                except Exception as e:
+                    mesaj(f"HATA gizleme ({v}): {str(e)[:200]}")
     elif mod == "kanal_guncelle":
         import youtube_yukle as yy
         for k in kanallar:
