@@ -104,8 +104,17 @@ def aciklamalar(kanal, video_adi, bilgi):
     yt = f"{uzun}\n\n{CAGRI[kanal]}\n\n{UYARI[kanal]}\n\n{hash_} #shorts"
     baslik = (m.get("baslik") or bilgi.get("baslik", "")).replace("#shorts", "").replace("#Shorts", "").strip()
     ilk = m.get("ig_ilk_satir") or f"{baslik} 👇"
-    ig = f"{ilk}\n\n{uzun}\n\n{IG_CAGRI[kanal]}\n\n{UYARI[kanal]}\n\n{hash_}"
-    return yt[:4900], ig[:2150]
+    # Instagram en fazla 2200 karakter: paragraf sonunda keserek sigdir
+    son_kisim = f"\n\n{IG_CAGRI[kanal]}\n\n{UYARI[kanal]}\n\n{hash_}"
+    yer = 2150 - len(ilk) - len(son_kisim) - 2
+    parcalar, toplam = [], 0
+    for p in [x for x in uzun.split("\n\n") if x.strip()]:
+        if toplam + len(p) + 2 > yer:
+            break
+        parcalar.append(p)
+        toplam += len(p) + 2
+    ig = f"{ilk}\n\n" + "\n\n".join(parcalar) + son_kisim
+    return yt[:4950], ig[:2190]
 
 
 def yukle(video_adi, yayin=None):
