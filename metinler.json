@@ -742,9 +742,8 @@
     ],
     "kapak": "NO STOCK. *$2M* IN SALES",
     "kapak_gorsel": [
-      "dubai skyline luxury",
-      "luxury sports car dubai",
-      "dubai marina yacht"
+      "dubai skyline daytime sunny",
+      "sports car sunny dubai"
     ],
     "yapildi": false,
     "sahneler": [
@@ -759,7 +758,7 @@
           "etiket": "yearly sales"
         },
         "gorsel": [
-          "dubai skyline luxury",
+          "dubai skyline daytime sunny",
           "dubai marina daytime"
         ]
       },
@@ -775,8 +774,8 @@
         "ekran": "You just *sell*",
         "konusma": "Your job: find a winning product and run the ads.",
         "gorsel": [
-          "woman laptop luxury apartment",
-          "man laptop pool villa"
+          "woman laptop bright apartment",
+          "man laptop pool villa sunny"
         ]
       },
       {
@@ -784,14 +783,14 @@
         "konusma": "Some run the whole thing from a laptop in Dubai.",
         "gorsel": [
           "dubai marina daytime",
-          "luxury car dubai"
+          "sports car sunny road"
         ]
       },
       {
         "ekran": "Sales ≠ *profit*",
         "konusma": "Remember: sales aren't profit. But a great product leaves a great margin.",
         "gorsel": [
-          "luxury restaurant table",
+          "luxury restaurant daytime terrace",
           "businessman success sunny"
         ]
       },
@@ -799,7 +798,7 @@
         "ekran": "Would *you* try it?",
         "konusma": "Would you try it? Yes or no, comment below. Follow MGO Money to understand and make more money.",
         "gorsel": [
-          "luxury sports car",
+          "sports car sunny",
           "man phone smiling sunny"
         ]
       }
@@ -1270,7 +1269,7 @@
       "luxury car",
       "businessman thinking office"
     ],
-    "yapildi": true,
+    "yapildi": false,
     "sahneler": [
       {
         "ekran": "Stop asking *this*",
