@@ -42,8 +42,11 @@ def main():
             onceki = seri
             if not m.get("kapak") or not m.get("kapak_gorsel"):
                 notlar.append("KAPAK YOK")
-            if not m["sahneler"] or "?" not in m["sahneler"][-1].get("konusma", ""):
-                notlar.append("SONDA SORU YOK")
+            son = m["sahneler"][-1].get("konusma", "") if m["sahneler"] else ""
+            if "MGO" not in son:
+                notlar.append("SONDA TAKIP CAGRISI YOK")
+            if "?" in son:
+                notlar.append("SONDA SORU VAR (kaldirilmali)")
             if notlar:
                 sorun = True
             print(f"  {m['id']} [{seri}] {kelime} kelime ~{sure}s  {m['baslik'][:50]}  {' | '.join(notlar) or 'tamam'}")

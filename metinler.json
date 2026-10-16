@@ -822,7 +822,7 @@
     "kanal": "finans",
     "seri": "A",
     "muzik": "merak",
-    "baslik": "Munger'ın Kuralı: Bu Soruyu Asla Sorma #shorts",
+    "baslik": "Milyarderler Bu Soruyu Asla Sormaz #shorts",
     "aciklama": "Charlie Munger'ın tersine çevirme kuralı: zengin olmak için önce seni fakir yapacak hatalardan kaç.",
     "etiketler": [
       "charlie munger",
@@ -831,7 +831,7 @@
       "para dersi",
       "finansal özgürlük"
     ],
-    "kapak": "BU SORUYU *SORMA*",
+    "kapak": "BU SORUYU *ASLA* SORMA",
     "kapak_gorsel": [
       "luxury sports car",
       "luxury villa pool"
@@ -840,53 +840,54 @@
     "sahneler": [
       {
         "ekran": "Bu soruyu *sorma*",
-        "konusma": "Nasıl zengin olurum? Bu soruyu sorma. Milyarderler tersini sorar.",
+        "konusma": "Nasıl zengin olurum? Milyarderler bunu sormaz.",
         "gorsel": [
-          "luxury villa pool",
-          "luxury sports car"
+          "luxury villa",
+          "yacht"
         ]
       },
       {
         "ekran": "Munger: *Tersine çevir*",
-        "konusma": "Buffett'ın ortağı Munger'ın kuralı: tersine çevir.",
+        "konusma": "Buffett'ın ortağı Munger tersini sorardı: Beni ne fakir yapar?",
         "gorsel": [
-          "old businessman thinking",
-          "man thinking office window"
+          "businessman thinking",
+          "old man thinking"
         ]
       },
       {
-        "ekran": "Beni ne *fakir* yapar?",
-        "konusma": "Beni ne fakir yapar? Önce bunu sor.",
+        "ekran": "Fakirliğin *3 yolu*",
+        "konusma": "Cevap üç şey: pahalı borç, kalabalığa uymak, panikle satmak.",
         "gorsel": [
-          "empty wallet hand",
-          "man counting receipts"
+          "credit cards",
+          "stock chart"
         ]
       },
       {
-        "ekran": "Borç, FOMO, *panik*",
-        "konusma": "Fazla borç, herkesin koştuğuna koşmak, panikle satmak.",
+        "ekran": "Zekâ değil, *disiplin*",
+        "konusma": "Munger, zekâdan çok hatadan kaçınarak zengin olduklarını söylerdi.",
         "gorsel": [
-          "credit cards pile",
-          "shopping bags credit card"
+          "chess board",
+          "businessman office"
         ]
       },
       {
-        "ekran": "Sonra *uzak dur*",
-        "konusma": "Sonra bunlardan uzak dur. Zenginlik, hatadan kaçınmakla başlar.",
+        "ekran": "Kısa yol: *kaybetmemek*",
+        "konusma": "Zengin olmanın kısa yolu, fakirliğin yollarını kapatmak.",
         "gorsel": [
-          "businessman success sunny",
-          "man walking city sunny"
+          "gold bars",
+          "luxury watch"
         ]
       },
       {
-        "ekran": "Seni hangisi *yakar*?",
-        "konusma": "Seni hangisi yakar: borç mu, FOMO mu? Tek kelime yaz. Parayı anlamak ve kazanmak için MGO Finans'ı takip et.",
+        "ekran": "Takip et: *MGO Finans*",
+        "konusma": "Parayı daha iyi anlamak ve kazanmak için MGO Finans'ı takip et.",
         "gorsel": [
-          "happy man phone smiling",
-          "woman phone smiling sunny"
+          "city skyline",
+          "businessman success"
         ]
       }
-    ]
+    ],
+    "kapak_foto": 7148771
   },
   {
     "id": "012",
@@ -902,55 +903,56 @@
       "kaldıraç",
       "borsa"
     ],
-    "kapak": "BİTCOİN BİR GÜNDE *%10*",
+    "kapak": "BİTCOİN BİR GÜNDE *-%10*",
     "kapak_gorsel": [
-      "bitcoin coin",
-      "trader screens charts"
+      "bitcoin",
+      "trader screens"
     ],
     "yapildi": false,
     "sahneler": [
       {
-        "ekran": "Bir günde *%10* düşüş",
-        "konusma": "Bitcoin bazen bir günde yüzde on düşer. Peki neden?",
+        "ekran": "Bir günde *-%10*",
+        "konusma": "Bitcoin bazen bir günde yüzde on düşer. Sebep çoğu zaman haber değil.",
         "grafik": "BTC"
       },
       {
-        "ekran": "1: *Kaldıraç*",
-        "konusma": "Birincisi kaldıraç. Borçla işlem yapanların pozisyonu zorla kapanır.",
+        "ekran": "Asıl sebep: *kaldıraç*",
+        "konusma": "Asıl sebep kaldıraç. Borçla oynayanların pozisyonu zorla kapanır.",
         "gorsel": [
-          "trader screens charts",
-          "stock chart screen"
+          "trader screens",
+          "stock chart"
         ]
       },
       {
         "ekran": "Zincirleme *satış*",
-        "konusma": "Bu satışlar fiyatı düşürür, düşüş yeni satışları tetikler.",
+        "konusma": "Her zorla satış fiyatı düşürür, düşen fiyat yenisini tetikler.",
         "gorsel": [
-          "dominoes falling",
-          "falling chart screen"
+          "dominoes",
+          "falling chart"
         ]
       },
       {
-        "ekran": "2: *Haber*",
-        "konusma": "İkincisi haberler. Faiz ya da yasak haberi tek başına yeter.",
+        "ekran": "Dakikalar içinde *milyarlar*",
+        "konusma": "Buna tasfiye şelalesi denir. Dakikalar içinde milyarlar silinir.",
         "gorsel": [
-          "news on phone",
-          "man reading news tablet"
+          "stock exchange",
+          "trader screens"
         ]
       },
       {
-        "ekran": "Profesyoneller *ne yapar*?",
-        "konusma": "Profesyoneller kaldıracı düşük tutar, parayı kademeli koyar.",
+        "ekran": "Profesyonellerin *kuralı*",
+        "konusma": "Profesyoneller bu yüzden kaldıracı düşük, nakdi hazır tutar.",
         "gorsel": [
-          "businessman laptop office bright"
+          "businessman laptop",
+          "gold bars"
         ]
       },
       {
-        "ekran": "Sen *ne yaparsın*?",
-        "konusma": "Düşüşte sen ne yaparsın: alır mısın, bekler misin? Yaz. Parayı anlamak ve kazanmak için MGO Finans'ı takip et.",
+        "ekran": "Takip et: *MGO Finans*",
+        "konusma": "Parayı daha iyi anlamak ve kazanmak için MGO Finans'ı takip et.",
         "gorsel": [
-          "happy man phone smiling",
-          "woman phone smiling sunny"
+          "city skyline",
+          "businessman success"
         ]
       }
     ]
@@ -960,82 +962,75 @@
     "kanal": "finans",
     "seri": "B",
     "muzik": "olumlu",
-    "baslik": "Gelir Kapısı #2: Al-Sat ile Ayda 30.000 TL #shorts",
-    "aciklama": "Gelir Kapısı #2: İkinci el al-sat ile ek gelir. Emek ister ama işe dönüşebilir.",
+    "baslik": "Gelir Kapısı #2: Yüzünü Göstermeden YouTube'dan Dolar #shorts",
+    "aciklama": "Gelir Kapısı #2: Yüzünü göstermeden YouTube kanalıyla kazanmak. Emek ve düzen ister.",
     "etiketler": [
-      "ek gelir",
-      "al sat",
-      "ikinci el",
+      "youtube",
+      "dolar kazanmak",
       "gelir kapısı",
+      "yapay zeka",
       "finansal özgürlük"
     ],
-    "kapak": "AL-SAT İLE *30.000 TL*",
+    "kapak": "YÜZÜNÜ GÖSTERMEDEN *DOLAR* KAZAN",
     "kapak_gorsel": [
-      "man phone smiling sunny",
-      "modern living room furniture"
+      "youtube",
+      "video editing"
     ],
     "yapildi": false,
     "sahneler": [
       {
-        "ekran": "Telefonla *30.000 TL*",
-        "konusma": "Ayda otuz bin lirayı telefonundan kazananlar var. Nasıl mı?",
+        "ekran": "Yüzsüz kanal, *dolarla* kazanç",
+        "konusma": "Yüzünü hiç göstermeden YouTube'dan dolarla kazananlar var.",
         "gorsel": [
-          "man phone smiling sunny",
-          "woman phone cafe"
+          "youtube video",
+          "video editing"
         ]
       },
       {
-        "ekran": "Ucuza al, *değerinde* sat",
-        "konusma": "İkinci el al-sat. Ucuza al, temizle, değerinde sat.",
+        "ekran": "Yurtdışı *daha çok öder*",
+        "konusma": "Yurtdışı izleyiciye hitap eden kanallara reklamlar çok daha fazla öder.",
         "gorsel": [
-          "smartphone repair desk",
-          "used furniture"
+          "money counting",
+          "laptop work"
         ]
       },
       {
-        "ekran": "15 satış × *2.000 TL*",
-        "konusma": "Ürün başı iki bin lira kâr, ayda on beş satış.",
+        "ekran": "Bin izlenme = *onlarca $*",
+        "konusma": "Bin izlenme, konuya göre birkaç dolardan onlarca dolara çıkabilir.",
+        "gorsel": [
+          "analytics dashboard",
+          "laptop chart"
+        ]
+      },
+      {
+        "ekran": "Yapay zekayla *üret*",
+        "konusma": "Konuyu seç, sesi ve videoyu yapay zekayla hazırla, her gün yükle.",
+        "gorsel": [
+          "microphone podcast",
+          "video editing"
+        ]
+      },
+      {
+        "ekran": "1 milyon izlenme = *binlerce $*",
+        "konusma": "Ayda bir milyon izlenme, ayda binlerce dolar demek olabilir.",
+        "gorsel": [
+          "luxury apartment",
+          "laptop pool"
+        ],
         "sayac": {
           "bas": 0,
-          "bit": 30000,
-          "on": "₺",
+          "bit": 5000,
+          "on": "$",
           "son": "",
-          "etiket": "15 satış × 2.000 ₺ kâr"
-        },
-        "gorsel": [
-          "packages boxes"
-        ]
+          "etiket": "ayda 1M izlenme × ~5 $"
+        }
       },
       {
-        "ekran": "1: *Tek* alan seç",
-        "konusma": "Bir: tek bir alan seç, telefon ya da mobilya.",
+        "ekran": "Takip et: *MGO Finans*",
+        "konusma": "Parayı daha iyi anlamak ve kazanmak için MGO Finans'ı takip et.",
         "gorsel": [
-          "smartphones on table",
-          "wooden chair furniture"
-        ]
-      },
-      {
-        "ekran": "2: *Fırsatı* yakala",
-        "konusma": "İki: fiyatın altındaki ilanları yakala.",
-        "gorsel": [
-          "woman browsing phone",
-          "man phone sofa"
-        ]
-      },
-      {
-        "ekran": "3: *Güzel* fotoğraf",
-        "konusma": "Üç: aydınlık fotoğrafla sat.",
-        "gorsel": [
-          "product photography bright",
-          "smartphone camera photo"
-        ]
-      },
-      {
-        "ekran": "Telefon mu *mobilya* mı?",
-        "konusma": "Telefon mu, mobilya mı? Yaz. Parayı anlamak ve kazanmak için MGO Finans'ı takip et.",
-        "gorsel": [
-          "happy man phone smiling",
-          "woman phone smiling sunny"
+          "city skyline",
+          "businessman success"
         ]
       }
     ]
@@ -1102,8 +1097,8 @@
         ]
       },
       {
-        "ekran": "Çikolata mı *deterjan* mı?",
-        "konusma": "Sen hangisinde fark ettin: çikolata mı, deterjan mı? Yaz. Parayı anlamak ve kazanmak için MGO Finans'ı takip et.",
+        "ekran": "Takip et: *MGO Finans*",
+        "konusma": "Parayı anlamak ve kazanmak için MGO Finans'ı takip et. Parayı daha iyi anlamak ve kazanmak için MGO Finans'ı takip et.",
         "gorsel": [
           "happy man phone smiling",
           "woman phone smiling sunny"
@@ -1170,8 +1165,8 @@
         ]
       },
       {
-        "ekran": "Faiz *iner mi*?",
-        "konusma": "Sence Fed bu yıl faizi indirir mi? Evet mi hayır mı? Parayı anlamak ve kazanmak için MGO Finans'ı takip et.",
+        "ekran": "Takip et: *MGO Finans*",
+        "konusma": "Parayı anlamak ve kazanmak için MGO Finans'ı takip et. Parayı daha iyi anlamak ve kazanmak için MGO Finans'ı takip et.",
         "gorsel": [
           "happy man phone smiling",
           "woman phone smiling sunny"
@@ -1254,8 +1249,8 @@
         ]
       },
       {
-        "ekran": "Logo mu *reklam* mı?",
-        "konusma": "Sen ne satardın: logo mu, reklam mı? Yaz. Parayı anlamak ve kazanmak için MGO Finans'ı takip et.",
+        "ekran": "Takip et: *MGO Finans*",
+        "konusma": "Parayı anlamak ve kazanmak için MGO Finans'ı takip et. Parayı daha iyi anlamak ve kazanmak için MGO Finans'ı takip et.",
         "gorsel": [
           "happy man phone smiling",
           "woman phone smiling sunny"
@@ -1268,7 +1263,7 @@
     "kanal": "money",
     "seri": "A",
     "muzik": "merak",
-    "baslik": "A Billionaire's Rule: Stop Asking How to Get Rich #shorts",
+    "baslik": "Billionaires Never Ask This Question #shorts",
     "aciklama": "Charlie Munger's invert rule: to get rich, first avoid what would make you poor.",
     "etiketler": [
       "charlie munger",
@@ -1277,7 +1272,7 @@
       "money lesson",
       "financial freedom"
     ],
-    "kapak": "STOP ASKING *THIS*",
+    "kapak": "BILLIONAIRES NEVER *ASK* THIS",
     "kapak_gorsel": [
       "luxury car",
       "businessman thinking office"
@@ -1285,54 +1280,55 @@
     "yapildi": false,
     "sahneler": [
       {
-        "ekran": "Stop asking *this*",
-        "konusma": "Stop asking how to get rich. Billionaires ask the exact opposite.",
+        "ekran": "Never ask *this*",
+        "konusma": "How do I get rich? Billionaires never ask that.",
         "gorsel": [
-          "luxury villa pool",
-          "luxury sports car"
+          "mansion pool",
+          "yacht"
         ]
       },
       {
         "ekran": "Munger: *invert*",
-        "konusma": "Charlie Munger, Buffett's partner, called it: invert, always invert.",
+        "konusma": "Charlie Munger, Buffett's partner, flipped it: what would make me poor?",
         "gorsel": [
-          "old businessman thinking",
-          "man thinking office window"
+          "businessman thinking",
+          "old man thinking"
         ]
       },
       {
-        "ekran": "What makes me *poor*?",
-        "konusma": "Ask: what would make me poor? Then avoid it.",
+        "ekran": "The *boring* answer",
+        "konusma": "The answer is boring: expensive debt, following the crowd, panic selling.",
         "gorsel": [
-          "empty wallet hand",
-          "man counting receipts"
+          "credit cards",
+          "stock chart"
         ]
       },
       {
-        "ekran": "Debt. Hype. *Panic*.",
-        "konusma": "Too much debt. Chasing hype. Panic selling.",
+        "ekran": "Not smart. *Disciplined*.",
+        "konusma": "Munger said they got rich less by being smart, more by avoiding stupid mistakes.",
         "gorsel": [
-          "credit cards pile",
-          "shopping bags credit card"
+          "chess board",
+          "businessman office"
         ]
       },
       {
-        "ekran": "Avoid *mistakes*",
-        "konusma": "Munger said they got rich mostly by avoiding stupid mistakes.",
+        "ekran": "Close the *roads down*",
+        "konusma": "The fastest way up is closing every road down.",
         "gorsel": [
-          "businessman success sunny",
-          "man walking city sunny"
+          "gold bars",
+          "luxury watch"
         ]
       },
       {
-        "ekran": "Debt or *hype*?",
-        "konusma": "Which one gets you: debt or hype? One word. Follow MGO Money to understand and make more money.",
+        "ekran": "Follow *MGO Money*",
+        "konusma": "Follow MGO Money to understand and make more money.",
         "gorsel": [
-          "happy man phone smiling",
-          "woman phone smiling sunny"
+          "new york skyline",
+          "businessman success"
         ]
       }
-    ]
+    ],
+    "kapak_foto": 389271
   },
   {
     "id": "012",
@@ -1348,55 +1344,56 @@
       "leverage",
       "investing"
     ],
-    "kapak": "BITCOIN *-10%* IN A DAY",
+    "kapak": "BITCOIN *-10%* IN ONE DAY",
     "kapak_gorsel": [
-      "bitcoin coin",
-      "trader screens charts"
+      "bitcoin",
+      "trader screens"
     ],
     "yapildi": false,
     "sahneler": [
       {
         "ekran": "*-10%* in one day",
-        "konusma": "Bitcoin can drop ten percent in a single day. Here's why.",
+        "konusma": "Bitcoin can drop ten percent in a single day. The cause usually isn't the news.",
         "grafik": "BTC"
       },
       {
-        "ekran": "1: *Leverage*",
-        "konusma": "Reason one: leverage. Traders using borrowed money get force-sold.",
+        "ekran": "It's *leverage*",
+        "konusma": "It's leverage. Traders using borrowed money get force-sold.",
         "gorsel": [
-          "trader screens charts",
-          "stock chart screen"
+          "trader screens",
+          "stock chart"
         ]
       },
       {
         "ekran": "Chain *reaction*",
-        "konusma": "Those sales push the price lower, which triggers even more forced sales.",
+        "konusma": "Every forced sale pushes the price lower, which triggers the next one.",
         "gorsel": [
-          "dominoes falling",
-          "falling chart screen"
+          "dominoes",
+          "falling chart"
         ]
       },
       {
-        "ekran": "2: *Headlines*",
-        "konusma": "Reason two: headlines. One rate decision or ban rumor is enough.",
+        "ekran": "Billions in *minutes*",
+        "konusma": "It's called a liquidation cascade. Billions can vanish in minutes.",
         "gorsel": [
-          "news on phone",
-          "man reading news tablet"
+          "stock exchange",
+          "trader screens"
         ]
       },
       {
-        "ekran": "What *pros* do",
-        "konusma": "Pros keep leverage low and buy in small steps.",
+        "ekran": "The pros' *rule*",
+        "konusma": "That's why pros keep leverage low and cash ready.",
         "gorsel": [
-          "businessman laptop office bright"
+          "businessman laptop",
+          "gold bars"
         ]
       },
       {
-        "ekran": "Buy or *wait*?",
-        "konusma": "When it crashes, do you buy or wait? One word. Follow MGO Money to understand and make more money.",
+        "ekran": "Follow *MGO Money*",
+        "konusma": "Follow MGO Money to understand and make more money.",
         "gorsel": [
-          "happy man phone smiling",
-          "woman phone smiling sunny"
+          "new york skyline",
+          "businessman success"
         ]
       }
     ]
@@ -1406,82 +1403,75 @@
     "kanal": "money",
     "seri": "B",
     "muzik": "olumlu",
-    "baslik": "Income Unlocked #2: Flipping for $5K a Month #shorts",
-    "aciklama": "Income Unlocked #2: flipping second-hand items. It takes effort, but it can become a real business.",
+    "baslik": "Income Unlocked #2: Faceless YouTube Paying $5K+ #shorts",
+    "aciklama": "Income Unlocked #2: faceless YouTube channels. It takes consistency and work.",
     "etiketler": [
-      "side hustle",
-      "flipping",
-      "reselling",
+      "faceless youtube",
+      "make money online",
       "income unlocked",
+      "ai",
       "financial freedom"
     ],
-    "kapak": "FLIP IT: *$5K/MONTH*",
+    "kapak": "FACELESS YOUTUBE: *$5K/MONTH*",
     "kapak_gorsel": [
-      "man phone smiling sunny",
-      "modern living room furniture"
+      "youtube",
+      "video editing"
     ],
     "yapildi": false,
     "sahneler": [
       {
-        "ekran": "*$5K* from your phone",
-        "konusma": "Some people make five thousand dollars a month from their phone. Here's how.",
+        "ekran": "Faceless. *Paid*.",
+        "konusma": "Some people never show their face on YouTube and still get paid every month.",
         "gorsel": [
-          "man phone smiling sunny",
-          "woman phone cafe"
+          "youtube video",
+          "video editing"
         ]
       },
       {
-        "ekran": "Buy low, *sell right*",
-        "konusma": "Flipping. Buy underpriced, clean it up, sell it for what it's worth.",
+        "ekran": "Ads pay *more* here",
+        "konusma": "Ads on finance and tech videos pay some of the highest rates on the platform.",
         "gorsel": [
-          "smartphone repair desk",
-          "used furniture"
+          "money counting",
+          "laptop work"
         ]
       },
       {
-        "ekran": "50 sales × *$100*",
-        "konusma": "One hundred dollars profit, fifty sales a month.",
+        "ekran": "$10–30 per *1,000 views*",
+        "konusma": "Long finance videos can earn ten to thirty dollars per thousand views.",
+        "gorsel": [
+          "analytics dashboard",
+          "laptop chart"
+        ]
+      },
+      {
+        "ekran": "AI does the *heavy lifting*",
+        "konusma": "Pick a niche, script it, voice and edit it with AI, post on a schedule.",
+        "gorsel": [
+          "microphone podcast",
+          "video editing"
+        ]
+      },
+      {
+        "ekran": "Views become *$5K+*",
+        "konusma": "A few hundred thousand views a month can mean five thousand dollars or more.",
+        "gorsel": [
+          "luxury apartment",
+          "laptop pool"
+        ],
         "sayac": {
           "bas": 0,
           "bit": 5000,
           "on": "$",
           "son": "",
-          "etiket": "50 sales × $100 profit"
-        },
-        "gorsel": [
-          "packages boxes"
-        ]
+          "etiket": "~250K views × $20 RPM"
+        }
       },
       {
-        "ekran": "Step 1: *one* category",
-        "konusma": "Step one: pick one category, like phones or furniture.",
+        "ekran": "Follow *MGO Money*",
+        "konusma": "Follow MGO Money to understand and make more money.",
         "gorsel": [
-          "smartphones on table",
-          "wooden chair furniture"
-        ]
-      },
-      {
-        "ekran": "Step 2: *hunt* deals",
-        "konusma": "Step two: hunt for listings priced below value.",
-        "gorsel": [
-          "woman browsing phone",
-          "man phone sofa"
-        ]
-      },
-      {
-        "ekran": "Step 3: *bright* photos",
-        "konusma": "Step three: bright photos and fast replies.",
-        "gorsel": [
-          "product photography bright",
-          "smartphone camera photo"
-        ]
-      },
-      {
-        "ekran": "Phones or *furniture*?",
-        "konusma": "Phones or furniture? Comment below. Follow MGO Money to understand and make more money.",
-        "gorsel": [
-          "happy man phone smiling",
-          "woman phone smiling sunny"
+          "new york skyline",
+          "businessman success"
         ]
       }
     ]
@@ -1548,8 +1538,8 @@
         ]
       },
       {
-        "ekran": "Chips or *chocolate*?",
-        "konusma": "What shrank on you: chips or chocolate? Comment below. Follow MGO Money to understand and make more money.",
+        "ekran": "Follow *MGO Money*",
+        "konusma": "Follow MGO Money to understand and make more money.",
         "gorsel": [
           "happy man phone smiling",
           "woman phone smiling sunny"
@@ -1619,8 +1609,8 @@
         ]
       },
       {
-        "ekran": "Cut or *not*?",
-        "konusma": "Will the Fed cut rates this year? Yes or no? Follow MGO Money to understand and make more money.",
+        "ekran": "Follow *MGO Money*",
+        "konusma": "Follow MGO Money to understand and make more money.",
         "gorsel": [
           "happy man phone smiling",
           "woman phone smiling sunny"
@@ -1703,8 +1693,8 @@
         ]
       },
       {
-        "ekran": "Logos or *ads*?",
-        "konusma": "Logos or ads, what would you sell? Comment below. Follow MGO Money to understand and make more money.",
+        "ekran": "Follow *MGO Money*",
+        "konusma": "Follow MGO Money to understand and make more money.",
         "gorsel": [
           "happy man phone smiling",
           "woman phone smiling sunny"
@@ -1780,8 +1770,8 @@
         ]
       },
       {
-        "ekran": "Did *your* spending creep?",
-        "konusma": "Did your spending go up after a raise? Yes or no? Follow MGO Money to understand and make more money.",
+        "ekran": "Follow *MGO Money*",
+        "konusma": "Follow MGO Money to understand and make more money.",
         "gorsel": [
           "city skyline daytime",
           "modern office buildings blue sky"
@@ -1864,8 +1854,8 @@
         ]
       },
       {
-        "ekran": "Sen hiç *asgari* ödedin mi?",
-        "konusma": "Sen hiç asgari ödedin mi? Evet mi hayır mı, yaz. Parayı anlamak ve kazanmak için MGO Finans'ı takip et.",
+        "ekran": "Takip et: *MGO Finans*",
+        "konusma": "Evet mi hayır mı, yaz. Parayı anlamak ve kazanmak için MGO Finans'ı takip et. Parayı daha iyi anlamak ve kazanmak için MGO Finans'ı takip et.",
         "gorsel": [
           "city skyline daytime",
           "modern office buildings blue sky"

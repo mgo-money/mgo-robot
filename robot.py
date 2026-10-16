@@ -762,9 +762,7 @@ class Cizici:
         if parca:
             self._altyazi_ciz(d, parca, t)
 
-        d.rounded_rectangle([90, 1740, G - 90, 1750], radius=5, fill=(255, 255, 255, 60))
-        dolu = 90 + int((G - 180) * min(1, t / toplam_sure))
-        d.rounded_rectangle([90, 1740, max(dolu, 100), 1750], radius=5, fill=self.renk)
+        # Ilerleme cubugu yok: Shorts/Reels'in kendi cubugu var
         return img
 
     def _sayac_ciz(self, img, sahne, sahne_t, giris):
@@ -933,6 +931,8 @@ def efekt_olaylari(sahneler, sahne_baslari):
 
     ekle("vurus", 0.0)
     for i, (s, bas) in enumerate(zip(sahneler, sahne_baslari)):
+        if s.get("sayac"):
+            ekle("para", bas + 1.5)  # sayac bitince "ka-ching"
         if i > 0 and (s.get("grafik") or s.get("sayac")):
             ekle("vuus", bas - 0.2)
         istenen = s.get("efekt")
