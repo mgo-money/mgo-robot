@@ -3,10 +3,12 @@ on:
   schedule:
     - cron: "7 6 * * *"     # 09:07 TR: istatistik + Telegram sabah raporu
     - cron: "0 10 * * *"    # 13:00 TR: videolari hazirla (yayinlama yok)
-    - cron: "47 14 * * *"   # 17:47 TR: MGO Finans yayini (18:00)
-    - cron: "17 17 * * *"   # 20:17 TR: MGO Finans eksik kaldiysa tekrar
-    - cron: "47 18 * * *"   # 21:47 TR: MGO Money yayini (22:00, ABD ogleden sonra)
-    - cron: "17 21 * * *"   # 00:17 TR: MGO Money eksik kaldiysa tekrar
+    - cron: "53 13 * * *"   # 16:53 TR: MGO Finans erken yukleme (YouTube 18:00'de yayinlar)
+    - cron: "17 15 * * *"   # 18:17 TR: MGO Finans yedek (eksik kaldiysa)
+    - cron: "17 17 * * *"   # 20:17 TR: MGO Finans son yedek
+    - cron: "53 17 * * *"   # 20:53 TR: MGO Money erken yukleme (YouTube 22:00'de yayinlar)
+    - cron: "17 19 * * *"   # 22:17 TR: MGO Money yedek (eksik kaldiysa)
+    - cron: "17 21 * * *"   # 00:17 TR: MGO Money son yedek
   workflow_dispatch:
     inputs:
       mod:
@@ -34,7 +36,7 @@ jobs:
     timeout-minutes: 90
     env:
       MOD: ${{ github.event.inputs.mod || (github.event.schedule == '0 10 * * *' && 'hazirla' || (github.event.schedule == '7 6 * * *' && 'istatistik' || 'yayinla')) }}
-      KANAL: ${{ github.event.inputs.kanal || ((github.event.schedule == '47 14 * * *' || github.event.schedule == '17 17 * * *') && 'finans') || ((github.event.schedule == '47 18 * * *' || github.event.schedule == '17 21 * * *') && 'money') || '' }}
+      KANAL: ${{ github.event.inputs.kanal || ((github.event.schedule == '53 13 * * *' || github.event.schedule == '17 15 * * *' || github.event.schedule == '17 17 * * *') && 'finans') || ((github.event.schedule == '53 17 * * *' || github.event.schedule == '17 19 * * *' || github.event.schedule == '17 21 * * *') && 'money') || '' }}
       YAYIN_SAATI: ${{ github.event.inputs.yayin_saati || '' }}
       GH_TOKEN: ${{ github.token }}
       DENEME: ${{ github.event.inputs.deneme || '0' }}
