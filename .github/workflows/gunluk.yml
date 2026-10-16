@@ -92,7 +92,7 @@ jobs:
         if: env.MOD == 'telegram_test'
         run: python telegram.py test
       - name: Calistir
-        if: env.MOD == 'hazirla' || env.MOD == 'yayinla' || env.MOD == 'ig_kuru' || env.MOD == 'kanal_guncelle' || env.MOD == 'gizle'
+        if: env.MOD == 'hazirla' || env.MOD == 'yayinla' || env.MOD == 'ig_kuru' || env.MOD == 'kanal_guncelle' || env.MOD == 'gizle' || env.MOD == 'aciklama_guncelle'
         run: python gunluk.py
       - name: Durumu kaydet
         if: always() && env.MOD != 'ig_test' && env.DENEME != '1'

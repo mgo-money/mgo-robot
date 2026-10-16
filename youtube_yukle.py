@@ -242,6 +242,23 @@ def gizle(video_adi):
     mesaj(f"KANAL: {video_adi} YouTube'da gizlendi ({kayit['youtube_id']})")
 
 
+def aciklama_guncelle(video_adi):
+    """Yayinlanmis videonun YouTube basligini ve aciklamasini yeni formule gore gunceller."""
+    with open(os.path.join(KLASOR, "yuklenenler.json"), encoding="utf-8") as f:
+        kayit = next(x for x in json.load(f) if x.get("video") == video_adi and x.get("youtube_id"))
+    kanal = kayit["kanal"]
+    yt = servis(kanal)
+    v = yt.videos().list(part="snippet", id=kayit["youtube_id"]).execute()["items"][0]
+    sn = v["snippet"]
+    m = _metin(kanal, video_adi)
+    if m.get("baslik"):
+        sn["title"] = (m["baslik"] if "#shorts" in m["baslik"].lower() else m["baslik"] + " #shorts")[:100]
+    sn["description"], _ = aciklamalar(kanal, video_adi, {"etiketler": sn.get("tags", [])})
+    yt.videos().update(part="snippet", body={"id": kayit["youtube_id"], "snippet": {
+        k: sn[k] for k in ("title", "description", "categoryId", "tags", "defaultLanguage") if k in sn}}).execute()
+    mesaj(f"KANAL: {video_adi} basligi ve aciklamasi guncellendi")
+
+
 def kanal_guncelle(kanal):
     yt = servis(kanal)
     k = yt.channels().list(part="brandingSettings", mine=True).execute()["items"][0]
