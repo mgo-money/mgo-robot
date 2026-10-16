@@ -707,15 +707,15 @@
         "konusma": "Some run the whole thing from a laptop in Dubai.",
         "gorsel": [
           "dubai marina",
-          "sports car",
-          "dubai"
+          "lamborghini",
+          "supercar"
         ]
       },
       {
         "ekran": "Sales ≠ *profit*",
         "konusma": "Remember: sales aren't profit. But a great product leaves a great margin.",
         "gorsel": [
-          "businessman office",
+          "businessman laptop",
           "business success",
           "handshake"
         ]
@@ -724,9 +724,9 @@
         "ekran": "Would *you* try it?",
         "konusma": "Would you try it? Yes or no, comment below. Follow MGO Money to understand and make more money.",
         "gorsel": [
-          "sports car",
-          "luxury car",
-          "convertible"
+          "lamborghini",
+          "ferrari",
+          "supercar"
         ]
       }
     ],
@@ -751,7 +751,7 @@
       "sports car sunny dubai",
       "dubai skyline daytime sunny"
     ],
-    "yapildi": true,
+    "yapildi": false,
     "sahneler": [
       {
         "ekran": "Yılda *2 milyon $* ciro",
@@ -792,15 +792,15 @@
         "konusma": "Bu işi Dubai'den laptopla yönetenler var.",
         "gorsel": [
           "dubai marina",
-          "sports car",
-          "dubai"
+          "lamborghini",
+          "supercar"
         ]
       },
       {
         "ekran": "Ciro ≠ *kâr*",
         "konusma": "Unutma, ciro kâr değil. Ama iyi ürün iyi kâr bırakır.",
         "gorsel": [
-          "businessman office",
+          "businessman laptop",
           "business success",
           "handshake"
         ]
@@ -809,9 +809,9 @@
         "ekran": "Dener *miydin*?",
         "konusma": "Dener miydin? Yaz. Parayı anlamak ve kazanmak için MGO Finans'ı takip et.",
         "gorsel": [
-          "sports car",
-          "luxury car",
-          "convertible"
+          "lamborghini",
+          "ferrari",
+          "supercar"
         ]
       }
     ],

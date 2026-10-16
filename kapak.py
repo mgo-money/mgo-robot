@@ -29,7 +29,7 @@ MARKA = {"finans": "MGO FİNANS", "money": "MGO MONEY"}
 
 
 def mesaj(y):
-    print(">> " + y, flush=True)
+    print(("::notice::" if os.environ.get("GITHUB_ACTIONS") else "") + ">> KAPAK " + y, flush=True)
 
 
 def font(boyut):
@@ -76,14 +76,17 @@ def _anahtar():
 def pixabay_id_foto(foto_id, hedef):
     """Onayli kapak kutuphanesinden (kapak_kutuphane.json) ya da dogrudan Pixabay id ile fotograf."""
     try:
-        h = requests.get("https://pixabay.com/api/", params={"key": _anahtar(), "id": str(foto_id)},
-                         timeout=30).json()["hits"][0]
+        cevap = requests.get("https://pixabay.com/api/", params={"key": _anahtar(), "id": str(foto_id)},
+                             timeout=30)
+        h = cevap.json()["hits"][0]
         r = requests.get(h.get("largeImageURL") or h["webformatURL"], timeout=60)
         if r.ok:
             open(hedef, "wb").write(r.content)
+            mesaj(f"onayli fotograf kullanildi ({foto_id})")
             return hedef
+        mesaj(f"onayli fotograf indirilemedi ({foto_id}): {r.status_code}")
     except Exception as e:
-        mesaj(f"kapak fotografi alinamadi ({foto_id}): {e}")
+        mesaj(f"onayli fotograf alinamadi ({foto_id}): {e} {locals().get('cevap') and cevap.text[:150]}")
     return None
 
 
