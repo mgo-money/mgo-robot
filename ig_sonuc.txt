@@ -1,0 +1,8 @@
+00:07:29 Instagram (@mgo.money) icin hazirlaniyor...
+00:08:24    video bilgisi: Duration: 00:00:29.57, start: 0.000000, bitrate: 6111 kb/s | Stream #0:0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1080x1920 [SAR 1:1 DAR 9:16], 5971 kb/s, 30 fps, 30 tbr, 15360 tbn (default) | Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 131 kb/s (default)
+00:08:25    gecici link hazir (uguu)
+00:08:28    gecici link hazir (uguu)
+00:08:29    video gonderildi, Instagram isliyor...
+00:10:01 INSTAGRAM KURU TEST TAMAM: video ve kapak hazir, yayinlanmadi
+00:10:33 Instagram kontrol ornegi amplelib.com/mp4/sample-5s.mp4: {'status_code': 'FINISHED', 'status': 'FINISHED', 'id': '18124219099767988'}
+00:10:43 Instagram kontrol ornegi ket/sample/ForBiggerBlazes.mp4: {'status_code': 'ERROR', 'status': 'ERROR', 'id': '18124219408767988'}
