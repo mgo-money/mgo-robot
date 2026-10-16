@@ -844,7 +844,7 @@
     "sahneler": [
       {
         "ekran": "Bu soruyu *sorma*",
-        "konusma": "Nasıl zengin olurum? Milyarderler bunu sormaz.",
+        "konusma": "Milyarderler hangi soruyu asla sormaz? Söylüyorum: Nasıl zengin olurum?",
         "gorsel": [
           "luxury villa",
           "yacht"
@@ -918,7 +918,7 @@
     "sahneler": [
       {
         "ekran": "Bir günde *-%10*",
-        "konusma": "Bitcoin bazen bir günde yüzde on düşer. Sebep çoğu zaman haber değil.",
+        "konusma": "Bitcoin neden bir günde yüzde on çöker? Sebep haber değil, bak.",
         "grafik": "BTC"
       },
       {
@@ -988,7 +988,7 @@
     "sahneler": [
       {
         "ekran": "Yüzsüz kanal, *dolarla* kazanç",
-        "konusma": "Yüzünü hiç göstermeden YouTube'dan dolarla kazananlar var.",
+        "konusma": "Yüzünü göstermeden YouTube'dan dolar kazanmak ister misin? Bak nasıl yapılıyor.",
         "gorsel": [
           "youtube video",
           "video editing"
@@ -1068,7 +1068,7 @@
     "sahneler": [
       {
         "ekran": "Market seni *soyuyor*",
-        "konusma": "Market seni her gün soyuyor. Ve sen fark etmiyorsun.",
+        "konusma": "Market seni her gün nasıl soyuyor? Fark etmediğin yolu gösteriyorum.",
         "gorsel": [
           "supermarket shelf snacks",
           "woman shopping supermarket"
@@ -1139,7 +1139,7 @@
     "sahneler": [
       {
         "ekran": "Bir karar, *senin* cebin",
-        "konusma": "Amerika'da bir faiz kararı, senin cebini değiştirebilir.",
+        "konusma": "Amerika'daki bir faiz kararı senin cebini nasıl boşaltır? Anlatıyorum.",
         "gorsel": [
           "washington capitol daytime",
           "federal reserve building"
@@ -1207,7 +1207,7 @@
     "sahneler": [
       {
         "ekran": "Yapay zeka = *50.000 TL*",
-        "konusma": "Yapay zekayı kullanmayı bilen, ayda elli bin lira kazanabiliyor.",
+        "konusma": "Yapay zekayla ayda elli bin lira kazanmak ister misin? Bak nasıl.",
         "gorsel": [
           "laptop beach work",
           "woman laptop modern office"
@@ -1291,7 +1291,7 @@
     "sahneler": [
       {
         "ekran": "Never ask *this*",
-        "konusma": "How do I get rich? Billionaires never ask that.",
+        "konusma": "What question do billionaires never ask? This one: how do I get rich?",
         "gorsel": [
           "mansion pool",
           "yacht"
@@ -1365,7 +1365,7 @@
     "sahneler": [
       {
         "ekran": "*-10%* in one day",
-        "konusma": "Bitcoin can drop ten percent in a single day. The cause usually isn't the news.",
+        "konusma": "Why can Bitcoin crash ten percent in one day? It's not the news. Here's why.",
         "grafik": "BTC"
       },
       {
@@ -1435,7 +1435,7 @@
     "sahneler": [
       {
         "ekran": "Faceless. *Paid*.",
-        "konusma": "Some people never show their face on YouTube and still get paid every month.",
+        "konusma": "Want to make money on YouTube without ever showing your face? Here's how they do it.",
         "gorsel": [
           "youtube video",
           "video editing"
@@ -1515,7 +1515,7 @@
     "sahneler": [
       {
         "ekran": "Your store *raises prices*",
-        "konusma": "Your grocery store raises prices every day. And you don't notice.",
+        "konusma": "How does your grocery store rob you every day? Here's the trick you never notice.",
         "gorsel": [
           "supermarket shelf snacks",
           "woman shopping supermarket"
@@ -1586,7 +1586,7 @@
     "sahneler": [
       {
         "ekran": "One decision, *your* wallet",
-        "konusma": "One decision in Washington can change what's in your wallet.",
+        "konusma": "How can one decision in Washington empty your wallet? Here's how.",
         "gorsel": [
           "washington capitol daytime",
           "federal reserve building"
@@ -1657,7 +1657,7 @@
     "sahneler": [
       {
         "ekran": "AI = *$8K* a month",
-        "konusma": "People who know AI tools are making eight thousand dollars a month.",
+        "konusma": "Want to make eight thousand dollars a month with AI tools? Here's how people do it.",
         "gorsel": [
           "laptop beach work",
           "woman laptop modern office"
@@ -1735,7 +1735,7 @@
     "sahneler": [
       {
         "ekran": "Got a raise, still *broke*?",
-        "konusma": "You got a raise. So why are you still broke?",
+        "konusma": "Got a raise but still broke? Here's the reason.",
         "gorsel": [
           "young man thinking",
           "thinking man"
@@ -1818,7 +1818,7 @@
     "sahneler": [
       {
         "ekran": "Asgari ödeme *tuzağı*",
-        "konusma": "Kartında sadece asgari ödüyorsan, banka sana gülüyor.",
+        "konusma": "Kredi kartında sadece asgari mi ödüyorsun? Banka tam burada kazanıyor.",
         "gorsel": [
           "credit card payment",
           "credit card"

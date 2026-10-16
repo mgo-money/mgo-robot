@@ -9,6 +9,7 @@ KLASOR = os.path.dirname(os.path.abspath(__file__))
 # Gercek videolardan olculen konusma hizi (kelime/saniye)
 HIZ = {"money": 3.25, "finans": 1.9}
 EN_KISA, EN_UZUN = 20, 32
+ILK_SINIR = {"finans": 12, "money": 17}  # ilk cumle ~2-3 saniyede bitmeli
 DONGU = ["B", "A", "C"]  # B = Gelir Kapisi / Income Unlocked, A = Para Dersi / Money Lesson, C = Piyasa Okulu / Market School
 YASAK_SOZ = ("kesin", "kesinlikle", "garanti", "garantili", "guarantee", "guaranteed", "100%", "%100")
 
@@ -44,6 +45,11 @@ def main():
                 notlar.append("UZUN ACIKLAMA 8 PARAGRAFTAN AZ")
             if not m.get("kapak") or not m.get("kapak_gorsel"):
                 notlar.append("KAPAK YOK")
+            ilk = m["sahneler"][0].get("konusma", "") if m["sahneler"] else ""
+            if "?" not in ilk:
+                notlar.append("ILK CUMLE SORU DEGIL (basta merak sorusu + 'bak nasil' sozu olmali)")
+            if len(ilk.split()) > ILK_SINIR[kanal]:
+                notlar.append(f"ILK CUMLE UZUN (en fazla {ILK_SINIR[kanal]} kelime)")
             son = m["sahneler"][-1].get("konusma", "") if m["sahneler"] else ""
             if "MGO" not in son:
                 notlar.append("SONDA TAKIP CAGRISI YOK")
