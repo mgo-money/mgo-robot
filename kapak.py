@@ -66,6 +66,64 @@ def _uygun(h):
     return not (etiket & KAPAK_YASAK)
 
 
+def _anahtar():
+    try:
+        return open(os.path.join(KLASOR, "pixabay.txt"), encoding="utf-8-sig").read().strip()
+    except Exception:
+        return None
+
+
+def pixabay_id_foto(foto_id, hedef):
+    """Onayli kapak kutuphanesinden (kapak_kutuphane.json) ya da dogrudan Pixabay id ile fotograf."""
+    try:
+        h = requests.get("https://pixabay.com/api/", params={"key": _anahtar(), "id": str(foto_id)},
+                         timeout=30).json()["hits"][0]
+        r = requests.get(h.get("largeImageURL") or h["webformatURL"], timeout=60)
+        if r.ok:
+            open(hedef, "wb").write(r.content)
+            return hedef
+    except Exception as e:
+        mesaj(f"kapak fotografi alinamadi ({foto_id}): {e}")
+    return None
+
+
+def adaylar(aramalar, adet=4):
+    """Kapak icin aday fotograflar: numarali bir tablo (kontrol/kapak_adaylari.jpg) + liste."""
+    liste = []
+    for a in aramalar:
+        try:
+            hits = requests.get("https://pixabay.com/api/", params={
+                "key": _anahtar(), "q": a, "image_type": "photo", "safesearch": "true", "min_width": 1200,
+                "per_page": 20, "order": "popular"}, timeout=30).json().get("hits", [])
+        except Exception:
+            hits = []
+        for h in [h for h in hits if _uygun(h)][:adet]:
+            liste.append({"arama": a, "id": h["id"], "url": h["webformatURL"]})
+    kutular = []
+    for i, x in enumerate(liste):
+        try:
+            im = Image.open(__import__("io").BytesIO(requests.get(x["url"], timeout=30).content)).convert("RGB")
+            o = max(270 / im.width, 480 / im.height)
+            im = im.resize((int(im.width * o) + 1, int(im.height * o) + 1))
+            l, t = (im.width - 270) // 2, (im.height - 480) // 2
+            im = im.crop((l, t, l + 270, t + 480))
+            d = ImageDraw.Draw(im)
+            d.rectangle([0, 0, 70, 50], fill=(0, 0, 0))
+            d.text((8, 6), str(i), font=font(40), fill=(255, 255, 0))
+            kutular.append(im)
+        except Exception:
+            kutular.append(Image.new("RGB", (270, 480)))
+    sutun = 8
+    satir = (len(kutular) + sutun - 1) // sutun
+    tablo = Image.new("RGB", (270 * sutun, 480 * max(1, satir)))
+    for i, k in enumerate(kutular):
+        tablo.paste(k, ((i % sutun) * 270, (i // sutun) * 480))
+    os.makedirs(os.path.join(KLASOR, "kontrol"), exist_ok=True)
+    tablo.save(os.path.join(KLASOR, "kontrol", "kapak_adaylari.jpg"), quality=80)
+    json.dump(liste, open(os.path.join(KLASOR, "kontrol", "kapak_adaylari.json"), "w"), indent=1)
+    mesaj(f"{len(liste)} aday hazir")
+
+
 def _puan(yol):
     """Parlak, canli ve net fotograflar one cikar (karanlik kapak istemiyoruz)."""
     from PIL import ImageStat
@@ -153,6 +211,8 @@ def _satirlara_bol(kelimeler, f, genislik, ciz):
 def kapak_yap(kanal, metin, cikis, foto=None):
     yazi = metin.get("kapak") or metin.get("baslik", "").replace("#shorts", "").replace("#Shorts", "").strip()
     seri = metin.get("seri", "A")
+    if not foto and metin.get("kapak_foto"):
+        foto = pixabay_id_foto(metin["kapak_foto"], os.path.join(KLASOR, "gecici_kapak.jpg"))
     if not foto:
         aramalar = list(metin.get("kapak_gorsel") or [])
         if not aramalar:
@@ -257,4 +317,7 @@ def ornek():
 
 
 if __name__ == "__main__":
-    ornek()
+    if len(sys.argv) > 1 and sys.argv[1] == "aday":
+        adaylar([a.strip() for a in os.environ.get("ARAMALAR", "").split(",") if a.strip()])
+    else:
+        ornek()

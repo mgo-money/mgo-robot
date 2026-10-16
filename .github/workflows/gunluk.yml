@@ -83,6 +83,11 @@ jobs:
       - name: Kapak ornekleri
         if: env.MOD == 'kapak_test'
         run: python kapak.py
+      - name: Kapak adaylari
+        if: env.MOD == 'kapak_aday'
+        env:
+          ARAMALAR: ${{ github.event.inputs.video }}
+        run: python kapak.py aday
       - name: Telegram testi
         if: env.MOD == 'telegram_test'
         run: python telegram.py test
