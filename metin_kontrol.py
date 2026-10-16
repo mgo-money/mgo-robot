@@ -40,6 +40,8 @@ def main():
             if any(re.search(r"(?<!\w)" + re.escape(k) + r"(?!\w)", tum) for k in YASAK_SOZ):
                 notlar.append("KESINLIK SOZU VAR (kesin/garanti)")
             onceki = seri
+            if len((m.get("uzun_aciklama") or "").split()) < 100:
+                notlar.append("UZUN ACIKLAMA YOK/KISA")
             if not m.get("kapak") or not m.get("kapak_gorsel"):
                 notlar.append("KAPAK YOK")
             son = m["sahneler"][-1].get("konusma", "") if m["sahneler"] else ""
