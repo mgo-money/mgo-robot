@@ -649,84 +649,6 @@
   },
   {
     "id": "015",
-    "kanal": "finans",
-    "seri": "B",
-    "muzik": "olumlu",
-    "baslik": "Gelir Kapısı #1: Stoksuz E-Ticaretle Milyonlar #shorts",
-    "aciklama": "Gelir Kapısı #1: Dropshipping, yani stoksuz e-ticaret nasıl çalışır? Ciro kâr değildir; emek ve doğru ürün ister.",
-    "etiketler": [
-      "dropshipping",
-      "e-ticaret",
-      "gelir kapısı",
-      "dubai",
-      "finansal özgürlük"
-    ],
-    "kapak": "STOKSUZ E-TİCARETLE *2 MİLYON $*",
-    "kapak_gorsel": [
-      "sports car sunny dubai",
-      "dubai skyline daytime sunny"
-    ],
-    "yapildi": true,
-    "sahneler": [
-      {
-        "ekran": "Yılda *2 milyon $* ciro",
-        "konusma": "Stoğu yok, deposu yok. Yine de yılda milyonlarca dolar ciro yapanlar var.",
-        "sayac": {
-          "bas": 0,
-          "bit": 2000000,
-          "on": "$",
-          "son": "",
-          "etiket": "yıllık ciro"
-        },
-        "gorsel": [
-          "dubai skyline daytime sunny",
-          "dubai marina daytime"
-        ]
-      },
-      {
-        "ekran": "Adı: *Dropshipping*",
-        "konusma": "Adı dropshipping. Ürünü sen satarsın, tedarikçi gönderir.",
-        "gorsel": [
-          "ecommerce laptop online store",
-          "package delivery door"
-        ]
-      },
-      {
-        "ekran": "Sen sadece *satarsın*",
-        "konusma": "Sen sadece doğru ürünü bulur, reklamını yaparsın.",
-        "gorsel": [
-          "woman laptop bright apartment",
-          "man laptop pool villa sunny"
-        ]
-      },
-      {
-        "ekran": "*Dubai'den* yönetenler",
-        "konusma": "Bu işi Dubai'den laptopla yönetenler var.",
-        "gorsel": [
-          "dubai marina daytime",
-          "sports car sunny road"
-        ]
-      },
-      {
-        "ekran": "Ciro ≠ *kâr*",
-        "konusma": "Unutma, ciro kâr değil. Ama iyi ürün iyi kâr bırakır.",
-        "gorsel": [
-          "businessman laptop office bright",
-          "rooftop terrace city daytime"
-        ]
-      },
-      {
-        "ekran": "Dener *miydin*?",
-        "konusma": "Dener miydin? Yaz. Parayı anlamak ve kazanmak için MGO Finans'ı takip et.",
-        "gorsel": [
-          "sports car sunny",
-          "man phone smiling sunny"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "015",
     "kanal": "money",
     "seri": "B",
     "muzik": "olumlu",
@@ -757,51 +679,143 @@
           "etiket": "yearly sales"
         },
         "gorsel": [
-          "dubai skyline daytime sunny",
-          "dubai marina daytime"
+          "dubai skyline",
+          "dubai city",
+          "skyscrapers sunny"
         ]
       },
       {
         "ekran": "It's *dropshipping*",
         "konusma": "It's called dropshipping. You sell the product, the supplier ships it.",
         "gorsel": [
-          "ecommerce laptop online store",
-          "package delivery door"
+          "online shopping",
+          "delivery package",
+          "ecommerce"
         ]
       },
       {
         "ekran": "You just *sell*",
         "konusma": "Your job: find a winning product and run the ads.",
         "gorsel": [
-          "woman laptop bright apartment",
-          "man laptop pool villa sunny"
+          "laptop work",
+          "businesswoman laptop",
+          "laptop pool"
         ]
       },
       {
         "ekran": "Run it from *Dubai*",
         "konusma": "Some run the whole thing from a laptop in Dubai.",
         "gorsel": [
-          "dubai marina daytime",
-          "sports car sunny road"
+          "dubai marina",
+          "sports car",
+          "dubai"
         ]
       },
       {
         "ekran": "Sales ≠ *profit*",
         "konusma": "Remember: sales aren't profit. But a great product leaves a great margin.",
         "gorsel": [
-          "businessman laptop office bright",
-          "rooftop terrace city daytime"
+          "businessman office",
+          "business success",
+          "handshake"
         ]
       },
       {
         "ekran": "Would *you* try it?",
         "konusma": "Would you try it? Yes or no, comment below. Follow MGO Money to understand and make more money.",
         "gorsel": [
-          "sports car sunny",
-          "man phone smiling sunny"
+          "sports car",
+          "luxury car",
+          "convertible"
         ]
       }
-    ]
+    ],
+    "kapak_foto": 7148771
+  },
+  {
+    "id": "015",
+    "kanal": "finans",
+    "seri": "B",
+    "muzik": "olumlu",
+    "baslik": "Gelir Kapısı #1: Stoksuz E-Ticaretle Milyonlar #shorts",
+    "aciklama": "Gelir Kapısı #1: Dropshipping, yani stoksuz e-ticaret nasıl çalışır? Ciro kâr değildir; emek ve doğru ürün ister.",
+    "etiketler": [
+      "dropshipping",
+      "e-ticaret",
+      "gelir kapısı",
+      "dubai",
+      "finansal özgürlük"
+    ],
+    "kapak": "STOKSUZ E-TİCARETLE *2 MİLYON $*",
+    "kapak_gorsel": [
+      "sports car sunny dubai",
+      "dubai skyline daytime sunny"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "Yılda *2 milyon $* ciro",
+        "konusma": "Stoğu yok, deposu yok. Yine de yılda milyonlarca dolar ciro yapanlar var.",
+        "sayac": {
+          "bas": 0,
+          "bit": 2000000,
+          "on": "$",
+          "son": "",
+          "etiket": "yıllık ciro"
+        },
+        "gorsel": [
+          "dubai skyline",
+          "dubai city",
+          "skyscrapers sunny"
+        ]
+      },
+      {
+        "ekran": "Adı: *Dropshipping*",
+        "konusma": "Adı dropshipping. Ürünü sen satarsın, tedarikçi gönderir.",
+        "gorsel": [
+          "online shopping",
+          "delivery package",
+          "ecommerce"
+        ]
+      },
+      {
+        "ekran": "Sen sadece *satarsın*",
+        "konusma": "Sen sadece doğru ürünü bulur, reklamını yaparsın.",
+        "gorsel": [
+          "laptop work",
+          "businesswoman laptop",
+          "laptop pool"
+        ]
+      },
+      {
+        "ekran": "*Dubai'den* yönetenler",
+        "konusma": "Bu işi Dubai'den laptopla yönetenler var.",
+        "gorsel": [
+          "dubai marina",
+          "sports car",
+          "dubai"
+        ]
+      },
+      {
+        "ekran": "Ciro ≠ *kâr*",
+        "konusma": "Unutma, ciro kâr değil. Ama iyi ürün iyi kâr bırakır.",
+        "gorsel": [
+          "businessman office",
+          "business success",
+          "handshake"
+        ]
+      },
+      {
+        "ekran": "Dener *miydin*?",
+        "konusma": "Dener miydin? Yaz. Parayı anlamak ve kazanmak için MGO Finans'ı takip et.",
+        "gorsel": [
+          "sports car",
+          "luxury car",
+          "convertible"
+        ]
+      }
+    ],
+    "kapak_foto": 8907689
   },
   {
     "id": "008",

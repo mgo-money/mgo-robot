@@ -277,7 +277,7 @@ def kapak_yap(kanal, metin, cikis, foto=None):
             etiket += f" #{n.group(1)}"
     f_et = font(64)
     eg = ciz.textlength(etiket, font=f_et)
-    ust = max(330, 760 - toplam // 2)
+    ust = 370  # yazi ustte; fotograftaki ana konu (araba, kisi) altta gorunsun
     ciz.rounded_rectangle([(G - eg) / 2 - 34, ust - 120, (G + eg) / 2 + 34, ust - 30], 18, fill=renk)
     ciz.text((G / 2, ust - 75), etiket, font=f_et, fill=BEYAZ, anchor="mm")
 
