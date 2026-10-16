@@ -663,11 +663,10 @@
     ],
     "kapak": "STOKSUZ E-TİCARETLE *2 MİLYON $*",
     "kapak_gorsel": [
-      "dubai skyline luxury",
-      "luxury sports car dubai",
-      "dubai marina yacht"
+      "sports car sunny dubai",
+      "dubai skyline daytime sunny"
     ],
-    "yapildi": true,
+    "yapildi": false,
     "sahneler": [
       {
         "ekran": "Yılda *2 milyon $* ciro",
@@ -680,7 +679,7 @@
           "etiket": "yıllık ciro"
         },
         "gorsel": [
-          "dubai skyline luxury",
+          "dubai skyline daytime sunny",
           "dubai marina daytime"
         ]
       },
@@ -696,31 +695,31 @@
         "ekran": "Sen sadece *satarsın*",
         "konusma": "Sen sadece doğru ürünü bulur, reklamını yaparsın.",
         "gorsel": [
-          "woman laptop luxury apartment",
-          "man laptop pool villa"
+          "woman laptop bright apartment",
+          "man laptop pool villa sunny"
         ]
       },
       {
-        "ekran": "*Dubai*'den yönetenler",
+        "ekran": "*Dubai'den* yönetenler",
         "konusma": "Bu işi Dubai'den laptopla yönetenler var.",
         "gorsel": [
           "dubai marina daytime",
-          "luxury car dubai"
+          "sports car sunny road"
         ]
       },
       {
         "ekran": "Ciro ≠ *kâr*",
         "konusma": "Unutma, ciro kâr değil. Ama iyi ürün iyi kâr bırakır.",
         "gorsel": [
-          "luxury restaurant table",
-          "businessman success sunny"
+          "businessman laptop office bright",
+          "rooftop terrace city daytime"
         ]
       },
       {
         "ekran": "Dener *miydin*?",
         "konusma": "Dener miydin? Yaz. Parayı anlamak ve kazanmak için MGO Finans'ı takip et.",
         "gorsel": [
-          "luxury sports car",
+          "sports car sunny",
           "man phone smiling sunny"
         ]
       }
@@ -742,8 +741,8 @@
     ],
     "kapak": "NO STOCK. *$2M* IN SALES",
     "kapak_gorsel": [
-      "dubai skyline daytime sunny",
-      "sports car sunny dubai"
+      "sports car sunny dubai",
+      "dubai skyline daytime sunny"
     ],
     "yapildi": false,
     "sahneler": [
@@ -790,8 +789,8 @@
         "ekran": "Sales ≠ *profit*",
         "konusma": "Remember: sales aren't profit. But a great product leaves a great margin.",
         "gorsel": [
-          "luxury restaurant daytime terrace",
-          "businessman success sunny"
+          "businessman laptop office bright",
+          "rooftop terrace city daytime"
         ]
       },
       {
