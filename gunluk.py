@@ -34,6 +34,23 @@ def _yeniden_ac(kanal):
         json.dump(m, f, ensure_ascii=False, indent=2)
 
 
+def ayni_metni_ac(kanal, video):
+    """Video dosyasi kaybolduysa (or. YouTube'a yuklendi, Instagram kaldi) ayni metni tekrar sirabasi yapar."""
+    vid_id = os.path.splitext(video)[0].split("_", 1)[-1]
+    yol = os.path.join(KLASOR, "metinler.json")
+    with open(yol, encoding="utf-8") as f:
+        m = json.load(f)
+    hedef = next((e for e in m if e["kanal"] == kanal and e["id"] == vid_id), None)
+    if not hedef:
+        return
+    m.remove(hedef)
+    hedef["yapildi"] = False
+    ilk = next((i for i, e in enumerate(m) if e["kanal"] == kanal and not e.get("yapildi")), len(m))
+    m.insert(ilk, hedef)
+    with open(yol, "w", encoding="utf-8") as f:
+        json.dump(m, f, ensure_ascii=False, indent=2)
+
+
 def video_yap(kanal, deneme=2, uyariyi_kabul=False):
     for i in range(deneme):
         once = {p: os.path.getmtime(p) for p in glob.glob(os.path.join(KLASOR, "videolar", f"{kanal}_*.mp4"))}
@@ -156,7 +173,7 @@ def kontrol_gorseli(video_yolu, hedef):
     return round(sure, 1)
 
 
-def hazirla(kanallar):
+def hazirla(kanallar, zorla=False):
     import shutil
     tarih = bugun().isoformat()
     # 14 gunden eski kontrol gorsellerini temizle
@@ -169,7 +186,7 @@ def hazirla(kanallar):
     for kanal in kanallar:
         SORUNLAR.clear()
         h = json_oku(f"hazir_{kanal}.json", {}) or {}
-        if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and h.get("tarih") == tarih and h.get("video"):
+        if not zorla and os.environ.get("GITHUB_EVENT_NAME") == "schedule" and h.get("tarih") == tarih and h.get("video"):
             mesaj(f"{kanal}: bugunun videosu zaten hazir ({h['video']}), tekrar yapilmadi")
             continue
         v = video_yap(kanal)
@@ -280,8 +297,9 @@ def yayinla(kanallar=KANALLAR):
             durum["youtube"][kanal] = "HATA (video yapilamadi)"
             continue
         if not hazir_simdi and not artifact_indir(kanal):
-            mesaj(f"{kanal}: hazir video indirilemedi, yeniden yapiliyor")
-            hazirla([kanal])
+            mesaj(f"{kanal}: hazir video indirilemedi, ayni metinden yeniden yapiliyor")
+            ayni_metni_ac(kanal, h["video"])
+            hazirla([kanal], zorla=True)
             h = json_oku(f"hazir_{kanal}.json", {}) or {}
             if not h.get("video"):
                 durum["youtube"][kanal] = "HATA (video yapilamadi)"
@@ -304,6 +322,11 @@ def yayinla(kanallar=KANALLAR):
         hazir[kanal] = v
     if hazir:
         bekle = (yayin - dt.datetime.now(TR)).total_seconds()
+        if bekle > 45 * 60:
+            # Cok erken: beklersek GitHub 90 dk sinirina takilir. Instagram'i yayin sonrasi yedek calisma yukler.
+            mesaj(f"Instagram yayin saatine {int(bekle // 60)} dk var; yedek calismaya birakildi")
+            json_yaz("son_durum.json", durum)
+            return
         if bekle > 0:
             mesaj(f"Instagram icin {int(bekle // 60)} dakika bekleniyor...")
             time.sleep(bekle)

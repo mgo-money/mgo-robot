@@ -3,10 +3,10 @@ on:
   schedule:
     - cron: "7 6 * * *"     # 09:07 TR: istatistik + Telegram sabah raporu
     - cron: "0 10 * * *"    # 13:00 TR: videolari hazirla (yayinlama yok)
-    - cron: "53 13 * * *"   # 16:53 TR: MGO Finans erken yukleme (YouTube 18:00'de yayinlar)
+    - cron: "23 14 * * *"   # 17:23 TR: MGO Finans yukleme (YouTube 18:00 planli, Instagram 18:00 da)
     - cron: "17 15 * * *"   # 18:17 TR: MGO Finans yedek (eksik kaldiysa)
     - cron: "17 17 * * *"   # 20:17 TR: MGO Finans son yedek
-    - cron: "53 17 * * *"   # 20:53 TR: MGO Money erken yukleme (YouTube 22:00'de yayinlar)
+    - cron: "23 18 * * *"   # 21:23 TR: MGO Money yukleme (YouTube 22:00 planli, Instagram 22:00 da)
     - cron: "17 19 * * *"   # 22:17 TR: MGO Money yedek (eksik kaldiysa)
     - cron: "17 20 * * *"   # 23:17 TR: MGO Money son yedek (gece yarisindan once!)
   workflow_dispatch:
@@ -36,7 +36,7 @@ jobs:
     timeout-minutes: 90
     env:
       MOD: ${{ github.event.inputs.mod || (github.event.schedule == '0 10 * * *' && 'hazirla' || (github.event.schedule == '7 6 * * *' && 'istatistik' || 'yayinla')) }}
-      KANAL: ${{ github.event.inputs.kanal || ((github.event.schedule == '53 13 * * *' || github.event.schedule == '17 15 * * *' || github.event.schedule == '17 17 * * *') && 'finans') || ((github.event.schedule == '53 17 * * *' || github.event.schedule == '17 19 * * *' || github.event.schedule == '17 20 * * *') && 'money') || '' }}
+      KANAL: ${{ github.event.inputs.kanal || ((github.event.schedule == '23 14 * * *' || github.event.schedule == '17 15 * * *' || github.event.schedule == '17 17 * * *') && 'finans') || ((github.event.schedule == '23 18 * * *' || github.event.schedule == '17 19 * * *' || github.event.schedule == '17 20 * * *') && 'money') || '' }}
       YAYIN_SAATI: ${{ github.event.inputs.yayin_saati || '' }}
       GH_TOKEN: ${{ github.token }}
       DENEME: ${{ github.event.inputs.deneme || '0' }}
@@ -110,7 +110,7 @@ jobs:
           git add -A kontrol fontlar 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "$MOD $TARIH" && git pull --rebase -X theirs && git push)
       - name: Video sakla (money)
-        if: env.MOD == 'hazirla' && hashFiles('cikti/money/*.mp4') != ''
+        if: always() && (env.MOD == 'hazirla' || env.MOD == 'yayinla') && hashFiles('cikti/money/*.mp4') != ''
         uses: actions/upload-artifact@v4
         with:
           name: hazir-${{ env.TARIH }}-money
@@ -118,7 +118,7 @@ jobs:
           retention-days: 3
           overwrite: true
       - name: Video sakla (finans)
-        if: env.MOD == 'hazirla' && hashFiles('cikti/finans/*.mp4') != ''
+        if: always() && (env.MOD == 'hazirla' || env.MOD == 'yayinla') && hashFiles('cikti/finans/*.mp4') != ''
         uses: actions/upload-artifact@v4
         with:
           name: hazir-${{ env.TARIH }}-finans
