@@ -407,7 +407,11 @@ YASAK_ETIKETLER = {"bitcoin", "crypto", "cryptocurrency", "blockchain", "euro", 
                    "koruna", "krone", "kronor", "india", "indian",
                    "australian", "australia", "canadian", "aud", "cad", "costume", "vintage", "retro",
                    "dance", "dancing", "dancer", "escalator", "pushpin", "pushpins", "thumbtack", "thumbtacks",
-                   "carnival", "halloween", "fur", "traffic", "nightlife", "night", "darkness"}
+                   "carnival", "halloween", "fur", "traffic", "nightlife", "night", "darkness",
+                   "vaccine", "covid", "coronavirus", "virus", "syringe", "injection", "medical", "medicine",
+                   "hospital", "pandemic", "mask", "snow", "winter", "cartoon", "animation", "animated",
+                   "illustration", "anime", "drawing", "korea", "korean", "seoul", "chinese", "china",
+                   "makeup", "cosmetics", "lipstick", "military", "soldier", "war", "protest", "funeral"}
 
 
 def kare_parlakliklari(video_yolu, saniyeler):
@@ -509,6 +513,17 @@ def foto_parlakligi(yol):
 
 
 def arka_plan_bul(arama, gerekli_sure, bu_videoda):
+    """Arama tam haliyle bulunamazsa kelime azaltilarak (en az 2 kelime) tekrar denenir."""
+    kelimeler = arama.split()
+    denenecek = [arama] + [" ".join(kelimeler[:n]) for n in range(len(kelimeler) - 1, 1, -1)]
+    for a in denenecek:
+        k = _arka_plan_bul(a, gerekli_sure, bu_videoda)
+        if k:
+            return k
+    return None
+
+
+def _arka_plan_bul(arama, gerekli_sure, bu_videoda):
     """Konuya uygun arka plan: once etiketi eslesen video, yoksa hareketlendirilmis fotograf."""
     anahtar = pixabay_anahtari()
     if not anahtar or not arama:
@@ -1016,7 +1031,7 @@ def video_yap(kanal_kodu, metin, ses_yolu, hiza, video_yolu):
             parca_sureleri.append(y - x)
         bulunan = [k for k in sahne_klipleri if k]
         if not bulunan:  # hic bulunamazsa genel bir finans gorseli
-            for genel in ["money", "finance", "city skyline"]:
+            for genel in ["businessman laptop", "luxury car", "modern office", "success"]:
                 k = arka_plan_bul(genel, sure, bu_videoda)
                 if k:
                     bulunan = [k]
