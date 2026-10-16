@@ -562,452 +562,6 @@
     ]
   },
   {
-    "id": "008",
-    "kanal": "finans",
-    "seri": "A",
-    "muzik": "merak",
-    "baslik": "Munger'ın Kuralı: Bu Soruyu Asla Sorma #shorts",
-    "aciklama": "Charlie Munger'ın tersine çevirme kuralı: zengin olmak için önce seni fakir yapacak hatalardan kaç.",
-    "etiketler": [
-      "charlie munger",
-      "warren buffett",
-      "zengin zihniyeti",
-      "para dersi",
-      "finansal özgürlük"
-    ],
-    "kapak": "BU SORUYU *SORMA*",
-    "kapak_gorsel": [
-      "luxury sports car",
-      "luxury villa pool"
-    ],
-    "yapildi": false,
-    "sahneler": [
-      {
-        "ekran": "Bu soruyu *sorma*",
-        "konusma": "Nasıl zengin olurum? Bu soruyu sorma. Milyarderler tersini sorar.",
-        "gorsel": [
-          "luxury villa pool",
-          "luxury sports car"
-        ]
-      },
-      {
-        "ekran": "Munger: *Tersine çevir*",
-        "konusma": "Buffett'ın ortağı Munger'ın kuralı: tersine çevir.",
-        "gorsel": [
-          "old businessman thinking",
-          "man thinking office window"
-        ]
-      },
-      {
-        "ekran": "Beni ne *fakir* yapar?",
-        "konusma": "Beni ne fakir yapar? Önce bunu sor.",
-        "gorsel": [
-          "empty wallet hand",
-          "man counting receipts"
-        ]
-      },
-      {
-        "ekran": "Borç, FOMO, *panik*",
-        "konusma": "Fazla borç, herkesin koştuğuna koşmak, panikle satmak.",
-        "gorsel": [
-          "credit cards pile",
-          "shopping bags credit card"
-        ]
-      },
-      {
-        "ekran": "Sonra *uzak dur*",
-        "konusma": "Sonra bunlardan uzak dur. Zenginlik, hatadan kaçınmakla başlar.",
-        "gorsel": [
-          "businessman success sunny",
-          "man walking city sunny"
-        ]
-      },
-      {
-        "ekran": "Seni hangisi *yakar*?",
-        "konusma": "Seni hangisi yakar: borç mu, FOMO mu? Tek kelime yaz. Yarın: Bitcoin neden bir günde çöker?",
-        "gorsel": [
-          "happy man phone smiling",
-          "woman phone smiling sunny"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "012",
-    "kanal": "finans",
-    "seri": "C",
-    "muzik": "gerilim",
-    "baslik": "Bitcoin Bir Günde Neden %10 Çöker? #shorts",
-    "aciklama": "Piyasa Okulu: Bitcoin'in bir günde sert düşmesinin iki büyük sebebi. Eğitim amaçlıdır, yatırım tavsiyesi değildir.",
-    "etiketler": [
-      "bitcoin",
-      "kripto",
-      "piyasa okulu",
-      "kaldıraç",
-      "borsa"
-    ],
-    "kapak": "BİTCOİN BİR GÜNDE *%10*",
-    "kapak_gorsel": [
-      "bitcoin coin",
-      "trader screens charts"
-    ],
-    "yapildi": false,
-    "sahneler": [
-      {
-        "ekran": "Bir günde *%10* düşüş",
-        "konusma": "Bitcoin bazen bir günde yüzde on düşer. Peki neden?",
-        "grafik": "BTC"
-      },
-      {
-        "ekran": "1: *Kaldıraç*",
-        "konusma": "Birincisi kaldıraç. Borçla işlem yapanların pozisyonu zorla kapanır.",
-        "gorsel": [
-          "trader screens charts",
-          "stock chart screen"
-        ]
-      },
-      {
-        "ekran": "Zincirleme *satış*",
-        "konusma": "Bu satışlar fiyatı düşürür, düşüş yeni satışları tetikler.",
-        "gorsel": [
-          "dominoes falling",
-          "falling chart screen"
-        ]
-      },
-      {
-        "ekran": "2: *Haber*",
-        "konusma": "İkincisi haberler. Faiz ya da yasak haberi tek başına yeter.",
-        "gorsel": [
-          "news on phone",
-          "man reading news tablet"
-        ]
-      },
-      {
-        "ekran": "Profesyoneller *ne yapar*?",
-        "konusma": "Profesyoneller kaldıracı düşük tutar, parayı kademeli koyar.",
-        "gorsel": [
-          "businessman laptop office bright"
-        ]
-      },
-      {
-        "ekran": "Sen *ne yaparsın*?",
-        "konusma": "Düşüşte sen ne yaparsın: alır mısın, bekler misin? Yaz. Yarın: Gelir Kapısı iki.",
-        "gorsel": [
-          "happy man phone smiling",
-          "woman phone smiling sunny"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "011",
-    "kanal": "finans",
-    "seri": "B",
-    "muzik": "olumlu",
-    "baslik": "Gelir Kapısı #2: Al-Sat ile Ayda 30.000 TL #shorts",
-    "aciklama": "Gelir Kapısı #2: İkinci el al-sat ile ek gelir. Emek ister ama işe dönüşebilir.",
-    "etiketler": [
-      "ek gelir",
-      "al sat",
-      "ikinci el",
-      "gelir kapısı",
-      "finansal özgürlük"
-    ],
-    "kapak": "AL-SAT İLE *30.000 TL*",
-    "kapak_gorsel": [
-      "man phone smiling sunny",
-      "modern living room furniture"
-    ],
-    "yapildi": false,
-    "sahneler": [
-      {
-        "ekran": "Telefonla *30.000 TL*",
-        "konusma": "Ayda otuz bin lirayı telefonundan kazananlar var. Nasıl mı?",
-        "gorsel": [
-          "man phone smiling sunny",
-          "woman phone cafe"
-        ]
-      },
-      {
-        "ekran": "Ucuza al, *değerinde* sat",
-        "konusma": "İkinci el al-sat. Ucuza al, temizle, değerinde sat.",
-        "gorsel": [
-          "smartphone repair desk",
-          "used furniture"
-        ]
-      },
-      {
-        "ekran": "15 satış × *2.000 TL*",
-        "konusma": "Ürün başı iki bin lira kâr, ayda on beş satış.",
-        "sayac": {
-          "bas": 0,
-          "bit": 30000,
-          "on": "₺",
-          "son": "",
-          "etiket": "15 satış × 2.000 ₺ kâr"
-        },
-        "gorsel": [
-          "packages boxes"
-        ]
-      },
-      {
-        "ekran": "1: *Tek* alan seç",
-        "konusma": "Bir: tek bir alan seç, telefon ya da mobilya.",
-        "gorsel": [
-          "smartphones on table",
-          "wooden chair furniture"
-        ]
-      },
-      {
-        "ekran": "2: *Fırsatı* yakala",
-        "konusma": "İki: fiyatın altındaki ilanları yakala.",
-        "gorsel": [
-          "woman browsing phone",
-          "man phone sofa"
-        ]
-      },
-      {
-        "ekran": "3: *Güzel* fotoğraf",
-        "konusma": "Üç: aydınlık fotoğrafla sat.",
-        "gorsel": [
-          "product photography bright",
-          "smartphone camera photo"
-        ]
-      },
-      {
-        "ekran": "Telefon mu *mobilya* mı?",
-        "konusma": "Telefon mu, mobilya mı? Yaz. Yarın: market seni nasıl soyuyor?",
-        "gorsel": [
-          "happy man phone smiling",
-          "woman phone smiling sunny"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "007",
-    "kanal": "finans",
-    "seri": "A",
-    "muzik": "merak",
-    "baslik": "Market Seni Her Gün Soyuyor: Gizli Zam #shorts",
-    "aciklama": "Paketler küçülüyor, fiyat aynı kalıyor: gizli zam nedir ve nasıl fark edilir?",
-    "etiketler": [
-      "gizli zam",
-      "enflasyon",
-      "market",
-      "para dersi",
-      "tasarruf"
-    ],
-    "kapak": "PAKET KÜÇÜLDÜ, FİYAT *AYNI!*",
-    "kapak_gorsel": [
-      "chocolate bar package",
-      "supermarket shelf snacks"
-    ],
-    "yapildi": false,
-    "sahneler": [
-      {
-        "ekran": "Market seni *soyuyor*",
-        "konusma": "Market seni her gün soyuyor. Ve sen fark etmiyorsun.",
-        "gorsel": [
-          "supermarket shelf snacks",
-          "woman shopping supermarket"
-        ]
-      },
-      {
-        "ekran": "Paket *küçülüyor*",
-        "konusma": "Paket küçülüyor, fiyat aynı kalıyor.",
-        "gorsel": [
-          "chocolate bar package",
-          "snack packages"
-        ]
-      },
-      {
-        "ekran": "Adı: *gizli zam*",
-        "konusma": "Bunun adı gizli zam.",
-        "gorsel": [
-          "supermarket price tag",
-          "grocery shelf"
-        ]
-      },
-      {
-        "ekran": "Aslında *%11* zam",
-        "konusma": "Yüzde on az ürün, aynı fiyat. Aslında yüzde on bir zam.",
-        "gorsel": [
-          "chocolate bar",
-          "kitchen scale food"
-        ]
-      },
-      {
-        "ekran": "*Kilo fiyatına* bak",
-        "konusma": "Çözüm: raftaki kilo fiyatına bak.",
-        "gorsel": [
-          "price label shelf",
-          "woman reading label supermarket"
-        ]
-      },
-      {
-        "ekran": "Çikolata mı *deterjan* mı?",
-        "konusma": "Sen hangisinde fark ettin: çikolata mı, deterjan mı? Yaz. Yarın: Fed kararı cebini nasıl vurur?",
-        "gorsel": [
-          "happy man phone smiling",
-          "woman phone smiling sunny"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "013",
-    "kanal": "finans",
-    "seri": "C",
-    "muzik": "haber",
-    "baslik": "Fed Faiz Kararı Cebini Nasıl Etkiler? #shorts",
-    "aciklama": "Piyasa Okulu: Amerika'daki faiz kararı dolar, borsa ve Bitcoin'i nasıl etkiler? Eğitim amaçlıdır, yatırım tavsiyesi değildir.",
-    "etiketler": [
-      "fed",
-      "faiz",
-      "dolar",
-      "piyasa okulu",
-      "borsa"
-    ],
-    "kapak": "FED KARARI *CEBİNİ* VURUR",
-    "kapak_gorsel": [
-      "washington capitol daytime",
-      "stock market chart screen"
-    ],
-    "yapildi": false,
-    "sahneler": [
-      {
-        "ekran": "Bir karar, *senin* cebin",
-        "konusma": "Amerika'da bir faiz kararı, senin cebini değiştirebilir.",
-        "gorsel": [
-          "washington capitol daytime",
-          "federal reserve building"
-        ]
-      },
-      {
-        "ekran": "Faiz ↑ = Dolar *↑*",
-        "konusma": "Fed faizi artırırsa dolar genelde güçlenir.",
-        "grafik": "DOLAR"
-      },
-      {
-        "ekran": "İthal ürün *pahalanır*",
-        "konusma": "Dolar güçlenince bizde ithal ürünler pahalanır.",
-        "gorsel": [
-          "electronics store phones",
-          "supermarket shelf"
-        ]
-      },
-      {
-        "ekran": "Faiz ↓ = Borsa *↑*",
-        "konusma": "Faiz inerse borsa ve Bitcoin genelde sevinir.",
-        "gorsel": [
-          "stock chart screen",
-          "bitcoin coin"
-        ]
-      },
-      {
-        "ekran": "Piyasa *önceden* fiyatlar",
-        "konusma": "Ama her zaman değil. Piyasa beklentiyi önceden fiyatlar.",
-        "gorsel": [
-          "trader screens charts",
-          "businessman newspaper"
-        ]
-      },
-      {
-        "ekran": "Faiz *iner mi*?",
-        "konusma": "Sence Fed bu yıl faizi indirir mi? Evet mi hayır mı? Yarın: Gelir Kapısı üç.",
-        "gorsel": [
-          "happy man phone smiling",
-          "woman phone smiling sunny"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "014",
-    "kanal": "finans",
-    "seri": "B",
-    "muzik": "olumlu",
-    "baslik": "Gelir Kapısı #3: Yapay Zekayla Ayda 50.000 TL #shorts",
-    "aciklama": "Gelir Kapısı #3: Yapay zeka araçlarıyla küçük işletmelere hizmet satmak. Emek ister ama hızla büyüyebilir.",
-    "etiketler": [
-      "yapay zeka",
-      "ek gelir",
-      "freelance",
-      "gelir kapısı",
-      "finansal özgürlük"
-    ],
-    "kapak": "YAPAY ZEKAYLA *50.000 TL*",
-    "kapak_gorsel": [
-      "laptop beach work",
-      "modern office laptop sunny"
-    ],
-    "yapildi": false,
-    "sahneler": [
-      {
-        "ekran": "Yapay zeka = *50.000 TL*",
-        "konusma": "Yapay zekayı kullanmayı bilen, ayda elli bin lira kazanabiliyor.",
-        "gorsel": [
-          "laptop beach work",
-          "woman laptop modern office"
-        ]
-      },
-      {
-        "ekran": "Esnaf *ödüyor*",
-        "konusma": "Esnaf ve küçük işletmeler bu işe para ödüyor.",
-        "gorsel": [
-          "small shop owner smiling",
-          "cafe owner smiling"
-        ]
-      },
-      {
-        "ekran": "Dakikalar *içinde*",
-        "konusma": "Logo, reklam metni, paylaşım. Yapay zekayla dakikalar içinde.",
-        "gorsel": [
-          "laptop screen design",
-          "woman laptop creative"
-        ]
-      },
-      {
-        "ekran": "1: *Tek* hizmet",
-        "konusma": "Bir: tek bir hizmet seç.",
-        "gorsel": [
-          "notebook laptop desk"
-        ]
-      },
-      {
-        "ekran": "2: *Örnek* gönder",
-        "konusma": "İki: beş işletmeye örnek iş gönder.",
-        "gorsel": [
-          "man laptop email",
-          "woman typing laptop"
-        ]
-      },
-      {
-        "ekran": "10 müşteri × *5.000 TL*",
-        "konusma": "Üç: aylık paket sat. On müşteri, beşer bin lira.",
-        "sayac": {
-          "bas": 0,
-          "bit": 50000,
-          "on": "₺",
-          "son": "",
-          "etiket": "10 müşteri × 5.000 ₺"
-        },
-        "gorsel": [
-          "handshake office bright"
-        ]
-      },
-      {
-        "ekran": "Logo mu *reklam* mı?",
-        "konusma": "Sen ne satardın: logo mu, reklam mı? Yaz. Yarın: kredi kartı tuzağı.",
-        "gorsel": [
-          "happy man phone smiling",
-          "woman phone smiling sunny"
-        ]
-      }
-    ]
-  },
-  {
     "id": "010",
     "kanal": "money",
     "seri": "B",
@@ -1094,6 +648,610 @@
     ]
   },
   {
+    "id": "015",
+    "kanal": "finans",
+    "seri": "B",
+    "muzik": "olumlu",
+    "baslik": "Gelir Kapısı #1: Stoksuz E-Ticaretle Milyonlar #shorts",
+    "aciklama": "Gelir Kapısı #1: Dropshipping, yani stoksuz e-ticaret nasıl çalışır? Ciro kâr değildir; emek ve doğru ürün ister.",
+    "etiketler": [
+      "dropshipping",
+      "e-ticaret",
+      "gelir kapısı",
+      "dubai",
+      "finansal özgürlük"
+    ],
+    "kapak": "STOKSUZ E-TİCARETLE *2 MİLYON $*",
+    "kapak_gorsel": [
+      "dubai skyline luxury",
+      "luxury sports car dubai",
+      "dubai marina yacht"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "Yılda *2 milyon $* ciro",
+        "konusma": "Stoğu yok, deposu yok. Yine de yılda milyonlarca dolar ciro yapanlar var.",
+        "sayac": {
+          "bas": 0,
+          "bit": 2000000,
+          "on": "$",
+          "son": "",
+          "etiket": "yıllık ciro"
+        },
+        "gorsel": [
+          "dubai skyline luxury",
+          "dubai marina daytime"
+        ]
+      },
+      {
+        "ekran": "Adı: *Dropshipping*",
+        "konusma": "Adı dropshipping. Ürünü sen satarsın, tedarikçi gönderir.",
+        "gorsel": [
+          "ecommerce laptop online store",
+          "package delivery door"
+        ]
+      },
+      {
+        "ekran": "Sen sadece *satarsın*",
+        "konusma": "Sen sadece doğru ürünü bulur, reklamını yaparsın.",
+        "gorsel": [
+          "woman laptop luxury apartment",
+          "man laptop pool villa"
+        ]
+      },
+      {
+        "ekran": "*Dubai*'den yönetenler",
+        "konusma": "Bu işi Dubai'den laptopla yönetenler var.",
+        "gorsel": [
+          "dubai marina daytime",
+          "luxury car dubai"
+        ]
+      },
+      {
+        "ekran": "Ciro ≠ *kâr*",
+        "konusma": "Unutma, ciro kâr değil. Ama iyi ürün iyi kâr bırakır.",
+        "gorsel": [
+          "luxury restaurant table",
+          "businessman success sunny"
+        ]
+      },
+      {
+        "ekran": "Dener *miydin*?",
+        "konusma": "Dener miydin? Yaz. Parayı anlamak ve kazanmak için MGO Finans'ı takip et.",
+        "gorsel": [
+          "luxury sports car",
+          "man phone smiling sunny"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "015",
+    "kanal": "money",
+    "seri": "B",
+    "muzik": "olumlu",
+    "baslik": "Income Unlocked #1: No Inventory, Millions in Sales #shorts",
+    "aciklama": "Income Unlocked #1: how dropshipping works. Sales are not profit; it takes work and the right product.",
+    "etiketler": [
+      "dropshipping",
+      "ecommerce",
+      "income unlocked",
+      "dubai",
+      "financial freedom"
+    ],
+    "kapak": "NO STOCK. *$2M* IN SALES",
+    "kapak_gorsel": [
+      "dubai skyline luxury",
+      "luxury sports car dubai",
+      "dubai marina yacht"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "*$2M* a year in sales",
+        "konusma": "No warehouse. No inventory. Some people still do two million dollars a year in sales.",
+        "sayac": {
+          "bas": 0,
+          "bit": 2000000,
+          "on": "$",
+          "son": "",
+          "etiket": "yearly sales"
+        },
+        "gorsel": [
+          "dubai skyline luxury",
+          "dubai marina daytime"
+        ]
+      },
+      {
+        "ekran": "It's *dropshipping*",
+        "konusma": "It's called dropshipping. You sell the product, the supplier ships it.",
+        "gorsel": [
+          "ecommerce laptop online store",
+          "package delivery door"
+        ]
+      },
+      {
+        "ekran": "You just *sell*",
+        "konusma": "Your job: find a winning product and run the ads.",
+        "gorsel": [
+          "woman laptop luxury apartment",
+          "man laptop pool villa"
+        ]
+      },
+      {
+        "ekran": "Run it from *Dubai*",
+        "konusma": "Some run the whole thing from a laptop in Dubai.",
+        "gorsel": [
+          "dubai marina daytime",
+          "luxury car dubai"
+        ]
+      },
+      {
+        "ekran": "Sales ≠ *profit*",
+        "konusma": "Remember: sales aren't profit. But a great product leaves a great margin.",
+        "gorsel": [
+          "luxury restaurant table",
+          "businessman success sunny"
+        ]
+      },
+      {
+        "ekran": "Would *you* try it?",
+        "konusma": "Would you try it? Yes or no, comment below. Follow MGO Money to understand and make more money.",
+        "gorsel": [
+          "luxury sports car",
+          "man phone smiling sunny"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "008",
+    "kanal": "finans",
+    "seri": "A",
+    "muzik": "merak",
+    "baslik": "Munger'ın Kuralı: Bu Soruyu Asla Sorma #shorts",
+    "aciklama": "Charlie Munger'ın tersine çevirme kuralı: zengin olmak için önce seni fakir yapacak hatalardan kaç.",
+    "etiketler": [
+      "charlie munger",
+      "warren buffett",
+      "zengin zihniyeti",
+      "para dersi",
+      "finansal özgürlük"
+    ],
+    "kapak": "BU SORUYU *SORMA*",
+    "kapak_gorsel": [
+      "luxury sports car",
+      "luxury villa pool"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "Bu soruyu *sorma*",
+        "konusma": "Nasıl zengin olurum? Bu soruyu sorma. Milyarderler tersini sorar.",
+        "gorsel": [
+          "luxury villa pool",
+          "luxury sports car"
+        ]
+      },
+      {
+        "ekran": "Munger: *Tersine çevir*",
+        "konusma": "Buffett'ın ortağı Munger'ın kuralı: tersine çevir.",
+        "gorsel": [
+          "old businessman thinking",
+          "man thinking office window"
+        ]
+      },
+      {
+        "ekran": "Beni ne *fakir* yapar?",
+        "konusma": "Beni ne fakir yapar? Önce bunu sor.",
+        "gorsel": [
+          "empty wallet hand",
+          "man counting receipts"
+        ]
+      },
+      {
+        "ekran": "Borç, FOMO, *panik*",
+        "konusma": "Fazla borç, herkesin koştuğuna koşmak, panikle satmak.",
+        "gorsel": [
+          "credit cards pile",
+          "shopping bags credit card"
+        ]
+      },
+      {
+        "ekran": "Sonra *uzak dur*",
+        "konusma": "Sonra bunlardan uzak dur. Zenginlik, hatadan kaçınmakla başlar.",
+        "gorsel": [
+          "businessman success sunny",
+          "man walking city sunny"
+        ]
+      },
+      {
+        "ekran": "Seni hangisi *yakar*?",
+        "konusma": "Seni hangisi yakar: borç mu, FOMO mu? Tek kelime yaz. Parayı anlamak ve kazanmak için MGO Finans'ı takip et.",
+        "gorsel": [
+          "happy man phone smiling",
+          "woman phone smiling sunny"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "012",
+    "kanal": "finans",
+    "seri": "C",
+    "muzik": "gerilim",
+    "baslik": "Bitcoin Bir Günde Neden %10 Çöker? #shorts",
+    "aciklama": "Piyasa Okulu: Bitcoin'in bir günde sert düşmesinin iki büyük sebebi. Eğitim amaçlıdır, yatırım tavsiyesi değildir.",
+    "etiketler": [
+      "bitcoin",
+      "kripto",
+      "piyasa okulu",
+      "kaldıraç",
+      "borsa"
+    ],
+    "kapak": "BİTCOİN BİR GÜNDE *%10*",
+    "kapak_gorsel": [
+      "bitcoin coin",
+      "trader screens charts"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "Bir günde *%10* düşüş",
+        "konusma": "Bitcoin bazen bir günde yüzde on düşer. Peki neden?",
+        "grafik": "BTC"
+      },
+      {
+        "ekran": "1: *Kaldıraç*",
+        "konusma": "Birincisi kaldıraç. Borçla işlem yapanların pozisyonu zorla kapanır.",
+        "gorsel": [
+          "trader screens charts",
+          "stock chart screen"
+        ]
+      },
+      {
+        "ekran": "Zincirleme *satış*",
+        "konusma": "Bu satışlar fiyatı düşürür, düşüş yeni satışları tetikler.",
+        "gorsel": [
+          "dominoes falling",
+          "falling chart screen"
+        ]
+      },
+      {
+        "ekran": "2: *Haber*",
+        "konusma": "İkincisi haberler. Faiz ya da yasak haberi tek başına yeter.",
+        "gorsel": [
+          "news on phone",
+          "man reading news tablet"
+        ]
+      },
+      {
+        "ekran": "Profesyoneller *ne yapar*?",
+        "konusma": "Profesyoneller kaldıracı düşük tutar, parayı kademeli koyar.",
+        "gorsel": [
+          "businessman laptop office bright"
+        ]
+      },
+      {
+        "ekran": "Sen *ne yaparsın*?",
+        "konusma": "Düşüşte sen ne yaparsın: alır mısın, bekler misin? Yaz. Parayı anlamak ve kazanmak için MGO Finans'ı takip et.",
+        "gorsel": [
+          "happy man phone smiling",
+          "woman phone smiling sunny"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "011",
+    "kanal": "finans",
+    "seri": "B",
+    "muzik": "olumlu",
+    "baslik": "Gelir Kapısı #2: Al-Sat ile Ayda 30.000 TL #shorts",
+    "aciklama": "Gelir Kapısı #2: İkinci el al-sat ile ek gelir. Emek ister ama işe dönüşebilir.",
+    "etiketler": [
+      "ek gelir",
+      "al sat",
+      "ikinci el",
+      "gelir kapısı",
+      "finansal özgürlük"
+    ],
+    "kapak": "AL-SAT İLE *30.000 TL*",
+    "kapak_gorsel": [
+      "man phone smiling sunny",
+      "modern living room furniture"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "Telefonla *30.000 TL*",
+        "konusma": "Ayda otuz bin lirayı telefonundan kazananlar var. Nasıl mı?",
+        "gorsel": [
+          "man phone smiling sunny",
+          "woman phone cafe"
+        ]
+      },
+      {
+        "ekran": "Ucuza al, *değerinde* sat",
+        "konusma": "İkinci el al-sat. Ucuza al, temizle, değerinde sat.",
+        "gorsel": [
+          "smartphone repair desk",
+          "used furniture"
+        ]
+      },
+      {
+        "ekran": "15 satış × *2.000 TL*",
+        "konusma": "Ürün başı iki bin lira kâr, ayda on beş satış.",
+        "sayac": {
+          "bas": 0,
+          "bit": 30000,
+          "on": "₺",
+          "son": "",
+          "etiket": "15 satış × 2.000 ₺ kâr"
+        },
+        "gorsel": [
+          "packages boxes"
+        ]
+      },
+      {
+        "ekran": "1: *Tek* alan seç",
+        "konusma": "Bir: tek bir alan seç, telefon ya da mobilya.",
+        "gorsel": [
+          "smartphones on table",
+          "wooden chair furniture"
+        ]
+      },
+      {
+        "ekran": "2: *Fırsatı* yakala",
+        "konusma": "İki: fiyatın altındaki ilanları yakala.",
+        "gorsel": [
+          "woman browsing phone",
+          "man phone sofa"
+        ]
+      },
+      {
+        "ekran": "3: *Güzel* fotoğraf",
+        "konusma": "Üç: aydınlık fotoğrafla sat.",
+        "gorsel": [
+          "product photography bright",
+          "smartphone camera photo"
+        ]
+      },
+      {
+        "ekran": "Telefon mu *mobilya* mı?",
+        "konusma": "Telefon mu, mobilya mı? Yaz. Parayı anlamak ve kazanmak için MGO Finans'ı takip et.",
+        "gorsel": [
+          "happy man phone smiling",
+          "woman phone smiling sunny"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "007",
+    "kanal": "finans",
+    "seri": "A",
+    "muzik": "merak",
+    "baslik": "Market Seni Her Gün Soyuyor: Gizli Zam #shorts",
+    "aciklama": "Paketler küçülüyor, fiyat aynı kalıyor: gizli zam nedir ve nasıl fark edilir?",
+    "etiketler": [
+      "gizli zam",
+      "enflasyon",
+      "market",
+      "para dersi",
+      "tasarruf"
+    ],
+    "kapak": "PAKET KÜÇÜLDÜ, FİYAT *AYNI!*",
+    "kapak_gorsel": [
+      "chocolate bar package",
+      "supermarket shelf snacks"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "Market seni *soyuyor*",
+        "konusma": "Market seni her gün soyuyor. Ve sen fark etmiyorsun.",
+        "gorsel": [
+          "supermarket shelf snacks",
+          "woman shopping supermarket"
+        ]
+      },
+      {
+        "ekran": "Paket *küçülüyor*",
+        "konusma": "Paket küçülüyor, fiyat aynı kalıyor.",
+        "gorsel": [
+          "chocolate bar package",
+          "snack packages"
+        ]
+      },
+      {
+        "ekran": "Adı: *gizli zam*",
+        "konusma": "Bunun adı gizli zam.",
+        "gorsel": [
+          "supermarket price tag",
+          "grocery shelf"
+        ]
+      },
+      {
+        "ekran": "Aslında *%11* zam",
+        "konusma": "Yüzde on az ürün, aynı fiyat. Aslında yüzde on bir zam.",
+        "gorsel": [
+          "chocolate bar",
+          "kitchen scale food"
+        ]
+      },
+      {
+        "ekran": "*Kilo fiyatına* bak",
+        "konusma": "Çözüm: raftaki kilo fiyatına bak.",
+        "gorsel": [
+          "price label shelf",
+          "woman reading label supermarket"
+        ]
+      },
+      {
+        "ekran": "Çikolata mı *deterjan* mı?",
+        "konusma": "Sen hangisinde fark ettin: çikolata mı, deterjan mı? Yaz. Parayı anlamak ve kazanmak için MGO Finans'ı takip et.",
+        "gorsel": [
+          "happy man phone smiling",
+          "woman phone smiling sunny"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "013",
+    "kanal": "finans",
+    "seri": "C",
+    "muzik": "haber",
+    "baslik": "Fed Faiz Kararı Cebini Nasıl Etkiler? #shorts",
+    "aciklama": "Piyasa Okulu: Amerika'daki faiz kararı dolar, borsa ve Bitcoin'i nasıl etkiler? Eğitim amaçlıdır, yatırım tavsiyesi değildir.",
+    "etiketler": [
+      "fed",
+      "faiz",
+      "dolar",
+      "piyasa okulu",
+      "borsa"
+    ],
+    "kapak": "FED KARARI *CEBİNİ* VURUR",
+    "kapak_gorsel": [
+      "washington capitol daytime",
+      "stock market chart screen"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "Bir karar, *senin* cebin",
+        "konusma": "Amerika'da bir faiz kararı, senin cebini değiştirebilir.",
+        "gorsel": [
+          "washington capitol daytime",
+          "federal reserve building"
+        ]
+      },
+      {
+        "ekran": "Faiz ↑ = Dolar *↑*",
+        "konusma": "Fed faizi artırırsa dolar genelde güçlenir.",
+        "grafik": "DOLAR"
+      },
+      {
+        "ekran": "İthal ürün *pahalanır*",
+        "konusma": "Dolar güçlenince bizde ithal ürünler pahalanır.",
+        "gorsel": [
+          "electronics store phones",
+          "supermarket shelf"
+        ]
+      },
+      {
+        "ekran": "Faiz ↓ = Borsa *↑*",
+        "konusma": "Faiz inerse borsa ve Bitcoin genelde sevinir.",
+        "gorsel": [
+          "stock chart screen",
+          "bitcoin coin"
+        ]
+      },
+      {
+        "ekran": "Piyasa *önceden* fiyatlar",
+        "konusma": "Ama her zaman değil. Piyasa beklentiyi önceden fiyatlar.",
+        "gorsel": [
+          "trader screens charts",
+          "businessman newspaper"
+        ]
+      },
+      {
+        "ekran": "Faiz *iner mi*?",
+        "konusma": "Sence Fed bu yıl faizi indirir mi? Evet mi hayır mı? Parayı anlamak ve kazanmak için MGO Finans'ı takip et.",
+        "gorsel": [
+          "happy man phone smiling",
+          "woman phone smiling sunny"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "014",
+    "kanal": "finans",
+    "seri": "B",
+    "muzik": "olumlu",
+    "baslik": "Gelir Kapısı #3: Yapay Zekayla Ayda 50.000 TL #shorts",
+    "aciklama": "Gelir Kapısı #3: Yapay zeka araçlarıyla küçük işletmelere hizmet satmak. Emek ister ama hızla büyüyebilir.",
+    "etiketler": [
+      "yapay zeka",
+      "ek gelir",
+      "freelance",
+      "gelir kapısı",
+      "finansal özgürlük"
+    ],
+    "kapak": "YAPAY ZEKAYLA *50.000 TL*",
+    "kapak_gorsel": [
+      "laptop beach work",
+      "modern office laptop sunny"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "Yapay zeka = *50.000 TL*",
+        "konusma": "Yapay zekayı kullanmayı bilen, ayda elli bin lira kazanabiliyor.",
+        "gorsel": [
+          "laptop beach work",
+          "woman laptop modern office"
+        ]
+      },
+      {
+        "ekran": "Esnaf *ödüyor*",
+        "konusma": "Esnaf ve küçük işletmeler bu işe para ödüyor.",
+        "gorsel": [
+          "small shop owner smiling",
+          "cafe owner smiling"
+        ]
+      },
+      {
+        "ekran": "Dakikalar *içinde*",
+        "konusma": "Logo, reklam metni, paylaşım. Yapay zekayla dakikalar içinde.",
+        "gorsel": [
+          "laptop screen design",
+          "woman laptop creative"
+        ]
+      },
+      {
+        "ekran": "1: *Tek* hizmet",
+        "konusma": "Bir: tek bir hizmet seç.",
+        "gorsel": [
+          "notebook laptop desk"
+        ]
+      },
+      {
+        "ekran": "2: *Örnek* gönder",
+        "konusma": "İki: beş işletmeye örnek iş gönder.",
+        "gorsel": [
+          "man laptop email",
+          "woman typing laptop"
+        ]
+      },
+      {
+        "ekran": "10 müşteri × *5.000 TL*",
+        "konusma": "Üç: aylık paket sat. On müşteri, beşer bin lira.",
+        "sayac": {
+          "bas": 0,
+          "bit": 50000,
+          "on": "₺",
+          "son": "",
+          "etiket": "10 müşteri × 5.000 ₺"
+        },
+        "gorsel": [
+          "handshake office bright"
+        ]
+      },
+      {
+        "ekran": "Logo mu *reklam* mı?",
+        "konusma": "Sen ne satardın: logo mu, reklam mı? Yaz. Parayı anlamak ve kazanmak için MGO Finans'ı takip et.",
+        "gorsel": [
+          "happy man phone smiling",
+          "woman phone smiling sunny"
+        ]
+      }
+    ]
+  },
+  {
     "id": "008",
     "kanal": "money",
     "seri": "A",
@@ -1156,7 +1314,7 @@
       },
       {
         "ekran": "Debt or *hype*?",
-        "konusma": "Which one gets you: debt or hype? One word. Tomorrow: why Bitcoin can crash ten percent in a day.",
+        "konusma": "Which one gets you: debt or hype? One word. Follow MGO Money to understand and make more money.",
         "gorsel": [
           "happy man phone smiling",
           "woman phone smiling sunny"
@@ -1223,7 +1381,7 @@
       },
       {
         "ekran": "Buy or *wait*?",
-        "konusma": "When it crashes, do you buy or wait? One word. Tomorrow: Income Unlocked number two.",
+        "konusma": "When it crashes, do you buy or wait? One word. Follow MGO Money to understand and make more money.",
         "gorsel": [
           "happy man phone smiling",
           "woman phone smiling sunny"
@@ -1308,7 +1466,7 @@
       },
       {
         "ekran": "Phones or *furniture*?",
-        "konusma": "Phones or furniture? Comment below. Tomorrow: how stores secretly raise prices.",
+        "konusma": "Phones or furniture? Comment below. Follow MGO Money to understand and make more money.",
         "gorsel": [
           "happy man phone smiling",
           "woman phone smiling sunny"
@@ -1379,7 +1537,7 @@
       },
       {
         "ekran": "Chips or *chocolate*?",
-        "konusma": "What shrank on you: chips or chocolate? Comment below. Tomorrow: how one Fed decision hits your wallet.",
+        "konusma": "What shrank on you: chips or chocolate? Comment below. Follow MGO Money to understand and make more money.",
         "gorsel": [
           "happy man phone smiling",
           "woman phone smiling sunny"
@@ -1450,7 +1608,7 @@
       },
       {
         "ekran": "Cut or *not*?",
-        "konusma": "Will the Fed cut rates this year? Yes or no? Tomorrow: Income Unlocked number three.",
+        "konusma": "Will the Fed cut rates this year? Yes or no? Follow MGO Money to understand and make more money.",
         "gorsel": [
           "happy man phone smiling",
           "woman phone smiling sunny"
@@ -1534,7 +1692,7 @@
       },
       {
         "ekran": "Logos or *ads*?",
-        "konusma": "Logos or ads, what would you sell? Comment below. Tomorrow: why a raise doesn't make you richer.",
+        "konusma": "Logos or ads, what would you sell? Comment below. Follow MGO Money to understand and make more money.",
         "gorsel": [
           "happy man phone smiling",
           "woman phone smiling sunny"
@@ -1611,7 +1769,7 @@
       },
       {
         "ekran": "Did *your* spending creep?",
-        "konusma": "Did your spending go up after a raise? Yes or no? Tomorrow: Market School.",
+        "konusma": "Did your spending go up after a raise? Yes or no? Follow MGO Money to understand and make more money.",
         "gorsel": [
           "city skyline daytime",
           "modern office buildings blue sky"
@@ -1695,7 +1853,7 @@
       },
       {
         "ekran": "Sen hiç *asgari* ödedin mi?",
-        "konusma": "Sen hiç asgari ödedin mi? Evet mi hayır mı, yaz. Yarın: Piyasa Okulu.",
+        "konusma": "Sen hiç asgari ödedin mi? Evet mi hayır mı, yaz. Parayı anlamak ve kazanmak için MGO Finans'ı takip et.",
         "gorsel": [
           "city skyline daytime",
           "modern office buildings blue sky"
