@@ -751,7 +751,7 @@
       "sports car sunny dubai",
       "dubai skyline daytime sunny"
     ],
-    "yapildi": true,
+    "yapildi": false,
     "sahneler": [
       {
         "ekran": "*$2M* a year in sales",
@@ -764,8 +764,8 @@
           "etiket": "yearly sales"
         },
         "gorsel": [
-          "dubai skyline",
-          "dubai city",
+          "miami skyline",
+          "new york skyline",
           "skyscrapers sunny"
         ]
       },
@@ -782,18 +782,18 @@
         "ekran": "You just *sell*",
         "konusma": "Your job: find a winning product and run the ads.",
         "gorsel": [
+          "laptop pool",
           "laptop work",
-          "businesswoman laptop",
-          "laptop pool"
+          "businesswoman laptop"
         ]
       },
       {
-        "ekran": "Run it from *Dubai*",
-        "konusma": "Some run the whole thing from a laptop in Dubai.",
+        "ekran": "Run it from *anywhere*",
+        "konusma": "Some run the whole thing from a laptop in Miami or Dubai.",
         "gorsel": [
-          "dubai marina",
-          "lamborghini",
-          "supercar"
+          "miami beach",
+          "private jet",
+          "yacht"
         ]
       },
       {
@@ -810,12 +810,12 @@
         "konusma": "Would you try it? Yes or no, comment below. Follow MGO Money to understand and make more money.",
         "gorsel": [
           "lamborghini",
-          "ferrari",
-          "supercar"
+          "mansion pool",
+          "private jet"
         ]
       }
     ],
-    "kapak_foto": 8907689
+    "kapak_foto": 5645875
   },
   {
     "id": "008",
