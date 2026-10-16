@@ -737,7 +737,7 @@
     "kanal": "money",
     "seri": "B",
     "muzik": "olumlu",
-    "baslik": "Income Unlocked #1: No Inventory, Millions in Sales #shorts",
+    "baslik": "How People Do $2M a Year With No Inventory | Income Unlocked #1 #shorts",
     "aciklama": "Income Unlocked #1: how dropshipping works. Sales are not profit; it takes work and the right product.",
     "etiketler": [
       "dropshipping",
@@ -815,14 +815,16 @@
         ]
       }
     ],
-    "kapak_foto": 5645875
+    "kapak_foto": 5645875,
+    "ig_ilk_satir": "No warehouse. No stock. Still $2M a year in sales. Here's how 👇",
+    "uzun_aciklama": "No warehouse, no inventory, no packing boxes — and some online stores still do millions of dollars a year in sales. The model is called dropshipping.\n\nHere's how it works: you run the store and the marketing, and a supplier ships the product straight to your customer. You never touch the inventory. That's why it's so attractive — you can start with a laptop instead of a warehouse, and some people run the whole business from Miami, Dubai or anywhere with Wi-Fi.\n\nBut there's one thing most videos won't tell you: sales are not profit. A store doing $2M in sales still has to pay for ads, the product, shipping, refunds and fees. The people who actually win at this have one thing in common — a genuinely great product with a healthy margin, and the discipline to test ads with small budgets before scaling.\n\nIf you're thinking about it: pick one product you understand, test it with a small budget, track your real profit (not just revenue), and only then scale."
   },
   {
     "id": "008",
     "kanal": "finans",
     "seri": "A",
     "muzik": "merak",
-    "baslik": "Milyarderler Bu Soruyu Asla Sormaz #shorts",
+    "baslik": "Charlie Munger'ın Kuralı: Milyarderler Bu Soruyu Asla Sormaz #shorts",
     "aciklama": "Charlie Munger'ın tersine çevirme kuralı: zengin olmak için önce seni fakir yapacak hatalardan kaç.",
     "etiketler": [
       "charlie munger",
@@ -887,14 +889,16 @@
         ]
       }
     ],
-    "kapak_foto": 7148771
+    "kapak_foto": 7148771,
+    "ig_ilk_satir": "Warren Buffett'ın ortağının bu kuralını mutlaka bilmelisin 👇",
+    "uzun_aciklama": "Çoğumuz \"Nasıl zengin olurum?\" diye sorarız. Warren Buffett'ın onlarca yıllık ortağı Charlie Munger ise tam tersini sorardı: \"Beni ne fakir yapar?\"\n\nBuna tersine çevirme yöntemi denir. Mükemmel hamleyi aramak yerine, serveti eriten hamleleri listeler ve onları yapmamayı seçersin. Munger'ın listesi kısa ve çok netti: aleyhine işleyen pahalı borç, herkesin koştuğu şeyin peşinden koşmak ve herkes korktuğunda panikle satmak.\n\nMunger, Buffett'la birlikte zekâlarından çok aptalca hatalardan kaçındıkları için zengin olduklarını söylerdi. Kulağa sıkıcı geliyor; ama tam da bu yüzden işe yarıyor. İnsanlar çoğu zaman dahice bir fikirleri olmadığı için değil, tekrar tekrar yaptıkları birkaç basit hata yüzünden para kaybediyor.\n\nBir sonraki para kararında dene: \"Bu nasıl iyi gider?\" diye sormadan önce, nasıl kötü gidebileceğini yaz. Zengin olmanın en kısa yolu, fakirliğin yollarını kapatmaktır."
   },
   {
     "id": "012",
     "kanal": "finans",
     "seri": "C",
     "muzik": "gerilim",
-    "baslik": "Bitcoin Bir Günde Neden %10 Çöker? #shorts",
+    "baslik": "Bitcoin Bir Günde Neden %10 Çöker? Asıl Sebep Bu #shorts",
     "aciklama": "Piyasa Okulu: Bitcoin'in bir günde sert düşmesinin iki büyük sebebi. Eğitim amaçlıdır, yatırım tavsiyesi değildir.",
     "etiketler": [
       "bitcoin",
@@ -955,14 +959,16 @@
           "businessman success"
         ]
       }
-    ]
+    ],
+    "ig_ilk_satir": "Bitcoin'in bir günde çökmesinin asıl sebebini çoğu kişi bilmiyor 👇",
+    "uzun_aciklama": "Bitcoin bazen tek bir günde yüzde on, hatta daha fazla düşer. Çoğu kişi bunu bir habere bağlar; ama asıl sebep çoğu zaman kaldıraçtır.\n\nKaldıraçlı işlemde yatırımcı borç alarak gerçekte sahip olduğundan çok daha büyük bir pozisyon açar. Fiyat biraz ters giderse borsa bu pozisyonu otomatik olarak kapatır, yani zorla satar. Bu satış fiyatı biraz daha düşürür; düşen fiyat da bir sonraki kaldıraçlı pozisyonu kapattırır. Buna tasfiye şelalesi denir ve birkaç dakika içinde milyarlarca dolarlık pozisyon silinebilir.\n\nHaberler bu zinciri başlatan kıvılcım olabilir, ama yangını büyüten şey kaldıraçtır. Profesyonellerin bu yüzden kaldıracı düşük tuttuğunu ve her zaman bir miktar nakit hazırda beklettiğini görürsün.\n\nBu bir yatırım tavsiyesi değil; piyasanın nasıl çalıştığını anlamak için bir ders."
   },
   {
     "id": "011",
     "kanal": "finans",
     "seri": "B",
     "muzik": "olumlu",
-    "baslik": "Gelir Kapısı #2: Yüzünü Göstermeden YouTube'dan Dolar #shorts",
+    "baslik": "Gelir Kapısı #2: Yüzünü Göstermeden YouTube'dan Dolar Kazan #shorts",
     "aciklama": "Gelir Kapısı #2: Yüzünü göstermeden YouTube kanalıyla kazanmak. Emek ve düzen ister.",
     "etiketler": [
       "youtube",
@@ -1033,7 +1039,9 @@
           "businessman success"
         ]
       }
-    ]
+    ],
+    "ig_ilk_satir": "Yüzünü hiç göstermeden dolarla kazanan kanalların sırrı 👇",
+    "uzun_aciklama": "Yüzünü hiç göstermeden YouTube'dan her ay dolarla kazanan binlerce kanal var. Seslendirme, görseller ve kurgu artık yapay zekâ araçlarıyla dakikalar içinde hazırlanabiliyor.\n\nİşin en önemli sırrı izleyici kitlesi. Yurtdışına, özellikle Amerika'ya hitap eden finans ve teknoloji kanallarında reklamlar Türkiye'ye göre çok daha fazla para öder. Bin izlenme başına kazanç, konuya ve ülkeye göre birkaç dolardan onlarca dolara kadar çıkabilir.\n\nYol basit ama disiplin ister: tek bir konu seç, her gün düzenli video yükle, en çok izlenen videolarından öğren ve formülünü geliştir. Ayda bir milyon izlenmeye ulaşan bir kanal, ayda binlerce dolar kazanabilir.\n\nUnutma: bu bir gecede olmaz, ama doğru konu ve istikrarla kurulabilen gerçek bir iş modeli."
   },
   {
     "id": "007",
@@ -1263,7 +1271,7 @@
     "kanal": "money",
     "seri": "A",
     "muzik": "merak",
-    "baslik": "Billionaires Never Ask This Question #shorts",
+    "baslik": "Billionaires Never Ask This Question (Charlie Munger's Rule) #shorts",
     "aciklama": "Charlie Munger's invert rule: to get rich, first avoid what would make you poor.",
     "etiketler": [
       "charlie munger",
@@ -1328,14 +1336,16 @@
         ]
       }
     ],
-    "kapak_foto": 389271
+    "kapak_foto": 389271,
+    "ig_ilk_satir": "Charlie Munger's rule that every billionaire follows 👇",
+    "uzun_aciklama": "Most people ask: how do I get rich? Charlie Munger — Warren Buffett's partner for decades — asked the opposite question: what would make me poor?\n\nHe called it inversion. Instead of chasing the perfect move, you list the moves that destroy wealth and simply refuse to make them. Munger's list was short and brutally simple: expensive debt that compounds against you, following the crowd into whatever is hyped this month, and panic selling when everyone else is scared.\n\nMunger often said that he and Buffett got rich less by being brilliant and more by avoiding stupid mistakes. It sounds boring — and that's exactly why it works. Most people don't lose money because they lack a genius idea; they lose it through a few repeated, avoidable errors.\n\nTry it with your next money decision: before asking how it could go right, write down every way it could go wrong. The fastest way up is closing every road down."
   },
   {
     "id": "012",
     "kanal": "money",
     "seri": "C",
     "muzik": "gerilim",
-    "baslik": "Why Bitcoin Can Crash 10% in One Day #shorts",
+    "baslik": "Why Bitcoin Can Crash 10% in One Day (It's Not the News) #shorts",
     "aciklama": "Market School: the two big reasons Bitcoin can fall hard in a single day. Educational only, not financial advice.",
     "etiketler": [
       "bitcoin",
@@ -1396,14 +1406,16 @@
           "businessman success"
         ]
       }
-    ]
+    ],
+    "ig_ilk_satir": "The real reason Bitcoin can crash 10% in a single day 👇",
+    "uzun_aciklama": "Bitcoin can drop ten percent or more in a single day. Most people blame the headlines — but the real driver is usually leverage.\n\nWith leverage, traders borrow to open positions far bigger than the money they actually have. If the price moves against them even slightly, the exchange closes the position automatically — a forced sale. That sale pushes the price lower, which forces the next leveraged trader out, and the next. It's called a liquidation cascade, and it can wipe out billions of dollars in positions within minutes.\n\nNews might strike the match, but leverage is the fuel. That's why professionals keep leverage low and always hold some cash in reserve.\n\nThis isn't financial advice — it's how the market actually works."
   },
   {
     "id": "011",
     "kanal": "money",
     "seri": "B",
     "muzik": "olumlu",
-    "baslik": "Income Unlocked #2: Faceless YouTube Paying $5K+ #shorts",
+    "baslik": "Faceless YouTube Channels Making $5K+ a Month | Income Unlocked #2 #shorts",
     "aciklama": "Income Unlocked #2: faceless YouTube channels. It takes consistency and work.",
     "etiketler": [
       "faceless youtube",
@@ -1474,7 +1486,9 @@
           "businessman success"
         ]
       }
-    ]
+    ],
+    "ig_ilk_satir": "They never show their face — and still get paid every month 👇",
+    "uzun_aciklama": "Thousands of YouTube channels never show a face — and still get paid every single month. Voiceovers, visuals and editing can now be done with AI tools in minutes.\n\nThe real secret is the niche. Ads on finance and tech content pay some of the highest rates on the platform: long-form finance videos can earn ten to thirty dollars per thousand views. That's why a channel with a few hundred thousand monthly views can bring in five thousand dollars or more.\n\nThe path is simple but takes discipline: pick one niche, post on a schedule, study your best-performing videos and double down on what works.\n\nIt won't happen overnight — but it's a real business model you can build with consistency."
   },
   {
     "id": "007",

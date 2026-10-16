@@ -31,7 +31,7 @@ def main():
             notlar = []
             if not EN_KISA <= sure <= EN_UZUN:
                 notlar.append(f"SURE {sure}s (hedef {EN_KISA}-{EN_UZUN}s)")
-            if len(m.get("baslik", "")) > 70:
+            if len(m.get("baslik", "")) > 100:
                 notlar.append("BASLIK UZUN")
             seri = m.get("seri", "A")
             if onceki and DONGU[(DONGU.index(onceki) + 1) % 3] != seri if onceki in DONGU and seri in DONGU else False:

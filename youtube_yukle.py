@@ -72,6 +72,42 @@ def baglan(kanal):
     mesaj(f"Baglanan kanal ({kanal}): {', '.join(kanallar) or 'BULUNAMADI'}")
 
 
+CAGRI = {
+    "finans": ("Gerçekten parayı, para yönetimini ve para kazanmayı öğrenmek istiyorsan bu yolda bana eşlik et. "
+               "Abone olmayı ve like atmayı unutma! 💰"),
+    "money": ("If you really want to learn money, how to manage it and how to make more of it, come along for the "
+              "ride. Don't forget to subscribe and hit like! 💰"),
+}
+IG_CAGRI = {
+    "finans": "Parayı gerçekten öğrenmek ve kazanmak istiyorsan takip et, bu yolda birlikte ilerleyelim. 💰",
+    "money": "Follow along if you really want to learn money and make more of it. 💰",
+}
+UYARI = {"finans": "Eğitim amaçlıdır, yatırım tavsiyesi değildir.", "money": "Educational only, not financial advice."}
+
+
+def _metin(kanal, video_adi):
+    mid = os.path.splitext(video_adi)[0].split("_", 1)[1]
+    try:
+        with open(os.path.join(KLASOR, "metinler.json"), encoding="utf-8") as f:
+            return next((m for m in json.load(f) if m.get("kanal") == kanal and m.get("id") == mid), {})
+    except Exception:
+        return {}
+
+
+def aciklamalar(kanal, video_adi, bilgi):
+    """YouTube aciklamasi ve Instagram yazisi: konunun uzun ve ilgi cekici anlatimi + cagri + etiketler."""
+    m = _metin(kanal, video_adi)
+    uzun = (m.get("uzun_aciklama") or m.get("aciklama") or " ".join(
+        s.get("konusma", "") for s in m.get("sahneler", [])[:-1])).strip()
+    etiketler = list(dict.fromkeys((m.get("etiketler") or []) + (bilgi.get("etiketler") or [])))[:6]
+    hash_ = " ".join("#" + e.replace(" ", "").replace("-", "") for e in etiketler)
+    yt = f"{uzun}\n\n{CAGRI[kanal]}\n\n{UYARI[kanal]}\n\n{hash_} #shorts"
+    baslik = (m.get("baslik") or bilgi.get("baslik", "")).replace("#shorts", "").replace("#Shorts", "").strip()
+    ilk = m.get("ig_ilk_satir") or f"{baslik} 👇"
+    ig = f"{ilk}\n\n{uzun}\n\n{IG_CAGRI[kanal]}\n\n{UYARI[kanal]}\n\n{hash_}"
+    return yt[:4900], ig[:2150]
+
+
 def yukle(video_adi, yayin=None):
     from googleapiclient.http import MediaFileUpload
 
@@ -84,10 +120,14 @@ def yukle(video_adi, yayin=None):
         mesaj(f"HATA: {kanal} kanalina henuz izin verilmedi.")
         return
     yt = servis(kanal)
+    m = _metin(kanal, video_adi)
+    if m.get("baslik"):
+        bilgi["baslik"] = m["baslik"] if "#shorts" in m["baslik"].lower() else m["baslik"] + " #shorts"
+    yt_aciklama, _ = aciklamalar(kanal, video_adi, bilgi)
     govde = {
         "snippet": {
-            "title": bilgi["baslik"],
-            "description": bilgi["aciklama"],
+            "title": bilgi["baslik"][:100],
+            "description": yt_aciklama,
             "tags": bilgi["etiketler"][:15],
             "categoryId": "27",  # Egitim
             "defaultLanguage": bilgi["dil"],
@@ -500,11 +540,7 @@ def ig_yukle(video_adi, kanal=None, kuru=False):
     with open(os.path.join(KLASOR, f"instagram_{kanal}.json"), encoding="utf-8") as f:
         ig = json.load(f)
     token, uid = ig["token"], ig["user_id"]
-    baslik = bilgi["baslik"].replace("#shorts", "").replace("#Shorts", "").strip()
-    etiket = " ".join("#" + e.replace(" ", "") for e in bilgi.get("etiketler", [])[:5])
-    uyari = ("Eğitim amaçlıdır, yatırım tavsiyesi değildir." if kanal == "finans"
-             else "Educational only, not financial advice.")
-    yazi = f"{baslik}\n\n{uyari}\n\n{etiket}"
+    _, yazi = aciklamalar(kanal, video_adi, bilgi)
     mesaj(f"Instagram (@{ig['kullanici']}) icin hazirlaniyor...")
     hazir = ig_hazirla(video_yolu)
     kapak_link = None
