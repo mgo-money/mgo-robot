@@ -649,91 +649,6 @@
   },
   {
     "id": "015",
-    "kanal": "money",
-    "seri": "B",
-    "muzik": "olumlu",
-    "baslik": "Income Unlocked #1: No Inventory, Millions in Sales #shorts",
-    "aciklama": "Income Unlocked #1: how dropshipping works. Sales are not profit; it takes work and the right product.",
-    "etiketler": [
-      "dropshipping",
-      "ecommerce",
-      "income unlocked",
-      "dubai",
-      "financial freedom"
-    ],
-    "kapak": "NO STOCK. *$2M* IN SALES",
-    "kapak_gorsel": [
-      "sports car sunny dubai",
-      "dubai skyline daytime sunny"
-    ],
-    "yapildi": true,
-    "sahneler": [
-      {
-        "ekran": "*$2M* a year in sales",
-        "konusma": "No warehouse. No inventory. Some people still do two million dollars a year in sales.",
-        "sayac": {
-          "bas": 0,
-          "bit": 2000000,
-          "on": "$",
-          "son": "",
-          "etiket": "yearly sales"
-        },
-        "gorsel": [
-          "dubai skyline",
-          "dubai city",
-          "skyscrapers sunny"
-        ]
-      },
-      {
-        "ekran": "It's *dropshipping*",
-        "konusma": "It's called dropshipping. You sell the product, the supplier ships it.",
-        "gorsel": [
-          "online shopping",
-          "delivery package",
-          "ecommerce"
-        ]
-      },
-      {
-        "ekran": "You just *sell*",
-        "konusma": "Your job: find a winning product and run the ads.",
-        "gorsel": [
-          "laptop work",
-          "businesswoman laptop",
-          "laptop pool"
-        ]
-      },
-      {
-        "ekran": "Run it from *Dubai*",
-        "konusma": "Some run the whole thing from a laptop in Dubai.",
-        "gorsel": [
-          "dubai marina",
-          "lamborghini",
-          "supercar"
-        ]
-      },
-      {
-        "ekran": "Sales ≠ *profit*",
-        "konusma": "Remember: sales aren't profit. But a great product leaves a great margin.",
-        "gorsel": [
-          "businessman laptop",
-          "business success",
-          "handshake"
-        ]
-      },
-      {
-        "ekran": "Would *you* try it?",
-        "konusma": "Would you try it? Yes or no, comment below. Follow MGO Money to understand and make more money.",
-        "gorsel": [
-          "lamborghini",
-          "ferrari",
-          "supercar"
-        ]
-      }
-    ],
-    "kapak_foto": 7148771
-  },
-  {
-    "id": "015",
     "kanal": "finans",
     "seri": "B",
     "muzik": "olumlu",
@@ -808,6 +723,91 @@
       {
         "ekran": "Dener *miydin*?",
         "konusma": "Dener miydin? Yaz. Parayı anlamak ve kazanmak için MGO Finans'ı takip et.",
+        "gorsel": [
+          "lamborghini",
+          "ferrari",
+          "supercar"
+        ]
+      }
+    ],
+    "kapak_foto": 8907689
+  },
+  {
+    "id": "015",
+    "kanal": "money",
+    "seri": "B",
+    "muzik": "olumlu",
+    "baslik": "Income Unlocked #1: No Inventory, Millions in Sales #shorts",
+    "aciklama": "Income Unlocked #1: how dropshipping works. Sales are not profit; it takes work and the right product.",
+    "etiketler": [
+      "dropshipping",
+      "ecommerce",
+      "income unlocked",
+      "dubai",
+      "financial freedom"
+    ],
+    "kapak": "NO STOCK. *$2M* IN SALES",
+    "kapak_gorsel": [
+      "sports car sunny dubai",
+      "dubai skyline daytime sunny"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "*$2M* a year in sales",
+        "konusma": "No warehouse. No inventory. Some people still do two million dollars a year in sales.",
+        "sayac": {
+          "bas": 0,
+          "bit": 2000000,
+          "on": "$",
+          "son": "",
+          "etiket": "yearly sales"
+        },
+        "gorsel": [
+          "dubai skyline",
+          "dubai city",
+          "skyscrapers sunny"
+        ]
+      },
+      {
+        "ekran": "It's *dropshipping*",
+        "konusma": "It's called dropshipping. You sell the product, the supplier ships it.",
+        "gorsel": [
+          "online shopping",
+          "delivery package",
+          "ecommerce"
+        ]
+      },
+      {
+        "ekran": "You just *sell*",
+        "konusma": "Your job: find a winning product and run the ads.",
+        "gorsel": [
+          "laptop work",
+          "businesswoman laptop",
+          "laptop pool"
+        ]
+      },
+      {
+        "ekran": "Run it from *Dubai*",
+        "konusma": "Some run the whole thing from a laptop in Dubai.",
+        "gorsel": [
+          "dubai marina",
+          "lamborghini",
+          "supercar"
+        ]
+      },
+      {
+        "ekran": "Sales ≠ *profit*",
+        "konusma": "Remember: sales aren't profit. But a great product leaves a great margin.",
+        "gorsel": [
+          "businessman laptop",
+          "business success",
+          "handshake"
+        ]
+      },
+      {
+        "ekran": "Would *you* try it?",
+        "konusma": "Would you try it? Yes or no, comment below. Follow MGO Money to understand and make more money.",
         "gorsel": [
           "lamborghini",
           "ferrari",
