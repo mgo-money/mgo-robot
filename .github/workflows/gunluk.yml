@@ -44,6 +44,11 @@ jobs:
       TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+      # Gecikmeli/sirada bekleyen calismalar en son kaydi gorsun (ayni video iki kez yuklenmesin)
+      - name: En son kayitlari al
+        run: git pull --ff-only origin main || true
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
