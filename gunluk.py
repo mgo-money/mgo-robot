@@ -251,6 +251,10 @@ YAYIN_SAATLERI = {"finans": "18:00", "money": "22:00"}  # Money: ABD ogleden son
 def yayinla(kanallar=KANALLAR):
     import youtube_yukle as yy
     tarih = bugun()
+    if dt.datetime.now(TR).hour < 5:
+        # Gece yarisindan sonra geciken yedek calisma: dunun videosunu tamamlar, yarininkine dokunmaz
+        tarih = tarih - dt.timedelta(days=1)
+        mesaj(f"gece calismasi: {tarih} gunu icin kontrol ediliyor")
     ozel = os.environ.get("YAYIN_SAATI", "").strip()
     saat = ozel or YAYIN_SAATLERI.get(kanallar[0], "18:00") if len(kanallar) == 1 else (ozel or "18:00")
     yayin = dt.datetime.combine(tarih, dt.time.fromisoformat(saat), TR)
