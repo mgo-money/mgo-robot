@@ -1296,7 +1296,7 @@
       "chess king",
       "businessman thinking"
     ],
-    "yapildi": true,
+    "yapildi": false,
     "sahneler": [
       {
         "ekran": "Never ask *this*",
@@ -1334,7 +1334,7 @@
         "ekran": "Close the *roads down*",
         "konusma": "The fastest way up is closing every road down.",
         "gorsel": [
-          "gold bars",
+          "piggy bank",
           "money counting"
         ]
       },
