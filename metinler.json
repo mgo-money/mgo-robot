@@ -855,7 +855,7 @@
         "konusma": "Buffett'ın ortağı Munger tersini sorardı: Beni ne fakir yapar?",
         "gorsel": [
           "businessman thinking",
-          "old man thinking"
+          "chess"
         ]
       },
       {
@@ -878,8 +878,8 @@
         "ekran": "Kısa yol: *kaybetmemek*",
         "konusma": "Zengin olmanın kısa yolu, fakirliğin yollarını kapatmak.",
         "gorsel": [
-          "gold bars",
-          "luxury watch"
+          "money counting",
+          "piggy bank"
         ]
       },
       {
@@ -900,16 +900,17 @@
     "kanal": "finans",
     "seri": "C",
     "muzik": "gerilim",
-    "baslik": "Bitcoin Bir Günde Neden %10 Çöker? Asıl Sebep Bu #shorts",
+    "baslik": "Bitcoin Neden Bir Günde %10 Çöker? Asıl Sebep Haber Değil #shorts",
     "aciklama": "Piyasa Okulu: Bitcoin'in bir günde sert düşmesinin iki büyük sebebi. Eğitim amaçlıdır, yatırım tavsiyesi değildir.",
     "etiketler": [
       "bitcoin",
-      "kripto",
-      "piyasa okulu",
+      "kripto para",
+      "bitcoin düştü",
       "kaldıraç",
+      "piyasa okulu",
       "borsa"
     ],
-    "kapak": "BİTCOİN BİR GÜNDE *-%10*",
+    "kapak": "BİTCOİN NEDEN *ÇÖKER?*",
     "kapak_gorsel": [
       "bitcoin",
       "trader screens"
@@ -917,40 +918,47 @@
     "yapildi": false,
     "sahneler": [
       {
-        "ekran": "Bir günde *-%10*",
-        "konusma": "Bitcoin neden bir günde yüzde on çöker? Sebep haber değil, bak.",
-        "grafik": "BTC"
+        "ekran": "Bir günde *-%10?*",
+        "konusma": "Bitcoin neden bir günde yüzde on çöker? Asıl sebebi söylüyorum.",
+        "gorsel": [
+          "bitcoin",
+          "bitcoin coin"
+        ]
       },
       {
         "ekran": "Asıl sebep: *kaldıraç*",
-        "konusma": "Asıl sebep kaldıraç. Borçla oynayanların pozisyonu zorla kapanır.",
-        "gorsel": [
-          "trader screens",
-          "stock chart"
-        ]
+        "konusma": "Sebep haber değil, kaldıraç. Borçla oynayanın pozisyonu zorla satılır.",
+        "grafik": "BTC"
       },
       {
         "ekran": "Zincirleme *satış*",
         "konusma": "Her zorla satış fiyatı düşürür, düşen fiyat yenisini tetikler.",
         "gorsel": [
-          "dominoes",
-          "falling chart"
+          "domino",
+          "stock market crash"
         ]
       },
       {
-        "ekran": "Dakikalar içinde *milyarlar*",
-        "konusma": "Buna tasfiye şelalesi denir. Dakikalar içinde milyarlar silinir.",
+        "ekran": "Tek günde *1 milyar $+*",
+        "konusma": "Ekim'de tek günde bir milyar dolardan fazlası böyle silindi.",
         "gorsel": [
-          "stock exchange",
-          "trader screens"
-        ]
+          "trader screens",
+          "stock exchange"
+        ],
+        "sayac": {
+          "bas": 0,
+          "bit": 1090,
+          "on": "",
+          "son": " milyon $",
+          "etiket": "24 saatte zorla kapanan pozisyon"
+        }
       },
       {
-        "ekran": "Profesyonellerin *kuralı*",
-        "konusma": "Profesyoneller bu yüzden kaldıracı düşük, nakdi hazır tutar.",
+        "ekran": "Haber kıvılcım, kaldıraç *benzin*",
+        "konusma": "Haber kıvılcımdır, kaldıraç ise benzin.",
         "gorsel": [
-          "businessman laptop",
-          "gold bars"
+          "trader screens",
+          "laptop chart"
         ]
       },
       {
@@ -963,7 +971,8 @@
       }
     ],
     "ig_ilk_satir": "Bitcoin'in bir günde çökmesinin asıl sebebini çoğu kişi bilmiyor 👇",
-    "uzun_aciklama": "Bitcoin bazen tek bir günde yüzde on, hatta daha fazla düşer. Çoğu kişi bunu bir habere bağlar; ama asıl sebep çoğu zaman kaldıraçtır.\n\nKaldıraçlı işlemde yatırımcı borç alarak gerçekte sahip olduğundan çok daha büyük bir pozisyon açar. Fiyat biraz ters giderse borsa bu pozisyonu otomatik olarak kapatır, yani zorla satar. Bu satış fiyatı biraz daha düşürür; düşen fiyat da bir sonraki kaldıraçlı pozisyonu kapattırır. Buna tasfiye şelalesi denir ve birkaç dakika içinde milyarlarca dolarlık pozisyon silinebilir.\n\nHaberler bu zinciri başlatan kıvılcım olabilir, ama yangını büyüten şey kaldıraçtır. Profesyonellerin bu yüzden kaldıracı düşük tuttuğunu ve her zaman bir miktar nakit hazırda beklettiğini görürsün.\n\nBu bir yatırım tavsiyesi değil; piyasanın nasıl çalıştığını anlamak için bir ders."
+    "uzun_aciklama": "Bitcoin bazen tek bir günde yüzde on, hatta daha fazla düşer. Çoğu kişi suçu o günün haberine atar. Ama sert düşüşlerin arkasındaki asıl motor çoğu zaman haber değil, kaldıraçtır.\n\nKaldıraç, borç alarak elindeki paradan çok daha büyük bir pozisyon açmak demektir. 1.000 dolarla 10 kat kaldıraç kullanan biri, 10.000 dolarlık Bitcoin pozisyonu taşır. Fiyat yükselince kazanç büyür; ama fiyat sadece yüzde on ters giderse teminatın tamamı erir.\n\nO noktada borsa senin yerine karar verir ve pozisyonu otomatik olarak kapatır. Buna tasfiye, yani likidasyon denir. Kimse sana sormaz; satış piyasa fiyatından, anında yapılır.\n\nSorun şu: bu zorla satış fiyatı biraz daha aşağı iter. Düşen fiyat, bir sonraki kaldıraçlı yatırımcının tasfiye seviyesine dokunur. O da zorla satılır, fiyat yine düşer. Domino taşları gibi devam eden bu zincire tasfiye şelalesi denir.\n\nBunun ne kadar büyük olabileceğini Ekim ayı gösterdi. CoinGlass verilerine göre 9 Ekim'de 24 saat içinde kripto piyasasında yaklaşık 1,09 milyar dolarlık pozisyon zorla kapandı; bunun 1 milyar dolardan fazlası fiyatın yükseleceğine bahis açan pozisyonlardı. Bu hafta Bitcoin 81 bin dolar civarında, Ekim 2025'teki rekorunun yaklaşık yüzde 35 altında işlem görüyor.\n\nÇoğu kişinin bilmediği detay: tasfiyeler tek yönlü değildir. Fiyat hızla yükseldiğinde de düşüşe bahis açanlar zorla kapatılır ve bu da yükselişi sertleştirir. Yani kaldıraç sadece düşüşleri değil, her iki yöndeki ani hareketleri büyütür.\n\nDürüst olmak gerekirse, piyasanın bir gün sonra ne yapacağını kimse kesin bilemez. Haber yine de önemlidir; çoğu zaman zinciri başlatan kıvılcım odur. Ama yangının boyutunu belirleyen, piyasadaki borç miktarıdır.\n\nProfesyonellerin bu yüzden kaldıracı düşük tuttuğunu, pozisyon büyüklüğünü sınırladığını ve her zaman bir miktar nakit beklettiğini görürsün. Amaç her hareketten kazanmak değil, tek bir kötü günde oyundan atılmamaktır.\n\nEn yaygın hata, sert bir düşüşü görüp panikle tek bir habere anlam yüklemek ya da kaybı hemen geri almak için daha yüksek kaldıraçla geri dönmektir. Şelale genelde tam da bu insanlarla beslenir.\n\nBu bir yatırım tavsiyesi değil, piyasanın nasıl çalıştığını anlatan bir derstir. Unutma: haber kıvılcımı çakar, kaldıraç ise yangını büyütür.",
+    "kapak_foto": 3458994
   },
   {
     "id": "011",
@@ -996,7 +1005,7 @@
       },
       {
         "ekran": "Yurtdışı *daha çok öder*",
-        "konusma": "Yurtdışı izleyiciye hitap eden kanallara reklamlar çok daha fazla öder.",
+        "konusma": "Yurtdışı izleyiciye reklamlar çok daha fazla öder.",
         "gorsel": [
           "money counting",
           "laptop work"
@@ -1012,7 +1021,7 @@
       },
       {
         "ekran": "Yapay zekayla *üret*",
-        "konusma": "Konuyu seç, sesi ve videoyu yapay zekayla hazırla, her gün yükle.",
+        "konusma": "Konuyu seç, sesi ve videoyu yapay zekayla hazırla, düzenli yükle.",
         "gorsel": [
           "microphone podcast",
           "video editing"
@@ -1022,8 +1031,8 @@
         "ekran": "1 milyon izlenme = *binlerce $*",
         "konusma": "Ayda bir milyon izlenme, ayda binlerce dolar demek olabilir.",
         "gorsel": [
-          "luxury apartment",
-          "laptop pool"
+          "laptop work",
+          "money counting"
         ],
         "sayac": {
           "bas": 0,
@@ -1352,11 +1361,12 @@
     "etiketler": [
       "bitcoin",
       "crypto",
-      "market school",
+      "bitcoin crash",
       "leverage",
+      "market school",
       "investing"
     ],
-    "kapak": "BITCOIN *-10%* IN ONE DAY",
+    "kapak": "WHY BITCOIN *CRASHES*",
     "kapak_gorsel": [
       "bitcoin",
       "trader screens"
@@ -1364,40 +1374,47 @@
     "yapildi": false,
     "sahneler": [
       {
-        "ekran": "*-10%* in one day",
-        "konusma": "Why can Bitcoin crash ten percent in one day? It's not the news. Here's why.",
-        "grafik": "BTC"
+        "ekran": "*-10%* in one day?",
+        "konusma": "Why can Bitcoin crash ten percent in a single day? Here's the real reason.",
+        "gorsel": [
+          "bitcoin",
+          "bitcoin coin"
+        ]
       },
       {
         "ekran": "It's *leverage*",
-        "konusma": "It's leverage. Traders using borrowed money get force-sold.",
-        "gorsel": [
-          "trader screens",
-          "stock chart"
-        ]
+        "konusma": "It's not the news. It's leverage. Traders betting with borrowed money get force-sold.",
+        "grafik": "BTC"
       },
       {
         "ekran": "Chain *reaction*",
-        "konusma": "Every forced sale pushes the price lower, which triggers the next one.",
+        "konusma": "Each forced sale pushes the price lower, and that triggers the next one.",
         "gorsel": [
-          "dominoes",
-          "falling chart"
+          "domino",
+          "stock market crash"
         ]
       },
       {
-        "ekran": "Billions in *minutes*",
-        "konusma": "It's called a liquidation cascade. Billions can vanish in minutes.",
+        "ekran": "*$1B+* in one day",
+        "konusma": "Earlier this month, over a billion dollars in bets were wiped out in a single day.",
         "gorsel": [
-          "stock exchange",
-          "trader screens"
-        ]
+          "trader screens",
+          "stock exchange"
+        ],
+        "sayac": {
+          "bas": 0,
+          "bit": 1090,
+          "on": "$",
+          "son": "M",
+          "etiket": "liquidated in 24 hours"
+        }
       },
       {
-        "ekran": "The pros' *rule*",
-        "konusma": "That's why pros keep leverage low and cash ready.",
+        "ekran": "News = match. Leverage = *fuel*",
+        "konusma": "The news lights the match. Leverage is the gasoline.",
         "gorsel": [
-          "businessman laptop",
-          "gold bars"
+          "trader screens",
+          "laptop chart"
         ]
       },
       {
@@ -1405,28 +1422,30 @@
         "konusma": "Follow MGO Money to understand and make more money.",
         "gorsel": [
           "new york skyline",
-          "businessman success"
+          "handshake"
         ]
       }
     ],
     "ig_ilk_satir": "The real reason Bitcoin can crash 10% in a single day 👇",
-    "uzun_aciklama": "Bitcoin can drop ten percent or more in a single day. Most people blame the headlines — but the real driver is usually leverage.\n\nWith leverage, traders borrow to open positions far bigger than the money they actually have. If the price moves against them even slightly, the exchange closes the position automatically — a forced sale. That sale pushes the price lower, which forces the next leveraged trader out, and the next. It's called a liquidation cascade, and it can wipe out billions of dollars in positions within minutes.\n\nNews might strike the match, but leverage is the fuel. That's why professionals keep leverage low and always hold some cash in reserve.\n\nThis isn't financial advice — it's how the market actually works."
+    "uzun_aciklama": "Bitcoin can drop ten percent or more in a single day. Most people blame whatever headline is trending. But behind most violent crypto crashes, the real engine isn't the news. It's leverage.\n\nLeverage means borrowing to control a position much bigger than the money you actually have. A trader with $1,000 using 10x leverage is holding $10,000 worth of Bitcoin. If the price rises, the gains are magnified. If it falls just ten percent, their entire deposit is gone.\n\nAt that point the exchange doesn't ask. It closes the position automatically and sells at market price. That's called a liquidation.\n\nHere's the problem: every forced sale pushes the price a little lower. The lower price hits the liquidation level of the next leveraged trader, who gets force-sold too, pushing the price down again. Like dominoes, it feeds itself. Traders call it a liquidation cascade.\n\nThis month showed how big it can get. According to CoinGlass data, about $1.09 billion in crypto positions were liquidated in the 24 hours to October 9 — more than $1 billion of it from traders betting the price would go up. This week Bitcoin is trading around $81,000, roughly 35% below its October 2025 record.\n\nWhat most people miss: cascades work in both directions. When the price spikes, traders betting on a drop get liquidated, and their forced buying makes the spike even sharper. Leverage doesn't just make crashes bigger. It makes every sudden move bigger.\n\nTo be fair, nobody knows for sure what the market will do tomorrow, and news still matters — it's often the spark that starts the chain. But the size of the fire depends on how much borrowed money is sitting in the market.\n\nThat's why experienced traders keep leverage low, size their positions small and always keep some cash on the side. The goal isn't to win every move. It's to never get knocked out by one bad day.\n\nThe most common mistake is chasing a loss with even more leverage right after a crash. That's exactly the fuel the next cascade runs on.\n\nThis isn't financial advice — it's how the market actually works. The news lights the match. Leverage is the gasoline.",
+    "kapak_foto": 6812103
   },
   {
     "id": "011",
     "kanal": "money",
     "seri": "B",
     "muzik": "olumlu",
-    "baslik": "Faceless YouTube Channels Making $5K+ a Month | Income Unlocked #2 #shorts",
+    "baslik": "How Faceless YouTube Channels Make $5K a Month | Income Unlocked #2 #shorts",
     "aciklama": "Income Unlocked #2: faceless YouTube channels. It takes consistency and work.",
     "etiketler": [
       "faceless youtube",
       "make money online",
-      "income unlocked",
-      "ai",
-      "financial freedom"
+      "youtube automation",
+      "side hustle",
+      "passive income",
+      "income unlocked"
     ],
-    "kapak": "FACELESS YOUTUBE: *$5K/MONTH*",
+    "kapak": "NO FACE. *$5K/MONTH*",
     "kapak_gorsel": [
       "youtube",
       "video editing"
@@ -1434,43 +1453,43 @@
     "yapildi": false,
     "sahneler": [
       {
-        "ekran": "Faceless. *Paid*.",
-        "konusma": "Want to make money on YouTube without ever showing your face? Here's how they do it.",
+        "ekran": "No face. *Still paid.*",
+        "konusma": "Want to make five thousand dollars a month on YouTube without showing your face? Here's how.",
         "gorsel": [
-          "youtube video",
-          "video editing"
+          "laptop work",
+          "money counting"
         ]
       },
       {
-        "ekran": "Ads pay *more* here",
-        "konusma": "Ads on finance and tech videos pay some of the highest rates on the platform.",
-        "gorsel": [
-          "money counting",
-          "laptop work"
-        ]
-      },
-      {
-        "ekran": "$10–30 per *1,000 views*",
-        "konusma": "Long finance videos can earn ten to thirty dollars per thousand views.",
+        "ekran": "Niche = *money*",
+        "konusma": "The niche decides your pay. Finance videos earn some of the highest ad rates on YouTube.",
         "gorsel": [
           "analytics dashboard",
           "laptop chart"
         ]
       },
       {
-        "ekran": "AI does the *heavy lifting*",
-        "konusma": "Pick a niche, script it, voice and edit it with AI, post on a schedule.",
+        "ekran": "$15–30 per *1,000 views*",
+        "konusma": "Long finance videos can pay fifteen to thirty dollars per thousand views. Shorts pay pennies.",
         "gorsel": [
-          "microphone podcast",
-          "video editing"
+          "money counting",
+          "dollar bills"
         ]
       },
       {
-        "ekran": "Views become *$5K+*",
-        "konusma": "A few hundred thousand views a month can mean five thousand dollars or more.",
+        "ekran": "AI does the *heavy lifting*",
+        "konusma": "Script, voice and edit with AI. Post on a schedule. Shorts bring viewers, long videos bring money.",
         "gorsel": [
-          "luxury apartment",
-          "laptop pool"
+          "video editing",
+          "microphone"
+        ]
+      },
+      {
+        "ekran": "250K views ≈ *$5K*",
+        "konusma": "About two hundred fifty thousand long-form views a month can mean five thousand dollars.",
+        "gorsel": [
+          "laptop pool",
+          "home office"
         ],
         "sayac": {
           "bas": 0,
@@ -1485,12 +1504,12 @@
         "konusma": "Follow MGO Money to understand and make more money.",
         "gorsel": [
           "new york skyline",
-          "businessman success"
+          "handshake"
         ]
       }
     ],
     "ig_ilk_satir": "They never show their face — and still get paid every month 👇",
-    "uzun_aciklama": "Thousands of YouTube channels never show a face — and still get paid every single month. Voiceovers, visuals and editing can now be done with AI tools in minutes.\n\nThe real secret is the niche. Ads on finance and tech content pay some of the highest rates on the platform: long-form finance videos can earn ten to thirty dollars per thousand views. That's why a channel with a few hundred thousand monthly views can bring in five thousand dollars or more.\n\nThe path is simple but takes discipline: pick one niche, post on a schedule, study your best-performing videos and double down on what works.\n\nIt won't happen overnight — but it's a real business model you can build with consistency."
+    "uzun_aciklama": "Thousands of YouTube channels never show a face — no camera, no studio, no personal brand — and still get paid every single month. The question isn't whether it works. It's why most people who try it never get paid.\n\nA faceless channel is simple: a voiceover, visuals, captions and a clear topic. Today, AI tools can help with scripts, voices and editing, so one person can run a channel that used to need a small team.\n\nThe real secret is the niche. Advertisers pay very different prices depending on who is watching. Personal finance and investing videos are among the highest-paying categories, with long-form RPMs often reported in the $15–$30 range per 1,000 views for a US-heavy audience.\n\nThe math is what makes it exciting: around 250,000 long-form views a month at a $20 RPM is roughly $5,000. Not a viral miracle — a steady channel with a library of useful videos.\n\nHere's the detail most people don't know: Shorts and long videos pay very differently. Many creators report Shorts RPMs of just a few cents per 1,000 views. Shorts are great for getting discovered. Long videos are where the ad money is.\n\nThe honest caveat: you first need to qualify for the YouTube Partner Program, and most channels take months of consistent uploads before the income becomes meaningful. Revenue is not profit either — tools, voice software and stock footage all cost money.\n\nPractical steps: pick one niche you can make 100 videos about. Study the top channels in it. Write titles people actually search for. Use Shorts to pull in viewers and long videos to turn them into income. Check your analytics every week and double down on what's working.\n\nThe most common mistake is uploading low-effort AI videos with no real value. YouTube can limit monetization on mass-produced, repetitive content. The channels that win use AI to save time — not to replace the idea.\n\nFaceless doesn't mean effortless. But it does mean your face, your fame and your follower count no longer decide whether you can build an income online."
   },
   {
     "id": "007",
