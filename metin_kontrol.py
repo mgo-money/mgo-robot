@@ -43,6 +43,17 @@ def main():
             onceki = seri
             if len([x for x in (m.get("uzun_aciklama") or "").split("\n\n") if x.strip()]) < 8:
                 notlar.append("UZUN ACIKLAMA 8 PARAGRAFTAN AZ")
+            luks = ("luxury", "lamborghini", "ferrari", "supercar", "sports car", "yacht", "villa", "mansion", "private jet", "rolls")
+            if seri in ("A", "C") and any(k in " ".join(m.get("kapak_gorsel") or []).lower() for k in luks):
+                notlar.append("PARA DERSI/PIYASA OKULU KAPAGINDA LUKS GORSEL (konuyu gosteren gorsel olmali)")
+            if seri in ("A", "C"):
+                try:
+                    kut = json.load(open(os.path.join(KLASOR, "kapak_kutuphane.json"), encoding="utf-8"))
+                    luks_id = {i for t in ("luks_araba", "dubai", "abd_luks") for i in kut.get(t, [])}
+                    if m.get("kapak_foto") in luks_id:
+                        notlar.append("PARA DERSI/PIYASA OKULU KAPAK FOTOSU LUKS (konuya uygun foto secilmeli)")
+                except Exception:
+                    pass
             if not m.get("kapak") or not m.get("kapak_gorsel"):
                 notlar.append("KAPAK YOK")
             ilk = m["sahneler"][0].get("konusma", "") if m["sahneler"] else ""
