@@ -965,8 +965,8 @@
         "ekran": "Takip et: *MGO Finans*",
         "konusma": "Parayı daha iyi anlamak ve kazanmak için MGO Finans'ı takip et.",
         "gorsel": [
-          "city skyline",
-          "businessman success"
+          "stock chart",
+          "gold bars"
         ]
       }
     ],
@@ -1119,8 +1119,8 @@
         "ekran": "Takip et: *MGO Finans*",
         "konusma": "Parayı anlamak ve kazanmak için MGO Finans'ı takip et. Parayı daha iyi anlamak ve kazanmak için MGO Finans'ı takip et.",
         "gorsel": [
-          "happy man phone smiling",
-          "woman phone smiling sunny"
+          "trader screens",
+          "money counting"
         ]
       }
     ]
@@ -1187,8 +1187,8 @@
         "ekran": "Takip et: *MGO Finans*",
         "konusma": "Parayı anlamak ve kazanmak için MGO Finans'ı takip et. Parayı daha iyi anlamak ve kazanmak için MGO Finans'ı takip et.",
         "gorsel": [
-          "happy man phone smiling",
-          "woman phone smiling sunny"
+          "trader screens",
+          "money counting"
         ]
       }
     ]
@@ -1421,8 +1421,8 @@
         "ekran": "Follow *MGO Money*",
         "konusma": "Follow MGO Money to understand and make more money.",
         "gorsel": [
-          "new york skyline",
-          "handshake"
+          "stock chart",
+          "money counting"
         ]
       }
     ],
@@ -1576,8 +1576,8 @@
         "ekran": "Follow *MGO Money*",
         "konusma": "Follow MGO Money to understand and make more money.",
         "gorsel": [
-          "happy man phone smiling",
-          "woman phone smiling sunny"
+          "trader screens",
+          "money counting"
         ]
       }
     ]
@@ -1647,8 +1647,8 @@
         "ekran": "Follow *MGO Money*",
         "konusma": "Follow MGO Money to understand and make more money.",
         "gorsel": [
-          "happy man phone smiling",
-          "woman phone smiling sunny"
+          "trader screens",
+          "money counting"
         ]
       }
     ]
@@ -1794,13 +1794,15 @@
         "ekran": "The simple *rule*",
         "konusma": "One simple idea: save at least half of every raise before you get used to it.",
         "gorsel": [
-          "notes writing"
+          "strategy planning",
+          "notebook chart"
         ]
       },
       {
         "ekran": "Your *choice*",
         "konusma": "Spending isn't wrong. Just decide on purpose, not by habit.",
         "gorsel": [
+          "man reading book",
           "businessman thinking"
         ]
       },
@@ -1808,8 +1810,8 @@
         "ekran": "Follow *MGO Money*",
         "konusma": "Follow MGO Money to understand and make more money.",
         "gorsel": [
-          "city skyline daytime",
-          "modern office buildings blue sky"
+          "trader screens",
+          "gold bars"
         ]
       }
     ],
@@ -1877,14 +1879,15 @@
         "ekran": "Ne *yapmalı*?",
         "konusma": "Mümkünse tamamını kapat, olmuyorsa asgariden fazla öde.",
         "gorsel": [
-          "notes writing",
-          "writing notebook"
+          "strategy planning",
+          "notebook chart"
         ]
       },
       {
         "ekran": "Önce *pahalı* borç",
         "konusma": "Birden çok borcun varsa önce faizi en yüksek olanı kapat.",
         "gorsel": [
+          "man reading book",
           "businessman thinking"
         ]
       },
@@ -1892,8 +1895,8 @@
         "ekran": "Takip et: *MGO Finans*",
         "konusma": "Evet mi hayır mı, yaz. Parayı anlamak ve kazanmak için MGO Finans'ı takip et. Parayı daha iyi anlamak ve kazanmak için MGO Finans'ı takip et.",
         "gorsel": [
-          "city skyline daytime",
-          "modern office buildings blue sky"
+          "trader screens",
+          "gold bars"
         ]
       }
     ],
