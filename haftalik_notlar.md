@@ -17,3 +17,9 @@
 - Seri: Finans'ta A/B/C izlenmede fark yok (~1.2K taban); tutmada C (altın) en iyi. B testi: GK#1 1.169 vs A 1.208/1.216 → YT'de eşit; IG Money'de B hook en iyi tutma. Yorum hâlâ 0 (artık soru sormuyoruz, kural).
 - Yapılan: 8+8 bekleyen metin. 8 metne 9 paragraf uzun açıklama + ig_ilk_satir eklendi; sondaki soru/çift takip cümlesi temizlendi; süre düzeltmeleri (finans 009/014 kısaltıldı, money 007/013 uzatıldı); finans 011 dürüst Shorts RPM notu. Yeni: 016 C (finans Nasdaq 2000 %78 / money S&P 2008 %57, tarihi veriler doğrulandı), 017 B #4 (dijital şablon/Etsy, Etsy ücretleri 0,20$ + %6,5 gerçek; kazanç "örnek hesap").
 - DENEY (19-25 Ekim): "Rakamlı ilk saniye" — her videoda 1. sahne ekranında ve ilk cümlede somut bir rakam (%78, 57%, $8K, 50.000 TL). Ölçüt: IG ort izleme (hedef Money ≥7 sn, Finans ≥8 sn) ve YT izlenme oranı (hedef ≥%60). Rakamsız başlayan 007/009/013 ile kıyasla. Gelecek pazar karar.
+
+## 2026-10-18 (büyüme)
+- Dün (17 Ekim, Munger A): Finans YT 1.181 izlenme, 26 beğeni (haftanın en yüksek beğenisi). Money YT 76 izlenme; IG Money 64 görüntülenme, ort 7.7 sn (hedef ≥7 sn tuttu). Abone: finans 12, money 4.
+- Teşhis: Finans ~1.2K tabanı sabit; hook "Bu soruyu asla sormaz" beğeniyi 2 katına çıkardı. Money hâlâ dağıtım sorunu.
+- Değişiklik: Bugünkü 012 (C) Bitcoin/kaldıraç yerine haftanın gerçek olayı: ABD Eylül TÜFE %3,7 (beklenti 3,6), Fed artış ihtimali %21→%47, DXY +%0,6, altın 4.127$ desteğini kırdı (~4.107$), BTC kısa süre 79.8K. Hook: "Enflasyon arttı, altın neden düştü?" Grafik ALTIN. Kapak: altın külçe (2048295 / 513062).
+- Yarın 011 (B YouTube): kapak YouTube logosu/laptop (yüzsüz konuya uygun), finans açıklaması 10 paragrafa genişletildi (YPP şartları + örnek hesap).
