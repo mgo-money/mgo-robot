@@ -10,3 +10,10 @@
 - Money YT: 26-76 izlenme (çok düşük, yeni EN kanal). IG: GK#1 "No warehouse…" hook ort izleme 7.6 sn vs önceki 3.5 sn → net soru/rakam hook IG tutmayı 2 kat artırdı. Abone 4.
 - Teşhis: hook kuralı işe yarıyor; Money'nin sorunu dağıtım/izleyici tabanı, içerik değil. Yorum hâlâ 0.
 - Değişiklik: yarın 012 Piyasa Okulu Bitcoin (iki kanal, konu güncel: BTC ~81K$, rekorun ~%35 altı; 9 Ekim 24 saatte 1,09 milyar $ tasfiye) → ilk sahne bitcoin fotoğrafı, grafik 2. sahnede, sayaç 1.090. Uzun açıklamalar 10 paragraf. Money 011 RPM doğrulandı ($15-30 uzun video, Shorts kuruşlar) ve dürüst not eklendi. finans 008 tek lüks motif.
+
+## 2026-10-18 (haftalık)
+- Finans YT hafta: 5 video ~6.181 izlenme (her biri ~1.2-1.4K), 73 beğeni, 12 abone. En iyi: Gram Altın (C) 1.407 izlenme, %105 izlenme oranı. En zayıf tutma: 72 Kuralı (A) %39 (42 sn, uzun). Munger (A) 26 beğeni = en yüksek beğeni oranı. IG finans ~120 görüntülenme/video, 3 takipçi.
+- Money YT: 4 video 232 izlenme, 23 beğeni, 4 abone. En iyi: Borrow Instead of Selling 86. En zayıf: 97% Day Traders 29. IG money: Borrow 121 görüntülenme ama 3.8 sn; GK#1 6.7 sn, Munger 7.7 sn → rakamlı/net hook tutmayı 2 kat artırdı. Money YT 16 Ekim (money_015, UJZhu-g-mLQ) istatistikte görünmüyor → kontrol.
+- Seri: Finans'ta A/B/C izlenmede fark yok (~1.2K taban); tutmada C (altın) en iyi. B testi: GK#1 1.169 vs A 1.208/1.216 → YT'de eşit; IG Money'de B hook en iyi tutma. Yorum hâlâ 0 (artık soru sormuyoruz, kural).
+- Yapılan: 8+8 bekleyen metin. 8 metne 9 paragraf uzun açıklama + ig_ilk_satir eklendi; sondaki soru/çift takip cümlesi temizlendi; süre düzeltmeleri (finans 009/014 kısaltıldı, money 007/013 uzatıldı); finans 011 dürüst Shorts RPM notu. Yeni: 016 C (finans Nasdaq 2000 %78 / money S&P 2008 %57, tarihi veriler doğrulandı), 017 B #4 (dijital şablon/Etsy, Etsy ücretleri 0,20$ + %6,5 gerçek; kazanç "örnek hesap").
+- DENEY (19-25 Ekim): "Rakamlı ilk saniye" — her videoda 1. sahne ekranında ve ilk cümlede somut bir rakam (%78, 57%, $8K, 50.000 TL). Ölçüt: IG ort izleme (hedef Money ≥7 sn, Finans ≥8 sn) ve YT izlenme oranı (hedef ≥%60). Rakamsız başlayan 007/009/013 ile kıyasla. Gelecek pazar karar.

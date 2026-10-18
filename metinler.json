@@ -1013,7 +1013,7 @@
       },
       {
         "ekran": "Bin izlenme = *onlarca $*",
-        "konusma": "Bin izlenme, konuya göre birkaç dolardan onlarca dolara çıkabilir.",
+        "konusma": "Uzun videoda bin izlenme, konuya göre birkaç dolardan onlarca dolara çıkabilir.",
         "gorsel": [
           "analytics dashboard",
           "laptop chart"
@@ -1028,8 +1028,8 @@
         ]
       },
       {
-        "ekran": "1 milyon izlenme = *binlerce $*",
-        "konusma": "Ayda bir milyon izlenme, ayda binlerce dolar demek olabilir.",
+        "ekran": "Shorts çeker, *uzun video* kazandırır",
+        "konusma": "Shorts izleyici getirir, asıl kazanç uzun videolardan gelir.",
         "gorsel": [
           "laptop work",
           "money counting"
@@ -1052,7 +1052,7 @@
       }
     ],
     "ig_ilk_satir": "Yüzünü hiç göstermeden dolarla kazanan kanalların sırrı 👇",
-    "uzun_aciklama": "Yüzünü hiç göstermeden YouTube'dan her ay dolarla kazanan binlerce kanal var. Seslendirme, görseller ve kurgu artık yapay zekâ araçlarıyla dakikalar içinde hazırlanabiliyor.\n\nİşin en önemli sırrı izleyici kitlesi. Yurtdışına, özellikle Amerika'ya hitap eden finans ve teknoloji kanallarında reklamlar Türkiye'ye göre çok daha fazla para öder. Bin izlenme başına kazanç, konuya ve ülkeye göre birkaç dolardan onlarca dolara kadar çıkabilir.\n\nYol basit ama disiplin ister: tek bir konu seç, her gün düzenli video yükle, en çok izlenen videolarından öğren ve formülünü geliştir. Ayda bir milyon izlenmeye ulaşan bir kanal, ayda binlerce dolar kazanabilir.\n\nUnutma: bu bir gecede olmaz, ama doğru konu ve istikrarla kurulabilen gerçek bir iş modeli."
+    "uzun_aciklama": "Yüzünü hiç göstermeden YouTube'dan dolarla kazanan binlerce kanal var. Seslendirme, görsel ve kurgu artık yapay zekâ araçlarıyla çok daha hızlı hazırlanabiliyor.\n\nİşin ilk sırrı izleyici kitlesi. Amerika ve İngiltere gibi ülkelere hitap eden finans ve teknoloji kanallarında reklam verenler çok daha fazla öder.\n\nUzun videolarda bin izlenme başına kazanç, konuya ve ülkeye göre birkaç dolardan onlarca dolara kadar çıkabilir. Finans, yazılım ve sigorta en pahalı konular arasındadır.\n\nDürüst bir not: Shorts videolarında bin izlenme başına kazanç çok daha düşüktür, çoğu zaman birkaç sent seviyesindedir. Shorts'un asıl işi yeni izleyici getirmektir.\n\nBu yüzden başarılı yüzsüz kanallar ikisini birlikte kullanır: Shorts ile izleyici çekerler, uzun videolarla bu izleyiciyi gelire çevirirler.\n\nYol basit ama disiplin ister: tek bir konu seç, o konuda yüz video çekebilecek misin diye düşün, en iyi kanalları incele ve insanların gerçekten aradığı başlıkları yaz.\n\nYapay zekâ zaman kazandırır ama fikrin yerini tutmaz. YouTube, seri üretilmiş ve tekrar eden içeriklerde para kazanmayı kısıtlayabilir. Kazananlar değer katan, özgün videolar yapanlardır.\n\nHer hafta istatistiklerine bak: hangi videoyu izleyiciler sonuna kadar izliyor, hangisinde ilk saniyelerde çıkıyorlar? Çalışanı büyüt, çalışmayanı bırak.\n\nUnutma: bu bir gecede olmaz. Ama doğru konu, düzen ve sabırla kurulabilen gerçek bir iş modelidir. Bu bir yatırım tavsiyesi değil, bir gelir yolunun nasıl işlediğini anlatan bir derstir."
   },
   {
     "id": "007",
@@ -1117,13 +1117,15 @@
       },
       {
         "ekran": "Takip et: *MGO Finans*",
-        "konusma": "Parayı anlamak ve kazanmak için MGO Finans'ı takip et. Parayı daha iyi anlamak ve kazanmak için MGO Finans'ı takip et.",
+        "konusma": "Parayı daha iyi anlamak ve kazanmak için MGO Finans'ı takip et.",
         "gorsel": [
           "trader screens",
           "money counting"
         ]
       }
-    ]
+    ],
+    "ig_ilk_satir": "Markette her gün fark etmeden ödediğin gizli zam 👇",
+    "uzun_aciklama": "Bazı zamlar etikette görünmez. Fiyat aynı kalır ama paketin içindeki ürün azalır. Buna gizli zam, dünyada ise 'shrinkflation' denir.\n\nÖrnek hesap: 1 kiloluk paket 900 grama düşer ve fiyat değişmez. Yüzde on daha az ürün alırsın; bu aslında yaklaşık yüzde on bir zam demektir.\n\nNeden yüzde on bir? Çünkü aynı parayla eskisinden daha az ürün alıyorsun. 100 liraya 1 kilo yerine 900 gram almak, kilo fiyatının 111 liraya çıkması demektir.\n\nFirmalar bunu tercih eder çünkü insanlar etiketteki fiyata bakar, gramaja bakmaz. Fiyat artışı fark edilir, paket küçülmesi çoğu zaman fark edilmez.\n\nBu sadece gıdada olmaz. Deterjan, şampuan, kâğıt havlu ve atıştırmalıklarda da sık görülür. Bazen paket aynı boyda kalır, içi daha boş gelir.\n\nÇözüm basit: raftaki etikette kilo ya da litre fiyatına bak. Türkiye'de raf etiketlerinde birim fiyatın yazılması zorunludur.\n\nFarklı markaları ve paket boylarını birim fiyatla karşılaştır. Büyük paket her zaman daha ucuz değildir; bazen kampanyalı küçük paket daha avantajlıdır.\n\nSık aldığın beş ürünün gramajını bir yere not et. Birkaç ayda bir kontrol edersen gizli zamları kolayca yakalarsın.\n\nParanı korumanın ilk adımı, nereye gittiğini görmektir. Küçük farklar bir yılda büyük bir tutara dönüşebilir."
   },
   {
     "id": "013",
@@ -1185,13 +1187,15 @@
       },
       {
         "ekran": "Takip et: *MGO Finans*",
-        "konusma": "Parayı anlamak ve kazanmak için MGO Finans'ı takip et. Parayı daha iyi anlamak ve kazanmak için MGO Finans'ı takip et.",
+        "konusma": "Parayı daha iyi anlamak ve kazanmak için MGO Finans'ı takip et.",
         "gorsel": [
           "trader screens",
           "money counting"
         ]
       }
-    ]
+    ],
+    "ig_ilk_satir": "Amerika'daki bir faiz kararı senin cebine nasıl dokunur? 👇",
+    "uzun_aciklama": "Fed, yani ABD Merkez Bankası, dünyanın en çok takip edilen faiz kararlarını verir. Bu karar Amerika'da alınır ama etkisi Türkiye dahil her yere ulaşır.\n\nFed faizi artırdığında dolar cinsinden yatırımlar daha çok getiri sunar. Para dolara akar ve dolar genelde güçlenir.\n\nDolar güçlenince dolarla alınan ürünler bizim için pahalanır: akaryakıt, telefon, ithal ürünler ve hammadde. Bu da fiyatlara zamanla yansıyabilir.\n\nFed faizi indirdiğinde ise borç almak ucuzlar. Yatırımcılar daha riskli varlıklara yönelebilir; borsa ve Bitcoin gibi varlıklar bu dönemlerde çoğu zaman olumlu tepki verir.\n\nAma her zaman değil. Piyasa beklentiyi önceden fiyatlar. Herkes indirim bekliyorsa, karar açıklandığında fiyatlar hiç hareket etmeyebilir, hatta düşebilir.\n\nAsıl önemli olan kararın kendisinden çok, beklentiden ne kadar farklı olduğu ve Fed başkanının gelecek için verdiği mesajdır.\n\nFed yılda sekiz kez toplanır. Toplantı günlerinde dolar, altın, borsa ve kripto piyasalarında sert hareketler görmek normaldir.\n\nBu bilgi sana ne kazandırır? Haberi duyduğunda paniğe kapılmak yerine, neyin neden hareket ettiğini anlarsın.\n\nBu bir yatırım tavsiyesi değil, piyasanın nasıl çalıştığını anlatan bir derstir."
   },
   {
     "id": "014",
@@ -1232,7 +1236,7 @@
       },
       {
         "ekran": "Dakikalar *içinde*",
-        "konusma": "Logo, reklam metni, paylaşım. Yapay zekayla dakikalar içinde.",
+        "konusma": "Logo, reklam metni. Yapay zekayla dakikalar içinde.",
         "gorsel": [
           "laptop screen design",
           "woman laptop creative"
@@ -1269,13 +1273,15 @@
       },
       {
         "ekran": "Takip et: *MGO Finans*",
-        "konusma": "Parayı anlamak ve kazanmak için MGO Finans'ı takip et. Parayı daha iyi anlamak ve kazanmak için MGO Finans'ı takip et.",
+        "konusma": "Parayı daha iyi anlamak ve kazanmak için MGO Finans'ı takip et.",
         "gorsel": [
           "happy man phone smiling",
           "woman phone smiling sunny"
         ]
       }
-    ]
+    ],
+    "ig_ilk_satir": "Yapay zekayla esnafa hizmet satıp ayda 50.000 TL kazanma yolu 👇",
+    "uzun_aciklama": "Yapay zekâ araçları, eskiden saatler süren işleri dakikalara indirdi. Bu, küçük işletmelere hizmet satan biri için büyük bir fırsat demek.\n\nKafeler, berberler, spor salonları ve diş klinikleri sosyal medya paylaşımı, logo ve reklam metni için düzenli para öder ama bu işlere ayıracak zamanları yoktur.\n\nBirinci adım: tek bir hizmet seç. Örneğin sadece Instagram paylaşımları. Her şeyi yapmaya çalışan değil, tek işi iyi yapan kazanır.\n\nİkinci adım: çevrendeki beş işletmeye ücretsiz örnek iş gönder. Onların logosu ve ürünleriyle hazırlanmış üç paylaşım, uzun bir sunumdan daha ikna edicidir.\n\nÜçüncü adım: aylık paket sat. Örnek hesap: on müşteri, aylık beşer bin lira, toplam elli bin lira. Fiyat şehre, işe ve kaliteye göre değişir.\n\nAylık paket önemli çünkü tek seferlik iş her ay yeniden müşteri bulmayı gerektirir. Düzenli paket ise gelirini öngörülebilir yapar.\n\nEn sık yapılan hata, yapay zekânın ürettiğini kontrol etmeden teslim etmektir. Müşteri aracı değil, sonucu satın alır. Kaliteyi sen kontrol etmelisin.\n\nİlk müşteriyi bulmak en zor kısımdır. Sonrasında memnun müşterilerin tavsiyesi en güçlü reklamın olur.\n\nBu iş emek ister ve sonuç kişiden kişiye değişir. Ama sermaye gerektirmeyen, hızlı başlanabilen gerçek bir gelir yoludur."
   },
   {
     "id": "008",
@@ -1566,7 +1572,7 @@
       },
       {
         "ekran": "Check the *unit price*",
-        "konusma": "The fix: check the unit price on the shelf label.",
+        "konusma": "The fix: check the unit price on the shelf label. It shows the real cost.",
         "gorsel": [
           "price label shelf",
           "woman reading label supermarket"
@@ -1580,7 +1586,9 @@
           "money counting"
         ]
       }
-    ]
+    ],
+    "ig_ilk_satir": "The price didn't change. The package did. 👇",
+    "uzun_aciklama": "Some price hikes never show up on the price tag. The price stays the same, but you get less product. It's called shrinkflation.\n\nHere's the math. A 16-ounce bag shrinks to 14.4 ounces and the price stays put. That's ten percent less product — which works out to an eleven percent price increase.\n\nWhy eleven and not ten? Because the same money now buys less. Paying $10 for 0.9 pounds is the same as paying $11.11 per pound.\n\nCompanies do it because shoppers watch prices, not package weights. A higher price gets noticed. A smaller box usually doesn't.\n\nIt's common in snacks, cereal, coffee, toilet paper, detergent and shampoo. Sometimes the box stays the same size and just gets more air inside.\n\nThe fix is simple: look at the unit price on the shelf label — price per ounce, pound or count. It's the only fair way to compare.\n\nCompare brands and sizes by unit price. The bigger pack isn't always the better deal, and store brands often win.\n\nPick five things you buy every week and write down their sizes. Check again every few months and you'll catch it fast.\n\nSmall leaks add up. Knowing where your money goes is the first step to keeping more of it."
   },
   {
     "id": "013",
@@ -1621,7 +1629,7 @@
       },
       {
         "ekran": "Savings pay *more*",
-        "konusma": "Mortgages cost more, and savings pay a bit better.",
+        "konusma": "Mortgages cost more, and savings accounts pay a bit better.",
         "gorsel": [
           "house keys family",
           "piggy bank"
@@ -1637,7 +1645,7 @@
       },
       {
         "ekran": "Priced in *early*",
-        "konusma": "But not always. Markets price it in before it happens.",
+        "konusma": "But not always. Markets usually price it in before the decision even happens.",
         "gorsel": [
           "trader screens charts",
           "businessman newspaper"
@@ -1651,7 +1659,9 @@
           "money counting"
         ]
       }
-    ]
+    ],
+    "ig_ilk_satir": "One meeting in Washington changes what your money costs 👇",
+    "uzun_aciklama": "The Federal Reserve sets the most-watched interest rate in the world. Eight times a year, its decision ripples through your loans, your savings and your investments.\n\nWhen the Fed raises rates, borrowing gets more expensive. Credit card APRs, car loans and adjustable-rate mortgages tend to climb soon after.\n\nSavers get a small win. High-yield savings accounts, CDs and money market funds usually pay more when rates are higher.\n\nWhen the Fed cuts rates, borrowing gets cheaper. Investors often move into riskier assets, so stocks and Bitcoin frequently rally around rate cuts.\n\nBut not always. Markets price in what they expect. If everyone already expects a cut, prices can barely move — or even fall — when it actually happens.\n\nWhat really moves markets is the surprise: how far the decision is from expectations, and what the Fed chair signals about the months ahead.\n\nYour credit card rate is usually tied to the prime rate, which moves with the Fed. That's why carrying a balance gets more painful when rates rise.\n\nUnderstanding this won't let you predict markets. But it helps you stay calm on Fed days and know why things are moving.\n\nThis is not financial advice — it's a lesson in how money works."
   },
   {
     "id": "014",
@@ -1735,7 +1745,9 @@
           "woman phone smiling sunny"
         ]
       }
-    ]
+    ],
+    "ig_ilk_satir": "Local businesses pay for this every month — and AI does most of it 👇",
+    "uzun_aciklama": "AI tools turned hours of work into minutes. For someone selling simple services to small businesses, that's a real opening.\n\nRestaurants, gyms, salons and dental offices all need social posts, ad copy and simple graphics. Most owners don't have the time to do it themselves.\n\nStep one: pick one service. Just Instagram posts, or just Google review replies. The person who does one thing well gets hired faster than the one who does everything.\n\nStep two: send free samples to five local businesses. Three ready-made posts with their own logo and products beat any sales pitch.\n\nStep three: sell a monthly package. Example math: ten clients at $800 a month is $8,000. Prices vary a lot by city, niche and quality.\n\nMonthly packages matter because one-off jobs mean hunting for new clients every month. Recurring clients make your income predictable.\n\nThe most common mistake is delivering AI output without checking it. Clients pay for results, not for the tool. Quality control is your job.\n\nThe first client is the hardest. After that, referrals from happy clients become your best marketing.\n\nIt takes real work and results differ from person to person. But it needs almost no startup money, and you can start this week."
   },
   {
     "id": "009",
@@ -1820,7 +1832,9 @@
     "kapak_gorsel": [
       "paycheck salary",
       "woman shopping bags"
-    ]
+    ],
+    "ig_ilk_satir": "Got a raise but still feel broke? This is why 👇",
+    "uzun_aciklama": "You get a raise. A few months later, you're somehow saving the same amount as before — or less. There's a name for that: lifestyle creep.\n\nLifestyle creep is when spending rises quietly with income. A nicer car, more takeout, a pricier phone plan, a bigger apartment. Each one feels small.\n\nTogether they swallow the raise. Your paycheck grows, but the gap between what you earn and what you spend stays the same.\n\nAnd the gap is what builds wealth. Not your salary — what you keep from it.\n\nRaises also come after tax. A $5,000 raise can feel like much less once federal, state and payroll taxes take their share.\n\nOne simple idea: save at least half of every raise the moment it hits, before you get used to it. Set the automatic transfer the same week.\n\nThe other half is yours to enjoy. The goal isn't to never upgrade your life — it's to upgrade on purpose.\n\nSpending isn't wrong. Spending by habit is what keeps people stuck, no matter how much they earn.\n\nPlenty of high earners live paycheck to paycheck. The difference between them and the people who build wealth is usually this one decision."
   },
   {
     "id": "009",
@@ -1893,7 +1907,7 @@
       },
       {
         "ekran": "Takip et: *MGO Finans*",
-        "konusma": "Evet mi hayır mı, yaz. Parayı anlamak ve kazanmak için MGO Finans'ı takip et. Parayı daha iyi anlamak ve kazanmak için MGO Finans'ı takip et.",
+        "konusma": "Parayı daha iyi anlamak ve kazanmak için MGO Finans'ı takip et.",
         "gorsel": [
           "trader screens",
           "gold bars"
@@ -1905,6 +1919,356 @@
     "kapak_gorsel": [
       "credit card shopping",
       "credit card hand"
-    ]
+    ],
+    "ig_ilk_satir": "Kredi kartında sadece asgari ödersen borç neden bitmez? 👇",
+    "uzun_aciklama": "Kredi kartı ekstresinde iki rakam görürsün: toplam borç ve asgari ödeme. Asgari ödeme, kartın gecikmeye düşmemesi için yatırman gereken en düşük tutardır.\n\nSorun şu: asgari tutarı ödediğinde kalan borç kaybolmaz. Kalan borca her ay akdi faiz işler ve bu faiz bir sonraki ekstreye eklenir.\n\nBu yüzden sadece asgari ödeyen birinin borcu çok yavaş azalır. Ödediğin paranın önemli bir kısmı borcu değil, faizi kapatır.\n\nÜstüne yeni harcama yaparsan borç azalmak yerine büyüyebilir. Pek çok kişi yıllarca ödeme yapıp borcun neden bitmediğini anlamaz.\n\nBankalar için asgari ödeme yapan müşteri kârlı müşteridir. Çünkü faiz geliri tam da bu kalan borçtan gelir.\n\nNe yapmalı? Mümkünse ekstrenin tamamını kapat. Olmuyorsa, asgarinin üzerinde, her ay sabit ve mümkün olan en yüksek tutarı öde.\n\nBirden fazla borcun varsa önce faizi en yüksek olanı kapat. Bu, toplamda ödeyeceğin faizi en çok düşüren yoldur.\n\nBorcu kapatırken o kartla yeni harcama yapmamaya çalış. Yoksa bir yandan doldurduğun kovayı diğer yandan boşaltırsın.\n\nFaiz oranları zamanla değişir; güncel oranı bankanın ekstresinden kontrol et. Bu bir finansal tavsiye değil, kredi kartının nasıl çalıştığını anlatan bir derstir."
+  },
+  {
+    "id": "016",
+    "kanal": "finans",
+    "seri": "C",
+    "muzik": "gerilim",
+    "baslik": "Nasdaq 2000'de Neden %78 Çöktü? Dot-Com Balonu #shorts",
+    "aciklama": "Piyasa Okulu: 2000 dot-com balonu, Nasdaq'ın %78 düşüşü ve zirveye dönmesinin neden 15 yıl sürdüğü.",
+    "ig_ilk_satir": "Nasdaq bir zamanlar %78 düştü. Geri dönmesi 15 yıl sürdü 👇",
+    "etiketler": [
+      "nasdaq",
+      "borsa",
+      "dot com balonu",
+      "piyasa okulu",
+      "yatırım dersi"
+    ],
+    "kapak": "NASDAQ *%78* ÇÖKTÜ",
+    "kapak_gorsel": [
+      "stock market chart",
+      "stock exchange screen"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "Nasdaq *%78* düştü",
+        "konusma": "Nasdaq neden yüzde yetmiş sekiz çöktü? Bak nasıl oldu.",
+        "gorsel": [
+          "stock market chart",
+          "trading screen"
+        ]
+      },
+      {
+        "ekran": "1990'lar: *internet* çılgınlığı",
+        "konusma": "Doksanlarda adında internet geçen her şirket uçtu.",
+        "gorsel": [
+          "old computer",
+          "computer office"
+        ]
+      },
+      {
+        "ekran": "Kâr yok, *fiyat* var",
+        "konusma": "Çoğu para kazanmıyordu ama hisseler pahalanıyordu.",
+        "gorsel": [
+          "stock exchange",
+          "trader screens"
+        ]
+      },
+      {
+        "ekran": "2000–2002: *%78* düşüş",
+        "konusma": "Mart iki binden sonra iki yılda yüzde yetmiş sekiz düştü.",
+        "gorsel": [
+          "stock market crash",
+          "red chart"
+        ],
+        "sayac": {
+          "bas": 5048,
+          "bit": 1114,
+          "on": "",
+          "son": "",
+          "etiket": "Nasdaq, Mart 2000 → Ekim 2002"
+        }
+      },
+      {
+        "ekran": "Zirveye dönüş: *15 yıl*",
+        "konusma": "Zirveye geri dönmesi on beş yıl sürdü.",
+        "gorsel": [
+          "calendar",
+          "hourglass"
+        ]
+      },
+      {
+        "ekran": "Ders: *fiyat* ≠ değer",
+        "konusma": "Ders: heyecan fiyatı yükseltir, kâr ise ayakta tutar.",
+        "gorsel": [
+          "businessman thinking",
+          "man reading book"
+        ]
+      },
+      {
+        "ekran": "Takip et: *MGO Finans*",
+        "konusma": "Parayı daha iyi anlamak ve kazanmak için MGO Finans'ı takip et.",
+        "gorsel": [
+          "stock market chart",
+          "laptop chart"
+        ]
+      }
+    ],
+    "uzun_aciklama": "1990'ların sonunda internet yeni ve heyecan vericiydi. Adında '.com' geçen şirketlerin hisseleri, para kazanmasalar bile hızla yükseliyordu.\n\nTeknoloji şirketlerinin ağırlıkta olduğu Nasdaq Bileşik endeksi 10 Mart 2000'de 5.048 puanla zirve yaptı. Sadece beş yıl önce bu rakam bin puan civarındaydı.\n\nSorun şuydu: pek çok şirketin ciddi bir geliri ya da kârı yoktu. Yatırımcılar şirketin bugün ne kazandığına değil, gelecekte ne olabileceğine dair hikâyeye para ödüyordu.\n\nFaizler yükselip para pahalanınca ve şirketler beklenen kârı getiremeyince balon patladı. Nasdaq, Ekim 2002'de 1.114 puana kadar geriledi; zirveden yaklaşık yüzde 78 düşüş.\n\nBazı şirketler tamamen battı. Bazıları ise hayatta kaldı ve sonra dev oldu. Aynı dönemde hisseleri çok sert düşen Amazon, yıllar sonra dünyanın en büyük şirketlerinden biri haline geldi.\n\nEndeksin 2000'deki zirvesini kalıcı olarak geçmesi Nisan 2015'i buldu. Yani zirveden alan biri, endekse göre on beş yıl bekledi.\n\nÇoğu kişinin kaçırdığı ders: iyi bir fikir her zaman iyi bir fiyat demek değildir. İnternet gerçekten dünyayı değiştirdi ama 2000'deki fiyatlar o geleceği fazlasıyla önceden fiyatlamıştı.\n\nBugün de yapay zekâ gibi heyecan verici konularda aynı soru sorulur: şirketler gerçekten kâr ediyor mu, yoksa fiyatı sadece beklenti mi taşıyor? Bunun cevabını önceden kimse kesin bilemez.\n\nBu bir yatırım tavsiyesi değil, piyasa tarihinden bir derstir. Heyecan fiyatı yükseltir, kâr ise ayakta tutar."
+  },
+  {
+    "id": "017",
+    "kanal": "finans",
+    "seri": "B",
+    "muzik": "olumlu",
+    "baslik": "Gelir Kapısı #4: Dijital Şablon Satarak Ayda 30.000 TL #shorts",
+    "aciklama": "Gelir Kapısı #4: Bir kez hazırladığın dijital şablonu yüzlerce kez satma yolu. Gerçek adımlar, örnek hesap.",
+    "ig_ilk_satir": "Bir kez hazırla, yüz kez sat: dijital şablon işi 👇",
+    "etiketler": [
+      "dijital ürün",
+      "etsy",
+      "internetten para kazanma",
+      "gelir kapısı",
+      "ek gelir"
+    ],
+    "kapak": "BİR KEZ YAP, *YÜZ KEZ* SAT",
+    "kapak_gorsel": [
+      "laptop design work",
+      "woman laptop modern office"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "Bir kez yap, *yüz kez* sat",
+        "konusma": "Bir kez yapıp yüz kez satılan ürün ister misin? Bak nasıl.",
+        "gorsel": [
+          "laptop design work",
+          "woman laptop modern office"
+        ]
+      },
+      {
+        "ekran": "Ürün: *dijital şablon*",
+        "konusma": "Dijital şablon: planlayıcı, özgeçmiş, menü tasarımı.",
+        "gorsel": [
+          "planner notebook",
+          "laptop screen design"
+        ]
+      },
+      {
+        "ekran": "Kargo yok, *stok* yok",
+        "konusma": "Kargo yok, stok yok. Müşteri indirir.",
+        "gorsel": [
+          "woman tablet",
+          "laptop download"
+        ]
+      },
+      {
+        "ekran": "1: Aranan *konu*",
+        "konusma": "Bir: insanların aradığı konuyu bul.",
+        "gorsel": [
+          "notebook laptop desk"
+        ]
+      },
+      {
+        "ekran": "2: Etsy'de *listele*",
+        "konusma": "İki: Etsy'de listele, satıştan küçük komisyon alınır.",
+        "gorsel": [
+          "online shopping laptop",
+          "woman laptop smiling"
+        ]
+      },
+      {
+        "ekran": "Günde 5 × *200 TL*",
+        "konusma": "Örnek: günde beş satış, iki yüz lira. Ayda otuz bin.",
+        "gorsel": [
+          "happy woman laptop"
+        ],
+        "sayac": {
+          "bas": 0,
+          "bit": 30000,
+          "on": "₺",
+          "son": "",
+          "etiket": "örnek: 5 satış × 200 ₺ × 30 gün"
+        }
+      },
+      {
+        "ekran": "Takip et: *MGO Finans*",
+        "konusma": "Parayı daha iyi anlamak ve kazanmak için MGO Finans'ı takip et.",
+        "gorsel": [
+          "woman laptop smiling",
+          "modern office sunny"
+        ]
+      }
+    ],
+    "uzun_aciklama": "Dijital ürün, bir kez hazırlanıp sınırsız kez satılabilen üründür. Stok tutmazsın, kargo göndermezsin; müşteri satın alır ve dosyayı hemen indirir.\n\nEn çok satan dijital ürünler arasında haftalık planlayıcılar, özgeçmiş şablonları, düğün davetiyeleri, restoran menüleri, bütçe tabloları ve sosyal medya şablonları vardır.\n\nBirinci adım: insanların gerçekten aradığı bir konu bul. Etsy'nin arama çubuğuna bir kelime yazıp çıkan önerilere ve çok yorum alan ürünlere bakmak iyi bir başlangıçtır.\n\nİkinci adım: ürünü hazırla. Canva gibi araçlarla, tasarım eğitimi olmadan da düzgün şablonlar yapılabilir. Yabancı müşteriye satmak için ürünü İngilizce hazırlamak pazarı büyütür.\n\nÜçüncü adım: Etsy'de listele. Etsy her ilan için 0,20 dolar listeleme ücreti ve satış tutarının yüzde 6,5'i kadar işlem ücreti alır; buna ödeme işlem ücreti de eklenir.\n\nÖrnek hesap: 200 liralık bir şablondan günde beş satış, ayda yaklaşık 30.000 lira eder. Bu bir örnek; ilk aylarda satış genelde çok daha azdır ve sonuç ürüne göre değişir.\n\nBu işin gücü birikimdir. Her yeni ürün mağazana yeni bir kapı açar. Elli ürünlük bir mağaza, tek ürünlük bir mağazadan çok daha fazla arama sonucunda görünür.\n\nEn sık yapılan hata, kimsenin aramadığı bir ürünü güzel diye yapmaktır. Önce talebe bak, sonra tasarla. Bir diğer hata da başkasının tasarımını kopyalamaktır; bu mağazanın kapatılmasına yol açabilir.\n\nBu iş sabır ister ama çok az sermayeyle başlanabilir. Bir kez kurulan ürün, sen uyurken bile satmaya devam edebilir."
+  },
+  {
+    "id": "016",
+    "kanal": "money",
+    "seri": "C",
+    "muzik": "gerilim",
+    "baslik": "The S&P 500 Fell 57%. Here's What Happened Next #shorts",
+    "aciklama": "Market School: the 2008 crash, the S&P 500's 57% drop, and how long the recovery actually took.",
+    "ig_ilk_satir": "The S&P 500 lost 57% in 2008. Here's what happened next 👇",
+    "etiketler": [
+      "s&p 500",
+      "stock market crash",
+      "2008 financial crisis",
+      "market school",
+      "investing basics"
+    ],
+    "kapak": "S&P 500: *-57%*",
+    "kapak_gorsel": [
+      "stock market chart",
+      "stock exchange screen"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "The S&P 500 fell *57%*",
+        "konusma": "What happens after the stock market loses fifty-seven percent? Here's the real story.",
+        "gorsel": [
+          "stock market chart",
+          "trading screen"
+        ]
+      },
+      {
+        "ekran": "2007 → 2009: *-57%*",
+        "konusma": "From October 2007 to March 2009, the S&P 500 lost more than half its value.",
+        "gorsel": [
+          "stock market crash",
+          "red chart"
+        ],
+        "sayac": {
+          "bas": 1565,
+          "bit": 677,
+          "on": "",
+          "son": "",
+          "etiket": "S&P 500, Oct 2007 → Mar 2009"
+        }
+      },
+      {
+        "ekran": "Banks *collapsed*",
+        "konusma": "Banks collapsed, millions lost their jobs, and the headlines said it was over.",
+        "gorsel": [
+          "newspaper",
+          "stressed businessman"
+        ]
+      },
+      {
+        "ekran": "Back to the top: *2013*",
+        "konusma": "But by March 2013, the index was back at its old high.",
+        "gorsel": [
+          "stock market chart",
+          "laptop chart"
+        ]
+      },
+      {
+        "ekran": "Sellers *locked in* losses",
+        "konusma": "People who sold near the bottom locked in their losses and often missed the rebound.",
+        "gorsel": [
+          "businessman thinking",
+          "man reading newspaper"
+        ]
+      },
+      {
+        "ekran": "Time in the market *matters*",
+        "konusma": "History promises nothing. But crashes have always tested patience more than intelligence.",
+        "gorsel": [
+          "hourglass",
+          "calendar"
+        ]
+      },
+      {
+        "ekran": "Follow *MGO Money*",
+        "konusma": "Follow MGO Money to understand and make more money.",
+        "gorsel": [
+          "stock market chart",
+          "modern office sunny"
+        ]
+      }
+    ],
+    "uzun_aciklama": "On October 9, 2007, the S&P 500 closed at about 1,565 — a record high. Seventeen months later, on March 9, 2009, it closed near 677. That's a drop of roughly 57%.\n\nThe trigger was the housing market. Banks had made and packaged millions of risky mortgages. When home prices fell, those loans went bad and the losses spread through the whole financial system.\n\nLehman Brothers, a 158-year-old investment bank, collapsed in September 2008. Unemployment in the US later climbed to 10%. For many people, it felt like the system itself was breaking.\n\nThen the recovery came — slowly, and while the headlines were still terrible. The S&P 500 got back to its 2007 high in March 2013, about five and a half years after the peak.\n\nThe people hurt most were often those who sold near the bottom. Selling turned a temporary paper loss into a permanent real one, and many waited on the sidelines while prices rose again.\n\nInvestors who kept buying through the crash, for example with automatic monthly contributions, were buying shares at deep discounts. That's why many long-term investors think of crashes as part of the deal.\n\nThe honest caveat: the past promises nothing. Some markets have taken far longer to recover — Japan's Nikkei took more than three decades to regain its 1989 high. Individual stocks can go to zero.\n\nWhat history does show is that a broad, diversified index has survived wars, recessions and crashes. Time and diversification have mattered more than perfect timing.\n\nThis is not financial advice — it's a history lesson in how markets behave. Crashes test patience more than intelligence."
+  },
+  {
+    "id": "017",
+    "kanal": "money",
+    "seri": "B",
+    "muzik": "olumlu",
+    "baslik": "Income Unlocked #4: Selling Digital Templates on Etsy #shorts",
+    "aciklama": "Income Unlocked #4: make a digital product once and sell it hundreds of times. Real fees, real steps, example math.",
+    "ig_ilk_satir": "Make it once. Sell it 100 times. No shipping, no stock 👇",
+    "etiketler": [
+      "digital products",
+      "etsy digital products",
+      "passive income",
+      "income unlocked",
+      "side hustle"
+    ],
+    "kapak": "MAKE ONCE, SELL *100×*",
+    "kapak_gorsel": [
+      "laptop design work",
+      "woman laptop modern office"
+    ],
+    "yapildi": false,
+    "sahneler": [
+      {
+        "ekran": "Make once, sell *100×*",
+        "konusma": "What if you could make something once and sell it a hundred times? Here's how.",
+        "gorsel": [
+          "laptop design work",
+          "woman laptop modern office"
+        ]
+      },
+      {
+        "ekran": "Product: *digital templates*",
+        "konusma": "Digital templates. Planners, resumes, wedding invites, budget sheets.",
+        "gorsel": [
+          "planner notebook",
+          "laptop screen design"
+        ]
+      },
+      {
+        "ekran": "No shipping, *no stock*",
+        "konusma": "No shipping and no inventory. The buyer just downloads the file.",
+        "gorsel": [
+          "woman tablet",
+          "laptop download"
+        ]
+      },
+      {
+        "ekran": "Step 1: find *demand*",
+        "konusma": "Step one: find what people already search for on Etsy.",
+        "gorsel": [
+          "notebook laptop desk",
+          "woman typing laptop"
+        ]
+      },
+      {
+        "ekran": "Step 2: *20¢* to list",
+        "konusma": "Step two: list it. Etsy charges twenty cents per listing, plus a fee when it sells.",
+        "gorsel": [
+          "online shopping laptop"
+        ]
+      },
+      {
+        "ekran": "5 sales × *$12*",
+        "konusma": "Example: five sales a day at twelve dollars is about eighteen hundred a month.",
+        "gorsel": [
+          "happy woman laptop"
+        ],
+        "sayac": {
+          "bas": 0,
+          "bit": 1800,
+          "on": "$",
+          "son": "",
+          "etiket": "example: 5 sales × $12 × 30 days"
+        }
+      },
+      {
+        "ekran": "Follow *MGO Money*",
+        "konusma": "Follow MGO Money to understand and make more money.",
+        "gorsel": [
+          "woman laptop smiling",
+          "modern office sunny"
+        ]
+      }
+    ],
+    "uzun_aciklama": "A digital product is something you make once and sell again and again. No inventory, no shipping, no warehouse. The customer pays and downloads the file instantly.\n\nPopular digital products include weekly planners, resume templates, wedding invitations, restaurant menus, budget spreadsheets and social media templates.\n\nStep one: find demand before you design. Type a keyword into Etsy's search bar, look at the suggestions, and study listings with lots of reviews. Reviews are proof that people are buying.\n\nStep two: make the product. Tools like Canva let you build clean templates without a design degree. Focus on one niche — for example, budget planners for new parents.\n\nStep three: list it. Etsy charges a $0.20 listing fee per item and a 6.5% transaction fee on each sale, plus payment processing fees. Know your margins before you set a price.\n\nExample math: five sales a day at $12 is about $1,800 a month. That's an illustration, not a promise — most new shops sell far less in the first months, and results vary a lot.\n\nThe real power is stacking. Every new product is another way for buyers to find you. A shop with fifty products shows up in far more searches than a shop with one.\n\nThe most common mistakes: making something nobody searches for, and copying other sellers' designs. Copying can get your shop shut down. Original work in a proven niche is what lasts.\n\nIt takes patience, but it needs almost no money to start. And once a product is live, it can keep selling while you sleep."
   }
 ]
