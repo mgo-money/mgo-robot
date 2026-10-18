@@ -915,7 +915,7 @@
       "gold bars",
       "gold"
     ],
-    "yapildi": false,
+    "yapildi": true,
     "sahneler": [
       {
         "ekran": "Enflasyon *%3,7*, altın *düştü?*",
@@ -1371,7 +1371,7 @@
       "gold bars",
       "gold"
     ],
-    "yapildi": false,
+    "yapildi": true,
     "sahneler": [
       {
         "ekran": "Inflation *3.7%*. Gold *down?*",
