@@ -915,14 +915,15 @@
       "gold bars",
       "gold"
     ],
-    "yapildi": true,
+    "yapildi": false,
     "sahneler": [
       {
         "ekran": "Enflasyon *%3,7*, altın *düştü?*",
         "konusma": "ABD enflasyonu yükseldi, altın neden düştü? Grafikte gösteriyorum.",
         "gorsel": [
           "gold bars",
-          "gold"
+          "gold coins",
+          "trading"
         ]
       },
       {
@@ -1371,14 +1372,15 @@
       "gold bars",
       "gold"
     ],
-    "yapildi": true,
+    "yapildi": false,
     "sahneler": [
       {
         "ekran": "Inflation *3.7%*. Gold *down?*",
         "konusma": "Inflation just jumped to 3.7%. So why did gold fall? I'll show you on the chart.",
         "gorsel": [
           "gold bars",
-          "gold"
+          "gold coins",
+          "trading"
         ]
       },
       {
