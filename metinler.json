@@ -987,14 +987,14 @@
       "youtube",
       "video editing"
     ],
-    "yapildi": true,
+    "yapildi": false,
     "sahneler": [
       {
         "ekran": "Yüzsüz kanal, *dolarla* kazanç",
         "konusma": "Yüzünü göstermeden YouTube'dan dolar kazanmak mı? Bak nasıl yapılıyor.",
         "gorsel": [
-          "youtube video",
-          "video editing"
+          "laptop typing",
+          "dollar bills"
         ]
       },
       {
@@ -1017,7 +1017,7 @@
         "ekran": "Yapay zekayla *üret*",
         "konusma": "Sesi ve kurguyu yapay zekayla hazırla, düzenli yükle.",
         "gorsel": [
-          "microphone podcast",
+          "podcast studio",
           "video editing"
         ]
       },
@@ -1040,8 +1040,8 @@
         "ekran": "Takip et: *MGO Finans*",
         "konusma": "Parayı daha iyi anlamak ve kazanmak için MGO Finans'ı takip et.",
         "gorsel": [
-          "city skyline",
-          "businessman success"
+          "handshake",
+          "businessman"
         ]
       }
     ],
