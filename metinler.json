@@ -991,7 +991,7 @@
     "sahneler": [
       {
         "ekran": "Yüzsüz kanal, *dolarla* kazanç",
-        "konusma": "Yüzünü göstermeden YouTube'dan dolar kazanmak ister misin? Bak nasıl yapılıyor.",
+        "konusma": "Yüzünü göstermeden YouTube'dan dolar kazanmak mı? Bak nasıl yapılıyor.",
         "gorsel": [
           "youtube video",
           "video editing"
@@ -999,7 +999,7 @@
       },
       {
         "ekran": "Yurtdışı *daha çok öder*",
-        "konusma": "Yurtdışı izleyiciye reklamlar çok daha fazla öder.",
+        "konusma": "Sır kitlede: yurtdışı izleyiciye reklamlar çok daha fazla öder.",
         "gorsel": [
           "money counting",
           "laptop work"
@@ -1007,7 +1007,7 @@
       },
       {
         "ekran": "Bin izlenme = *onlarca $*",
-        "konusma": "Uzun videoda bin izlenme, konuya göre birkaç dolardan onlarca dolara çıkabilir.",
+        "konusma": "Uzun videoda bin izlenme, birkaç dolardan onlarca dolara çıkabilir.",
         "gorsel": [
           "analytics dashboard",
           "laptop chart"
@@ -1015,7 +1015,7 @@
       },
       {
         "ekran": "Yapay zekayla *üret*",
-        "konusma": "Konuyu seç, sesi ve videoyu yapay zekayla hazırla, düzenli yükle.",
+        "konusma": "Sesi ve kurguyu yapay zekayla hazırla, düzenli yükle.",
         "gorsel": [
           "microphone podcast",
           "video editing"
@@ -1023,7 +1023,7 @@
       },
       {
         "ekran": "Shorts çeker, *uzun video* kazandırır",
-        "konusma": "Shorts izleyici getirir, asıl kazanç uzun videolardan gelir.",
+        "konusma": "Shorts izleyici getirir, para uzun videodan gelir.",
         "gorsel": [
           "laptop work",
           "money counting"
@@ -1054,19 +1054,20 @@
     "kanal": "finans",
     "seri": "A",
     "muzik": "merak",
-    "baslik": "Market Seni Her Gün Soyuyor: Gizli Zam #shorts",
+    "baslik": "Market Fark Ettirmeden Zam Yapıyor: Gizli Zam Nedir? #shorts",
     "aciklama": "Paketler küçülüyor, fiyat aynı kalıyor: gizli zam nedir ve nasıl fark edilir?",
     "etiketler": [
       "gizli zam",
       "enflasyon",
       "market",
+      "tasarruf",
       "para dersi",
-      "tasarruf"
+      "birim fiyat"
     ],
     "kapak": "PAKET KÜÇÜLDÜ, FİYAT *AYNI!*",
     "kapak_gorsel": [
-      "chocolate bar package",
-      "supermarket shelf snacks"
+      "chocolate bar",
+      "supermarket shelf"
     ],
     "yapildi": false,
     "sahneler": [
@@ -1114,13 +1115,14 @@
         "ekran": "Takip et: *MGO Finans*",
         "konusma": "Parayı daha iyi anlamak ve kazanmak için MGO Finans'ı takip et.",
         "gorsel": [
-          "trader screens",
-          "money counting"
+          "money counting",
+          "supermarket shelf"
         ]
       }
     ],
     "ig_ilk_satir": "Markette her gün fark etmeden ödediğin gizli zam 👇",
-    "uzun_aciklama": "Bazı zamlar etikette görünmez. Fiyat aynı kalır ama paketin içindeki ürün azalır. Buna gizli zam, dünyada ise 'shrinkflation' denir.\n\nÖrnek hesap: 1 kiloluk paket 900 grama düşer ve fiyat değişmez. Yüzde on daha az ürün alırsın; bu aslında yaklaşık yüzde on bir zam demektir.\n\nNeden yüzde on bir? Çünkü aynı parayla eskisinden daha az ürün alıyorsun. 100 liraya 1 kilo yerine 900 gram almak, kilo fiyatının 111 liraya çıkması demektir.\n\nFirmalar bunu tercih eder çünkü insanlar etiketteki fiyata bakar, gramaja bakmaz. Fiyat artışı fark edilir, paket küçülmesi çoğu zaman fark edilmez.\n\nBu sadece gıdada olmaz. Deterjan, şampuan, kâğıt havlu ve atıştırmalıklarda da sık görülür. Bazen paket aynı boyda kalır, içi daha boş gelir.\n\nÇözüm basit: raftaki etikette kilo ya da litre fiyatına bak. Türkiye'de raf etiketlerinde birim fiyatın yazılması zorunludur.\n\nFarklı markaları ve paket boylarını birim fiyatla karşılaştır. Büyük paket her zaman daha ucuz değildir; bazen kampanyalı küçük paket daha avantajlıdır.\n\nSık aldığın beş ürünün gramajını bir yere not et. Birkaç ayda bir kontrol edersen gizli zamları kolayca yakalarsın.\n\nParanı korumanın ilk adımı, nereye gittiğini görmektir. Küçük farklar bir yılda büyük bir tutara dönüşebilir."
+    "uzun_aciklama": "Markette fiyat etiketine bakıp \"zam gelmemiş\" diye rahatladığın oldu mu? Asıl zam bazen etikette değil, paketin içindedir. Fiyat aynı kalır ama paket sessizce küçülür. Bu yüzden çoğu insan ödediği gizli zammı hiç fark etmez.\n\nBunun bir adı var: gizli zam ya da dünyadaki adıyla \"shrinkflation\", yani küçülme enflasyonu. Üretici fiyatı artırmak yerine ürünün gramajını azaltır. Raf görüntüsü değişmez, fiyat değişmez, değişen tek şey senin aldığın üründür.\n\nNeden böyle yapılır? Çünkü insanlar fiyattaki artışı hemen görür ama gramajdaki azalmayı nadiren kontrol eder. Bir çikolatanın 100 gramdan 90 grama inmesini kimse elinde tartmaz. Markalar da tepki çekmeden fiyatı yükseltmenin en sessiz yolunu böylece bulmuş olur. Çoğu zaman ambalaj da yenilenir, üstüne \"yeni tasarım\" ya da \"yeni lezzet\" yazılır; dikkatin gramajdan başka yere çekilir. Paket aynı boyda görünse bile içi daha boş olabilir.\n\nHesap çok basit ve şaşırtıcıdır: Ürün yüzde 10 azalır, fiyat aynı kalırsa aslında yüzde 11'e yakın zam ödemiş olursun. Çünkü artık aynı parayla yüzde 10 daha az ürün alıyorsun; eski miktarı almak için yaklaşık yüzde 11 daha fazla ödemen gerekir.\n\nBu sadece Türkiye'ye özgü değil. ABD'de yapılan bir araştırmada, bir cips paketinin aynı fiyatla 15,5 onstan 14,5 onsa indiği ve 2022-2024 arasında küçülen ürünlerin hiçbirinin eski boyuna geri dönmediği görüldü. Yani küçülen paket genelde küçük kalır.\n\nÇoğu kişinin bilmediği detay şu: Raf etiketinde ürünün kilo ya da litre fiyatı da yazar. Bu \"birim fiyat\", paket ne kadar küçülürse küçülsün gerçeği gösterir. İki ürünü karşılaştırırken paket fiyatına değil, birim fiyata bakmak seni gizli zamdan korur.\n\nPratik adımlar: Sık aldığın 5-10 ürünün gramajını bir kenara not et. Alışverişte paket fiyatı yerine kilo fiyatını karşılaştır. Büyük boy her zaman ucuz değildir; bazen büyük paketin kilo fiyatı küçükten yüksektir. Market markalı benzer ürünlerin birim fiyatına da bak.\n\nEn sık yapılan hata, \"fiyat aynı, demek ki zam yok\" diye düşünmektir. Enflasyon sadece etikette görünmez; daha küçük paket, daha az parça, daha ince dilim olarak da gelir. Bunu bilen biri her ay fark etmeden kaybettiği parayı geri kazanır.\n\nUnutma: Fiyat sana ne ödediğini söyler, birim fiyat ise ne aldığını. Parayı daha iyi anlamak için MGO Finans'ı takip et. Bu içerik eğitim amaçlıdır, yatırım tavsiyesi değildir.",
+    "kapak_foto": 1023317
   },
   {
     "id": "013",
@@ -1483,8 +1485,8 @@
         "ekran": "250K views ≈ *$5K*",
         "konusma": "About two hundred fifty thousand long-form views a month can mean five thousand dollars.",
         "gorsel": [
-          "laptop pool",
-          "home office"
+          "home office",
+          "laptop work"
         ],
         "sayac": {
           "bas": 0,
@@ -1512,19 +1514,20 @@
     "kanal": "money",
     "seri": "A",
     "muzik": "merak",
-    "baslik": "Stores Are Secretly Raising Prices #shorts",
+    "baslik": "Same Price, Smaller Bag: The Hidden Price Hike (Shrinkflation) #shorts",
     "aciklama": "Shrinkflation: smaller packages, same price. Here's how to spot it.",
     "etiketler": [
       "shrinkflation",
       "inflation",
-      "grocery",
+      "grocery prices",
+      "saving money",
       "money lesson",
-      "saving money"
+      "unit price"
     ],
     "kapak": "SAME PRICE, *LESS* FOOD",
     "kapak_gorsel": [
-      "chocolate bar package",
-      "supermarket shelf snacks"
+      "supermarket shelf",
+      "chocolate bar"
     ],
     "yapildi": false,
     "sahneler": [
@@ -1545,8 +1548,8 @@
         ]
       },
       {
-        "ekran": "It's *shrinkflation*",
-        "konusma": "It's called shrinkflation.",
+        "ekran": "15.5 oz → *14.5 oz*, same price",
+        "konusma": "It's called shrinkflation. One chip bag went from fifteen and a half to fourteen and a half ounces, same price.",
         "gorsel": [
           "supermarket price tag",
           "grocery shelf"
@@ -1554,7 +1557,7 @@
       },
       {
         "ekran": "Really an *11%* hike",
-        "konusma": "Ten percent less product for the same price is an eleven percent price hike.",
+        "konusma": "Ten percent less product for the same price is really an eleven percent price hike.",
         "gorsel": [
           "chocolate bar",
           "kitchen scale food"
@@ -1572,13 +1575,14 @@
         "ekran": "Follow *MGO Money*",
         "konusma": "Follow MGO Money to understand and make more money.",
         "gorsel": [
-          "trader screens",
-          "money counting"
+          "money counting",
+          "supermarket shelf"
         ]
       }
     ],
     "ig_ilk_satir": "The price didn't change. The package did. 👇",
-    "uzun_aciklama": "Some price hikes never show up on the price tag. The price stays the same, but you get less product. It's called shrinkflation.\n\nHere's the math. A 16-ounce bag shrinks to 14.4 ounces and the price stays put. That's ten percent less product — which works out to an eleven percent price increase.\n\nWhy eleven and not ten? Because the same money now buys less. Paying $10 for 0.9 pounds is the same as paying $11.11 per pound.\n\nCompanies do it because shoppers watch prices, not package weights. A higher price gets noticed. A smaller box usually doesn't.\n\nIt's common in snacks, cereal, coffee, toilet paper, detergent and shampoo. Sometimes the box stays the same size and just gets more air inside.\n\nThe fix is simple: look at the unit price on the shelf label — price per ounce, pound or count. It's the only fair way to compare.\n\nCompare brands and sizes by unit price. The bigger pack isn't always the better deal, and store brands often win.\n\nPick five things you buy every week and write down their sizes. Check again every few months and you'll catch it fast.\n\nSmall leaks add up. Knowing where your money goes is the first step to keeping more of it."
+    "uzun_aciklama": "Ever looked at a price tag, seen the same number as last month, and thought \"at least this didn't go up\"? Look again. Sometimes the price hike isn't on the tag. It's inside the package. The price stays the same, the package quietly gets smaller, and most people never notice.\n\nThis is called shrinkflation. Instead of raising the price, a brand reduces the amount of product: fewer chips, fewer ounces, thinner slices, fewer sheets on the roll. The shelf looks the same, the price looks the same. The only thing that changed is what you actually get.\n\nWhy do companies do it? Because shoppers notice a higher price instantly, but almost nobody weighs a candy bar or counts the chips. Shrinking the package is the quietest way to charge more without a headline.\n\nHere is a real example. A U.S. analysis by Investors Observer tracked grocery brands from 2020 to 2026. A popular bag of chips sat at $5.99 for 15.5 ounces. Then the bag shrank to 14.5 ounces at the same $5.99. The study also found that every brand that shrank a package between 2022 and 2024 kept the smaller size in 2026. Smaller packages rarely come back.\n\nThe math surprises people. If a product shrinks by 10% and the price stays the same, you're really paying about 11% more per ounce. To get the old amount, you'd need to spend roughly 11% extra. A \"same price\" can still be a price hike.\n\nThe detail most people miss: the unit price. Most shelf labels in U.S. and U.K. stores show the price per ounce, per pound or per 100 grams. That small number tells the truth no matter how the package changes. Compare unit prices, not package prices.\n\nPractical steps: write down the size of the 5 to 10 items you buy most. When you shop, compare the unit price instead of the sticker. Don't assume the big pack is cheaper; sometimes the bulk size costs more per ounce. And check the store brand, which often has a lower unit price for a similar product.\n\nThe most common mistake is thinking \"the price didn't change, so there's no inflation.\" Inflation doesn't only show up on the tag. It shows up as smaller bags, fewer pieces and lighter boxes. Once you see it, you can't unsee it, and you stop paying for air.\n\nRemember: the price tells you what you pay. The unit price tells you what you get. Follow MGO Money to understand and make more money. This content is educational, not financial advice.",
+    "kapak_foto": 3105631
   },
   {
     "id": "013",
