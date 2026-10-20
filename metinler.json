@@ -1069,7 +1069,7 @@
       "shopping cart groceries",
       "supermarket shelf"
     ],
-    "yapildi": true,
+    "yapildi": false,
     "sahneler": [
       {
         "ekran": "Paket küçüldü, fiyat *aynı*",
@@ -1083,8 +1083,8 @@
         "ekran": "Adı: *gizli zam*",
         "konusma": "Adı gizli zam: fiyat değil, paket değişir.",
         "gorsel": [
-          "chocolate bar",
-          "snack packages"
+          "potato chips",
+          "chocolate bar"
         ]
       },
       {
@@ -1092,14 +1092,14 @@
         "konusma": "Yüzde on az ürün, aynı fiyat: aslında yüzde on bir zam.",
         "gorsel": [
           "chocolate bar",
-          "kitchen scale"
+          "calculator"
         ]
       },
       {
         "ekran": "Küçülen paket *geri büyümez*",
         "konusma": "Ve küçülen paket genelde geri büyümez.",
         "gorsel": [
-          "supermarket shelf",
+          "supermarket aisle",
           "grocery shopping"
         ]
       },
@@ -1107,8 +1107,8 @@
         "ekran": "*Kilo fiyatına* bak",
         "konusma": "Çözüm: raftaki kilo fiyatına bak.",
         "gorsel": [
-          "price tag",
-          "woman shopping supermarket"
+          "woman shopping supermarket",
+          "grocery store"
         ]
       },
       {
@@ -1116,7 +1116,7 @@
         "konusma": "Parayı daha iyi anlamak ve kazanmak için MGO Finans'ı takip et.",
         "gorsel": [
           "money counting",
-          "supermarket shelf"
+          "cash money"
         ]
       }
     ],
@@ -1531,7 +1531,7 @@
       "supermarket shelf",
       "shopping cart groceries"
     ],
-    "yapildi": true,
+    "yapildi": false,
     "sahneler": [
       {
         "ekran": "Same price, *smaller* bag",
@@ -1545,8 +1545,8 @@
         "ekran": "15.5 oz → *14.5 oz*, still $5.99",
         "konusma": "It's called shrinkflation. One chip bag went from 15.5 to 14.5 ounces, still $5.99.",
         "gorsel": [
-          "snack packages",
-          "supermarket shelf"
+          "potato chips",
+          "snack packages"
         ]
       },
       {
@@ -1554,7 +1554,7 @@
         "konusma": "That's about seven percent more per ounce, and the price tag never changed.",
         "gorsel": [
           "chocolate bar",
-          "kitchen scale"
+          "calculator"
         ]
       },
       {
@@ -1562,15 +1562,15 @@
         "konusma": "One study found packages that shrank from 2022 to 2024 never went back.",
         "gorsel": [
           "grocery shopping",
-          "supermarket shelf"
+          "supermarket aisle"
         ]
       },
       {
         "ekran": "Check the *unit price*",
         "konusma": "The fix: ignore the sticker. Check the unit price on the shelf label.",
         "gorsel": [
-          "price tag",
-          "woman shopping supermarket"
+          "woman shopping supermarket",
+          "grocery store"
         ]
       },
       {
@@ -1578,7 +1578,7 @@
         "konusma": "Follow MGO Money to understand and make more money.",
         "gorsel": [
           "money counting",
-          "supermarket shelf"
+          "cash money"
         ]
       }
     ],
