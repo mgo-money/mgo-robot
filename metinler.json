@@ -1531,7 +1531,7 @@
       "supermarket shelf",
       "shopping cart groceries"
     ],
-    "yapildi": false,
+    "yapildi": true,
     "sahneler": [
       {
         "ekran": "Same price, *smaller* bag",
