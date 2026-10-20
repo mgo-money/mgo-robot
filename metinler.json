@@ -1069,7 +1069,7 @@
       "shopping cart groceries",
       "supermarket shelf"
     ],
-    "yapildi": false,
+    "yapildi": true,
     "sahneler": [
       {
         "ekran": "Paket küçüldü, fiyat *aynı*",
