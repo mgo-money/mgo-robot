@@ -1069,7 +1069,7 @@
       "shopping cart groceries",
       "supermarket shelf"
     ],
-    "yapildi": true,
+    "yapildi": false,
     "sahneler": [
       {
         "ekran": "Paket küçüldü, fiyat *aynı*",
@@ -1083,7 +1083,7 @@
         "ekran": "Adı: *gizli zam*",
         "konusma": "Adı gizli zam: fiyat değil, paket değişir.",
         "gorsel": [
-          "potato chips",
+          "snack packages",
           "chocolate bar"
         ]
       },
@@ -1092,7 +1092,7 @@
         "konusma": "Yüzde on az ürün, aynı fiyat: aslında yüzde on bir zam.",
         "gorsel": [
           "chocolate bar",
-          "calculator"
+          "shopping cart groceries"
         ]
       },
       {
@@ -1107,8 +1107,8 @@
         "ekran": "*Kilo fiyatına* bak",
         "konusma": "Çözüm: raftaki kilo fiyatına bak.",
         "gorsel": [
-          "woman shopping supermarket",
-          "grocery store"
+          "supermarket aisle",
+          "grocery shopping"
         ]
       },
       {
@@ -1531,7 +1531,7 @@
       "supermarket shelf",
       "shopping cart groceries"
     ],
-    "yapildi": true,
+    "yapildi": false,
     "sahneler": [
       {
         "ekran": "Same price, *smaller* bag",
@@ -1545,8 +1545,8 @@
         "ekran": "15.5 oz → *14.5 oz*, still $5.99",
         "konusma": "It's called shrinkflation. One chip bag went from 15.5 to 14.5 ounces, still $5.99.",
         "gorsel": [
-          "potato chips",
-          "snack packages"
+          "snack packages",
+          "chocolate bar"
         ]
       },
       {
@@ -1554,7 +1554,7 @@
         "konusma": "That's about seven percent more per ounce, and the price tag never changed.",
         "gorsel": [
           "chocolate bar",
-          "calculator"
+          "shopping cart groceries"
         ]
       },
       {
@@ -1569,8 +1569,8 @@
         "ekran": "Check the *unit price*",
         "konusma": "The fix: ignore the sticker. Check the unit price on the shelf label.",
         "gorsel": [
-          "woman shopping supermarket",
-          "grocery store"
+          "supermarket aisle",
+          "grocery shopping"
         ]
       },
       {
