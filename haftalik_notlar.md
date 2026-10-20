@@ -29,3 +29,9 @@
 - Teşhis: Finans ~1.2K tabanı sabit, güncel C konusu Money'de en iyi sonucu verdi → C'yi güncel olayla sürdür. IG finans Munger 31 görüntülenme (anormal düşük) izlenmeli.
 - Değişiklik: Bugün 011 (B YouTube) finans 57→53 kelime; money "laptop pool" görseli çıkarıldı; kapaklar YouTube logosu (7025897/1158693) onaylandı. Yarın 007 (A gizli zam): yeni başlıklar, 9 paragraf açıklama, money'ye doğrulanmış örnek (cips 15,5→14,5 oz aynı 5,99$, Investors Observer), kapak çikolata 1023317 / market rafı 3105631.
 - 21 Ekim 013 (C Fed) için güncel veri: FOMC 27-28 Ekim, faiz ARTIŞI ihtimali ~%52 (TÜFE öncesi ~%22), Brent ~110$, altın ~4.187$, EUR/USD 1,124, BTC ~82K (16 Ekim kapanış). Yarın bunlarla yeniden yaz (sabah tekrar doğrula).
+
+## 2026-10-20 (büyüme)
+- Dün (19 Ekim, B YouTube kanalı): Finans YT 89 izlenme (~15 saatte; önceki günler aynı sürede ~1.2K), IG 9. Money YT 5, IG 6. Önceki gün C (enflasyon/altın) Money YT 424'e çıktı = kanal rekoru; IG Money 110, 5 kaydetme.
+- Teşhis: "YouTube'dan para kazanma" konusu + YouTube logolu kapak iki platformda da çöktü (IG rakip platform marka/logosunu bastırıyor olabilir). Kural: kapakta/videoda YouTube/TikTok logosu yok; B konularında platform adı yerine yöntem göster. C (güncel piyasa) en güçlü seri → devam.
+- Değişiklik: Bugün 007 (A gizli zam) hook'lar soru+vaat yapıldı, kapak finans market arabası+raf (1165437), money "SAME PRICE, *SMALLER* BAG" + raf (3105631); money'ye gerçek hesap: 15,5→14,5 oz = ons başına ~%7 fazla.
+- Yarın 013 (C) baştan yazıldı: Fed 27-28 Ekim; TÜFE sonrası ekim artış ihtimali ~%22→%47, Warsh konuşması sonrası ~%16; aralık ~%89. Altın 4.073$ dipten 4.170$'a döndü, 4.200$ direnç / 4.130$ destek; Brent ~110$, ABD 10 yıllık ~%5,1, EUR/USD ~1,12, BTC ~81,5K. Kapak altın külçe (295936 / money yeni).

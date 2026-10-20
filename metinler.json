@@ -1054,7 +1054,7 @@
     "kanal": "finans",
     "seri": "A",
     "muzik": "merak",
-    "baslik": "Market Fark Ettirmeden Zam Yapıyor: Gizli Zam Nedir? #shorts",
+    "baslik": "Paket Küçüldü, Fiyat Aynı: Gizli Zammı Nasıl Yakalarsın? #shorts",
     "aciklama": "Paketler küçülüyor, fiyat aynı kalıyor: gizli zam nedir ve nasıl fark edilir?",
     "etiketler": [
       "gizli zam",
@@ -1066,49 +1066,49 @@
     ],
     "kapak": "PAKET KÜÇÜLDÜ, FİYAT *AYNI!*",
     "kapak_gorsel": [
-      "chocolate bar",
+      "shopping cart groceries",
       "supermarket shelf"
     ],
     "yapildi": false,
     "sahneler": [
       {
-        "ekran": "Market seni *soyuyor*",
-        "konusma": "Market seni her gün nasıl soyuyor? Fark etmediğin yolu gösteriyorum.",
+        "ekran": "Paket küçüldü, fiyat *aynı*",
+        "konusma": "Paket küçüldü, fiyat aynı. Bu gizli zammı nasıl yakalarsın? Gösteriyorum.",
         "gorsel": [
-          "supermarket shelf snacks",
-          "woman shopping supermarket"
-        ]
-      },
-      {
-        "ekran": "Paket *küçülüyor*",
-        "konusma": "Paket küçülüyor, fiyat aynı kalıyor.",
-        "gorsel": [
-          "chocolate bar package",
-          "snack packages"
+          "shopping cart groceries",
+          "supermarket shelf"
         ]
       },
       {
         "ekran": "Adı: *gizli zam*",
-        "konusma": "Bunun adı gizli zam.",
+        "konusma": "Adı gizli zam: fiyat değil, paket değişir.",
         "gorsel": [
-          "supermarket price tag",
-          "grocery shelf"
+          "chocolate bar",
+          "snack packages"
         ]
       },
       {
-        "ekran": "Aslında *%11* zam",
-        "konusma": "Yüzde on az ürün, aynı fiyat. Aslında yüzde on bir zam.",
+        "ekran": "%10 az ürün = *%11* zam",
+        "konusma": "Yüzde on az ürün, aynı fiyat: aslında yüzde on bir zam.",
         "gorsel": [
           "chocolate bar",
-          "kitchen scale food"
+          "kitchen scale"
+        ]
+      },
+      {
+        "ekran": "Küçülen paket *geri büyümez*",
+        "konusma": "Ve küçülen paket genelde geri büyümez.",
+        "gorsel": [
+          "supermarket shelf",
+          "grocery shopping"
         ]
       },
       {
         "ekran": "*Kilo fiyatına* bak",
         "konusma": "Çözüm: raftaki kilo fiyatına bak.",
         "gorsel": [
-          "price label shelf",
-          "woman reading label supermarket"
+          "price tag",
+          "woman shopping supermarket"
         ]
       },
       {
@@ -1122,64 +1122,65 @@
     ],
     "ig_ilk_satir": "Markette her gün fark etmeden ödediğin gizli zam 👇",
     "uzun_aciklama": "Markette fiyat etiketine bakıp \"zam gelmemiş\" diye rahatladığın oldu mu? Asıl zam bazen etikette değil, paketin içindedir. Fiyat aynı kalır ama paket sessizce küçülür. Bu yüzden çoğu insan ödediği gizli zammı hiç fark etmez.\n\nBunun bir adı var: gizli zam ya da dünyadaki adıyla \"shrinkflation\", yani küçülme enflasyonu. Üretici fiyatı artırmak yerine ürünün gramajını azaltır. Raf görüntüsü değişmez, fiyat değişmez, değişen tek şey senin aldığın üründür.\n\nNeden böyle yapılır? Çünkü insanlar fiyattaki artışı hemen görür ama gramajdaki azalmayı nadiren kontrol eder. Bir çikolatanın 100 gramdan 90 grama inmesini kimse elinde tartmaz. Markalar da tepki çekmeden fiyatı yükseltmenin en sessiz yolunu böylece bulmuş olur. Çoğu zaman ambalaj da yenilenir, üstüne \"yeni tasarım\" ya da \"yeni lezzet\" yazılır; dikkatin gramajdan başka yere çekilir. Paket aynı boyda görünse bile içi daha boş olabilir.\n\nHesap çok basit ve şaşırtıcıdır: Ürün yüzde 10 azalır, fiyat aynı kalırsa aslında yüzde 11'e yakın zam ödemiş olursun. Çünkü artık aynı parayla yüzde 10 daha az ürün alıyorsun; eski miktarı almak için yaklaşık yüzde 11 daha fazla ödemen gerekir.\n\nBu sadece Türkiye'ye özgü değil. ABD'de yapılan bir araştırmada, bir cips paketinin aynı fiyatla 15,5 onstan 14,5 onsa indiği ve 2022-2024 arasında küçülen ürünlerin hiçbirinin eski boyuna geri dönmediği görüldü. Yani küçülen paket genelde küçük kalır.\n\nÇoğu kişinin bilmediği detay şu: Raf etiketinde ürünün kilo ya da litre fiyatı da yazar. Bu \"birim fiyat\", paket ne kadar küçülürse küçülsün gerçeği gösterir. İki ürünü karşılaştırırken paket fiyatına değil, birim fiyata bakmak seni gizli zamdan korur.\n\nPratik adımlar: Sık aldığın 5-10 ürünün gramajını bir kenara not et. Alışverişte paket fiyatı yerine kilo fiyatını karşılaştır. Büyük boy her zaman ucuz değildir; bazen büyük paketin kilo fiyatı küçükten yüksektir. Market markalı benzer ürünlerin birim fiyatına da bak.\n\nEn sık yapılan hata, \"fiyat aynı, demek ki zam yok\" diye düşünmektir. Enflasyon sadece etikette görünmez; daha küçük paket, daha az parça, daha ince dilim olarak da gelir. Bunu bilen biri her ay fark etmeden kaybettiği parayı geri kazanır.\n\nUnutma: Fiyat sana ne ödediğini söyler, birim fiyat ise ne aldığını. Parayı daha iyi anlamak için MGO Finans'ı takip et. Bu içerik eğitim amaçlıdır, yatırım tavsiyesi değildir.",
-    "kapak_foto": 1023317
+    "kapak_foto": 1165437
   },
   {
     "id": "013",
     "kanal": "finans",
     "seri": "C",
     "muzik": "haber",
-    "baslik": "Fed Faiz Kararı Cebini Nasıl Etkiler? #shorts",
-    "aciklama": "Piyasa Okulu: Amerika'daki faiz kararı dolar, borsa ve Bitcoin'i nasıl etkiler? Eğitim amaçlıdır, yatırım tavsiyesi değildir.",
+    "baslik": "Fed Gelecek Hafta Faiz Artırır mı? Altın Grafiği Ne Söylüyor? | Piyasa Okulu #shorts",
+    "aciklama": "Piyasa Okulu: Fed faiz kararı öncesi altın grafiği ve senaryolar. Eğitim amaçlıdır, yatırım tavsiyesi değildir.",
     "etiketler": [
       "fed",
-      "faiz",
+      "faiz kararı",
+      "altın",
       "dolar",
       "piyasa okulu",
-      "borsa"
+      "enflasyon"
     ],
-    "kapak": "FED KARARI *CEBİNİ* VURUR",
+    "kapak": "FED FAİZ ARTIRIR MI? ALTIN *BEKLİYOR*",
     "kapak_gorsel": [
-      "washington capitol daytime",
-      "stock market chart screen"
+      "gold bars",
+      "federal reserve"
     ],
     "yapildi": false,
     "sahneler": [
       {
-        "ekran": "Bir karar, *senin* cebin",
-        "konusma": "Amerika'daki bir faiz kararı senin cebini nasıl boşaltır? Anlatıyorum.",
+        "ekran": "Fed faiz artırır mı? *Altın* bekliyor",
+        "konusma": "Fed faiz artırır mı? Altın neden bekliyor? Grafikte gösteriyorum.",
         "gorsel": [
-          "washington capitol daytime",
-          "federal reserve building"
+          "gold bars",
+          "federal reserve"
         ]
       },
       {
-        "ekran": "Faiz ↑ = Dolar *↑*",
-        "konusma": "Fed faizi artırırsa dolar genelde güçlenir.",
-        "grafik": "DOLAR"
-      },
-      {
-        "ekran": "İthal ürün *pahalanır*",
-        "konusma": "Dolar güçlenince bizde ithal ürünler pahalanır.",
+        "ekran": "Artış ihtimali: %47 → *%16*",
+        "konusma": "Enflasyondan sonra artış ihtimali yüzde 47'ydi, şimdi yüzde 16.",
         "gorsel": [
-          "electronics store phones",
-          "supermarket shelf"
+          "trader screens",
+          "stock chart"
         ]
       },
       {
-        "ekran": "Faiz ↓ = Borsa *↑*",
-        "konusma": "Faiz inerse borsa ve Bitcoin genelde sevinir.",
+        "ekran": "Duvar: *4.200 $*",
+        "konusma": "Grafikte altın 4.200 doları geçemiyor.",
+        "grafik": "ALTIN"
+      },
+      {
+        "ekran": "Artırırsa: dolar *↑* altın *↓*",
+        "konusma": "Fed artırırsa dolar genelde güçlenir, altın baskı görür.",
         "gorsel": [
-          "stock chart screen",
-          "bitcoin coin"
+          "dollar bills",
+          "gold bars"
         ]
       },
       {
-        "ekran": "Piyasa *önceden* fiyatlar",
-        "konusma": "Ama her zaman değil. Piyasa beklentiyi önceden fiyatlar.",
+        "ekran": "Beklerse: altın *nefes alır*",
+        "konusma": "Beklerse altın ve euro genelde rahatlar.",
         "gorsel": [
-          "trader screens charts",
-          "businessman newspaper"
+          "gold bars",
+          "euro money"
         ]
       },
       {
@@ -1191,8 +1192,9 @@
         ]
       }
     ],
-    "ig_ilk_satir": "Amerika'daki bir faiz kararı senin cebine nasıl dokunur? 👇",
-    "uzun_aciklama": "Fed, yani ABD Merkez Bankası, dünyanın en çok takip edilen faiz kararlarını verir. Bu karar Amerika'da alınır ama etkisi Türkiye dahil her yere ulaşır.\n\nFed faizi artırdığında dolar cinsinden yatırımlar daha çok getiri sunar. Para dolara akar ve dolar genelde güçlenir.\n\nDolar güçlenince dolarla alınan ürünler bizim için pahalanır: akaryakıt, telefon, ithal ürünler ve hammadde. Bu da fiyatlara zamanla yansıyabilir.\n\nFed faizi indirdiğinde ise borç almak ucuzlar. Yatırımcılar daha riskli varlıklara yönelebilir; borsa ve Bitcoin gibi varlıklar bu dönemlerde çoğu zaman olumlu tepki verir.\n\nAma her zaman değil. Piyasa beklentiyi önceden fiyatlar. Herkes indirim bekliyorsa, karar açıklandığında fiyatlar hiç hareket etmeyebilir, hatta düşebilir.\n\nAsıl önemli olan kararın kendisinden çok, beklentiden ne kadar farklı olduğu ve Fed başkanının gelecek için verdiği mesajdır.\n\nFed yılda sekiz kez toplanır. Toplantı günlerinde dolar, altın, borsa ve kripto piyasalarında sert hareketler görmek normaldir.\n\nBu bilgi sana ne kazandırır? Haberi duyduğunda paniğe kapılmak yerine, neyin neden hareket ettiğini anlarsın.\n\nBu bir yatırım tavsiyesi değil, piyasanın nasıl çalıştığını anlatan bir derstir."
+    "ig_ilk_satir": "Fed'in faiz artırma ihtimali bir haftada yüzde 47'den 16'ya indi. Altın grafiği ne söylüyor? 👇",
+    "uzun_aciklama": "Amerika Merkez Bankası Fed, 27-28 Ekim'de faiz kararını açıklayacak ve piyasalar bir haftada fikir değiştirdi. Eylül enflasyonu açıklandığında herkes \"Fed ekimde yine faiz artırır\" diye düşündü. Birkaç gün sonra bu ihtimal sert düştü. Altın ise iki ihtimal arasında sıkıştı ve bekliyor.\n\nÖnce veri: ABD'de eylül ayı yıllık enflasyonu yüzde 3,7 geldi, beklenti yüzde 3,6'ydı. Çekirdek enflasyon da yüzde 2,6 ile beklentinin üzerindeydi. Benzin fiyatları bir ayda yüzde 9'dan fazla arttı. Üretici fiyatları ise yıllık yüzde 6,3 ile 2022'nin sonundan beri en hızlı artışı gösterdi. Petrolde Brent varil fiyatı 110 dolara yaklaştı.\n\nBu verilerin hemen ardından piyasalar ekim ayında faiz artışı ihtimalini yaklaşık yüzde 22'den yüzde 47'ye çıkardı. Altın aynı gün sert düştü ve 4.073 dolar civarına kadar geriledi. Sebep basit: Faiz artışı beklentisi doları ve tahvil faizlerini güçlendirir, faiz getirmeyen altın ise baskı görür.\n\nSonra Fed Başkanı Warsh'ın sabırlı ve kademeli bir yaklaşımı işaret eden konuşması geldi. Ekim ayı artış ihtimali yaklaşık yüzde 16'ya geriledi. Dikkat: Aralık ayı için artış ihtimali hâlâ yüzde 89 civarında. Yani piyasa \"artış yok\" demiyor, \"belki biraz daha sonra\" diyor.\n\nGrafik ne gösteriyor? Altın 4.073 dolardan hızla toparlandı ve 4.170 dolar civarına döndü. Ancak 4.200 dolar bölgesi bir duvar gibi çalışıyor; fiyat son günlerde birkaç kez buraya gelip geri döndü. Aşağıda ise 4.130 dolar civarı ilk destek. Teknik analizde destek, alıcıların daha önce devreye girdiği seviye; direnç ise satıcıların bastırdığı seviye demek. Altın şu an bu iki seviye arasında sıkışmış durumda.\n\nSenaryolar her zaman koşullu: Fed ekimde faizi artırırsa veya sert bir dil kullanırsa dolar genelde güçlenir, altın ve euro baskı görebilir. Fed beklerse ve aralık için de yumuşak sinyal verirse altın ve euro genelde rahatlar. Böyle bir durumda 4.200 dolar direncinin üzerinde kalıcılık, teknik açıdan güçlenmenin işareti olarak okunur. Kesinlik yoktur; piyasa sürprizlere sert tepki verir.\n\nKüresel etki: Euro/dolar paritesi şu sıralar 1,12 civarında. Güçlü dolar; ithalat, dolar borcu olan ülkeler ve gelişmekte olan para birimleri için genelde zor dönem demektir. Türkiye açısından da dolar ve ons altındaki hareket, gram altın fiyatına doğrudan yansır; çünkü gram altın, ons altın ile dolar/TL kurunun birleşimidir.\n\nÇoğu kişinin bilmediği detay: Piyasa, kararı açıklanmadan önce fiyatlar. Bu yüzden bazen beklenen karar geldiğinde fiyat hiç kıpırdamaz ya da ters yöne gider. Önemli olan karar değil, kararın beklentiden ne kadar farklı olduğudur.\n\nEn sık yapılan hata, tek bir habere bakıp \"altın kesin çıkar\" ya da \"kesin düşer\" demektir. Veriyi, beklentiyi ve grafikteki seviyeleri birlikte okumayı öğrenen kişi, haber akışında panik yapmaz.\n\nBu video yatırım tavsiyesi değildir, eğitim amaçlıdır. Piyasayı daha iyi anlamak için MGO Finans'ı takip et.",
+    "kapak_foto": 295936
   },
   {
     "id": "014",
@@ -1514,7 +1516,7 @@
     "kanal": "money",
     "seri": "A",
     "muzik": "merak",
-    "baslik": "Same Price, Smaller Bag: The Hidden Price Hike (Shrinkflation) #shorts",
+    "baslik": "Same Price, Smaller Bag: The Hidden Price Hike Most Shoppers Miss #shorts",
     "aciklama": "Shrinkflation: smaller packages, same price. Here's how to spot it.",
     "etiketler": [
       "shrinkflation",
@@ -1524,51 +1526,51 @@
       "money lesson",
       "unit price"
     ],
-    "kapak": "SAME PRICE, *LESS* FOOD",
+    "kapak": "SAME PRICE, *SMALLER* BAG",
     "kapak_gorsel": [
       "supermarket shelf",
-      "chocolate bar"
+      "shopping cart groceries"
     ],
     "yapildi": false,
     "sahneler": [
       {
-        "ekran": "Your store *raises prices*",
-        "konusma": "How does your grocery store rob you every day? Here's the trick you never notice.",
+        "ekran": "Same price, *smaller* bag",
+        "konusma": "Same price, smaller bag. How much more are you really paying? Here's the math.",
         "gorsel": [
-          "supermarket shelf snacks",
-          "woman shopping supermarket"
+          "shopping cart groceries",
+          "supermarket shelf"
         ]
       },
       {
-        "ekran": "Packages *shrink*",
-        "konusma": "Packages get smaller. The price stays the same.",
+        "ekran": "15.5 oz → *14.5 oz*, still $5.99",
+        "konusma": "It's called shrinkflation. One chip bag went from 15.5 to 14.5 ounces, still $5.99.",
         "gorsel": [
-          "chocolate bar package",
-          "snack packages"
+          "snack packages",
+          "supermarket shelf"
         ]
       },
       {
-        "ekran": "15.5 oz → *14.5 oz*, same price",
-        "konusma": "It's called shrinkflation. One chip bag went from fifteen and a half to fourteen and a half ounces, same price.",
-        "gorsel": [
-          "supermarket price tag",
-          "grocery shelf"
-        ]
-      },
-      {
-        "ekran": "Really an *11%* hike",
-        "konusma": "Ten percent less product for the same price is really an eleven percent price hike.",
+        "ekran": "≈ *7%* more per ounce",
+        "konusma": "That's about seven percent more per ounce, and the price tag never changed.",
         "gorsel": [
           "chocolate bar",
-          "kitchen scale food"
+          "kitchen scale"
+        ]
+      },
+      {
+        "ekran": "Smaller bags *stay* small",
+        "konusma": "One study found packages that shrank from 2022 to 2024 never went back.",
+        "gorsel": [
+          "grocery shopping",
+          "supermarket shelf"
         ]
       },
       {
         "ekran": "Check the *unit price*",
-        "konusma": "The fix: check the unit price on the shelf label. It shows the real cost.",
+        "konusma": "The fix: ignore the sticker. Check the unit price on the shelf label.",
         "gorsel": [
-          "price label shelf",
-          "woman reading label supermarket"
+          "price tag",
+          "woman shopping supermarket"
         ]
       },
       {
@@ -1581,7 +1583,7 @@
       }
     ],
     "ig_ilk_satir": "The price didn't change. The package did. 👇",
-    "uzun_aciklama": "Ever looked at a price tag, seen the same number as last month, and thought \"at least this didn't go up\"? Look again. Sometimes the price hike isn't on the tag. It's inside the package. The price stays the same, the package quietly gets smaller, and most people never notice.\n\nThis is called shrinkflation. Instead of raising the price, a brand reduces the amount of product: fewer chips, fewer ounces, thinner slices, fewer sheets on the roll. The shelf looks the same, the price looks the same. The only thing that changed is what you actually get.\n\nWhy do companies do it? Because shoppers notice a higher price instantly, but almost nobody weighs a candy bar or counts the chips. Shrinking the package is the quietest way to charge more without a headline.\n\nHere is a real example. A U.S. analysis by Investors Observer tracked grocery brands from 2020 to 2026. A popular bag of chips sat at $5.99 for 15.5 ounces. Then the bag shrank to 14.5 ounces at the same $5.99. The study also found that every brand that shrank a package between 2022 and 2024 kept the smaller size in 2026. Smaller packages rarely come back.\n\nThe math surprises people. If a product shrinks by 10% and the price stays the same, you're really paying about 11% more per ounce. To get the old amount, you'd need to spend roughly 11% extra. A \"same price\" can still be a price hike.\n\nThe detail most people miss: the unit price. Most shelf labels in U.S. and U.K. stores show the price per ounce, per pound or per 100 grams. That small number tells the truth no matter how the package changes. Compare unit prices, not package prices.\n\nPractical steps: write down the size of the 5 to 10 items you buy most. When you shop, compare the unit price instead of the sticker. Don't assume the big pack is cheaper; sometimes the bulk size costs more per ounce. And check the store brand, which often has a lower unit price for a similar product.\n\nThe most common mistake is thinking \"the price didn't change, so there's no inflation.\" Inflation doesn't only show up on the tag. It shows up as smaller bags, fewer pieces and lighter boxes. Once you see it, you can't unsee it, and you stop paying for air.\n\nRemember: the price tells you what you pay. The unit price tells you what you get. Follow MGO Money to understand and make more money. This content is educational, not financial advice.",
+    "uzun_aciklama": "Ever looked at a price tag, seen the same number as last month, and thought \"at least this didn't go up\"? Look again. Sometimes the price hike isn't on the tag. It's inside the package. The price stays the same, the package quietly gets smaller, and most people never notice.\n\nThis is called shrinkflation. Instead of raising the price, a brand reduces the amount of product: fewer chips, fewer ounces, thinner slices, fewer sheets on the roll. The shelf looks the same, the price looks the same. The only thing that changed is what you actually get.\n\nWhy do companies do it? Because shoppers notice a higher price instantly, but almost nobody weighs a candy bar or counts the chips. Shrinking the package is the quietest way to charge more without a headline.\n\nHere is a real example. A U.S. analysis by Investors Observer tracked grocery brands from 2020 to 2026. A popular bag of chips sat at $5.99 for 15.5 ounces. Then the bag shrank to 14.5 ounces at the same $5.99. The study also found that every brand that shrank a package between 2022 and 2024 kept the smaller size in 2026. Smaller packages rarely come back.\n\nThe math surprises people. That chip bag went from 15.5 to 14.5 ounces at the same $5.99, which means you now pay about 7% more for every ounce. If a product shrinks by 10% and the price stays the same, you're really paying about 11% more per ounce. To get the old amount, you'd need to spend roughly 11% extra. A \"same price\" can still be a price hike.\n\nThe detail most people miss: the unit price. Most shelf labels in U.S. and U.K. stores show the price per ounce, per pound or per 100 grams. That small number tells the truth no matter how the package changes. Compare unit prices, not package prices.\n\nPractical steps: write down the size of the 5 to 10 items you buy most. When you shop, compare the unit price instead of the sticker. Don't assume the big pack is cheaper; sometimes the bulk size costs more per ounce. And check the store brand, which often has a lower unit price for a similar product.\n\nThe most common mistake is thinking \"the price didn't change, so there's no inflation.\" Inflation doesn't only show up on the tag. It shows up as smaller bags, fewer pieces and lighter boxes. Once you see it, you can't unsee it, and you stop paying for air.\n\nRemember: the price tells you what you pay. The unit price tells you what you get. Follow MGO Money to understand and make more money. This content is educational, not financial advice.",
     "kapak_foto": 3105631
   },
   {
@@ -1589,60 +1591,58 @@
     "kanal": "money",
     "seri": "C",
     "muzik": "haber",
-    "baslik": "How One Fed Decision Hits Your Wallet #shorts",
-    "aciklama": "Market School: how interest rate decisions move loans, stocks and Bitcoin. Educational only, not financial advice.",
+    "baslik": "Will the Fed Hike Next Week? What the Gold Chart Says | Market School #shorts",
+    "aciklama": "Market School: the Fed decision, hike odds and the gold chart. Educational only, not financial advice.",
     "etiketler": [
       "federal reserve",
-      "interest rates",
+      "fed rate hike",
+      "gold price",
+      "dollar",
       "market school",
-      "stocks",
-      "bitcoin"
+      "inflation"
     ],
-    "kapak": "THE FED VS *YOUR WALLET*",
+    "kapak": "WILL THE FED HIKE? GOLD IS *WAITING*",
     "kapak_gorsel": [
-      "washington capitol daytime",
-      "stock market chart screen"
+      "gold bars",
+      "federal reserve"
     ],
     "yapildi": false,
     "sahneler": [
       {
-        "ekran": "One decision, *your* wallet",
-        "konusma": "How can one decision in Washington empty your wallet? Here's how.",
+        "ekran": "Will the Fed *hike* again?",
+        "konusma": "Will the Fed hike rates next week? Watch what gold is telling us.",
         "gorsel": [
-          "washington capitol daytime",
-          "federal reserve building"
+          "gold bars",
+          "federal reserve"
         ]
       },
       {
-        "ekran": "Rates ↑ = loans *cost more*",
-        "konusma": "When the Fed raises rates, loans and credit cards get more expensive.",
+        "ekran": "Hike odds: 47% → *16%*",
+        "konusma": "After hot inflation, odds of an October hike jumped to 47%. Then Fed Chair Warsh spoke, and they fell to 16%.",
         "gorsel": [
-          "credit cards pile",
-          "bank building daytime"
+          "trader screens",
+          "stock chart"
         ]
       },
       {
-        "ekran": "Savings pay *more*",
-        "konusma": "Mortgages cost more, and savings accounts pay a bit better.",
+        "ekran": "The wall: *$4,200*",
+        "konusma": "On the chart, gold bounced from $4,073 and keeps stalling near $4,200.",
+        "grafik": "ALTIN"
+      },
+      {
+        "ekran": "If they hike: dollar *↑* gold *↓*",
+        "konusma": "If the Fed hikes, the dollar usually gets stronger and gold feels pressure.",
         "gorsel": [
-          "house keys family",
-          "piggy bank"
+          "dollar bills",
+          "gold bars"
         ]
       },
       {
-        "ekran": "Rates ↓ = stocks *↑*",
-        "konusma": "When rates fall, stocks and Bitcoin often rally.",
+        "ekran": "If they wait: gold *breathes*",
+        "konusma": "If they wait, gold and the euro usually get relief. Holding above $4,200 would be the technical sign.",
         "gorsel": [
-          "stock chart screen",
-          "bitcoin coin"
-        ]
-      },
-      {
-        "ekran": "Priced in *early*",
-        "konusma": "But not always. Markets usually price it in before the decision even happens.",
-        "gorsel": [
-          "trader screens charts",
-          "businessman newspaper"
+          "gold bars",
+          "euro money"
         ]
       },
       {
@@ -1654,8 +1654,9 @@
         ]
       }
     ],
-    "ig_ilk_satir": "One meeting in Washington changes what your money costs 👇",
-    "uzun_aciklama": "The Federal Reserve sets the most-watched interest rate in the world. Eight times a year, its decision ripples through your loans, your savings and your investments.\n\nWhen the Fed raises rates, borrowing gets more expensive. Credit card APRs, car loans and adjustable-rate mortgages tend to climb soon after.\n\nSavers get a small win. High-yield savings accounts, CDs and money market funds usually pay more when rates are higher.\n\nWhen the Fed cuts rates, borrowing gets cheaper. Investors often move into riskier assets, so stocks and Bitcoin frequently rally around rate cuts.\n\nBut not always. Markets price in what they expect. If everyone already expects a cut, prices can barely move — or even fall — when it actually happens.\n\nWhat really moves markets is the surprise: how far the decision is from expectations, and what the Fed chair signals about the months ahead.\n\nYour credit card rate is usually tied to the prime rate, which moves with the Fed. That's why carrying a balance gets more painful when rates rise.\n\nUnderstanding this won't let you predict markets. But it helps you stay calm on Fed days and know why things are moving.\n\nThis is not financial advice — it's a lesson in how money works."
+    "ig_ilk_satir": "Fed hike odds went from 47% to 16% in days. Here's what the gold chart says 👇",
+    "uzun_aciklama": "The Federal Reserve announces its next rate decision on October 28, and in one week the market completely changed its mind. When September inflation came in hot, traders rushed to bet on another hike. A few days later, those bets collapsed. Gold is now stuck between two stories, and the chart shows it.\n\nFirst, the data. U.S. consumer prices rose 3.7% from a year earlier in September, above the 3.6% forecast. Core inflation came in at 2.6%, also above expectations. Gasoline jumped more than 9% in a single month, and producer prices rose 6.3% year over year, the fastest pace since late 2022. Brent crude pushed toward $110 a barrel.\n\nRight after the report, the market-implied odds of an October hike jumped from about 22% to about 47%. Gold dropped the same day, sliding to around $4,073 an ounce. The logic is simple: higher rate expectations lift the dollar and Treasury yields, and gold, which pays no interest, loses some of its appeal. The 10-year Treasury yield sits around 5.1%.\n\nThen Fed Chair Kevin Warsh signaled a patient, gradual approach, and October hike odds fell to roughly 16%. Here's the part most headlines skip: the odds of a hike by December are still around 89%. The market isn't saying \"no more hikes.\" It's saying \"maybe a little later.\"\n\nWhat does the chart say? Gold recovered quickly from $4,073 and is trading around $4,170. But the $4,200 area keeps acting like a wall; price has tapped it several times and pulled back. On the downside, roughly $4,130 is the first support. In plain words, support is where buyers stepped in before, and resistance is where sellers pushed back. Gold is squeezed between the two.\n\nThe scenarios are always conditional. If the Fed hikes in October, or sounds very hawkish, the dollar usually strengthens and gold and the euro tend to come under pressure. If the Fed waits and softens its December message, gold and the euro usually get relief, and a sustained move above $4,200 would be read as a sign of technical strength. Nothing is guaranteed; markets react hard to surprises.\n\nThe global picture: EUR/USD trades near 1.12. A strong dollar usually makes life harder for importers, for countries with dollar debt and for emerging-market currencies. It also tightens financial conditions worldwide, which is why a single Fed meeting moves gold, currencies and stocks at the same time.\n\nThe detail most people miss: markets price in decisions before they happen. That's why sometimes the expected decision arrives and price barely moves, or even goes the other way. What matters is not the decision itself, but how different it is from what was expected.\n\nThe most common mistake is reading one headline and saying \"gold will definitely go up\" or \"definitely go down.\" People who learn to read the data, the expectations and the chart levels together stop panicking with every news alert.\n\nThis is educational content, not financial advice. Follow MGO Money to understand and make more money.",
+    "kapak_foto": 8218390
   },
   {
     "id": "014",
