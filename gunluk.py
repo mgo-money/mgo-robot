@@ -373,6 +373,13 @@ def main():
                     yy.aciklama_guncelle(v.strip())
                 except Exception as e:
                     mesaj(f"HATA aciklama ({v}): {str(e)[:200]}")
+    elif mod == "liste_sil":
+        import youtube_yukle as yy
+        for k in kanallar:
+            try:
+                yy.listeleri_sil(k)
+            except Exception as e:
+                mesaj(f"HATA liste silme ({k}): {str(e)[:200]}")
     elif mod == "kanal_guncelle":
         import youtube_yukle as yy
         for k in kanallar:

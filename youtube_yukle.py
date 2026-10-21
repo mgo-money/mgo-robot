@@ -401,3 +401,23 @@ def islem_yap(gorev):
         yukle(gorev["video"], gorev.get("yayin"))
     else:
         mesaj("Bilinmeyen islem: " + str(gorev))
+
+
+def listeleri_sil(kanal):
+    """Robotun actigi eski seri oynatma listelerini siler (videolar SILINMEZ). Listenin kimligi ya da adi seri adiyla eslesirse."""
+    yt = servis(kanal)
+    kayitli = set()
+    try:
+        with open(os.path.join(KLASOR, "oynatma_listeleri.json"), encoding="utf-8") as f:
+            kayitli = {v for k, v in json.load(f).items() if k.startswith(kanal)}
+    except Exception:
+        pass
+    seri = ("gelir kap", "income unlocked", "para dersi", "money lesson", "piyasa okulu", "market school")
+    cevap = yt.playlists().list(part="snippet", mine=True, maxResults=50).execute()
+    for p in cevap.get("items", []):
+        ad = p["snippet"]["title"]
+        if p["id"] in kayitli or any(x in ad.lower() for x in seri):
+            yt.playlists().delete(id=p["id"]).execute()
+            mesaj(f"LISTE SILINDI ({kanal}): {ad}")
+        else:
+            mesaj(f"liste dokunulmadi ({kanal}): {ad}")
