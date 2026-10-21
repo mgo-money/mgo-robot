@@ -1,7 +1,7 @@
 """Buyuk olay taramasi (GitHub'da calisir, Claude kotasi KULLANMAZ).
 
-Her gun 11:30 TR: fiyat hareketi + haber basliklari + Google Trends bakilir, olay.json yazilir.
-Alarm varsa ("finans" ya da "money" true) Claude'un "MGO olay kontrolu" gorevi o gunun videosunu olay uzerine yazar.
+Her gun 14:00 TR: fiyat hareketi + haber basliklari + Google Trends bakilir, olay.json yazilir.
+Alarm varsa ("finans" ya da "money" true) 14:30'daki Claude video kontrolu o gunun videosunu olay uzerine yeniden yazar.
 Esikler asagida; olay.json icindeki ham sayilar esikleri ayarlamak icin kaydedilir."""
 import datetime as dt
 import json

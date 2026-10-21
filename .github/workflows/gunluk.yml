@@ -2,8 +2,8 @@ name: Gunluk video
 on:
   schedule:
     - cron: "7 6 * * *"     # 09:07 TR: istatistik + Telegram sabah raporu
-    - cron: "30 8 * * *"    # 11:30 TR: buyuk olay taramasi (haber + fiyat + Google Trends), olay.json
     - cron: "0 10 * * *"    # 13:00 TR: videolari hazirla (yayinlama yok)
+    - cron: "0 11 * * *"    # 14:00 TR: buyuk olay taramasi (haber + fiyat + Google Trends), olay.json; 14:30 Claude kontrolu okur
     - cron: "23 14 * * *"   # 17:23 TR: MGO Finans yukleme (YouTube 18:00 planli)
     - cron: "17 15 * * *"   # 18:17 TR: MGO Finans yedek (eksik kaldiysa)
     - cron: "17 17 * * *"   # 20:17 TR: MGO Finans son yedek
@@ -36,7 +36,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 90
     env:
-      MOD: ${{ github.event.inputs.mod || (github.event.schedule == '0 10 * * *' && 'hazirla' || (github.event.schedule == '7 6 * * *' && 'istatistik' || (github.event.schedule == '30 8 * * *' && 'olay' || 'yayinla'))) }}
+      MOD: ${{ github.event.inputs.mod || (github.event.schedule == '0 10 * * *' && 'hazirla' || (github.event.schedule == '7 6 * * *' && 'istatistik' || (github.event.schedule == '0 11 * * *' && 'olay' || 'yayinla'))) }}
       KANAL: ${{ github.event.inputs.kanal || ((github.event.schedule == '23 14 * * *' || github.event.schedule == '17 15 * * *' || github.event.schedule == '17 17 * * *') && 'finans') || ((github.event.schedule == '23 18 * * *' || github.event.schedule == '17 19 * * *' || github.event.schedule == '17 20 * * *') && 'money') || '' }}
       YAYIN_SAATI: ${{ github.event.inputs.yayin_saati || '' }}
       GH_TOKEN: ${{ github.token }}
