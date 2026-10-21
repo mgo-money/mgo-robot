@@ -1,22 +1,18 @@
 {
  "tarih": "2026-10-21",
- "saat": "11:08",
+ "saat": "11:09",
  "alarm": {
-  "finans": true,
-  "money": true
+  "finans": false,
+  "money": false
  },
  "neden": {
-  "finans": [
-   "Haber: SPK: Pusula, Alnus ve Bulls yatırım şirketlerinin faaliyetleri durduruldu (4 kaynak, 35 yayin)"
-  ],
-  "money": [
-   "Haber: Elon Musk confirms talks to merge Tesla and SpaceX (5 kaynak, 68 yayin)"
-  ]
+  "finans": [],
+  "money": []
  },
  "fiyatlar": {
   "BTC": {
-   "son": 83052.37,
-   "degisim_yuzde": 1.99,
+   "son": 83070.99,
+   "degisim_yuzde": 2.02,
    "esik": 5.0,
    "alarm": false,
    "kanallar": [
@@ -47,8 +43,8 @@
    "kaynak": "frankfurter:USD-TRY"
   },
   "BIST100": {
-   "son": 11712.37,
-   "degisim_yuzde": -0.72,
+   "son": 11709.56,
+   "degisim_yuzde": -0.75,
    "esik": 3.0,
    "alarm": false,
    "kanallar": [
@@ -58,7 +54,7 @@
   },
   "S&P500": {
    "son": 7712.57,
-   "degisim_yuzde": 0.0,
+   "degisim_yuzde": 0.28,
    "esik": 2.0,
    "alarm": false,
    "kanallar": [
@@ -69,7 +65,7 @@
   },
   "NASDAQ": {
    "son": 26424.82,
-   "degisim_yuzde": 0.0,
+   "degisim_yuzde": -0.02,
    "esik": 2.5,
    "alarm": false,
    "kanallar": [
@@ -124,21 +120,21 @@
       "durdurma",
       "kararı"
      ],
-     "yayin_sayisi_24s": 35,
-     "alarm": true
+     "yayin_sayisi_24s": 32,
+     "alarm": false
     }
    ]
   },
   "money": {
    "kaynaklar": [
-    "GoogleNews:60",
+    "GoogleNews:61",
     "CNBC:30",
     "MarketWatch:10",
     "WSJ Markets:20",
     "CNBC Top:30",
     "BBCBusiness:52"
    ],
-   "toplam_baslik": 202,
+   "toplam_baslik": 203,
    "adaylar": [
     {
      "baslik": "Elon Musk confirms talks to merge Tesla and SpaceX",
@@ -156,8 +152,25 @@
       "spacex",
       "tesla"
      ],
-     "yayin_sayisi_24s": 68,
-     "alarm": true
+     "yayin_sayisi_24s": 69,
+     "alarm": false
+    },
+    {
+     "baslik": "UK inflation jumps to 3.5% — cementing rate hike expectations",
+     "kaynak_sayisi": 3,
+     "kaynaklar": [
+      "BBCBusiness",
+      "CNBC",
+      "CNBC Top"
+     ],
+     "anahtar": [
+      "3.5%",
+      "inflation",
+      "rate",
+      "ahead"
+     ],
+     "yayin_sayisi_24s": 27,
+     "alarm": false
     }
    ]
   }
