@@ -9,13 +9,71 @@
   "finans": [],
   "money": []
  },
- "fiyatlar": {},
- "hata": [
-  "fiyat BTC: hicbir kaynak calismadi (coinbase:BTC-USD HTTPSConnectionPool(host='api.exchange.coinbase.com', port=4 | kraken:XBTUSD HTTPSConnectionPool(host='api.kraken.com', port=443): Max re | coingecko:bitcoin HTTPSConnectionPool(host='api.coingecko.com', port=443): Max | yahoo:BTC-USD HTTPSConnectionPool(host='query1.finance.yahoo.com', port=44)",
-  "fiyat ALTIN: hicbir kaynak calismadi (coinbase:PAXG-USD HTTPSConnectionPool(host='api.exchange.coinbase.com', port=4 | kraken:PAXGUSD HTTPSConnectionPool(host='api.kraken.com', port=443): Max re | yahoo:GC=F HTTPSConnectionPool(host='query1.finance.yahoo.com', port=44)",
-  "fiyat DOLAR/TL: hicbir kaynak calismadi (frankfurter:USD-TRY HTTPSConnectionPool(host='api.frankfurter.app', port=443): M | yahoo:TRY=X HTTPSConnectionPool(host='query1.finance.yahoo.com', port=44)",
-  "fiyat BIST100: hicbir kaynak calismadi (google:XU100:INDEXIST HTTPSConnectionPool(host='www.google.com', port=443): Max re | cnbc:.XU100 HTTPSConnectionPool(host='quote.cnbc.com', port=443): Max re | yahoo:^XU100 HTTPSConnectionPool(host='query1.finance.yahoo.com', port=44)",
-  "fiyat S&P500: hicbir kaynak calismadi (cnbc:.SPX HTTPSConnectionPool(host='quote.cnbc.com', port=443): Max re | google:.INX:INDEXSP HTTPSConnectionPool(host='www.google.com', port=443): Max re | yahoo:^GSPC HTTPSConnectionPool(host='query1.finance.yahoo.com', port=44)",
-  "fiyat NASDAQ: hicbir kaynak calismadi (cnbc:.IXIC HTTPSConnectionPool(host='quote.cnbc.com', port=443): Max re | google:.IXIC:INDEXNASDAQ HTTPSConnectionPool(host='www.google.com', port=443): Max re | yahoo:^IXIC HTTPSConnectionPool(host='query1.finance.yahoo.com', port=44)"
- ]
+ "fiyatlar": {
+  "BTC": {
+   "son": 83005.58,
+   "degisim_yuzde": 1.94,
+   "esik": 6.0,
+   "alarm": false,
+   "kanallar": [
+    "finans",
+    "money"
+   ],
+   "kaynak": "coinbase:BTC-USD"
+  },
+  "ALTIN": {
+   "son": 4122.11,
+   "degisim_yuzde": 0.16,
+   "esik": 3.0,
+   "alarm": false,
+   "kanallar": [
+    "finans",
+    "money"
+   ],
+   "kaynak": "coinbase:PAXG-USD"
+  },
+  "DOLAR/TL": {
+   "son": 49.58,
+   "degisim_yuzde": 0.05,
+   "esik": 3.0,
+   "alarm": false,
+   "kanallar": [
+    "finans"
+   ],
+   "kaynak": "frankfurter:USD-TRY"
+  },
+  "BIST100": {
+   "son": 11714.95,
+   "degisim_yuzde": -0.7,
+   "esik": 5.0,
+   "alarm": false,
+   "kanallar": [
+    "finans"
+   ],
+   "kaynak": "cnbc:.XU100"
+  },
+  "S&P500": {
+   "son": 7712.57,
+   "degisim_yuzde": 0.28,
+   "esik": 3.0,
+   "alarm": false,
+   "kanallar": [
+    "money",
+    "finans"
+   ],
+   "kaynak": "cnbc:.SPX"
+  },
+  "NASDAQ": {
+   "son": 26424.82,
+   "degisim_yuzde": -0.02,
+   "esik": 3.0,
+   "alarm": false,
+   "kanallar": [
+    "money",
+    "finans"
+   ],
+   "kaynak": "cnbc:.IXIC"
+  }
+ },
+ "hata": []
 }
