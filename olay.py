@@ -20,16 +20,19 @@ UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, 
 # ---------------------------------------------------------------- ESIKLER
 # Son kapanisa gore gunluk degisim (%) bundan buyukse alarm. kanallar: hangi kanal icin onemli
 FIYATLAR = {
-    "BTC": {"yahoo": "BTC-USD", "esik": 5.0, "kanallar": ("finans", "money")},
-    "ALTIN": {"yahoo": "GC=F", "esik": 2.0, "kanallar": ("finans", "money")},
-    "DOLAR/TL": {"yahoo": "TRY=X", "esik": 2.0, "kanallar": ("finans",)},
-    "BIST100": {"yahoo": "XU100.IS", "esik": 3.0, "kanallar": ("finans",)},
-    "S&P500": {"yahoo": "^GSPC", "esik": 2.0, "kanallar": ("money", "finans")},
-    "NASDAQ": {"yahoo": "^IXIC", "esik": 2.5, "kanallar": ("money", "finans")},
+    "BTC": {"kaynak": [("coinbase", "BTC-USD"), ("kraken", "XBTUSD"), ("coingecko", "bitcoin"), ("yahoo", "BTC-USD")],
+            "esik": 5.0, "kanallar": ("finans", "money")},
+    "ALTIN": {"kaynak": [("coinbase", "PAXG-USD"), ("kraken", "PAXGUSD"), ("yahoo", "GC=F")],
+              "esik": 2.0, "kanallar": ("finans", "money")},
+    "DOLAR/TL": {"kaynak": [("frankfurter", "USD-TRY"), ("yahoo", "TRY=X")], "esik": 2.0, "kanallar": ("finans",)},
+    "BIST100": {"kaynak": [("yahoo", "XU100.IS"), ("stooq", "^xu100"), ("stooq", "xu100.tr"), ("yahoo", "^XU100")],
+                "esik": 3.0, "kanallar": ("finans",)},
+    "S&P500": {"kaynak": [("stooq", "^spx"), ("yahoo", "^GSPC")], "esik": 2.0, "kanallar": ("money", "finans")},
+    "NASDAQ": {"kaynak": [("stooq", "^ndq"), ("yahoo", "^IXIC")], "esik": 2.5, "kanallar": ("money", "finans")},
 }
 # Ayni hikaye en az kac farkli kaynakta basliksa "aday" olur; sonra Google Haberler'de kac yayin kapsadigina bakilir
 ADAY_KAYNAK = 3
-YAYIN_ESIK = {"finans": 12, "money": 20}
+YAYIN_ESIK = {"finans": 30, "money": 60}
 TRENDS_ESIK = 100000  # Google Trends'te finans kelimesi icin tahmini arama sayisi
 
 HABER_KAYNAKLARI = {
@@ -38,13 +41,15 @@ HABER_KAYNAKLARI = {
         ("BloombergHT", "https://www.bloomberght.com/rss"),
         ("AA Ekonomi", "https://www.aa.com.tr/tr/rss/default?cat=ekonomi"),
         ("Dunya", "https://www.dunya.com/rss?dunya"),
-        ("NTV Ekonomi", "https://www.ntv.com.tr/ekonomi.rss"),
+        ("CNN Turk", "https://www.cnnturk.com/feed/rss/ekonomi/news"),
+        ("Sabah", "https://www.sabah.com.tr/rss/ekonomi.xml"),
     ],
     "money": [
         ("GoogleNews", "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en"),
         ("CNBC", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"),
         ("MarketWatch", "https://feeds.content.dowjones.io/public/rss/mw_topstories"),
-        ("YahooFinance", "https://finance.yahoo.com/news/rssindex"),
+        ("WSJ Markets", "https://feeds.a.dj.com/rss/RSSMarketsMain.xml"),
+        ("CNBC Top", "https://www.cnbc.com/id/100003114/device/rss/rss.html"),
         ("BBCBusiness", "https://feeds.bbci.co.uk/news/business/rss.xml"),
     ],
 }
@@ -65,6 +70,12 @@ yeni son dün bugün yarın haftalık günlük açıkladı açıklandı""".split
 KISA_ONEMLI = {"fed", "btc", "abd", "bist", "eth", "oil", "cpi", "imf", "ecb", "usd", "eur", "gdp", "tl", "ppi", "opec"}
 
 
+ILGILI = ("borsa", "hisse", "faiz", "enflasyon", "dolar", "altın", "bitcoin", "kripto", "spk", "tcmb", "merkez bankası",
+          "bist", "fed", "petrol", "yatırım", "banka", "kredi", "zam", "vergi", "ekonomi", "piyasa", "şirket", "satın al",
+          "birleş", "stock", "shares", "market", "rate", "inflation", "gold", "crypto", "oil", "tariff", "earnings",
+          "merger", "merge", "bank", "tesla", "recession", "jobs", "dow", "nasdaq", "treasury", "dollar", "billion")
+
+
 def mesaj(y):
     print(">> " + y, flush=True)
 
@@ -74,19 +85,65 @@ def get(url, **kw):
 
 
 # ---------------------------------------------------------------- fiyatlar
+def _yahoo(sembol):
+    r = get(f"https://query1.finance.yahoo.com/v8/finance/chart/{quote(sembol)}", params={"range": "10d", "interval": "1d"})
+    k = [x for x in r.json()["chart"]["result"][0]["indicators"]["quote"][0]["close"] if x]
+    return k[-1], k[-2]
+
+
+def _stooq(sembol):
+    satirlar = get("https://stooq.com/q/d/l/", params={"s": sembol, "i": "d"}).text.strip().splitlines()
+    k = [float(x.split(",")[4]) for x in satirlar[1:] if x.count(",") >= 4 and x.split(",")[4] not in ("", "null")]
+    if len(k) < 2:
+        raise ValueError("stooq veri yok")
+    return k[-1], k[-2]
+
+
+def _coinbase(urun):
+    j = get(f"https://api.exchange.coinbase.com/products/{urun}/stats").json()
+    return float(j["last"]), float(j["open"])  # son fiyat, 24 saat once acilis
+
+
+def _kraken(cift):
+    j = get("https://api.kraken.com/0/public/Ticker", params={"pair": cift}).json()
+    v = list(j["result"].values())[0]
+    return float(v["c"][0]), float(v["o"])
+
+
+def _coingecko(kimlik):
+    j = get("https://api.coingecko.com/api/v3/simple/price",
+            params={"ids": kimlik, "vs_currencies": "usd", "include_24hr_change": "true"}).json()[kimlik]
+    return j["usd"], j["usd"] / (1 + j["usd_24h_change"] / 100)
+
+
+def _frankfurter(cift):
+    baz, hedef = cift.split("-")
+    bas = (dt.date.today() - dt.timedelta(days=10)).isoformat()
+    oran = get(f"https://api.frankfurter.app/{bas}..", params={"from": baz, "to": hedef}).json()["rates"]
+    k = [oran[g][hedef] for g in sorted(oran)]
+    return k[-1], k[-2]
+
+
+KAYNAK_FN = {"yahoo": _yahoo, "stooq": _stooq, "coinbase": _coinbase, "kraken": _kraken, "coingecko": _coingecko,
+             "frankfurter": _frankfurter}
+
+
 def fiyat_bak(hatalar):
     sonuc = {}
     for ad, b in FIYATLAR.items():
-        try:
-            r = get(f"https://query1.finance.yahoo.com/v8/finance/chart/{quote(b['yahoo'])}",
-                    params={"range": "10d", "interval": "1d"})
-            kapanis = [x for x in r.json()["chart"]["result"][0]["indicators"]["quote"][0]["close"] if x]
-            son, onceki = kapanis[-1], kapanis[-2]
-            ust = abs((son / onceki - 1) * 100) >= b["esik"]
-            sonuc[ad] = {"son": round(son, 2), "degisim_yuzde": round((son / onceki - 1) * 100, 2),
-                         "esik": b["esik"], "alarm": ust, "kanallar": list(b["kanallar"])}
-        except Exception as e:
-            hatalar.append(f"fiyat {ad}: {str(e)[:100]}")
+        denemeler = []
+        for tur, sembol in b["kaynak"]:
+            try:
+                son, onceki = KAYNAK_FN[tur](sembol)
+                degisim = (son / onceki - 1) * 100
+                sonuc[ad] = {"son": round(son, 2), "degisim_yuzde": round(degisim, 2), "esik": b["esik"],
+                             "alarm": abs(degisim) >= b["esik"], "kanallar": list(b["kanallar"]),
+                             "kaynak": f"{tur}:{sembol}"}
+                break
+            except Exception as e:
+                denemeler.append(f"{tur}:{sembol} {str(e)[:60]}")
+        else:
+            hatalar.append(f"fiyat {ad}: hicbir kaynak calismadi ({' | '.join(denemeler)})")
     return sonuc
 
 
@@ -152,7 +209,8 @@ def haber_bak(kanal, hatalar):
     adaylar = []
     for k in kumele(hepsi):
         kaynaklar = {o["kaynak"] for o in k["ogeler"]}
-        if len(kaynaklar) >= ADAY_KAYNAK:
+        metin = " ".join(o["baslik"] for o in k["ogeler"]).lower()
+        if len(kaynaklar) >= ADAY_KAYNAK and any(x in metin for x in ILGILI):
             sayim = {}
             for o in k["ogeler"]:
                 for j in o["jeton"]:
