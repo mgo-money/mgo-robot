@@ -1597,7 +1597,7 @@
     "sahneler": [
       {
         "ekran": "Paran bankada *beklemez*",
-        "konusma": "Bankaya yatırdığın para orada beklemez. Peki ne yapar?",
+        "konusma": "Bankaya yatırdığın para kasada durmaz. Peki gerçekte nereye gider?",
         "gorsel": [
           "bank vault",
           "bank building"
@@ -1605,7 +1605,7 @@
       },
       {
         "ekran": "Banka onu *kredi* yapar",
-        "konusma": "Banka onu başkasına kredi olarak verir.",
+        "konusma": "Banka onu hemen başkasına kredi olarak verir.",
         "gorsel": [
           "loan contract",
           "signing contract"
@@ -1613,7 +1613,7 @@
       },
       {
         "ekran": "ÖRNEK: %40 → *%60*",
-        "konusma": "Diyelim ki sana yüzde kırk faiz veriyor. Aynı parayı başkasına yüzde altmışa kredi olarak verebilir.",
+        "konusma": "Diyelim ki sana yüzde kırk faiz veriyor. Aynı parayı başkasına yüzde altmışa verir.",
         "gorsel": [
           "money counting",
           "calculator money"
@@ -1621,7 +1621,7 @@
       },
       {
         "ekran": "Fark: *%20*",
-        "konusma": "Aradaki yüzde yirmi fark bankanın kazancıdır.",
+        "konusma": "Aradaki yüzde yirmi fark, bankanın kazancıdır.",
         "sayac": {
           "bas": 0,
           "bit": 20,
@@ -1635,15 +1635,15 @@
       },
       {
         "ekran": "Banka *farkla* kazanır",
-        "konusma": "Yani bankalar paranla çalışır; kazancın bir kısmını sana verir, farkı kendisi alır.",
+        "konusma": "Yani banka, kendi parasıyla değil, senin paranla para kazanır.",
         "gorsel": [
           "bank interior",
           "money counting machine"
         ]
       },
       {
-        "ekran": "Banka *senin* parandan kazanıyor",
-        "konusma": "Yani bankanın kazancı, senin parandan çıkıyor. Sen farkında bile olmadan onun için çalışıyorsun.",
+        "ekran": "Banka için *çalışan* sensin",
+        "konusma": "Sen bankaya para yatırdığını sanıyorsun. Aslında banka için çalışan sensin.",
         "gorsel": [
           "notebook calculator",
           "budget planning"
@@ -2036,7 +2036,7 @@
     "sahneler": [
       {
         "ekran": "Buffett's *$1M* bet",
-        "konusma": "In 2007, Warren Buffett bet one million dollars that a boring index fund beats the pros.",
+        "konusma": "Warren Buffett bet $1 million that Wall Street's smartest investors would lose to a boring fund. Who won?",
         "gorsel": [
           "chess king",
           "businessman suit"
