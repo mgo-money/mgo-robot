@@ -1674,8 +1674,8 @@
   ],
   "sahneler": [
    {
-    "ekran": "*10.000 TL* borç, sadece asgari",
-    "konusma": "Borcun on bin lira ve sadece asgariyi ödüyorsun. Sonra ne olur?",
+    "ekran": "ÖRNEK: *10.000 TL* borç, sadece asgari",
+    "konusma": "Kredi kartı borcun 10 bin lira, sadece asgariyi ödüyorsun. Borç biter mi?",
     "gorsel": [
      "credit card",
      "credit card payment"
@@ -1706,19 +1706,19 @@
     ]
    },
    {
-    "ekran": "Çözüm: *asgarinin üstü*",
-    "konusma": "Çözüm: asgarinin üstünde öde, mümkünse tamamını kapat.",
-    "gorsel": [
-     "notebook calculator",
-     "budget planning"
-    ]
-   },
-   {
     "ekran": "Asgari = *ceza yok*, borç var",
     "konusma": "Asgari ödeme borcu kapatmaz, sadece gecikme cezasından kurtarır.",
     "gorsel": [
      "credit cards",
      "payment terminal"
+    ]
+   },
+   {
+    "ekran": "Borç bitmez, *faiz* durmaz",
+    "konusma": "Asgariyi ödeyen biri, banka için en kârlı müşterilerden biridir: borcu bitmez ama faiz durmaz.",
+    "gorsel": [
+     "bank interior",
+     "money counting machine"
     ]
    }
   ],
@@ -1762,7 +1762,7 @@
    },
    {
     "ekran": "ÖRNEK: *100 → 150* TL",
-    "konusma": "Örneğin yıllık enflasyon yüzde elliyse, yüz liralık sepet bir yıl sonra yüz elli lira olur.",
+    "konusma": "Diyelim ki yıllık enflasyon yüzde elli. Yüz liralık sepet bir yıl sonra yüz elli lira olur.",
     "sayac": {
      "bas": 100,
      "bit": 150,
@@ -1777,15 +1777,15 @@
    },
    {
     "ekran": "Cebin *aynı*, sepet *küçük*",
-    "konusma": "Cebindeki yüz lira hâlâ yüz lira. Ama artık sepetin yalnızca üçte ikisini alır.",
+    "konusma": "Cebindeki yüz lira aynı, ama artık sepetin üçte ikisini alır.",
     "gorsel": [
      "open wallet",
      "coins"
     ]
    },
    {
-    "ekran": "Önemli olan *alım gücü*",
-    "konusma": "Önemli olan kaç lira olduğu değil, o parayla ne alabildiğindir.",
+    "ekran": "Hiçbir şey yapmamanın *bedeli* var",
+    "konusma": "Para yerinde durur ama değeri durmaz. Yani hiçbir şey yapmamak da bir seçimdir ve bedeli vardır.",
     "gorsel": [
      "shopping receipt",
      "coins stack"
@@ -1799,156 +1799,143 @@
   "id": "023",
   "kanal": "finans",
   "muzik": "gerilim",
-  "baslik": "Nasdaq 2,5 Yılda %78 Çöktü: Dot-Com Balonu Nasıl Patladı? #shorts",
-  "aciklama": "2000 internet balonunda Nasdaq'ın neden %78 çöktüğünü ve eski zirveye kaç yıl sonra döndüğünü anlatıyoruz.",
+  "baslik": "Herkes Parasını Aynı Gün Bankadan Çekerse Ne Olur? #shorts",
+  "aciklama": "Bankalar paranın tamamını kasada tutmaz. Herkes aynı anda parasını isterse ne olur, mevduat güvencesi nasıl çalışır, basitçe anlatıyoruz.",
   "etiketler": [
-   "nasdaq",
-   "dot com balonu",
-   "borsa çöküşü",
-   "finans tarihi",
-   "yatırım"
+   "banka",
+   "mevduat",
+   "TMSF",
+   "bankaya hücum",
+   "para"
   ],
-  "kapak": "NASDAQ *%78* ÇÖKTÜ",
+  "kapak": "HERKES PARASINI *ÇEKERSE?*",
   "kapak_gorsel": [
-   "stock market crash",
-   "red stock chart"
+   "bank vault",
+   "bank building"
   ],
   "sahneler": [
    {
-    "ekran": "Nasdaq *%78* çöktü",
-    "konusma": "Nasdaq iki buçuk yılda yüzde yetmiş sekiz çöktü. Neden?",
+    "ekran": "Herkes *parasını* çekerse?",
+    "konusma": "Herkes parasını aynı gün bankadan çekmeye kalksa ne olur?",
     "gorsel": [
-     "stock market crash",
-     "stock chart"
+     "bank building",
+     "atm machine"
     ]
    },
    {
-    "ekran": "Gelirsiz şirketler *uçuyordu*",
-    "konusma": "İnternet çağı başlıyordu ve gelir getirmeyen şirketler bile uçuyordu.",
+    "ekran": "Para kasada *değil*",
+    "konusma": "Banka paranın hepsini kasada tutmaz. Çoğunu kredi olarak verir.",
     "gorsel": [
-     "stock exchange trading floor",
-     "trader screens"
+     "bank vault",
+     "loan contract"
     ]
    },
    {
-    "ekran": "Para *bitti*",
-    "konusma": "Sonra para bitti, kârlar gelmedi ve yatırımcılar kaçtı.",
+    "ekran": "ÖRNEK: *100* TL'nin az kısmı nakit",
+    "konusma": "Diyelim ki bankada yüz lira var. Nakit olarak yalnızca küçük kısmı bekler.",
     "gorsel": [
-     "red stock chart",
-     "stock chart down"
+     "money counting",
+     "coins stack"
     ]
    },
    {
-    "ekran": "5.048 → *1.114*",
-    "konusma": "Endeks 5.048 puandan 1.114'e indi.",
-    "sayac": {
-     "bas": 5048,
-     "bit": 1114,
-     "on": "",
-     "son": "",
-     "etiket": "Nasdaq Composite endeksi"
-    },
+    "ekran": "Nakit *yetmez*",
+    "konusma": "Herkes aynı anda gelirse nakit yetmez. Buna bankaya hücum denir.",
     "gorsel": [
-     "stock market numbers"
+     "bank interior",
+     "bank counter"
     ]
    },
    {
-    "ekran": "Zirveye *2015'te* döndü",
-    "konusma": "Eski zirveyi ancak 2015'te yeniden gördü, yani yaklaşık on beş yıl sonra.",
+    "ekran": "Devlet *güvence* verir",
+    "konusma": "Bu yüzden Türkiye'de TMSF, mevduata belli limite kadar güvence verir.",
     "gorsel": [
-     "stock chart growth",
-     "stock market graph"
+     "shield protection",
+     "government building"
     ]
    },
    {
-    "ekran": "Heyecan *şişirir*",
-    "konusma": "Heyecan fiyatı şişirir, kâr gerçeği gösterir.",
+    "ekran": "Paran şu an *başkasının* elinde",
+    "konusma": "Yani paranın çoğu zaman büyük kısmı, o an başkasının elindedir.",
     "gorsel": [
      "chess king",
      "thinking businessman"
     ]
    }
   ],
-  "uzun_aciklama": "1990'ların sonunda internet şirketlerine büyük bir heyecan vardı. Birçok şirketin hisseleri, henüz kâr etmedikleri hâlde çok yüksek fiyatlara çıktı.\n\nTeknoloji ağırlıklı Nasdaq endeksi Mart 2000'de yaklaşık 5.048 puanla zirve yaptı. Sonraki yaklaşık iki buçuk yılda Ekim 2002'ye kadar 1.114 civarına indi; bu yaklaşık yüzde 78'lik bir düşüştür.\n\nNedenler arasında gelir getirmeyen şirketlerin değerlemelerinin aşırı yükselmesi, yatırımcının sabrının tükenmesi ve nakit sıkışıklığı sayılır.\n\nEndeks eski zirvesini yaklaşık on beş yıl sonra, 2015'te yeniden gördü. Yani büyük düşüşlerden sonra toparlanma bazen çok uzun sürebilir.\n\nDers: bir hikâyenin heyecanı fiyatı hızla şişirebilir, ama şirketin gerçek kârı fiyatı eninde sonunda belirler.\n\nGeçmiş performans geleceği garanti etmez. Bu içerik yatırım tavsiyesi değildir, eğitim amaçlıdır.",
+  "uzun_aciklama": "Bankaya yatırdığın para, bir kasada senin adına beklemez.\n\nBanka mevduatın büyük bölümünü kredi olarak başkalarına verir. Nakit olarak yalnızca küçük bir kısmı elinde tutar. Bu, bankacılığın temel mantığıdır.\n\nHerkes aynı anda parasını isterse nakit yetmeyebilir. Buna bankaya hücum denir. Tarihte pek çok banka krizi böyle başlamıştır.\n\nBu yüzden Türkiye'de TMSF, mevduata belirli bir limite kadar güvence verir. Güncel limiti TMSF'nin sitesinden kontrol edebilirsin.\n\nBu video eğitim amaçlıdır, yatırım tavsiyesi değildir.",
   "yapildi": false
  },
  {
   "id": "020",
   "kanal": "finans",
   "muzik": "merak",
-  "baslik": "McDonald's Hamburgerden Değil, Neyden Para Kazanıyor? #shorts",
-  "aciklama": "McDonald's'ın asıl gelir motoru hamburger değil, restoranların arsası, binası ve kirası.",
+  "baslik": "Maaşına Zam Gelince Neden Zenginleşmiyorsun? #shorts",
+  "aciklama": "Maaşa zam gelir ama cebe bir şey kalmaz. Zam ile fiyat artışı arasındaki farkı ve alım gücünün nasıl eridiğini basitçe anlatıyoruz.",
   "etiketler": [
-   "mcdonalds",
-   "franchise",
-   "gayrimenkul",
-   "şirket hikayeleri",
-   "para dersi"
+   "maaş",
+   "zam",
+   "enflasyon",
+   "alım gücü",
+   "para"
   ],
-  "kapak": "HAMBURGER DEĞİL, *KİRA* SATIYOR",
+  "kapak": "ZAM GELDİ, *CEP* AYNI",
   "kapak_gorsel": [
-   "hamburger fries",
-   "burger meal"
+   "paycheck cash",
+   "wallet cash"
   ],
   "sahneler": [
    {
-    "ekran": "Hamburger *değil*, peki ne?",
-    "konusma": "McDonald's hamburger satarak zengin olmadı. Peki nasıl?",
+    "ekran": "Zam geldi, *cep* aynı",
+    "konusma": "Maaşına zam geldi ama cebinde hiçbir şey değişmedi. Neden?",
     "gorsel": [
-     "hamburger",
-     "fast food burger"
+     "paycheck cash",
+     "wallet cash"
     ]
    },
    {
-    "ekran": "Arsayı *kendisi* alır",
-    "konusma": "Şirket, restoranların bulunduğu arsa ve binaların birçoğunu kendisi satın alır.",
+    "ekran": "Fiyatlar da *yükseldi*",
+    "konusma": "Çünkü fiyatlar da aynı dönemde yükseldi.",
     "gorsel": [
-     "fast food restaurant",
-     "building construction"
+     "supermarket shelves",
+     "shopping cart"
     ]
    },
    {
-    "ekran": "Her ay *kira* gelir",
-    "konusma": "Sonra restoranı işletmeciye devreder ve her ay kira alır.",
+    "ekran": "ÖRNEK: maaş *%30*, fiyat *%40*",
+    "konusma": "Diyelim ki maaşın yüzde otuz arttı, market ve kira yüzde kırk arttı.",
     "gorsel": [
-     "house keys",
-     "cash register"
+     "calculator money",
+     "shopping receipt"
     ]
    },
    {
-    "ekran": "Gelirin *%60'ı* franchise",
-    "konusma": "Bugün gelirinin yaklaşık yüzde altmışı franchise restoranlardan, yani kira ve paylardan geliyor.",
-    "sayac": {
-     "bas": 0,
-     "bit": 60,
-     "on": "%",
-     "son": "",
-     "etiket": "franchise gelirinin payı (yaklaşık)"
-    },
+    "ekran": "Maaş *büyüdü*, güç *küçüldü*",
+    "konusma": "O zaman maaşın büyümüş gibi görünür ama alım gücün düşer.",
     "gorsel": [
-     "city skyline"
+     "open wallet",
+     "coins"
     ]
    },
    {
-    "ekran": "Vitrin *ürün*, kâr *sistem*",
-    "konusma": "Hamburger sadece müşteriyi getirir. Asıl para arsada ve kirada.",
+    "ekran": "Harcama da *artar*",
+    "konusma": "Üstüne genelde harcamalar da zamla birlikte sessizce artar.",
     "gorsel": [
-     "real estate buildings",
-     "city buildings"
+     "shopping bags",
+     "takeout food"
     ]
    },
    {
-    "ekran": "Neyin *sahibi*?",
-    "konusma": "Şirketi anlamak için ne sattığına değil, neyin sahibi olduğuna bak.",
+    "ekran": "Zam = *geride kalmamak*",
+    "konusma": "Yani zam, çoğu zaman zenginleşmek değil, geride kalmamak demektir.",
     "gorsel": [
-     "magnifying glass",
-     "chess king"
+     "chess king",
+     "thinking businessman"
     ]
    }
   ],
-  "uzun_aciklama": "McDonald's denince akla hamburger gelir. Ama şirketin kazanç mantığı büyük ölçüde gayrimenkule dayanır.\n\nAnlatılan hikâyeye göre bu fikir, 1950'lerde şirketin finans yöneticisi Harry Sonneborn'dan geldi: restoranı işletmeciye ver, arsayı ve binayı şirket kendisi tutsun.\n\nBöylece işletmeci hem franchise payı hem de kira öder. Şirketin yıllık raporlarına göre toplam gelirin yaklaşık yüzde altmışı franchise restoranlardan gelir; bu da kira, royalty ve ilk giriş ücretlerini kapsar.\n\nBu modelin gücü şu: hamburger fiyatı değişse de arsa ve bina değer kaybetmez, kira düzenli akar. Şirket menü maliyetiyle değil, mekânıyla kazanır.\n\nDers: bir şirketi analiz ederken yalnızca ürününe değil, gelirinin nereden geldiğine bak. Oranlar yıldan yıla değişebilir.\n\nBu içerik yatırım tavsiyesi değildir, eğitim amaçlıdır.",
-  "yapildi": false,
-  "kapak_foto": 7422961
+  "uzun_aciklama": "Maaşına zam geldi ama ay sonunda cebinde değişen bir şey yok. Bunun nedeni genelde basit bir hesap.\n\nMaaş yüzde otuz artarken market, kira ve faturalar yüzde kırk artıyorsa, rakam büyür ama alım gücü küçülür.\n\nÜstüne zamla birlikte harcamalar da çoğu zaman sessizce artar. Daha pahalı bir ev, daha sık dışarıda yemek, küçük yükseltmeler derken fark kaybolur.\n\nÖnemli olan maaşın kaç lira olduğu değil, o parayla ne alabildiğindir. Zam, fiyatların gerisinde kalıyorsa zenginleşme değil, yerinde sayma demektir.\n\nBu video eğitim amaçlıdır, yatırım tavsiyesi değildir.",
+  "yapildi": false
  },
  {
   "id": "020",
@@ -2016,8 +2003,8 @@
     ]
    },
    {
-    "ekran": "It sells *membership*",
-    "konusma": "Costco doesn't just sell groceries. It sells a membership, and groceries are why you keep paying.",
+    "ekran": "The real product: *the card*",
+    "konusma": "So the real product isn't food. It's the membership card in your wallet.",
     "gorsel": [
      "warehouse shelves",
      "cardboard boxes"
@@ -2087,8 +2074,8 @@
     ]
    },
    {
-    "ekran": "Boring *wins*",
-    "konusma": "The lesson: the boring option often wins because it costs less.",
+    "ekran": "Pros *lost* to a copycat",
+    "konusma": "And here's the twist: the pros lost to a fund that did nothing but copy the market.",
     "gorsel": [
      "thinking businessman",
      "notebook pen"
@@ -2120,7 +2107,7 @@
   "sahneler": [
    {
     "ekran": "+$5K raise, *$0* more saved",
-    "konusma": "You got a five thousand dollar raise. Why are you saving nothing extra?",
+    "konusma": "Say you got a five thousand dollar raise. Why are you saving nothing extra?",
     "gorsel": [
      "paycheck cash",
      "money counting"
@@ -2158,8 +2145,8 @@
     ]
    },
    {
-    "ekran": "Upgrade *on purpose*",
-    "konusma": "Spending isn't wrong. Just upgrade on purpose, not by habit.",
+    "ekran": "Raise ≠ *rich*",
+    "konusma": "So a raise doesn't make you richer. What you do with it does.",
     "gorsel": [
      "piggy bank"
     ]
@@ -2234,8 +2221,8 @@
     ]
    },
    {
-    "ekran": "Crashes *feel permanent*",
-    "konusma": "Crashes feel permanent while they happen. History says they usually aren't.",
+    "ekran": "Holders *beat* sellers",
+    "konusma": "And here's the twist: investors who simply held through 2009 often ended up better off than those who sold.",
     "gorsel": [
      "chess king",
      "thinking businessman"
@@ -2312,8 +2299,8 @@
     ]
    },
    {
-    "ekran": "Paper profit *isn't cash*",
-    "konusma": "Lesson: if you can't explain how a company makes cash, be careful. Profit on paper isn't money.",
+    "ekran": "Even the *auditor* collapsed",
+    "konusma": "And the auditor that approved the books, Arthur Andersen, collapsed too. Paper profit isn't cash.",
     "gorsel": [
      "chess king",
      "thinking businessman"
