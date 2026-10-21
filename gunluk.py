@@ -262,7 +262,7 @@ def kayitta(anahtar, video):
     return any(x.get("video") == video and x.get(anahtar) for x in json_oku("yuklenenler.json", []))
 
 
-YAYIN_SAATLERI = {"finans": "18:00", "money": "22:00"}  # Money: ABD ogleden sonra / Ingiltere aksam
+YAYIN_SAATLERI = {"finans": "18:00", "money": "23:00"}  # Money: yayin 23:00 TR (Mustafa karari 2026-10-21)
 
 
 def yayinla(kanallar=KANALLAR):
