@@ -1577,84 +1577,6 @@
   "kapak_foto": 8218390
  },
  {
-  "id": "020",
-  "kanal": "finans",
-  "muzik": "merak",
-  "baslik": "McDonald's Hamburgerden Değil, Neyden Para Kazanıyor? #shorts",
-  "aciklama": "McDonald's'ın asıl gelir motoru hamburger değil, restoranların arsası, binası ve kirası.",
-  "etiketler": [
-   "mcdonalds",
-   "franchise",
-   "gayrimenkul",
-   "şirket hikayeleri",
-   "para dersi"
-  ],
-  "kapak": "HAMBURGER DEĞİL, *KİRA* SATIYOR",
-  "kapak_gorsel": [
-   "hamburger fries",
-   "burger meal"
-  ],
-  "sahneler": [
-   {
-    "ekran": "Hamburger *değil*, peki ne?",
-    "konusma": "McDonald's hamburger satarak zengin olmadı. Peki nasıl?",
-    "gorsel": [
-     "hamburger",
-     "fast food burger"
-    ]
-   },
-   {
-    "ekran": "Arsayı *kendisi* alır",
-    "konusma": "Şirket, restoranların bulunduğu arsa ve binaların birçoğunu kendisi satın alır.",
-    "gorsel": [
-     "fast food restaurant",
-     "building construction"
-    ]
-   },
-   {
-    "ekran": "Her ay *kira* gelir",
-    "konusma": "Sonra restoranı işletmeciye devreder ve her ay kira alır.",
-    "gorsel": [
-     "house keys",
-     "cash register"
-    ]
-   },
-   {
-    "ekran": "Gelirin *%60'ı* franchise",
-    "konusma": "Bugün gelirinin yaklaşık yüzde altmışı franchise restoranlardan, yani kira ve paylardan geliyor.",
-    "sayac": {
-     "bas": 0,
-     "bit": 60,
-     "on": "%",
-     "son": "",
-     "etiket": "franchise gelirinin payı (yaklaşık)"
-    },
-    "gorsel": [
-     "city skyline"
-    ]
-   },
-   {
-    "ekran": "Vitrin *ürün*, kâr *sistem*",
-    "konusma": "Hamburger sadece müşteriyi getirir. Asıl para arsada ve kirada.",
-    "gorsel": [
-     "real estate buildings",
-     "city buildings"
-    ]
-   },
-   {
-    "ekran": "Neyin *sahibi*?",
-    "konusma": "Şirketi anlamak için ne sattığına değil, neyin sahibi olduğuna bak.",
-    "gorsel": [
-     "magnifying glass",
-     "chess king"
-    ]
-   }
-  ],
-  "uzun_aciklama": "McDonald's denince akla hamburger gelir. Ama şirketin kazanç mantığı büyük ölçüde gayrimenkule dayanır.\n\nAnlatılan hikâyeye göre bu fikir, 1950'lerde şirketin finans yöneticisi Harry Sonneborn'dan geldi: restoranı işletmeciye ver, arsayı ve binayı şirket kendisi tutsun.\n\nBöylece işletmeci hem franchise payı hem de kira öder. Şirketin yıllık raporlarına göre toplam gelirin yaklaşık yüzde altmışı franchise restoranlardan gelir; bu da kira, royalty ve ilk giriş ücretlerini kapsar.\n\nBu modelin gücü şu: hamburger fiyatı değişse de arsa ve bina değer kaybetmez, kira düzenli akar. Şirket menü maliyetiyle değil, mekânıyla kazanır.\n\nDers: bir şirketi analiz ederken yalnızca ürününe değil, gelirinin nereden geldiğine bak. Oranlar yıldan yıla değişebilir.\n\nBu içerik yatırım tavsiyesi değildir, eğitim amaçlıdır.",
-  "yapildi": false,
-  "kapak_foto": 7422961
- },
- {
   "id": "021",
   "kanal": "finans",
   "muzik": "merak",
@@ -1804,6 +1726,76 @@
   "yapildi": false
  },
  {
+  "id": "024",
+  "kanal": "finans",
+  "muzik": "merak",
+  "baslik": "Yastık Altındaki Para Neden Her Yıl Biraz Daha Az Şey Alır? #shorts",
+  "aciklama": "Enflasyonun alım gücünü nasıl erittiğini basit bir örnekle anlatıyoruz.",
+  "etiketler": [
+   "enflasyon",
+   "alım gücü",
+   "birikim",
+   "para dersi",
+   "ekonomi"
+  ],
+  "kapak": "YASTIK ALTINDA PARA *ERİR Mİ?*",
+  "kapak_gorsel": [
+   "money banknotes",
+   "wallet cash"
+  ],
+  "sahneler": [
+   {
+    "ekran": "Para *neden* eriyor?",
+    "konusma": "Yastığın altındaki para neden her yıl biraz daha az şey alır?",
+    "gorsel": [
+     "money banknotes",
+     "wallet cash"
+    ]
+   },
+   {
+    "ekran": "Fiyatlar *yükselir*",
+    "konusma": "Çünkü fiyatlar her yıl yükselir. Buna enflasyon denir.",
+    "gorsel": [
+     "supermarket shelves",
+     "shopping cart"
+    ]
+   },
+   {
+    "ekran": "ÖRNEK: *100 → 150* TL",
+    "konusma": "Örneğin yıllık enflasyon yüzde elliyse, yüz liralık sepet bir yıl sonra yüz elli lira olur.",
+    "sayac": {
+     "bas": 100,
+     "bit": 150,
+     "on": "",
+     "son": "",
+     "etiket": "örnek: aynı sepetin fiyatı (₺)"
+    },
+    "gorsel": [
+     "supermarket",
+     "grocery basket"
+    ]
+   },
+   {
+    "ekran": "Cebin *aynı*, sepet *küçük*",
+    "konusma": "Cebindeki yüz lira hâlâ yüz lira. Ama artık sepetin yalnızca üçte ikisini alır.",
+    "gorsel": [
+     "open wallet",
+     "coins"
+    ]
+   },
+   {
+    "ekran": "Önemli olan *alım gücü*",
+    "konusma": "Önemli olan kaç lira olduğu değil, o parayla ne alabildiğindir.",
+    "gorsel": [
+     "shopping receipt",
+     "coins stack"
+    ]
+   }
+  ],
+  "uzun_aciklama": "Birikimin sayısı aynı kalsa bile, o sayıyla alabildiğin şey zamanla azalabilir. Buna alım gücünün erimesi denir.\n\nSebebi enflasyondur: ürün ve hizmetlerin fiyatlarının genel olarak yükselmesi.\n\nÖrnek hesap (gerçek oran değil, anlatım için): yıllık enflasyon yüzde 50 olsun. Bugün 100 liraya aldığın sepet bir yıl sonra 150 lira olur. Cebindeki 100 lira ise sepetin yalnızca üçte ikisini alır.\n\nBu yüzden parayı hiç değerlendirmeden bekletmek, enflasyonun yüksek olduğu dönemlerde çoğu zaman alım gücü kaybı demektir. Gerçek enflasyon oranını TÜİK ve TCMB verilerinden takip edebilirsin.\n\nDers: parayı sadece 'kaç lira' olarak değil, 'ne alabilirim' olarak ölç.\n\nBu içerik yatırım tavsiyesi değildir, eğitim amaçlıdır.",
+  "yapildi": false
+ },
+ {
   "id": "023",
   "kanal": "finans",
   "muzik": "gerilim",
@@ -1881,74 +1873,82 @@
   "yapildi": false
  },
  {
-  "id": "024",
+  "id": "020",
   "kanal": "finans",
   "muzik": "merak",
-  "baslik": "Yastık Altındaki Para Neden Her Yıl Biraz Daha Az Şey Alır? #shorts",
-  "aciklama": "Enflasyonun alım gücünü nasıl erittiğini basit bir örnekle anlatıyoruz.",
+  "baslik": "McDonald's Hamburgerden Değil, Neyden Para Kazanıyor? #shorts",
+  "aciklama": "McDonald's'ın asıl gelir motoru hamburger değil, restoranların arsası, binası ve kirası.",
   "etiketler": [
-   "enflasyon",
-   "alım gücü",
-   "birikim",
-   "para dersi",
-   "ekonomi"
+   "mcdonalds",
+   "franchise",
+   "gayrimenkul",
+   "şirket hikayeleri",
+   "para dersi"
   ],
-  "kapak": "YASTIK ALTINDA PARA *ERİR Mİ?*",
+  "kapak": "HAMBURGER DEĞİL, *KİRA* SATIYOR",
   "kapak_gorsel": [
-   "money banknotes",
-   "wallet cash"
+   "hamburger fries",
+   "burger meal"
   ],
   "sahneler": [
    {
-    "ekran": "Para *neden* eriyor?",
-    "konusma": "Yastığın altındaki para neden her yıl biraz daha az şey alır?",
+    "ekran": "Hamburger *değil*, peki ne?",
+    "konusma": "McDonald's hamburger satarak zengin olmadı. Peki nasıl?",
     "gorsel": [
-     "money banknotes",
-     "wallet cash"
+     "hamburger",
+     "fast food burger"
     ]
    },
    {
-    "ekran": "Fiyatlar *yükselir*",
-    "konusma": "Çünkü fiyatlar her yıl yükselir. Buna enflasyon denir.",
+    "ekran": "Arsayı *kendisi* alır",
+    "konusma": "Şirket, restoranların bulunduğu arsa ve binaların birçoğunu kendisi satın alır.",
     "gorsel": [
-     "supermarket shelves",
-     "shopping cart"
+     "fast food restaurant",
+     "building construction"
     ]
    },
    {
-    "ekran": "ÖRNEK: *100 → 150* TL",
-    "konusma": "Örneğin yıllık enflasyon yüzde elliyse, yüz liralık sepet bir yıl sonra yüz elli lira olur.",
+    "ekran": "Her ay *kira* gelir",
+    "konusma": "Sonra restoranı işletmeciye devreder ve her ay kira alır.",
+    "gorsel": [
+     "house keys",
+     "cash register"
+    ]
+   },
+   {
+    "ekran": "Gelirin *%60'ı* franchise",
+    "konusma": "Bugün gelirinin yaklaşık yüzde altmışı franchise restoranlardan, yani kira ve paylardan geliyor.",
     "sayac": {
-     "bas": 100,
-     "bit": 150,
-     "on": "",
+     "bas": 0,
+     "bit": 60,
+     "on": "%",
      "son": "",
-     "etiket": "örnek: aynı sepetin fiyatı (₺)"
+     "etiket": "franchise gelirinin payı (yaklaşık)"
     },
     "gorsel": [
-     "supermarket",
-     "grocery basket"
+     "city skyline"
     ]
    },
    {
-    "ekran": "Cebin *aynı*, sepet *küçük*",
-    "konusma": "Cebindeki yüz lira hâlâ yüz lira. Ama artık sepetin yalnızca üçte ikisini alır.",
+    "ekran": "Vitrin *ürün*, kâr *sistem*",
+    "konusma": "Hamburger sadece müşteriyi getirir. Asıl para arsada ve kirada.",
     "gorsel": [
-     "open wallet",
-     "coins"
+     "real estate buildings",
+     "city buildings"
     ]
    },
    {
-    "ekran": "Önemli olan *alım gücü*",
-    "konusma": "Önemli olan kaç lira olduğu değil, o parayla ne alabildiğindir.",
+    "ekran": "Neyin *sahibi*?",
+    "konusma": "Şirketi anlamak için ne sattığına değil, neyin sahibi olduğuna bak.",
     "gorsel": [
-     "shopping receipt",
-     "coins stack"
+     "magnifying glass",
+     "chess king"
     ]
    }
   ],
-  "uzun_aciklama": "Birikimin sayısı aynı kalsa bile, o sayıyla alabildiğin şey zamanla azalabilir. Buna alım gücünün erimesi denir.\n\nSebebi enflasyondur: ürün ve hizmetlerin fiyatlarının genel olarak yükselmesi.\n\nÖrnek hesap (gerçek oran değil, anlatım için): yıllık enflasyon yüzde 50 olsun. Bugün 100 liraya aldığın sepet bir yıl sonra 150 lira olur. Cebindeki 100 lira ise sepetin yalnızca üçte ikisini alır.\n\nBu yüzden parayı hiç değerlendirmeden bekletmek, enflasyonun yüksek olduğu dönemlerde çoğu zaman alım gücü kaybı demektir. Gerçek enflasyon oranını TÜİK ve TCMB verilerinden takip edebilirsin.\n\nDers: parayı sadece 'kaç lira' olarak değil, 'ne alabilirim' olarak ölç.\n\nBu içerik yatırım tavsiyesi değildir, eğitim amaçlıdır.",
-  "yapildi": false
+  "uzun_aciklama": "McDonald's denince akla hamburger gelir. Ama şirketin kazanç mantığı büyük ölçüde gayrimenkule dayanır.\n\nAnlatılan hikâyeye göre bu fikir, 1950'lerde şirketin finans yöneticisi Harry Sonneborn'dan geldi: restoranı işletmeciye ver, arsayı ve binayı şirket kendisi tutsun.\n\nBöylece işletmeci hem franchise payı hem de kira öder. Şirketin yıllık raporlarına göre toplam gelirin yaklaşık yüzde altmışı franchise restoranlardan gelir; bu da kira, royalty ve ilk giriş ücretlerini kapsar.\n\nBu modelin gücü şu: hamburger fiyatı değişse de arsa ve bina değer kaybetmez, kira düzenli akar. Şirket menü maliyetiyle değil, mekânıyla kazanır.\n\nDers: bir şirketi analiz ederken yalnızca ürününe değil, gelirinin nereden geldiğine bak. Oranlar yıldan yıla değişebilir.\n\nBu içerik yatırım tavsiyesi değildir, eğitim amaçlıdır.",
+  "yapildi": false,
+  "kapak_foto": 7422961
  },
  {
   "id": "020",
