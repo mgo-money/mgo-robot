@@ -2,6 +2,8 @@
 
 # YAZIM KURALI (Mustafa, 2026-10-21): Her videonun SONU izleyiciye 'aa, cidden mi?' dedirtecek sasirtici bir cumle olsun (ders vermek, 'karsilastir' gibi tavsiye yok). Orta kisimda ORNEK rakamlar 'Diyelim ki...' / 'Say...' diye acikca ornek oldugu belli edilsin, uydurma gercek rakam gibi sunulmasin. EN icin de ayni: sonunda 'wait, really?' hissi.
 
+# KAPAK YAZISI KURALI (Mustafa, 2026-10-21): kapak yazisi tek bakista ANLASILIR olmali: konunun markasi/ana kelimesi (Costco, Banka, Kredi Karti, Enron...) kapakta ACIKCA gecsin; sadece kapali merak cumlesi olmasin. Baslik + kapak birlikte hemen anlasilsin. Bu kural yazim asamasinda uygulanir, Mustafa'ya sorulmaz.
+
 # KONU HAVUZU (Mustafa ile karar, 2026-10-21) - YONETICI HER ZAMAN OKUR, kanallar ASLA karismaz
 ## MGO Money (EN, ABD kitlesi) - kendi cebini ilgilendiren + sasirtici hikaye
 - Vergi: zenginler yasal olarak nasil az vergi oder, buy-borrow-die, $100K'nin vergiden sonrasi
