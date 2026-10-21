@@ -40,3 +40,9 @@
 - Dün (20 Ekim, A gizli zam): Finans YT 982 izlenme, 16 beğeni; Money YT 156 (B YouTube konulu 19 Ekim: finans 344, money 18 → B/platform konusu zayıf kaldı). Abone: finans 15, money 4.
 - Teşhis: A ve C iki kanalda da B'den iyi; C Money'de en iyisi (426).
 - Değişiklik: bugünkü 013 (C Fed) güncellendi: altın bugün ~4.130$ (4.200$'a yaklaşıp geri), Ekim artış ihtimali ~%16 (CME), Brent ~110$. Kapaklar önceki seçim (altın külçe) korundu.
+
+## 2026-10-21 (büyüme, derin kontrol)
+- Sayılar: Finans YT ~1.2K taban (Munger 1.224 izlenme/27 beğeni/6 abone = en iyi; 72 Kuralı %40 izlenme = en kötü, 42 sn çok uzun; gizli zam 986). Money 18-426 (güncel Fed/altın 426 en iyi, ama haber kovalamıyoruz). Abone: finans 15, money 4. Yorum hâlâ 0.
+- Hatalar: B (YouTube'dan para kazan / yan gelir) videoları çöktü (344/18); eski metinlerde rastgele gülen insan/çocuk/telefon görselleri, kapanışta alakasız yaşlı adam karesi, her videoda takip çağrısı; kapakta ürün-konu uyumu iyi.
+- Düzeltme: 10 metnin hepsi evergreen mini belgesel olarak yeniden yazıldı (finans: McDonald's kira, bankalar faiz farkı, asgari ödeme, Nasdaq 2000, enflasyon; money: Costco üyelik, Buffett $1M bahsi, lifestyle inflation, S&P 2008, Enron). Takip çağrısı çıkarıldı (bazı videolarda opsiyonel). seri alanı kaldırıldı. metin_kontrol.py'ye yasak görsel sorgusu (smiling/happy/phone/kid/night...), tekrar eden sorgu, seri alanı kuralı eklendi; en az bekleyen 5.
+- Kapaklar: finans 020 burger+patates, 021 banka kasası; money 020 hot dog, 021 satranç şahı.
