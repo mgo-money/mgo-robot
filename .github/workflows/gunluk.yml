@@ -3,16 +3,16 @@ on:
   schedule:
     - cron: "7 6 * * *"     # 09:07 TR: istatistik + Telegram sabah raporu
     - cron: "0 10 * * *"    # 13:00 TR: videolari hazirla (yayinlama yok)
-    - cron: "23 14 * * *"   # 17:23 TR: MGO Finans yukleme (YouTube 18:00 planli, Instagram 18:00 da)
+    - cron: "23 14 * * *"   # 17:23 TR: MGO Finans yukleme (YouTube 18:00 planli)
     - cron: "17 15 * * *"   # 18:17 TR: MGO Finans yedek (eksik kaldiysa)
     - cron: "17 17 * * *"   # 20:17 TR: MGO Finans son yedek
-    - cron: "23 18 * * *"   # 21:23 TR: MGO Money yukleme (YouTube 22:00 planli, Instagram 22:00 da)
+    - cron: "23 18 * * *"   # 21:23 TR: MGO Money yukleme (YouTube 22:00 planli)
     - cron: "17 19 * * *"   # 22:17 TR: MGO Money yedek (eksik kaldiysa)
     - cron: "17 20 * * *"   # 23:17 TR: MGO Money son yedek (gece yarisindan once!)
   workflow_dispatch:
     inputs:
       mod:
-        description: "hazirla / yayinla / istatistik / kapak_test / telegram_test / ig_test"
+        description: "hazirla / yayinla / istatistik / kapak_test / telegram_test / kapak_aday"
         default: "hazirla"
       kanal:
         description: "bos = ikisi, ya da money / finans"
@@ -64,21 +64,13 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_IZIN_MONEY: ${{ secrets.YT_IZIN_MONEY }}
           YT_IZIN_FINANS: ${{ secrets.YT_IZIN_FINANS }}
-          IG_MONEY: ${{ secrets.IG_MONEY }}
-          IG_FINANS: ${{ secrets.IG_FINANS }}
         run: |
           printf '%s' "$ELEVENLABS_KEY" > anahtar.txt
           printf '%s' "$PIXABAY_KEY" > pixabay.txt
           printf '%s' "$YT_CLIENT_SECRET" > client_secret.json
           printf '%s' "$YT_IZIN_MONEY" > youtube_izin_money.json
           printf '%s' "$YT_IZIN_FINANS" > youtube_izin_finans.json
-          printf '%s' "$IG_MONEY" > instagram_money.json
-          printf '%s' "$IG_FINANS" > instagram_finans.json
           python yt_kasa.py coz || true
-          python -c "import bakim; bakim.ig_yukle_ve_yenile()" || echo "::notice::Instagram anahtar bakimi hatasi"
-      - name: Instagram testi
-        if: env.MOD == 'ig_test'
-        run: python ig_test.py
       - name: Bakim ve istatistik
         if: env.MOD == 'hazirla' || env.MOD == 'istatistik'
         continue-on-error: true
@@ -99,14 +91,14 @@ jobs:
         if: env.MOD == 'telegram_test'
         run: python telegram.py test
       - name: Calistir
-        if: env.MOD == 'hazirla' || env.MOD == 'yayinla' || env.MOD == 'ig_kuru' || env.MOD == 'kanal_guncelle' || env.MOD == 'gizle' || env.MOD == 'aciklama_guncelle'
+        if: env.MOD == 'hazirla' || env.MOD == 'yayinla' || env.MOD == 'kanal_guncelle' || env.MOD == 'gizle' || env.MOD == 'aciklama_guncelle'
         run: python gunluk.py
       - name: Durumu kaydet
-        if: always() && env.MOD != 'ig_test' && env.DENEME != '1'
+        if: always() && env.DENEME != '1'
         run: |
           git config user.name "MGO Robot"
           git config user.email "robot@users.noreply.github.com"
-          for f in metinler.json yuklenenler.json kullanilan_videolar.json son_durum.json istatistik.json istatistik_gecmis.json hazir_money.json hazir_finans.json ig_money.enc ig_finans.enc telegram_chat.txt ig_sonuc.txt oynatma_listeleri.json kapak_ayar.json; do if [ -e "$f" ]; then git add "$f"; fi; done
+          for f in metinler.json yuklenenler.json kullanilan_videolar.json son_durum.json istatistik.json istatistik_gecmis.json hazir_money.json hazir_finans.json telegram_chat.txt kapak_ayar.json; do if [ -e "$f" ]; then git add "$f"; fi; done
           git add -A kontrol fontlar 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "$MOD $TARIH" && git pull --rebase -X theirs && git push)
       - name: Video sakla (money)

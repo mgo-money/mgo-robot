@@ -1,6 +1,6 @@
 # GitHub'da her gun calisan akis (iki asama):
 #   MOD=hazirla (13:00 TR): videolari yapar, kontrol icin kare-kare gorsel (kontrol/*.jpg) uretir, YAYINLAMAZ.
-#   MOD=yayinla (17:35 TR): kontrolden gecen (onay.json'da "red" olmayan) videolari YouTube'a ve 18:00'de Instagram'a koyar.
+#   MOD=yayinla (17:23 TR / 21:23 TR): kontrolden gecen (onay.json'da "red" olmayan) videolari YouTube'a planli yukler.
 import datetime as dt
 import glob
 import json
@@ -35,7 +35,7 @@ def _yeniden_ac(kanal):
 
 
 def ayni_metni_ac(kanal, video):
-    """Video dosyasi kaybolduysa (or. YouTube'a yuklendi, Instagram kaldi) ayni metni tekrar sirabasi yapar."""
+    """Video dosyasi kaybolduysa ayni metni tekrar sirabasi yapar."""
     vid_id = os.path.splitext(video)[0].split("_", 1)[-1]
     yol = os.path.join(KLASOR, "metinler.json")
     with open(yol, encoding="utf-8") as f:
@@ -280,7 +280,7 @@ def yayinla(kanallar=KANALLAR):
         onay = {}
     durum = json_oku("son_durum.json", {}) or {}
     if durum.get("tarih") != tarih.isoformat():
-        durum = {"tarih": tarih.isoformat(), "youtube": {}, "instagram": {}}
+        durum = {"tarih": tarih.isoformat(), "youtube": {}}
     durum["kontrol"] = onay
     hazir = {}
     onceden = set()
@@ -305,7 +305,7 @@ def yayinla(kanallar=KANALLAR):
                 durum["youtube"][kanal] = "HATA (video yapilamadi)"
                 continue
         v = h["video"]
-        onceden |= {(kanal, a) for a in ("youtube_id", "instagram_id") if kayitta(a, v)}
+        onceden |= {(kanal, a) for a in ("youtube_id",) if kayitta(a, v)}
         if os.environ.get("DENEME") == "1":
             mesaj(f"DENEME: {kanal} indirildi, yukleme yapilmadi: " + str(os.path.exists(os.path.join(KLASOR, "videolar", v))))
             continue
@@ -320,32 +320,10 @@ def yayinla(kanallar=KANALLAR):
                 time.sleep(30)
         durum["youtube"][kanal] = "tamam" if kayitta("youtube_id", v) else "HATA"
         hazir[kanal] = v
-    if hazir:
-        bekle = (yayin - dt.datetime.now(TR)).total_seconds()
-        if bekle > 45 * 60:
-            # Cok erken: beklersek GitHub 90 dk sinirina takilir. Instagram'i yayin sonrasi yedek calisma yukler.
-            mesaj(f"Instagram yayin saatine {int(bekle // 60)} dk var; yedek calismaya birakildi")
-            json_yaz("son_durum.json", durum)
-            return
-        if bekle > 0:
-            mesaj(f"Instagram icin {int(bekle // 60)} dakika bekleniyor...")
-            time.sleep(bekle)
-    for kanal, v in hazir.items():
-        for deneme in range(3):
-            if kayitta("instagram_id", v):
-                break
-            try:
-                yy.ig_yukle(v, kanal)
-            except Exception as e:
-                mesaj(f"Instagram hatasi ({kanal}, deneme {deneme + 1}): {e}")
-            if not kayitta("instagram_id", v):
-                time.sleep(60)
-        durum["instagram"][kanal] = "tamam" if kayitta("instagram_id", v) else "HATA"
     json_yaz("son_durum.json", durum)
-    yayin_bildir({y: {k: d for k, d in durum[y].items() if k in kanallar} for y in ("youtube", "instagram")},
+    yayin_bildir({"youtube": {k: d for k, d in durum["youtube"].items() if k in kanallar}},
                  hazir, onceden, dt.datetime.now(TR) < yayin + dt.timedelta(hours=1, minutes=45))
-    bu = {k: (durum["youtube"].get(k), durum["instagram"].get(k)) for k in kanallar}
-    if "HATA" in json.dumps(bu):
+    if "HATA" in json.dumps({k: durum["youtube"].get(k) for k in kanallar}):
         mesaj("SORUN VAR: " + json.dumps(durum, ensure_ascii=False))
         sys.exit(1)
 
@@ -354,18 +332,12 @@ def yayin_bildir(durum, hazir, onceden, tekrar_var=True):
     """Yeni bir sey yayinlandiysa ya da sorun varsa Telegram'a yazar."""
     yeni, sorun = [], []
     for kanal, v in hazir.items():
-        yt, ig = kayit_bul("youtube_id", v), kayit_bul("instagram_id", v)
+        yt = kayit_bul("youtube_id", v)
         if yt and (kanal, "youtube_id") not in onceden:
             yeni.append(f"▶️ {KANAL_AD[kanal]} YouTube: https://youtube.com/shorts/{yt['youtube_id']}")
-        if ig and (kanal, "instagram_id") not in onceden:
-            yeni.append(f"📸 {KANAL_AD[kanal]} Instagram: {ig.get('link') or 'yayında'}")
-    for yer in ("youtube", "instagram"):
-        for kanal, d in durum[yer].items():
-            if "HATA" in str(d):
-                sorun.append(f"{KANAL_AD[kanal]} {'YouTube' if yer == 'youtube' else 'Instagram'}")
-    for kanal in KANALLAR:
-        if kanal not in hazir and kanal not in durum["youtube"]:
-            pass
+    for kanal, d in durum["youtube"].items():
+        if "HATA" in str(d):
+            sorun.append(f"{KANAL_AD[kanal]} YouTube")
     yazi = ""
     if yeni:
         yazi = "✅ Yayında:\n" + "\n".join(yeni)
@@ -408,32 +380,6 @@ def main():
                 yy.kanal_guncelle(k)
             except Exception as e:
                 mesaj(f"HATA kanal aciklamasi ({k}): {str(e)[:200]}")
-    elif mod == "ig_kuru":
-        # Instagram'i yayinlamadan bastan sona dener (bugunun hazir videosuyla)
-        import youtube_yukle as yy
-        for k in kanallar:
-            if not artifact_indir(k):
-                continue
-            vids = sorted(glob.glob(os.path.join(KLASOR, "videolar", f"{k}_*.mp4")), key=os.path.getmtime)
-            if vids:
-                yy.ig_yukle(os.path.basename(vids[-1]), k, kuru=True)
-            # Kontrol: herkesin bildigi saglam bir ornek video Instagram'da isleniyor mu?
-            import requests
-            ig = json.load(open(os.path.join(KLASOR, f"instagram_{k}.json"), encoding="utf-8"))
-            for url in ("https://download.samplelib.com/mp4/sample-5s.mp4",
-                        "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"):
-                r = requests.post(f"{yy.IG_API}/{ig['user_id']}/media", data={
-                    "media_type": "REELS", "video_url": url, "access_token": ig["token"]}, timeout=60).json()
-                d = {}
-                for _ in range(30):
-                    if "id" not in r:
-                        break
-                    time.sleep(10)
-                    d = requests.get(f"{yy.IG_API}/{r['id']}", params={"fields": "status_code,status",
-                                                                      "access_token": ig["token"]}, timeout=30).json()
-                    if d.get("status_code") in ("FINISHED", "ERROR"):
-                        break
-                yy.mesaj(f"Instagram kontrol ornegi {url[-30:]}: {r.get('error', d)}")
     else:
         mesaj("MOD belirtilmedi (hazirla / yayinla)")
         sys.exit(1)

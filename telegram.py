@@ -82,7 +82,6 @@ def rapor():
     satirlar = ["Günaydın! Dünün rakamları:"]
     for kanal in ("finans", "money"):
         yt = [v for v in d["videolar"] if v["platform"] == "youtube" and v["kanal"] == kanal]
-        ig = [v for v in d["videolar"] if v["platform"] == "instagram" and v["kanal"] == kanal]
         toplam = sum(v.get("izlenme", 0) for v in yt)
         artis = ""
         if onceki:
@@ -92,10 +91,6 @@ def rapor():
         if yt:
             son = sorted(yt, key=lambda v: v.get("yayin_saat", v["yayin"]))[-1]
             satirlar.append(f"  Son video: {son['baslik'].replace(' #shorts', '')} – {son.get('izlenme', 0)} izlenme, {son.get('begeni', 0)} beğeni")
-        if ig:
-            son = sorted(ig, key=lambda v: v["yayin"])[-1]
-            sure = f", ort. {son['ort_izleme_ms'] / 1000:.0f} sn izlendi" if son.get("ort_izleme_ms") else ""
-            satirlar.append(f"  Instagram son video: {son.get('goruntulenme', '?')} görüntülenme, {son.get('begeni', 0)} beğeni{sure}")
     gonder("\n".join(satirlar))
 
 
