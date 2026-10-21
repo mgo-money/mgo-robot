@@ -1,22 +1,22 @@
 {
  "tarih": "2026-10-21",
- "saat": "11:03",
+ "saat": "11:08",
  "alarm": {
   "finans": true,
   "money": true
  },
  "neden": {
   "finans": [
-   "Haber: SPK: Pusula, Alnus ve Bulls yatırım şirketlerinin faaliyetleri durduruldu (4 kaynak, 34 yayin)"
+   "Haber: SPK: Pusula, Alnus ve Bulls yatırım şirketlerinin faaliyetleri durduruldu (4 kaynak, 35 yayin)"
   ],
   "money": [
-   "Haber: Elon Musk confirms talks to merge Tesla and SpaceX (5 kaynak, 69 yayin)"
+   "Haber: Elon Musk confirms talks to merge Tesla and SpaceX (5 kaynak, 68 yayin)"
   ]
  },
  "fiyatlar": {
   "BTC": {
-   "son": 83034.78,
-   "degisim_yuzde": 1.97,
+   "son": 83052.37,
+   "degisim_yuzde": 1.99,
    "esik": 5.0,
    "alarm": false,
    "kanallar": [
@@ -26,8 +26,8 @@
    "kaynak": "coinbase:BTC-USD"
   },
   "ALTIN": {
-   "son": 4126.56,
-   "degisim_yuzde": 0.27,
+   "son": 4126.26,
+   "degisim_yuzde": 0.26,
    "esik": 2.0,
    "alarm": false,
    "kanallar": [
@@ -45,6 +45,38 @@
     "finans"
    ],
    "kaynak": "frankfurter:USD-TRY"
+  },
+  "BIST100": {
+   "son": 11712.37,
+   "degisim_yuzde": -0.72,
+   "esik": 3.0,
+   "alarm": false,
+   "kanallar": [
+    "finans"
+   ],
+   "kaynak": "cnbc:.XU100"
+  },
+  "S&P500": {
+   "son": 7712.57,
+   "degisim_yuzde": 0.0,
+   "esik": 2.0,
+   "alarm": false,
+   "kanallar": [
+    "money",
+    "finans"
+   ],
+   "kaynak": "cnbc:.SPX"
+  },
+  "NASDAQ": {
+   "son": 26424.82,
+   "degisim_yuzde": 0.0,
+   "esik": 2.5,
+   "alarm": false,
+   "kanallar": [
+    "money",
+    "finans"
+   ],
+   "kaynak": "cnbc:.IXIC"
   }
  },
  "haberler": {
@@ -92,21 +124,21 @@
       "durdurma",
       "kararı"
      ],
-     "yayin_sayisi_24s": 34,
+     "yayin_sayisi_24s": 35,
      "alarm": true
     }
    ]
   },
   "money": {
    "kaynaklar": [
-    "GoogleNews:61",
+    "GoogleNews:60",
     "CNBC:30",
     "MarketWatch:10",
     "WSJ Markets:20",
     "CNBC Top:30",
     "BBCBusiness:52"
    ],
-   "toplam_baslik": 203,
+   "toplam_baslik": 202,
    "adaylar": [
     {
      "baslik": "Elon Musk confirms talks to merge Tesla and SpaceX",
@@ -124,7 +156,7 @@
       "spacex",
       "tesla"
      ],
-     "yayin_sayisi_24s": 69,
+     "yayin_sayisi_24s": 68,
      "alarm": true
     }
    ]
@@ -237,9 +269,5 @@
    "finans": []
   }
  },
- "hata": [
-  "fiyat BIST100: hicbir kaynak calismadi (yahoo:XU100.IS Expecting value: line 1 column 1 (char 0) | stooq:^xu100 could not convert string to float: 'e.encode(c+n))' | stooq:xu100.tr could not convert string to float: 'e.encode(c+n))' | yahoo:^XU100 Expecting value: line 1 column 1 (char 0))",
-  "fiyat S&P500: hicbir kaynak calismadi (stooq:^spx could not convert string to float: 'e.encode(c+n))' | yahoo:^GSPC Expecting value: line 1 column 1 (char 0))",
-  "fiyat NASDAQ: hicbir kaynak calismadi (stooq:^ndq could not convert string to float: 'e.encode(c+n))' | yahoo:^IXIC Expecting value: line 1 column 1 (char 0))"
- ]
+ "hata": []
 }
