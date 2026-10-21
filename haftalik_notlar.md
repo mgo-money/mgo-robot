@@ -1,3 +1,21 @@
+# KONU HAVUZU (Mustafa ile karar, 2026-10-21) - YONETICI HER ZAMAN OKUR, kanallar ASLA karismaz
+## MGO Money (EN, ABD kitlesi) - kendi cebini ilgilendiren + sasirtici hikaye
+- Vergi: zenginler yasal olarak nasil az vergi oder, buy-borrow-die, $100K'nin vergiden sonrasi
+- Borc: kredi karti tuzaklari, ogrenci kredisi, kredi puani (credit score) sirlari, minimum odeme
+- Emeklilik/yatirim: 401k, index fund, Buffett'in 1 milyon dolarlik bahsi, S&P 500 cokusleri ve toparlanmalari
+- Ev: kira mi satin alma mi, mortgage mantigi
+- Para psikolojisi: lifestyle inflation, why being poor is expensive, why easy payments make you spend more
+- Sirket hikayeleri: Costco, McDonald's, Enron, Apple/Amazon nasil para kazaniyor
+- Milyarderler: neden borclaniyorlar, nasil dusunuyorlar
+- Amerikan Shorts alani kalabalik: genel tavsiye degil, TEK sasirtici hikaye anlat.
+## MGO Finans (TR, Turkiye kitlesi) - kendi cebi, Turk lirasi ornekleri
+- Cebindeki gorunmez kayip: 100 TL neden eskisi gibi hissettirmiyor, enflasyon birikimi nasil eritir, yastik alti para, maasina zam gelince neden zenginlesmiyorsun
+- Borc: asgari odeme tuzagi, kredi karti borcu nasil buyur, taksit/kredi mantigi
+- Para sisteminin sirlari: bankalar paranla ne yapiyor, herkes parasini ayni anda cekerse, bir banka nasil batar, zenginler neden borclaniyor
+- Maas/is/gelir: asgari ucret ve zam mantigi, ilk 1 milyon neden zor, fakir olmak neden pahali
+- Dolar/altin: neden etkiler, kur mantigi (haber/gunluk fiyat degil, mekanizma)
+- Yabanci sirket/ABD hikayesi TR kanalinda haftada en fazla 1 ve sadece Turk izleyiciye dokunuyorsa.
+
 ## 2026-10-16
 - Finans YT: Buffett(A) 1203, 72 Kuralı(A) 1097 (%104 izlenme), Gram Altın(C) 14 izlenme ~16 saatte → C/altın konusu YT'de tutmadı. IG 121 görüntülenme, ort 7.8 sn.
 - Money YT: 37 / 26 / 47 izlenme; IG 119 görüntülenme ama ort izleme 3.4 sn → ilk 2 saniye zayıf. Tüm videolarda 0 yorum.
