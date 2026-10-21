@@ -1,0 +1,2 @@
+money: bulunan listeler = HIC YOK
+finans: bulunan listeler = HIC YOK
