@@ -13,6 +13,9 @@ HIZ = {"money": 3.25, "finans": 1.9}
 EN_KISA, EN_UZUN = 22, 34
 ILK_SINIR = {"finans": 14, "money": 18}  # ilk cumle ~3 saniyede bitmeli
 YASAK_SOZ = ("kesin", "kesinlikle", "garanti", "garantili", "guarantee", "guaranteed", "100%", "%100")
+# Gorsel sorgularinda yasak: rastgele gulen insan/telefon/cocuk (konuyla alakasiz cikiyor), karanlik, gece
+GORSEL_YASAK = ("smiling", "happy", "phone", "kid", "child", "boy", "girl", "baby", "night", "dark", "street", "traffic",
+                "cartoon", "stressed", "tired", "sad", "supercar", "yacht", "villa", "jet", "youtube", "tiktok", "instagram")
 KIMLIK_YASAK = ("youtube", "tiktok", "instagram")  # baska platform adi/logosu kapakta ve ekranda kullanilmaz
 
 
@@ -52,12 +55,20 @@ def main():
                 notlar.append("ILK SAHNEDE MERAK SORUSU YA DA SOMUT RAKAM YOK")
             if len(ilk.split()) > ILK_SINIR[kanal]:
                 notlar.append(f"ILK CUMLE UZUN (en fazla {ILK_SINIR[kanal]} kelime)")
+            gs = [g for x in m["sahneler"] for g in (x.get("gorsel") or [])]
+            kotu = sorted({g for g in gs for k in GORSEL_YASAK if re.search(r"\b" + k, g.lower())})
+            if kotu and "luks" not in tum:
+                notlar.append("YASAK GORSEL SORGUSU: " + ", ".join(kotu))
+            if len(gs) != len(set(gs)) and len(m["sahneler"]) > 3:
+                notlar.append("AYNI GORSEL SORGUSU TEKRAR EDIYOR (ayni goruntu iki kez cikar)")
+            if m.get("seri"):
+                notlar.append("SERI ALANI YOK OLMALI")
             if len(m["sahneler"]) < 5:
                 notlar.append("SAHNE SAYISI AZ (en az 5: hook, merak, hikaye, cevap, kapanis)")
             if notlar:
                 sorun = True
             print(f"  {m['id']} {kelime} kelime ~{sure}s  {m['baslik'][:50]}  {' | '.join(notlar) or 'tamam'}")
-        if len(bekleyen) < 4:
+        if len(bekleyen) < 5:
             sorun = True
             print(f"  AZ METIN KALDI ({len(bekleyen)}) - yenileri eklenmeli")
     sys.exit(1 if sorun else 0)
