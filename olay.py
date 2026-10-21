@@ -32,7 +32,7 @@ FIYATLAR = {
 }
 # Ayni hikaye en az kac farkli kaynakta basliksa "aday" olur; sonra Google Haberler'de kac yayin kapsadigina bakilir
 ADAY_KAYNAK = 3
-YAYIN_ESIK = {"finans": 30, "money": 60}
+YAYIN_ESIK = {"finans": 50, "money": 100}
 TRENDS_ESIK = 100000  # Google Trends'te finans kelimesi icin tahmini arama sayisi
 
 HABER_KAYNAKLARI = {
@@ -130,8 +130,11 @@ def _cnbc(sembol):
                     "exthrs": 1, "output": "json"}).json()
     q = j["FormattedQuoteResult"]["FormattedQuote"][0]
     son = float(str(q["last"]).replace(",", ""))
-    onceki = float(str(q["previous_day_closing"]).replace(",", ""))
-    return son, onceki
+    try:  # son seansin degisimi (borsa kapaliyken last = onceki kapanis olur, bu yuzden % degisimi kullan)
+        yuzde = float(str(q.get("change_pct", "")).replace("%", "").replace("+", "").replace(",", ""))
+        return son, son / (1 + yuzde / 100)
+    except ValueError:
+        return son, float(str(q["previous_day_closing"]).replace(",", ""))
 
 
 def _google(sembol):
