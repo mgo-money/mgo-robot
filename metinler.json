@@ -1589,7 +1589,7 @@
    "kredi",
    "para dersi"
   ],
-  "kapak": "PARAN BANKADA *BEKLEMEZ*",
+  "kapak": "BANKALAR PARANLA *NE YAPIYOR?*",
   "kapak_gorsel": [
    "bank vault",
    "bank building"
@@ -1738,7 +1738,7 @@
    "para dersi",
    "ekonomi"
   ],
-  "kapak": "YASTIK ALTINDA PARA *ERİR Mİ?*",
+  "kapak": "YASTIK ALTINDAKİ PARA *HER YIL ERİYOR*",
   "kapak_gorsel": [
    "money banknotes",
    "wallet cash"
@@ -1808,7 +1808,7 @@
    "bankaya hücum",
    "para"
   ],
-  "kapak": "HERKES PARASINI *ÇEKERSE?*",
+  "kapak": "HERKES PARASINI ÇEKERSE *BANKA NE OLUR?*",
   "kapak_gorsel": [
    "bank vault",
    "bank building"
@@ -1879,7 +1879,7 @@
    "alım gücü",
    "para"
   ],
-  "kapak": "ZAM GELDİ, *CEP* AYNI",
+  "kapak": "ZAM GELDİ AMA *NEDEN ZENGİN OLMADIN?*",
   "kapak_gorsel": [
    "paycheck cash",
    "wallet cash"
@@ -1950,7 +1950,7 @@
    "how companies make money",
    "money lesson"
   ],
-  "kapak": "COSTCO'S $1.50 HOT DOG. *HOW?*",
+  "kapak": "HOW COSTCO REALLY MAKES *MONEY*",
   "kapak_gorsel": [
    "hot dog",
    "warehouse store"
@@ -2028,7 +2028,7 @@
    "investing basics",
    "money lesson"
   ],
-  "kapak": "BUFFETT BET *$1 MILLION*",
+  "kapak": "BUFFETT'S $1M BET: *INDEX FUND* VS PROS",
   "kapak_gorsel": [
    "chess king",
    "businessman thinking"
@@ -2099,7 +2099,7 @@
    "salary raise",
    "money lesson"
   ],
-  "kapak": "+$5K RAISE, *$0* SAVED",
+  "kapak": "WHY YOUR RAISE NEVER BECOMES *SAVINGS*",
   "kapak_gorsel": [
    "paycheck cash",
    "money counting"
@@ -2168,7 +2168,7 @@
    "investing",
    "money lesson"
   ],
-  "kapak": "S&P 500: *-57%*",
+  "kapak": "S&P 500 FELL *57%*. WHAT HAPPENED NEXT?",
   "kapak_gorsel": [
    "stock market crash",
    "red stock chart"
@@ -2245,7 +2245,7 @@
    "business history",
    "money lesson"
   ],
-  "kapak": "$90 → *$1*: ENRON",
+  "kapak": "ENRON: A *$90* STOCK THAT FELL TO $1",
   "kapak_gorsel": [
    "stock market crash",
    "red stock chart"
