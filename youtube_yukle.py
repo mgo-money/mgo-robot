@@ -160,14 +160,14 @@ def yukle(video_adi, yayin=None):
 
 KANAL_ACIKLAMA = {
     "finans": ("Paranın bilinmeyen yüzü. 💰\n\n"
-               "Banka, enflasyon, borsa, altın ve dolar: günün en önemli para konusu, 30 saniyede.\n"
-               "Dünyada ve piyasada büyük bir olay olduğunda o günün videosu o olayı anlatır.\n\n"
+               "Bankalar, enflasyon, şirketler ve zenginlerin gerçek hikâyeleri: her gün tek bir para sırrı, 30 saniyede.\n"
+               "Sade anlatım, doğrulanmış rakamlar.\n\n"
                "Her gün 18:00'de yeni video. Abone ol, hiçbirini kaçırma.\n"
                "Eğitim amaçlıdır, yatırım tavsiyesi değildir.",
                "para finans enflasyon borsa altın dolar bitcoin ekonomi \"para yönetimi\""),
     "money": ("The money stories nobody tells you. 💰\n\n"
-              "How companies, banks and billionaires really make money - and what the biggest market news "
-              "means for you, in under a minute.\n\n"
+              "How companies, banks and billionaires really make money - one hidden money story every day, "
+              "in under a minute.\n\n"
               "New video every day. Subscribe so you don't miss one.\n"
               "Educational only, not financial advice.",
               "money finance investing economics business billionaires inflation gold bitcoin stocks"),
