@@ -25,10 +25,10 @@ FIYATLAR = {
     "ALTIN": {"kaynak": [("coinbase", "PAXG-USD"), ("kraken", "PAXGUSD"), ("yahoo", "GC=F")],
               "esik": 2.0, "kanallar": ("finans", "money")},
     "DOLAR/TL": {"kaynak": [("frankfurter", "USD-TRY"), ("yahoo", "TRY=X")], "esik": 2.0, "kanallar": ("finans",)},
-    "BIST100": {"kaynak": [("yahoo", "XU100.IS"), ("stooq", "^xu100"), ("stooq", "xu100.tr"), ("yahoo", "^XU100")],
+    "BIST100": {"kaynak": [("google", "XU100:INDEXIST"), ("cnbc", ".XU100"), ("yahoo", "^XU100")],
                 "esik": 3.0, "kanallar": ("finans",)},
-    "S&P500": {"kaynak": [("stooq", "^spx"), ("yahoo", "^GSPC")], "esik": 2.0, "kanallar": ("money", "finans")},
-    "NASDAQ": {"kaynak": [("stooq", "^ndq"), ("yahoo", "^IXIC")], "esik": 2.5, "kanallar": ("money", "finans")},
+    "S&P500": {"kaynak": [("cnbc", ".SPX"), ("google", ".INX:INDEXSP"), ("yahoo", "^GSPC")], "esik": 2.0, "kanallar": ("money", "finans")},
+    "NASDAQ": {"kaynak": [("cnbc", ".IXIC"), ("google", ".IXIC:INDEXNASDAQ"), ("yahoo", "^IXIC")], "esik": 2.5, "kanallar": ("money", "finans")},
 }
 # Ayni hikaye en az kac farkli kaynakta basliksa "aday" olur; sonra Google Haberler'de kac yayin kapsadigina bakilir
 ADAY_KAYNAK = 3
@@ -124,7 +124,26 @@ def _frankfurter(cift):
     return k[-1], k[-2]
 
 
-KAYNAK_FN = {"yahoo": _yahoo, "stooq": _stooq, "coinbase": _coinbase, "kraken": _kraken, "coingecko": _coingecko,
+def _cnbc(sembol):
+    j = get("https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol",
+            params={"symbols": sembol, "requestMethod": "itv", "noform": 1, "partnerId": 2, "fund": 1,
+                    "exthrs": 1, "output": "json"}).json()
+    q = j["FormattedQuoteResult"]["FormattedQuote"][0]
+    son = float(str(q["last"]).replace(",", ""))
+    onceki = float(str(q["previous_day_closing"]).replace(",", ""))
+    return son, onceki
+
+
+def _google(sembol):
+    h = get(f"https://www.google.com/finance/quote/{sembol}", params={"hl": "en"}).text
+    son = re.search(r'data-last-price="([\d.]+)"', h)
+    onceki = re.search(r"Previous close.{0,400}?>\s*\$?([\d,]+\.?\d*)\s*<", h, re.S)
+    if not (son and onceki):
+        raise ValueError("google verisi okunamadi")
+    return float(son.group(1)), float(onceki.group(1).replace(",", ""))
+
+
+KAYNAK_FN = {"cnbc": _cnbc, "google": _google, "yahoo": _yahoo, "stooq": _stooq, "coinbase": _coinbase, "kraken": _kraken, "coingecko": _coingecko,
              "frankfurter": _frankfurter}
 
 
