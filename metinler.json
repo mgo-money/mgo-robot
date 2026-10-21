@@ -1613,7 +1613,7 @@
    },
    {
     "ekran": "ÖRNEK: %40 → *%60*",
-    "konusma": "Örneğin sana yüzde kırk faiz veriyorsa, krediyi yüzde altmışa verebilir.",
+    "konusma": "Diyelim ki sana yüzde kırk faiz veriyor. Aynı parayı başkasına yüzde altmışa kredi olarak verebilir.",
     "gorsel": [
      "money counting",
      "calculator money"
