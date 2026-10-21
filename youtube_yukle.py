@@ -414,10 +414,14 @@ def listeleri_sil(kanal):
         pass
     seri = ("gelir kap", "income unlocked", "para dersi", "money lesson", "piyasa okulu", "market school")
     cevap = yt.playlists().list(part="snippet", mine=True, maxResults=50).execute()
+    satirlar = []
     for p in cevap.get("items", []):
         ad = p["snippet"]["title"]
+        satirlar.append(ad)
         if p["id"] in kayitli or any(x in ad.lower() for x in seri):
             yt.playlists().delete(id=p["id"]).execute()
             mesaj(f"LISTE SILINDI ({kanal}): {ad}")
         else:
             mesaj(f"liste dokunulmadi ({kanal}): {ad}")
+    with open(os.path.join(KLASOR, "liste_sonuc.txt"), "a", encoding="utf-8") as f:
+        f.write(f"{kanal}: bulunan listeler = {satirlar or 'HIC YOK'}\n")
