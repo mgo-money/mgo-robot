@@ -47,6 +47,9 @@ GRAFIKLER = {
 }
 
 SES_MODELI = "eleven_multilingual_v2"
+# Grafik sahnelerinin arkasindaki goruntu (sahnede "gorsel" yoksa): konuya uyan, test edilmis aramalar
+GRAFIK_ARKA = {"ALTIN": ["gold bars", "trader screens"], "DOLAR": ["dollar bills", "stock chart"],
+               "EURO": ["euro money", "stock chart"], "BTC": ["trader screens", "stock chart"]}
 G, Y = 1080, 1920
 FPS = 30
 ZEMIN = (11, 22, 18)
@@ -1018,7 +1021,7 @@ def video_yap(kanal_kodu, metin, ses_yolu, hiza, video_yolu):
     parca_yollari, parca_sureleri = [], []
     for s, bas, sure in zip(sahneler, sahne_baslari, sureler):
         if s.get("grafik"):
-            aramalar = s.get("gorsel") or ["stock market screen", "trading charts", "finance chart"]
+            aramalar = s.get("gorsel") or GRAFIK_ARKA.get(s.get("grafik"), ["trader screens", "stock chart"])
             if isinstance(aramalar, str):
                 aramalar = [aramalar]
             klip = None
