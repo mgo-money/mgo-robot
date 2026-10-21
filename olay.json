@@ -1,20 +1,52 @@
 {
  "tarih": "2026-10-21",
- "saat": "11:01",
+ "saat": "11:03",
  "alarm": {
   "finans": true,
   "money": true
  },
  "neden": {
   "finans": [
-   "Haber: SPK: Pusula, Alnus ve Bulls yatırım şirketlerinin faaliyetleri durduruldu (3 kaynak, 46 yayin)",
-   "Haber: SpaceX zarardan kâra geçti: Üçüncü çeyrek geliri yüzde 161 arttı (3 kaynak, 14 yayin)"
+   "Haber: SPK: Pusula, Alnus ve Bulls yatırım şirketlerinin faaliyetleri durduruldu (4 kaynak, 34 yayin)"
   ],
   "money": [
-   "Haber: Elon Musk confirms talks to merge Tesla and SpaceX (4 kaynak, 71 yayin)"
+   "Haber: Elon Musk confirms talks to merge Tesla and SpaceX (5 kaynak, 69 yayin)"
   ]
  },
- "fiyatlar": {},
+ "fiyatlar": {
+  "BTC": {
+   "son": 83034.78,
+   "degisim_yuzde": 1.97,
+   "esik": 5.0,
+   "alarm": false,
+   "kanallar": [
+    "finans",
+    "money"
+   ],
+   "kaynak": "coinbase:BTC-USD"
+  },
+  "ALTIN": {
+   "son": 4126.56,
+   "degisim_yuzde": 0.27,
+   "esik": 2.0,
+   "alarm": false,
+   "kanallar": [
+    "finans",
+    "money"
+   ],
+   "kaynak": "coinbase:PAXG-USD"
+  },
+  "DOLAR/TL": {
+   "son": 49.58,
+   "degisim_yuzde": 0.05,
+   "esik": 2.0,
+   "alarm": false,
+   "kanallar": [
+    "finans"
+   ],
+   "kaynak": "frankfurter:USD-TRY"
+  }
+ },
  "haberler": {
   "finans": {
    "kaynaklar": [
@@ -22,42 +54,45 @@
     "BloombergHT:50",
     "AA Ekonomi:30",
     "Dunya:25",
-    "NTV Ekonomi:0"
+    "CNN Turk:35",
+    "Sabah:10"
    ],
-   "toplam_baslik": 175,
+   "toplam_baslik": 220,
    "adaylar": [
     {
+     "baslik": "Borsa İstanbul günü yükselişle tamamladı",
+     "kaynak_sayisi": 4,
+     "kaynaklar": [
+      "AA Ekonomi",
+      "CNN Turk",
+      "Sabah",
+      "Uzmanpara"
+     ],
+     "anahtar": [
+      "borsa",
+      "tamamladı",
+      "günü",
+      "yükselişle"
+     ],
+     "yayin_sayisi_24s": 16,
+     "alarm": false
+    },
+    {
      "baslik": "SPK: Pusula, Alnus ve Bulls yatırım şirketlerinin faaliyetleri durduruldu",
-     "kaynak_sayisi": 3,
+     "kaynak_sayisi": 4,
      "kaynaklar": [
       "AA Ekonomi",
       "BloombergHT",
+      "CNN Turk",
       "TRT Haber"
      ],
      "anahtar": [
       "alnus",
       "bulls",
-      "pusula",
-      "yatırım"
+      "durdurma",
+      "kararı"
      ],
-     "yayin_sayisi_24s": 46,
-     "alarm": true
-    },
-    {
-     "baslik": "SpaceX zarardan kâra geçti: Üçüncü çeyrek geliri yüzde 161 arttı",
-     "kaynak_sayisi": 3,
-     "kaynaklar": [
-      "AA Ekonomi",
-      "BloombergHT",
-      "Bloomberght"
-     ],
-     "anahtar": [
-      "arttı",
-      "geliri",
-      "yüzde",
-      "üçüncü"
-     ],
-     "yayin_sayisi_24s": 14,
+     "yayin_sayisi_24s": 34,
      "alarm": true
     }
    ]
@@ -67,17 +102,20 @@
     "GoogleNews:61",
     "CNBC:30",
     "MarketWatch:10",
+    "WSJ Markets:20",
+    "CNBC Top:30",
     "BBCBusiness:52"
    ],
-   "toplam_baslik": 153,
+   "toplam_baslik": 203,
    "adaylar": [
     {
      "baslik": "Elon Musk confirms talks to merge Tesla and SpaceX",
-     "kaynak_sayisi": 4,
+     "kaynak_sayisi": 5,
      "kaynaklar": [
       "BBC",
       "BBCBusiness",
       "CNBC",
+      "CNBC Top",
       "MarketWatch"
      ],
      "anahtar": [
@@ -86,7 +124,7 @@
       "spacex",
       "tesla"
      ],
-     "yayin_sayisi_24s": 71,
+     "yayin_sayisi_24s": 69,
      "alarm": true
     }
    ]
@@ -96,6 +134,22 @@
   "finans": {
    "geo": "TR",
    "konular": [
+    {
+     "konu": "eurofighter typhoon",
+     "trafik": "5000+"
+    },
+    {
+     "konu": "albay",
+     "trafik": "200+"
+    },
+    {
+     "konu": "bitcoin",
+     "trafik": "200+"
+    },
+    {
+     "konu": "xbox",
+     "trafik": "100+"
+    },
     {
      "konu": "29 ekim cumhuriyet bayramı",
      "trafik": "2000+"
@@ -110,38 +164,28 @@
     },
     {
      "konu": "nusret altınbaş",
-     "trafik": "2000+"
+     "trafik": "10000+"
     },
     {
      "konu": "benzin",
-     "trafik": "5000+"
+     "trafik": "10000+"
     },
     {
      "konu": "istanbul maratonu",
      "trafik": "1000+"
-    },
-    {
-     "konu": "tcdd işçi alımı",
-     "trafik": "200+"
-    },
-    {
-     "konu": "sabah gazetesi",
-     "trafik": "200+"
-    },
-    {
-     "konu": "21 ekim ne günü",
-     "trafik": "200+"
-    },
-    {
-     "konu": "elif ece uzun",
-     "trafik": "200+"
     }
    ],
    "finans": [
     {
+     "konu": "bitcoin",
+     "trafik": "200+",
+     "sayi": 200,
+     "alarm": false
+    },
+    {
      "konu": "benzin",
-     "trafik": "5000+",
-     "sayi": 5000,
+     "trafik": "10000+",
+     "sayi": 10000,
      "alarm": false
     }
    ]
@@ -149,6 +193,10 @@
   "money": {
    "geo": "US",
    "konular": [
+    {
+     "konu": "japan",
+     "trafik": "100+"
+    },
     {
      "konu": "zach charbonnet",
      "trafik": "100+"
@@ -184,22 +232,14 @@
     {
      "konu": "seattle mariners",
      "trafik": "100+"
-    },
-    {
-     "konu": "singapore airlines",
-     "trafik": "100+"
     }
    ],
    "finans": []
   }
  },
  "hata": [
-  "fiyat BTC: Expecting value: line 1 column 1 (char 0)",
-  "fiyat ALTIN: Expecting value: line 1 column 1 (char 0)",
-  "fiyat DOLAR/TL: Expecting value: line 1 column 1 (char 0)",
-  "fiyat BIST100: Expecting value: line 1 column 1 (char 0)",
-  "fiyat S&P500: Expecting value: line 1 column 1 (char 0)",
-  "fiyat NASDAQ: Expecting value: line 1 column 1 (char 0)",
-  "haber YahooFinance: mismatched tag: line 52, column 4"
+  "fiyat BIST100: hicbir kaynak calismadi (yahoo:XU100.IS Expecting value: line 1 column 1 (char 0) | stooq:^xu100 could not convert string to float: 'e.encode(c+n))' | stooq:xu100.tr could not convert string to float: 'e.encode(c+n))' | yahoo:^XU100 Expecting value: line 1 column 1 (char 0))",
+  "fiyat S&P500: hicbir kaynak calismadi (stooq:^spx could not convert string to float: 'e.encode(c+n))' | yahoo:^GSPC Expecting value: line 1 column 1 (char 0))",
+  "fiyat NASDAQ: hicbir kaynak calismadi (stooq:^ndq could not convert string to float: 'e.encode(c+n))' | yahoo:^IXIC Expecting value: line 1 column 1 (char 0))"
  ]
 }
