@@ -1,3 +1,5 @@
+# BASLIK KURALI (Mustafa, 2026-10-21): baslik KISA, DOGRUDAN, merak ettiren soru ya da net iddia. Aciklama/alt baslik ekleme. Ornek: 'Bankalar Senin Paranla Ne Yapiyor? #shorts'. Yaniti hemen veren degil, merak ettiren baslik.
+
 # KONU HAVUZU (Mustafa ile karar, 2026-10-21) - YONETICI HER ZAMAN OKUR, kanallar ASLA karismaz
 ## MGO Money (EN, ABD kitlesi) - kendi cebini ilgilendiren + sasirtici hikaye
 - Vergi: zenginler yasal olarak nasil az vergi oder, buy-borrow-die, $100K'nin vergiden sonrasi
