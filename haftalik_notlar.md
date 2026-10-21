@@ -1,4 +1,4 @@
-# BASLIK KURALI (Mustafa, 2026-10-21): baslik KISA, DOGRUDAN, merak ettiren soru ya da net iddia. Aciklama/alt baslik ekleme. Ornek: 'Bankalar Senin Paranla Ne Yapiyor? #shorts'. Yaniti hemen veren degil, merak ettiren baslik.
+# BASLIK KURALI (Mustafa, 2026-10-21): baslik KISA, DOGRUDAN, merak ettiren soru ya da net iddia. Aciklama/alt baslik ekleme. Ornek: 'Bankalar Senin Paranla Ne Yapiyor? #shorts'. Yaniti hemen veren degil, merak ettiren baslik. Baslik ilk bakista ANLASILIR olmali (net rakam/soru), kapaliyim-gizemli cumle yok. Ornek EN: 'How Does Costco Sell a $1.50 Hot Dog? #shorts'.
 
 # KONU HAVUZU (Mustafa ile karar, 2026-10-21) - YONETICI HER ZAMAN OKUR, kanallar ASLA karismaz
 ## MGO Money (EN, ABD kitlesi) - kendi cebini ilgilendiren + sasirtici hikaye
