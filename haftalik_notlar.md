@@ -35,3 +35,8 @@
 - Teşhis: "YouTube'dan para kazanma" konusu + YouTube logolu kapak iki platformda da çöktü (IG rakip platform marka/logosunu bastırıyor olabilir). Kural: kapakta/videoda YouTube/TikTok logosu yok; B konularında platform adı yerine yöntem göster. C (güncel piyasa) en güçlü seri → devam.
 - Değişiklik: Bugün 007 (A gizli zam) hook'lar soru+vaat yapıldı, kapak finans market arabası+raf (1165437), money "SAME PRICE, *SMALLER* BAG" + raf (3105631); money'ye gerçek hesap: 15,5→14,5 oz = ons başına ~%7 fazla.
 - Yarın 013 (C) baştan yazıldı: Fed 27-28 Ekim; TÜFE sonrası ekim artış ihtimali ~%22→%47, Warsh konuşması sonrası ~%16; aralık ~%89. Altın 4.073$ dipten 4.170$'a döndü, 4.200$ direnç / 4.130$ destek; Brent ~110$, ABD 10 yıllık ~%5,1, EUR/USD ~1,12, BTC ~81,5K. Kapak altın külçe (295936 / money yeni).
+
+## 2026-10-21 (büyüme)
+- Dün (20 Ekim, A gizli zam): Finans YT 982 izlenme, 16 beğeni; Money YT 156 (B YouTube konulu 19 Ekim: finans 344, money 18 → B/platform konusu zayıf kaldı). Abone: finans 15, money 4.
+- Teşhis: A ve C iki kanalda da B'den iyi; C Money'de en iyisi (426).
+- Değişiklik: bugünkü 013 (C Fed) güncellendi: altın bugün ~4.130$ (4.200$'a yaklaşıp geri), Ekim artış ihtimali ~%16 (CME), Brent ~110$. Kapaklar önceki seçim (altın külçe) korundu.
