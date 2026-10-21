@@ -17,13 +17,10 @@ FONTLAR = {
 }
 SARI = (255, 212, 0)
 BEYAZ = (255, 255, 255)
-SERI = {
-    ("finans", "B"): ("GELİR KAPISI", (230, 40, 40)),
-    ("finans", "A"): ("PARA DERSİ", (20, 110, 230)),
-    ("finans", "C"): ("PİYASA OKULU", (0, 150, 90)),
-    ("money", "B"): ("INCOME UNLOCKED", (230, 40, 40)),
-    ("money", "A"): ("MONEY LESSON", (20, 110, 230)),
-    ("money", "C"): ("MARKET SCHOOL", (0, 150, 90)),
+# Kanal kimligi: vurgu rengi, marka rozeti ve kapagin ton rengi
+KIMLIK = {
+    "finans": {"vurgu": (242, 192, 62), "rozet": (9, 17, 38), "rozet_yazi": (242, 192, 62), "ton": (4, 10, 30)},
+    "money": {"vurgu": (62, 226, 126), "rozet": (8, 10, 9), "rozet_yazi": (62, 226, 126), "ton": (0, 0, 0)},
 }
 MARKA = {"finans": "MGO FİNANS", "money": "MGO MONEY"}
 
@@ -187,14 +184,9 @@ def tarz(kanal):
         return "luks" if kanal == "finans" else "konu"
 
 
-def varsayilan_gorsel(kanal, seri):
-    if seri == "C":
-        return ["stock market chart screen", "bitcoin gold coin", "trader screens charts"]
-    if tarz(kanal) != "luks":
-        return []
-    if seri == "B":
-        return ["laptop beach work", "woman laptop cafe happy", "freelancer laptop sea view"]
-    return ["luxury sports car", "luxury villa pool", "gold bars", "luxury yacht"]
+def varsayilan_gorsel(kanal):
+    """Metinde kapak gorseli yoksa konuya notr, finans temali aramalar."""
+    return ["stock market chart screen", "gold bars", "money counting", "trader screens charts"]
 
 
 def _satirlara_bol(kelimeler, f, genislik, ciz):
@@ -213,13 +205,13 @@ def _satirlara_bol(kelimeler, f, genislik, ciz):
 
 def kapak_yap(kanal, metin, cikis, foto=None):
     yazi = metin.get("kapak") or metin.get("baslik", "").replace("#shorts", "").replace("#Shorts", "").strip()
-    seri = metin.get("seri", "A")
+    kim = KIMLIK[kanal]
     if not foto and metin.get("kapak_foto"):
         foto = pixabay_id_foto(metin["kapak_foto"], os.path.join(KLASOR, "gecici_kapak.jpg"))
     if not foto:
         aramalar = list(metin.get("kapak_gorsel") or [])
         if not aramalar:
-            aramalar = varsayilan_gorsel(kanal, seri)
+            aramalar = varsayilan_gorsel(kanal)
         for s in metin.get("sahneler", []):
             aramalar += s.get("gorsel", [])[:1]
         foto = pixabay_foto(aramalar[:4], os.path.join(KLASOR, "gecici_kapak.jpg")) if aramalar else None
@@ -233,7 +225,7 @@ def kapak_yap(kanal, metin, cikis, foto=None):
         arka = ImageEnhance.Color(arka).enhance(1.3)
         arka = ImageEnhance.Contrast(arka).enhance(1.1)
     else:
-        arka = Image.new("RGB", (G, Y), (15, 25, 45))
+        arka = Image.new("RGB", (G, Y), tuple(min(255, c * 4 + 18) for c in kim["ton"]))
     # Okunurluk icin ust kisimda koyulasan gecis
     golge = Image.new("L", (G, Y), 0)
     gc = ImageDraw.Draw(golge)
@@ -245,15 +237,16 @@ def kapak_yap(kanal, metin, cikis, foto=None):
         else:
             a = 30
         gc.line([(0, yy), (G, yy)], fill=a)
-    arka = Image.composite(Image.new("RGB", (G, Y), (0, 0, 0)), arka, golge)
+    arka = Image.composite(Image.new("RGB", (G, Y), kim["ton"]), arka, golge)
     ciz = ImageDraw.Draw(arka)
 
     # Marka etiketi
     f_marka = font(46)
     m = MARKA[kanal]
     mg = ciz.textlength(m, font=f_marka)
-    ciz.rounded_rectangle([(G - mg) / 2 - 28, 150, (G + mg) / 2 + 28, 222], 36, fill=(255, 255, 255))
-    ciz.text((G / 2, 186), m, font=f_marka, fill=(10, 10, 10), anchor="mm")
+    ciz.rounded_rectangle([(G - mg) / 2 - 28, 150, (G + mg) / 2 + 28, 222], 36, fill=kim["rozet"],
+                          outline=kim["vurgu"], width=4)
+    ciz.text((G / 2, 186), m, font=f_marka, fill=kim["rozet_yazi"], anchor="mm")
 
     # Ana yazi: *kelime* sari
     parcalar = []
@@ -271,18 +264,7 @@ def kapak_yap(kanal, metin, cikis, foto=None):
     satir_y = int(boyut * 1.08)
     toplam = satir_y * len(satirlar)
 
-    # Seri etiketi (ustte, kirmizi/mavi)
-    etiket, renk = SERI.get((kanal, seri), SERI[(kanal, "A")])
-    if seri == "B":
-        import re
-        n = re.search(r"#\s*(\d+)", metin.get("baslik", ""))
-        if n:
-            etiket += f" #{n.group(1)}"
-    f_et = font(64)
-    eg = ciz.textlength(etiket, font=f_et)
-    ust = 370  # yazi ustte; fotograftaki ana konu (araba, kisi) altta gorunsun
-    ciz.rounded_rectangle([(G - eg) / 2 - 34, ust - 120, (G + eg) / 2 + 34, ust - 30], 18, fill=renk)
-    ciz.text((G / 2, ust - 75), etiket, font=f_et, fill=BEYAZ, anchor="mm")
+    ust = 330  # yazi ustte; fotograftaki ana konu altta gorunsun
 
     # Yazi golgesi
     golge_kat = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
@@ -301,7 +283,7 @@ def kapak_yap(kanal, metin, cikis, foto=None):
         gen = sum(ciz.textlength(w, font=f) for w, _ in s) + bosluk * (len(s) - 1)
         x = (G - gen) / 2
         for w, vurgu in s:
-            ciz.text((x, yy), w, font=f, fill=SARI if vurgu else BEYAZ, stroke_width=max(6, boyut // 18),
+            ciz.text((x, yy), w, font=f, fill=kim['vurgu'] if vurgu else BEYAZ, stroke_width=max(6, boyut // 18),
                      stroke_fill=(0, 0, 0))
             x += ciz.textlength(w, font=f) + bosluk
         yy += satir_y

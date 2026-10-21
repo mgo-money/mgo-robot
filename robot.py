@@ -56,6 +56,18 @@ YAZI = (244, 241, 232)
 SOLUK = (150, 160, 150)
 KIRMIZI = (226, 72, 61)
 
+# Kanal kimligi: her kanalin kendi zemin / panel / golge rengi ve goruntu renk tonu
+PALET = {
+    # MGO Finans: koyu lacivert + altin sarisi
+    "finans": {"zemin": (9, 17, 38), "panel": (14, 27, 58), "cerceve": (70, 88, 130, 255),
+               "golge": (3, 8, 22), "kontur": (3, 7, 18), "hex": "0x091126",
+               "ton": "colorbalance=rs=-0.03:bs=0.07:rm=-0.02:bm=0.04:rh=0.05:bh=-0.04"},
+    # MGO Money: siyah + yesil
+    "money": {"zemin": (8, 10, 9), "panel": (17, 21, 19), "cerceve": (55, 85, 66, 255),
+              "golge": (2, 5, 3), "kontur": (2, 4, 3), "hex": "0x080A09",
+              "ton": "colorbalance=rs=-0.03:gs=0.05:bs=-0.02:gm=0.02"},
+}
+
 
 def mesaj(yazi):
     print(">> " + yazi, flush=True)
@@ -597,7 +609,7 @@ def _arka_plan_bul(arama, gerekli_sure, bu_videoda):
     return None
 
 
-def arka_plan_videosu_yap(sahne_videolari, sureler, cikis):
+def arka_plan_videosu_yap(sahne_videolari, sureler, cikis, kanal_kodu="finans"):
     """Sahne videolarini 1080x1920 kesip, karartip art arda ekler."""
     girdiler, filtreler = [], []
     for i, (yol, sure) in enumerate(zip(sahne_videolari, sureler)):
@@ -607,9 +619,9 @@ def arka_plan_videosu_yap(sahne_videolari, sureler, cikis):
             filtreler.append(
                 f"[{i}:v]scale={G}:{Y}:force_original_aspect_ratio=increase,crop={G}:{Y},"
                 f"setsar=1,fps={FPS},trim=start={atla}:duration={sure:.3f},setpts=PTS-STARTPTS,"
-                f"eq=brightness=-0.10:saturation=0.85[v{i}]")
+                f"eq=brightness=-0.10:saturation=0.85:contrast=1.05,{PALET[kanal_kodu]['ton']}[v{i}]")
         else:
-            girdiler += ["-f", "lavfi", "-i", f"color=c=0x0B1612:s={G}x{Y}:r={FPS}:d={sure:.3f}"]
+            girdiler += ["-f", "lavfi", "-i", f"color=c={PALET[kanal_kodu]['hex']}:s={G}x{Y}:r={FPS}:d={sure:.3f}"]
             filtreler.append(f"[{i}:v]setsar=1,fps={FPS},trim=duration={sure:.3f},setpts=PTS-STARTPTS[v{i}]")
     birlestir = "".join(f"[v{i}]" for i in range(len(sureler)))
     filtreler.append(f"{birlestir}concat=n={len(sureler)}:v=1:a=0[cikis]")
@@ -648,6 +660,7 @@ class Cizici:
         self.k = kanal
         self.kod = kanal_kodu
         self.renk = kanal["renk"]
+        self.p = PALET[kanal_kodu]
         self.golge = self._golge_yap()
         self.ust = self._ust_yap()
 
@@ -662,17 +675,17 @@ class Cizici:
                 a = int(60 + 175 * min(1, (y - 1250) / 400))
             else:
                 a = 60
-            d.line([(0, y), (G, y)], fill=(5, 12, 9, a))
+            d.line([(0, y), (G, y)], fill=self.p["golge"] + (a,))
         return katman
 
     def _ust_yap(self):
         katman = Image.new("RGBA", (G, 300), (0, 0, 0, 0))
         d = ImageDraw.Draw(katman)
         d.rounded_rectangle([90, 150, 180, 240], radius=22, fill=self.renk)
-        d.line([(106, 218), (126, 200), (141, 209), (164, 177)], fill=ZEMIN, width=9, joint="curve")
-        d.line([(148, 175), (166, 175), (166, 193)], fill=ZEMIN, width=9, joint="curve")
+        d.line([(106, 218), (126, 200), (141, 209), (164, 177)], fill=self.p["zemin"], width=9, joint="curve")
+        d.line([(148, 175), (166, 175), (166, 193)], fill=self.p["zemin"], width=9, joint="curve")
         d.text((205, 195), self.k["ad"], font=font(54), fill=YAZI, anchor="lm",
-               stroke_width=4, stroke_fill=(5, 10, 8))
+               stroke_width=4, stroke_fill=self.p["kontur"])
         return katman
 
     # --- sahne katmanlari (bir kere cizilir)
@@ -709,9 +722,9 @@ class Cizici:
                 if v:
                     d.rounded_rectangle([x - 14, y + int(boyut * 0.12), x + w + 14, y + int(boyut * 1.14)],
                                         radius=14, fill=self.renk)
-                    d.text((x, y), k, font=f, fill=ZEMIN)
+                    d.text((x, y), k, font=f, fill=self.p["zemin"])
                 else:
-                    d.text((x, y), k, font=f, fill=YAZI, stroke_width=6, stroke_fill=(5, 10, 8))
+                    d.text((x, y), k, font=f, fill=YAZI, stroke_width=6, stroke_fill=self.p["kontur"])
                 x += w + bosluk
         return katman
 
@@ -727,7 +740,7 @@ class Cizici:
         d = ImageDraw.Draw(baslik)
         f = font(72)
         for i, s in enumerate(satirlara_bol(d, sahne["ekran"].replace("*", ""), f, G - 180)[:2]):
-            d.text((90, 20 + i * 86), s, font=f, fill=YAZI, stroke_width=5, stroke_fill=(5, 10, 8))
+            d.text((90, 20 + i * 86), s, font=f, fill=YAZI, stroke_width=5, stroke_fill=self.p["kontur"])
         return {
             "fiyatlar": fiyatlar,
             "etiket": bilgi[self.kod],
@@ -772,7 +785,7 @@ class Cizici:
         f = font(76)
         for i, satir in enumerate(satirlara_bol(d, baslik, f, G - 180)[:2]):
             d.text((G // 2, 470 + i * 92), satir, font=f, fill=YAZI, anchor="mm",
-                   stroke_width=6, stroke_fill=(5, 10, 8))
+                   stroke_width=6, stroke_fill=self.p["kontur"])
         ilerleme = yumusak((sahne_t - 0.2) / 1.3)
         deger = s["bas"] + (s["bit"] - s["bas"]) * ilerleme
         ondalik = s.get("ondalik", 0)
@@ -784,17 +797,17 @@ class Cizici:
         renk = self.renk if s["bit"] >= s["bas"] else KIRMIZI
         olcek_renk = renk + (int(255 * giris),)
         d.text((G // 2, 860), yazi, font=font(boyut), fill=olcek_renk, anchor="mm",
-               stroke_width=10, stroke_fill=(5, 10, 8))
+               stroke_width=10, stroke_fill=self.p["kontur"])
         if s.get("etiket"):
             d.text((G // 2, 1040), s["etiket"], font=font(56), fill=YAZI, anchor="mm",
-                   stroke_width=5, stroke_fill=(5, 10, 8))
+                   stroke_width=5, stroke_fill=self.p["kontur"])
 
     def _grafik_ciz(self, img, g, sahne_t, giris):
         img.alpha_composite(saydamlik(g["baslik"], giris), (0, 330 + int(30 * (1 - giris))))
         katman = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
         d = ImageDraw.Draw(katman, "RGBA")  # yari saydam dolgu altindaki paneli silmesin
         x0, y0, x1, y1 = 90, 560, G - 90, 1250
-        d.rounded_rectangle([x0, y0, x1, y1], radius=36, fill=PANEL + (255,), outline=(60, 80, 70, 255), width=2)
+        d.rounded_rectangle([x0, y0, x1, y1], radius=36, fill=self.p["panel"] + (255,), outline=self.p["cerceve"], width=2)
         artis = g["degisim"] >= 0
         cizgi = self.renk if artis else KIRMIZI
         d.text((x0 + 40, y0 + 40), g["etiket"], font=font(38, kalin=False), fill=SOLUK)
@@ -803,7 +816,7 @@ class Cizici:
         rf = font(32)
         rw = d.textlength(rozet, font=rf)
         d.rounded_rectangle([x1 - 40 - rw - 36, y0 + 44, x1 - 40, y0 + 100], radius=28,
-                            fill=karistir(cizgi, PANEL, 0.22))
+                            fill=karistir(cizgi, self.p["panel"], 0.22))
         d.text((x1 - 40 - rw - 18, y0 + 72), rozet, font=rf, fill=cizgi, anchor="lm")
         f = g["fiyatlar"]
         en_az, en_cok = min(f), max(f)
@@ -821,7 +834,7 @@ class Cizici:
         d.line(gorunen, fill=cizgi + (255,), width=7, joint="curve")
         px, py = gorunen[-1]
         d.ellipse([px - 13, py - 13, px + 13, py + 13], fill=cizgi + (255,))
-        d.ellipse([px - 6, py - 6, px + 6, py + 6], fill=PANEL + (255,))
+        d.ellipse([px - 6, py - 6, px + 6, py + 6], fill=self.p["panel"] + (255,))
         img.alpha_composite(saydamlik(katman, giris))
 
     def _altyazi_ciz(self, d, parca, t):
@@ -842,7 +855,7 @@ class Cizici:
             sonraki = kelimeler[i + 1]["bas"] if i + 1 < len(kelimeler) else parca["bit"]
             aktif = kelimeler[i]["bas"] <= t < sonraki
             d.text((x, 1450), yz, font=f, fill=self.renk if aktif else YAZI,
-                   stroke_width=9, stroke_fill=(5, 10, 8), anchor="lm")
+                   stroke_width=9, stroke_fill=self.p["kontur"], anchor="lm")
             x += gw + bosluk
 
 
@@ -1031,7 +1044,7 @@ def video_yap(kanal_kodu, metin, ses_yolu, hiza, video_yolu):
             parca_sureleri.append(y - x)
         bulunan = [k for k in sahne_klipleri if k]
         if not bulunan:  # hic bulunamazsa genel bir finans gorseli
-            for genel in ["businessman laptop", "luxury car", "modern office", "success"]:
+            for genel in ["businessman laptop", "stock market chart", "modern office", "money counting"]:
                 k = arka_plan_bul(genel, sure, bu_videoda)
                 if k:
                     bulunan = [k]
@@ -1040,7 +1053,7 @@ def video_yap(kanal_kodu, metin, ses_yolu, hiza, video_yolu):
         for j, k in enumerate(sahne_klipleri):
             parca_yollari.append(k or (bulunan[j % len(bulunan)] if bulunan else None))
     mesaj(f"   {len(set(k for k in parca_yollari if k))} farkli video, {len(parca_yollari)} kesim")
-    arka_plan = arka_plan_videosu_yap(parca_yollari, parca_sureleri, os.path.join(GECICI_KLASOR, "arka_plan.mp4"))
+    arka_plan = arka_plan_videosu_yap(parca_yollari, parca_sureleri, os.path.join(GECICI_KLASOR, "arka_plan.mp4"), kanal_kodu)
 
     # Muzik (konuya gore) ve efektler (sadece onemli anlarda)
     muzik = muzik_sec(metin.get("muzik") or VARSAYILAN_MUZIK.get(kanal_kodu, "merak"))
@@ -1057,7 +1070,7 @@ def video_yap(kanal_kodu, metin, ses_yolu, hiza, video_yolu):
     if arka_plan:
         arka = ["-i", arka_plan]
     else:
-        arka = ["-f", "lavfi", "-i", f"color=c=0x0B1612:s={G}x{Y}:r={FPS}:d={toplam_sure:.3f}"]
+        arka = ["-f", "lavfi", "-i", f"color=c={PALET[kanal_kodu]['hex']}:s={G}x{Y}:r={FPS}:d={toplam_sure:.3f}"]
     komut = [ffmpeg_yolu(), "-y", "-loglevel", "error"] + arka + [
         "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{G}x{Y}", "-r", str(FPS), "-i", "-",
         "-i", ses_yolu,
