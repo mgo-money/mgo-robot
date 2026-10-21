@@ -159,18 +159,21 @@ def yukle(video_adi, yayin=None):
 
 
 KANAL_ACIKLAMA = {
-    "finans": ("Paranın bilinmeyen yüzü. 💰\n\n"
-               "Bankalar, enflasyon, şirketler ve zenginlerin gerçek hikâyeleri: her gün tek bir para sırrı, 30 saniyede.\n"
-               "Sade anlatım, doğrulanmış rakamlar.\n\n"
-               "Her gün 18:00'de yeni video. Abone ol, hiçbirini kaçırma.\n"
-               "Eğitim amaçlıdır, yatırım tavsiyesi değildir.",
-               "para finans enflasyon borsa altın dolar bitcoin ekonomi \"para yönetimi\""),
-    "money": ("The money stories nobody tells you. 💰\n\n"
-              "How companies, banks and billionaires really make money - one hidden money story every day, "
-              "in under a minute.\n\n"
-              "New video every day. Subscribe so you don't miss one.\n"
-              "Educational only, not financial advice.",
-              "money finance investing economics business billionaires inflation gold bitcoin stocks"),
+    "finans": ("Paranın mantığını anlamak istiyorsan doğru yerdesin.\n\n"
+               "Ekonomik özgürlük yolunda ilk adım, paranın nasıl çalıştığını bilmektir. "
+               "Bankalar parayı nasıl kazanır, enflasyon cebini nasıl etkiler, zenginler parayı nasıl düşünür? "
+               "Hepsinin cevabı burada.\n\n"
+               "Her gün kısa bir hikâyeyle, gerçek örneklerle ve sonunda \"aa, cidden mi?\" diyeceğin bir bilgiyle karşındayız.\n\n"
+               "Para hakkında merak ettiğin ne varsa, burada bulursun. Her gün yeni bir video seni bekliyor.",
+               "para finans enflasyon borsa altın dolar bitcoin ekonomi \"para yönetimi\" \"ekonomik özgürlük\""),
+    "money": ("If you want to understand how money really works, you're in the right place.\n\n"
+              "The road to financial freedom starts with knowing how money works. "
+              "How do banks make their profit? How does inflation quietly shrink your savings? "
+              "How do the wealthy think differently? You'll find the answers here.\n\n"
+              "Every day, one short story, real examples, and an ending that makes you say \"wait, really?\"\n\n"
+              "Whatever you've been curious about when it comes to money, you'll find it here. "
+              "A new video is waiting for you every day.",
+              "money finance investing economics business billionaires inflation gold bitcoin stocks \"financial freedom\""),
 }
 
 
