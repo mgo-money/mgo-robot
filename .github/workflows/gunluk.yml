@@ -3,6 +3,7 @@ on:
   schedule:
     - cron: "7 6 * * *"     # 09:07 TR: istatistik + Telegram sabah raporu
     - cron: "0 10 * * *"    # 13:00 TR: videolari hazirla (yayinlama yok)
+    - cron: "0 11 * * *"    # 14:00 TR: sert piyasa soku taramasi (sadece fiyat), olay.json; 14:30 Claude kontrolu okur
     - cron: "23 14 * * *"   # 17:23 TR: MGO Finans yukleme (YouTube 18:00 planli)
     - cron: "17 15 * * *"   # 18:17 TR: MGO Finans yedek (eksik kaldiysa)
     - cron: "17 17 * * *"   # 20:17 TR: MGO Finans son yedek
@@ -12,7 +13,7 @@ on:
   workflow_dispatch:
     inputs:
       mod:
-        description: "hazirla / yayinla / istatistik / kapak_test / telegram_test / kapak_aday"
+        description: "hazirla / yayinla / istatistik / olay / kapak_test / telegram_test / kapak_aday"
         default: "hazirla"
       kanal:
         description: "bos = ikisi, ya da money / finans"
@@ -35,7 +36,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 90
     env:
-      MOD: ${{ github.event.inputs.mod || (github.event.schedule == '0 10 * * *' && 'hazirla' || (github.event.schedule == '7 6 * * *' && 'istatistik' || 'yayinla')) }}
+      MOD: ${{ github.event.inputs.mod || (github.event.schedule == '0 10 * * *' && 'hazirla' || (github.event.schedule == '7 6 * * *' && 'istatistik' || (github.event.schedule == '0 11 * * *' && 'olay' || 'yayinla'))) }}
       KANAL: ${{ github.event.inputs.kanal || ((github.event.schedule == '23 14 * * *' || github.event.schedule == '17 15 * * *' || github.event.schedule == '17 17 * * *') && 'finans') || ((github.event.schedule == '23 18 * * *' || github.event.schedule == '17 19 * * *' || github.event.schedule == '17 20 * * *') && 'money') || '' }}
       YAYIN_SAATI: ${{ github.event.inputs.yayin_saati || '' }}
       GH_TOKEN: ${{ github.token }}
@@ -75,6 +76,9 @@ jobs:
         if: env.MOD == 'hazirla' || env.MOD == 'istatistik'
         continue-on-error: true
         run: python bakim.py
+      - name: Sert piyasa soku taramasi
+        if: env.MOD == 'olay'
+        run: python olay.py
       - name: Telegram raporu
         if: env.MOD == 'istatistik' && github.event_name == 'schedule'
         continue-on-error: true
@@ -98,7 +102,7 @@ jobs:
         run: |
           git config user.name "MGO Robot"
           git config user.email "robot@users.noreply.github.com"
-          for f in metinler.json yuklenenler.json kullanilan_videolar.json son_durum.json istatistik.json istatistik_gecmis.json hazir_money.json hazir_finans.json telegram_chat.txt kapak_ayar.json; do if [ -e "$f" ]; then git add "$f"; fi; done
+          for f in metinler.json yuklenenler.json kullanilan_videolar.json son_durum.json istatistik.json istatistik_gecmis.json hazir_money.json hazir_finans.json telegram_chat.txt kapak_ayar.json olay.json; do if [ -e "$f" ]; then git add "$f"; fi; done
           git add -A kontrol fontlar 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "$MOD $TARIH" && git pull --rebase -X theirs && git push)
       - name: Video sakla (money)

@@ -1,0 +1,21 @@
+{
+ "tarih": "2026-10-21",
+ "saat": "11:20",
+ "alarm": {
+  "finans": false,
+  "money": false
+ },
+ "neden": {
+  "finans": [],
+  "money": []
+ },
+ "fiyatlar": {},
+ "hata": [
+  "fiyat BTC: hicbir kaynak calismadi (coinbase:BTC-USD HTTPSConnectionPool(host='api.exchange.coinbase.com', port=4 | kraken:XBTUSD HTTPSConnectionPool(host='api.kraken.com', port=443): Max re | coingecko:bitcoin HTTPSConnectionPool(host='api.coingecko.com', port=443): Max | yahoo:BTC-USD HTTPSConnectionPool(host='query1.finance.yahoo.com', port=44)",
+  "fiyat ALTIN: hicbir kaynak calismadi (coinbase:PAXG-USD HTTPSConnectionPool(host='api.exchange.coinbase.com', port=4 | kraken:PAXGUSD HTTPSConnectionPool(host='api.kraken.com', port=443): Max re | yahoo:GC=F HTTPSConnectionPool(host='query1.finance.yahoo.com', port=44)",
+  "fiyat DOLAR/TL: hicbir kaynak calismadi (frankfurter:USD-TRY HTTPSConnectionPool(host='api.frankfurter.app', port=443): M | yahoo:TRY=X HTTPSConnectionPool(host='query1.finance.yahoo.com', port=44)",
+  "fiyat BIST100: hicbir kaynak calismadi (google:XU100:INDEXIST HTTPSConnectionPool(host='www.google.com', port=443): Max re | cnbc:.XU100 HTTPSConnectionPool(host='quote.cnbc.com', port=443): Max re | yahoo:^XU100 HTTPSConnectionPool(host='query1.finance.yahoo.com', port=44)",
+  "fiyat S&P500: hicbir kaynak calismadi (cnbc:.SPX HTTPSConnectionPool(host='quote.cnbc.com', port=443): Max re | google:.INX:INDEXSP HTTPSConnectionPool(host='www.google.com', port=443): Max re | yahoo:^GSPC HTTPSConnectionPool(host='query1.finance.yahoo.com', port=44)",
+  "fiyat NASDAQ: hicbir kaynak calismadi (cnbc:.IXIC HTTPSConnectionPool(host='quote.cnbc.com', port=443): Max re | google:.IXIC:INDEXNASDAQ HTTPSConnectionPool(host='www.google.com', port=443): Max re | yahoo:^IXIC HTTPSConnectionPool(host='query1.finance.yahoo.com', port=44)"
+ ]
+}
