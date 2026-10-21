@@ -1,0 +1,205 @@
+{
+ "tarih": "2026-10-21",
+ "saat": "11:01",
+ "alarm": {
+  "finans": true,
+  "money": true
+ },
+ "neden": {
+  "finans": [
+   "Haber: SPK: Pusula, Alnus ve Bulls yatırım şirketlerinin faaliyetleri durduruldu (3 kaynak, 46 yayin)",
+   "Haber: SpaceX zarardan kâra geçti: Üçüncü çeyrek geliri yüzde 161 arttı (3 kaynak, 14 yayin)"
+  ],
+  "money": [
+   "Haber: Elon Musk confirms talks to merge Tesla and SpaceX (4 kaynak, 71 yayin)"
+  ]
+ },
+ "fiyatlar": {},
+ "haberler": {
+  "finans": {
+   "kaynaklar": [
+    "GoogleHaber:70",
+    "BloombergHT:50",
+    "AA Ekonomi:30",
+    "Dunya:25",
+    "NTV Ekonomi:0"
+   ],
+   "toplam_baslik": 175,
+   "adaylar": [
+    {
+     "baslik": "SPK: Pusula, Alnus ve Bulls yatırım şirketlerinin faaliyetleri durduruldu",
+     "kaynak_sayisi": 3,
+     "kaynaklar": [
+      "AA Ekonomi",
+      "BloombergHT",
+      "TRT Haber"
+     ],
+     "anahtar": [
+      "alnus",
+      "bulls",
+      "pusula",
+      "yatırım"
+     ],
+     "yayin_sayisi_24s": 46,
+     "alarm": true
+    },
+    {
+     "baslik": "SpaceX zarardan kâra geçti: Üçüncü çeyrek geliri yüzde 161 arttı",
+     "kaynak_sayisi": 3,
+     "kaynaklar": [
+      "AA Ekonomi",
+      "BloombergHT",
+      "Bloomberght"
+     ],
+     "anahtar": [
+      "arttı",
+      "geliri",
+      "yüzde",
+      "üçüncü"
+     ],
+     "yayin_sayisi_24s": 14,
+     "alarm": true
+    }
+   ]
+  },
+  "money": {
+   "kaynaklar": [
+    "GoogleNews:61",
+    "CNBC:30",
+    "MarketWatch:10",
+    "BBCBusiness:52"
+   ],
+   "toplam_baslik": 153,
+   "adaylar": [
+    {
+     "baslik": "Elon Musk confirms talks to merge Tesla and SpaceX",
+     "kaynak_sayisi": 4,
+     "kaynaklar": [
+      "BBC",
+      "BBCBusiness",
+      "CNBC",
+      "MarketWatch"
+     ],
+     "anahtar": [
+      "elon",
+      "musk",
+      "spacex",
+      "tesla"
+     ],
+     "yayin_sayisi_24s": 71,
+     "alarm": true
+    }
+   ]
+  }
+ },
+ "trends": {
+  "finans": {
+   "geo": "TR",
+   "konular": [
+    {
+     "konu": "29 ekim cumhuriyet bayramı",
+     "trafik": "2000+"
+    },
+    {
+     "konu": "berfin ant",
+     "trafik": "200+"
+    },
+    {
+     "konu": "21 ekim",
+     "trafik": "100+"
+    },
+    {
+     "konu": "nusret altınbaş",
+     "trafik": "2000+"
+    },
+    {
+     "konu": "benzin",
+     "trafik": "5000+"
+    },
+    {
+     "konu": "istanbul maratonu",
+     "trafik": "1000+"
+    },
+    {
+     "konu": "tcdd işçi alımı",
+     "trafik": "200+"
+    },
+    {
+     "konu": "sabah gazetesi",
+     "trafik": "200+"
+    },
+    {
+     "konu": "21 ekim ne günü",
+     "trafik": "200+"
+    },
+    {
+     "konu": "elif ece uzun",
+     "trafik": "200+"
+    }
+   ],
+   "finans": [
+    {
+     "konu": "benzin",
+     "trafik": "5000+",
+     "sayi": 5000,
+     "alarm": false
+    }
+   ]
+  },
+  "money": {
+   "geo": "US",
+   "konular": [
+    {
+     "konu": "zach charbonnet",
+     "trafik": "100+"
+    },
+    {
+     "konu": "food lion",
+     "trafik": "1000+"
+    },
+    {
+     "konu": "james duckworth",
+     "trafik": "200+"
+    },
+    {
+     "konu": "jordan mason",
+     "trafik": "100+"
+    },
+    {
+     "konu": "汇率",
+     "trafik": "200+"
+    },
+    {
+     "konu": "leylah fernandez",
+     "trafik": "200+"
+    },
+    {
+     "konu": "deepinfer",
+     "trafik": "500+"
+    },
+    {
+     "konu": "paul walker",
+     "trafik": "100+"
+    },
+    {
+     "konu": "seattle mariners",
+     "trafik": "100+"
+    },
+    {
+     "konu": "singapore airlines",
+     "trafik": "100+"
+    }
+   ],
+   "finans": []
+  }
+ },
+ "hata": [
+  "fiyat BTC: Expecting value: line 1 column 1 (char 0)",
+  "fiyat ALTIN: Expecting value: line 1 column 1 (char 0)",
+  "fiyat DOLAR/TL: Expecting value: line 1 column 1 (char 0)",
+  "fiyat BIST100: Expecting value: line 1 column 1 (char 0)",
+  "fiyat S&P500: Expecting value: line 1 column 1 (char 0)",
+  "fiyat NASDAQ: Expecting value: line 1 column 1 (char 0)",
+  "haber YahooFinance: mismatched tag: line 52, column 4"
+ ]
+}
