@@ -1642,8 +1642,8 @@
     ]
    },
    {
-    "ekran": "Faizi *kıyasla*",
-    "konusma": "Bu yüzden mevduat faizlerini mutlaka karşılaştır.",
+    "ekran": "Banka *senin* parandan kazanıyor",
+    "konusma": "Yani bankanın kazancı, senin parandan çıkıyor. Sen farkında bile olmadan onun için çalışıyorsun.",
     "gorsel": [
      "notebook calculator",
      "budget planning"
