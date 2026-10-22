@@ -48,6 +48,12 @@ def main():
                 notlar.append("KAPAK GORSELINDE BASKA PLATFORM ADI (youtube/tiktok/instagram) YOK OLMALI")
             if not m.get("kapak") or not (m.get("kapak_gorsel") or m.get("kapak_foto")):
                 notlar.append("KAPAK YOK")
+            else:
+                def _kel(x):
+                    return {w[:5] for w in re.findall(r"[\wçğıöşü$%]+", x.replace("İ", "i").lower().replace("ı", "i").replace("*", "")) if len(w) >= 4}
+                ortak = _kel(m["baslik"].replace("#shorts", "")) & _kel(m["kapak"])
+                if len(ortak) < 2:
+                    notlar.append("KAPAK YAZISI KONUYU ACIKCA SOYLEMIYOR (basliktaki ana kelimelerden en az 2'si kapakta olmali)")
             ilk_sahne = m["sahneler"][0] if m["sahneler"] else {}
             ilk = ilk_sahne.get("konusma", "")
             ilk_tum = ilk + " " + ilk_sahne.get("ekran", "")
