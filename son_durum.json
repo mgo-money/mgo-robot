@@ -1,12 +1,7 @@
 {
-  "tarih": "2026-10-21",
+  "tarih": "2026-10-22",
   "youtube": {
-    "finans": "tamam",
-    "money": "tamam"
+    "finans": "tamam"
   },
-  "kontrol": {
-    "tarih": "2026-10-21",
-    "money": "onay",
-    "finans": "onay"
-  }
+  "kontrol": {}
 }
