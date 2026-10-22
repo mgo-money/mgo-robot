@@ -95,7 +95,7 @@ jobs:
         if: env.MOD == 'telegram_test'
         run: python telegram.py test
       - name: Calistir
-        if: env.MOD == 'hazirla' || env.MOD == 'yayinla' || env.MOD == 'kanal_guncelle' || env.MOD == 'liste_sil' || env.MOD == 'gizle' || env.MOD == 'aciklama_guncelle'
+        if: env.MOD == 'hazirla' || env.MOD == 'yayinla' || env.MOD == 'kanal_guncelle' || env.MOD == 'liste_sil' || env.MOD == 'gizle' || env.MOD == 'aciklama_guncelle' || env.MOD == 'kapak_degistir'
         run: python gunluk.py
       - name: Durumu kaydet
         if: always() && env.DENEME != '1'

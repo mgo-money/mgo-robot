@@ -190,6 +190,16 @@ def gizle(video_adi):
     mesaj(f"KANAL: {video_adi} YouTube'da gizlendi ({kayit['youtube_id']})")
 
 
+def kapak_degistir(video_adi, kapak_yolu):
+    """Yayindaki/planli bir videonun YouTube kapagini yeni kapakla degistirir."""
+    from googleapiclient.http import MediaFileUpload
+    with open(os.path.join(KLASOR, "yuklenenler.json"), encoding="utf-8") as f:
+        kayit = next(x for x in json.load(f) if x.get("video") == video_adi and x.get("youtube_id"))
+    yt = servis(kayit["kanal"])
+    yt.thumbnails().set(videoId=kayit["youtube_id"], media_body=MediaFileUpload(kapak_yolu, mimetype="image/jpeg")).execute()
+    mesaj(f"KAPAK degisti: {video_adi} ({kayit['youtube_id']})")
+
+
 def aciklama_guncelle(video_adi):
     """Yayinlanmis videonun YouTube basligini ve aciklamasini yeni formule gore gunceller."""
     with open(os.path.join(KLASOR, "yuklenenler.json"), encoding="utf-8") as f:

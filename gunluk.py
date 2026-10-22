@@ -391,6 +391,21 @@ def main():
                     yy.gizle(v.strip())
                 except Exception as e:
                     mesaj(f"HATA gizleme ({v}): {str(e)[:200]}")
+    elif mod == "kapak_degistir":
+        import youtube_yukle as yy
+        import kapak
+        for v in os.environ.get("VIDEO", "").split(","):
+            v = v.strip()
+            if not v:
+                continue
+            try:
+                m = metin_bul(v)
+                yol = os.path.join(KLASOR, "kontrol", f"{os.path.splitext(v)[0]}_yeni_kapak.jpg")
+                kapak.kapak_yap(m["kanal"], m, yol)
+                yy.kapak_degistir(v, yol)
+                tg(f"🖼️ {KANAL_AD.get(m['kanal'], m['kanal'])}: {v} videosunun kapağı değiştirildi.", yol)
+            except Exception as e:
+                mesaj(f"HATA kapak degistirme ({v}): {str(e)[:200]}")
     elif mod == "aciklama_guncelle":
         import youtube_yukle as yy
         for v in os.environ.get("VIDEO", "").split(","):
