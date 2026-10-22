@@ -234,8 +234,33 @@ def hazirla(kanallar, zorla=False):
         json_yaz(f"hazir_{kanal}.json", {"tarih": tarih, "video": v, "baslik": bilgi.get("baslik"), "sure": sure,
                                           "sorun": list(SORUNLAR)})
         mesaj(f"{kanal}: hazir -> {v} ({sure} sn), kontrol/{tarih}_{kanal}.jpg")
-        tg(f"🎬 {KANAL_AD[kanal]} bugünün videosu hazır ({sure} sn):\n{(bilgi.get('baslik') or '').replace(' #shorts', '')}\nYayın: {YAYIN_SAATLERI.get(kanal, '18:00')}",
-           kapak_yolu if os.path.exists(kapak_yolu) else os.path.join(KLASOR, "kontrol", f"{tarih}_{kanal}.jpg"))
+        kontrol_resmi = os.path.join(KLASOR, "kontrol", f"{tarih}_{kanal}.jpg")
+        tg(f"🎬 {KANAL_AD[kanal]} bugünün videosu hazır ({sure} sn):\n{(bilgi.get('baslik') or '').replace(' #shorts', '')}\n\n"
+           f"Kapak ve sahneler konuyla alakalı mı? Beğenmezsen ({kanal}) şunu yaz: red {kanal}\n"
+           f"Bir şey yazmazsan {YAYIN_SAATLERI.get(kanal, '18:00')} yayını için yüklenir.",
+           kapak_yolu if os.path.exists(kapak_yolu) else kontrol_resmi)
+        if os.path.exists(kontrol_resmi) and os.path.exists(kapak_yolu):
+            tg("👆 Üstte kapak, altta videonun sahneleri:", kontrol_resmi)
+
+
+def telegram_red_oku(tarih):
+    """Mustafa Telegram'dan 'red finans' / 'red money' / 'red' yazdiysa o kanallari onay.json'a 'red' yazar."""
+    try:
+        import telegram
+        reds = telegram.red_mesajlari(tarih)
+    except Exception as e:
+        print(f">> Telegram red okuma: {e}")
+        return
+    if not reds:
+        return
+    onay = json_oku("onay.json", {}) or {}
+    if onay.get("tarih") != tarih.isoformat():
+        onay = {"tarih": tarih.isoformat()}
+    for kanal in reds:
+        if not str(onay.get(kanal, "")).startswith("red"):
+            onay[kanal] = "red (telegram)"
+            tg(f"♻️ {KANAL_AD[kanal]}: reddettin, yeni bir video hazırlıyorum, hazır olunca tekrar göndereceğim.")
+    json_yaz("onay.json", onay)
 
 
 def artifact_indir(kanal):
@@ -275,6 +300,7 @@ def yayinla(kanallar=KANALLAR):
     ozel = os.environ.get("YAYIN_SAATI", "").strip()
     saat = ozel or YAYIN_SAATLERI.get(kanallar[0], "18:00") if len(kanallar) == 1 else (ozel or "18:00")
     yayin = dt.datetime.combine(tarih, dt.time.fromisoformat(saat), TR)
+    telegram_red_oku(tarih)
     onay = json_oku("onay.json", {}) or {}
     if onay.get("tarih") != tarih.isoformat():
         onay = {}

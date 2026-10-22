@@ -63,6 +63,29 @@ def gonder(yazi, foto=None):
         return False
 
 
+def red_mesajlari(tarih):
+    """Bugun Mustafa'nin yazdigi 'red', 'red finans', 'red money' mesajlarindan kanal listesi dondurur."""
+    import datetime as dt
+    t, c = _token(), _chat()
+    if not t or not c:
+        return []
+    r = requests.get(f"https://api.telegram.org/bot{t}/getUpdates", params={"limit": 100}, timeout=30).json()
+    tr = dt.timezone(dt.timedelta(hours=3))
+    kanallar = set()
+    for u in r.get("result", []):
+        m = u.get("message") or {}
+        if str((m.get("chat") or {}).get("id")) != c or not m.get("text"):
+            continue
+        if dt.datetime.fromtimestamp(m.get("date", 0), tr).date() != tarih:
+            continue
+        yazi = m["text"].lower().replace("ı", "i")
+        if not (yazi.startswith("red") or "iptal" in yazi):
+            continue
+        secilen = {k for k in ("finans", "money") if k in yazi}
+        kanallar |= secilen or {"finans", "money"}
+    return sorted(kanallar)
+
+
 KANAL_AD = {"money": "MGO Money", "finans": "MGO Finans"}
 
 
