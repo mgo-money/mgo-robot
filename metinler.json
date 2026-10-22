@@ -1694,7 +1694,8 @@
     "kapak": "KREDİ KARTI: SADECE ASGARİYİ ÖDERSEN *NE OLUR?*",
     "kapak_gorsel": [
       "credit card",
-      "credit cards"
+      "credit cards payment",
+      "credit card bills"
     ],
     "sahneler": [
       {

@@ -58,7 +58,7 @@ KAPAK_YASAK = {"shirtless", "naked", "nude", "bare", "chest", "sexy", "erotic", 
                "halloween", "costume", "blood", "gun", "weapon", "smoking", "alcohol", "beer", "wine", "drunk"}
 
 
-KAPAK_KONU_DISI = {"lantern", "lanterns", "lamp", "ornament", "ornaments", "decoration", "decorations",
+KAPAK_KONU_DISI = {"euro", "euros", "cent", "cents", "rupee", "yen", "pound", "lantern", "lanterns", "lamp", "ornament", "ornaments", "decoration", "decorations",
                    "festival", "christmas", "wedding", "livestock", "sheep", "lamb", "goat", "cow", "cattle",
                    "horse", "farm", "pasture", "meadow", "grass", "animal", "animals", "pet", "dog", "cat",
                    "bird", "fish", "insect", "butterfly", "flower", "flowers", "garden", "forest", "mountain",
@@ -242,8 +242,8 @@ def kapak_yap(kanal, metin, cikis, foto=None):
         aramalar = list(metin.get("kapak_gorsel") or [])
         if not aramalar:
             aramalar = varsayilan_gorsel(kanal)
-        for s in metin.get("sahneler", []):
-            aramalar += s.get("gorsel", [])[:1]
+            for s in metin.get("sahneler", []):
+                aramalar += s.get("gorsel", [])[:1]
         foto = pixabay_foto(aramalar[:4], os.path.join(KLASOR, "gecici_kapak.jpg")) if aramalar else None
     # Arka plan
     if foto and os.path.exists(foto):
