@@ -58,6 +58,36 @@ KAPAK_YASAK = {"shirtless", "naked", "nude", "bare", "chest", "sexy", "erotic", 
                "halloween", "costume", "blood", "gun", "weapon", "smoking", "alcohol", "beer", "wine", "drunk"}
 
 
+KAPAK_KONU_DISI = {"lantern", "lanterns", "lamp", "ornament", "ornaments", "decoration", "decorations",
+                   "festival", "christmas", "wedding", "livestock", "sheep", "lamb", "goat", "cow", "cattle",
+                   "horse", "farm", "pasture", "meadow", "grass", "animal", "animals", "pet", "dog", "cat",
+                   "bird", "fish", "insect", "butterfly", "flower", "flowers", "garden", "forest", "mountain",
+                   "waterfall", "beach", "sunset", "baby", "child", "children", "kids", "food", "cooking",
+                   "kitchen", "pizza", "burger", "coffee", "candle", "fireworks", "party", "celebration",
+                   "yoga", "gym", "temple", "mosque", "church", "buddha", "religion", "tradition"}
+_DOLGU = {"a", "an", "the", "of", "and", "on", "in", "with", "close", "up", "for", "to"}
+
+
+def _kok(k):
+    for ek in ("ies", "es", "s"):
+        if k.endswith(ek) and len(k) - len(ek) >= 3:
+            return k[:-len(ek)] + ("y" if ek == "ies" else "")
+    return k
+
+
+def _konu_uyar(arama, h):
+    """Gorselin etiketleri aramayla TAM KELIME olarak uyusmali; konu disi etiket varsa reddedilir."""
+    etiket = {_kok(k.strip()) for e in h.get("tags", "").lower().split(",") for k in e.split()}
+    sorgu = {_kok(k) for k in arama.lower().split()}
+    if (etiket & {_kok(x) for x in KAPAK_KONU_DISI}) - sorgu:
+        return False
+    kel = [_kok(k) for k in arama.lower().split() if k not in _DOLGU and len(k) >= 3]
+    if not kel:
+        return True
+    eslesen = sum(1 for k in kel if k in etiket)
+    return eslesen >= (len(kel) if len(kel) <= 2 else len(kel) - 1)
+
+
 def _uygun(h):
     etiket = {k.strip() for e in h.get("tags", "").lower().split(",") for k in e.split()}
     return not (etiket & KAPAK_YASAK)
@@ -150,7 +180,7 @@ def pixabay_foto(aramalar, hedef):
                     "min_width": 1000, "per_page": 20, "order": "popular"}, timeout=30).json().get("hits", [])
             except Exception:
                 hits = []
-            hits = [h for h in hits if _uygun(h)]
+            hits = [h for h in hits if _uygun(h) and _konu_uyar(arama, h)]
             ust = hits[:8]
             random.shuffle(ust)
             for h in ust[:3]:
@@ -186,7 +216,7 @@ def tarz(kanal):
 
 def varsayilan_gorsel(kanal):
     """Metinde kapak gorseli yoksa konuya notr, finans temali aramalar."""
-    return ["stock market chart screen", "gold bars", "money counting", "trader screens charts"]
+    return ["stock market chart screen", "gold bars", "money counting", "trader screens charts", "businessman suit", "bank building", "luxury house", "luxury car"]
 
 
 def _satirlara_bol(kelimeler, f, genislik, ciz):

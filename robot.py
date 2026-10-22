@@ -426,7 +426,15 @@ YASAK_ETIKETLER = {"bitcoin", "crypto", "cryptocurrency", "blockchain", "euro", 
                    "vaccine", "covid", "coronavirus", "virus", "syringe", "injection", "medical", "medicine",
                    "hospital", "pandemic", "mask", "snow", "winter", "cartoon", "animation", "animated",
                    "illustration", "anime", "drawing", "korea", "korean", "seoul", "chinese", "china",
-                   "makeup", "cosmetics", "lipstick", "military", "soldier", "war", "protest", "funeral"}
+                   "makeup", "cosmetics", "lipstick", "military", "soldier", "war", "protest", "funeral",
+                   # konu disi: hayvan, ciftlik, doga, dekor (asla finans konusu degil)
+                   "livestock", "sheep", "lamb", "lambs", "goat", "cow", "cattle", "horse", "pig", "chicken",
+                   "farm", "farmland", "pasture", "meadow", "grazing", "grass", "animal", "animals", "pet",
+                   "dog", "cat", "puppy", "kitten", "bird", "fish", "insect", "butterfly", "flower", "flowers",
+                   "garden", "forest", "mountain", "waterfall", "beach", "sunset", "lantern", "lanterns",
+                   "lamp", "ornament", "ornaments", "decoration", "decorations", "festival", "christmas",
+                   "wedding", "baby", "child", "children", "kids", "cooking", "food", "kitchen", "pizza",
+                   "burger", "coffee", "candle", "fireworks", "party", "celebration", "yoga", "gym"}
 
 
 def kare_parlakliklari(video_yolu, saniyeler):
@@ -451,13 +459,21 @@ def video_parlakligi(yol):
 _DOLGU = {"a", "an", "the", "of", "and", "on", "in", "with", "close", "up", "for", "to"}
 
 
+def _kok(k):
+    for ek in ("ies", "es", "s"):
+        if k.endswith(ek) and len(k) - len(ek) >= 3:
+            return k[:-len(ek)] + ("y" if ek == "ies" else "")
+    return k
+
+
 def etiket_uyar(arama, etiketler):
-    """Arama kelimelerinin etiketlerde gercekten gecip gecmedigini kontrol eder."""
+    """Arama kelimelerinin etiketlerde TAM KELIME olarak gecip gecmedigini kontrol eder.
+    (Eskiden 'stock' kelimesi 'livestock' icinde de eslesiyordu -> otlayan kuzu videosu.)"""
     kelimeler = [k for k in arama.lower().split() if k not in _DOLGU and len(k) >= 3]
     if not kelimeler:
         return True
-    metin = etiketler.lower()
-    eslesen = sum(1 for k in kelimeler if k[:5] in metin)
+    etiket_kelimeleri = {_kok(t) for e in etiketler.lower().split(",") for t in e.split()}
+    eslesen = sum(1 for k in kelimeler if _kok(k) in etiket_kelimeleri)
     gereken = len(kelimeler) if len(kelimeler) <= 2 else len(kelimeler) - 1
     return eslesen >= gereken
 
@@ -1047,7 +1063,7 @@ def video_yap(kanal_kodu, metin, ses_yolu, hiza, video_yolu):
             parca_sureleri.append(y - x)
         bulunan = [k for k in sahne_klipleri if k]
         if not bulunan:  # hic bulunamazsa genel bir finans gorseli
-            for genel in ["businessman laptop", "stock market chart", "modern office", "money counting"]:
+            for genel in ["businessman laptop", "stock market chart", "modern office", "money counting", "businessmen handshake", "bank building", "office workers", "city skyscrapers", "luxury car", "credit card payment"]:
                 k = arka_plan_bul(genel, sure, bu_videoda)
                 if k:
                     bulunan = [k]
