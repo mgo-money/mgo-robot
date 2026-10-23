@@ -9,9 +9,12 @@ import robot
 anahtar = robot.pixabay_anahtari()
 metinler = json.load(open("metinler.json", encoding="utf-8"))
 sahne_aramalari = []
+SADECE = [x for x in os.environ.get("SADECE", "").split(",") if x]
 for m in metinler:
     if m.get("yapildi"):
         continue  # sadece siradaki (henuz yapilmamis) metinler
+    if SADECE and f"{m['kanal']}_{m['id']}" not in SADECE:
+        continue
     for s in m["sahneler"]:
         g = s.get("gorsel") or []
         if isinstance(g, str):
@@ -21,12 +24,12 @@ for m in metinler:
 
 
 def say(tur, a):
-    time.sleep(0.8)  # Pixabay: dakikada 100 istek
+    time.sleep(1.5)  # Pixabay: dakikada 100 istek
     return robot._pixabay_ara(tur, a, anahtar)
 
 
 def video_var(a):
-    time.sleep(0.8)
+    time.sleep(1.5)
     return len(robot._video_adaylari(a, anahtar, set()))
 
 

@@ -1,6 +1,10 @@
 name: Gorsel olcum
 on:
   workflow_dispatch:
+    inputs:
+      sadece:
+        description: "bos = hepsi, ya da money_023,finans_023"
+        default: ""
 permissions:
   contents: write
 concurrency: gorsel-olcum
@@ -19,6 +23,7 @@ jobs:
       - name: Olc
         env:
           PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          SADECE: ${{ github.event.inputs.sadece || '' }}
         run: |
           printf '%s' "$PIXABAY_KEY" > pixabay.txt
           python gorsel_olcum.py
