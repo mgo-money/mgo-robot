@@ -2,6 +2,9 @@ name: Gorsel olcum
 on:
   workflow_dispatch:
     inputs:
+      tani:
+        description: "tani icin aramalar (virgullu), bos = normal olcum"
+        default: ""
       sadece:
         description: "bos = hepsi, ya da money_023,finans_023"
         default: ""
@@ -24,13 +27,14 @@ jobs:
         env:
           PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
           SADECE: ${{ github.event.inputs.sadece || '' }}
+          ARAMALAR: ${{ github.event.inputs.tani || '' }}
         run: |
           printf '%s' "$PIXABAY_KEY" > pixabay.txt
-          python gorsel_olcum.py
+          if [ -n "$ARAMALAR" ]; then python gorsel_tani.py; else python gorsel_olcum.py; fi
           rm -f pixabay.txt
       - name: Kaydet
         run: |
           git config user.name "MGO Robot"
           git config user.email "robot@users.noreply.github.com"
-          git add gorsel_olcum.txt
+          git add gorsel_olcum.txt gorsel_tani.txt 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "gorsel olcum" && git pull --rebase -X theirs && git push)
