@@ -1,13 +1,8 @@
-Sahne sayisi: 29
-Eski yontem video bulan: 15
-Yeni yontem video bulan: 24
+Sahne sayisi: 18
+Eski yontem video bulan: 9
+Yeni yontem video bulan: 13
 Hala fotografa dusen: 5
 
-finans_024 ['money banknotes', 'wallet cash'] eski=video yeni=video: money banknotes
-finans_024 ['supermarket shelves', 'shopping cart'] eski=FOTO yeni=video: shopping cart
-finans_024 ['supermarket', 'grocery basket'] eski=video yeni=video: supermarket
-finans_024 ['open wallet', 'coins'] eski=FOTO yeni=video: coins
-finans_024 ['shopping receipt', 'coins stack'] eski=FOTO yeni=video: coins money
 finans_023 ['bank building', 'atm machine'] eski=video yeni=video: bank building
 finans_023 ['bank vault', 'loan contract'] eski=FOTO yeni=FOTO
 finans_023 ['money counting', 'coins stack'] eski=video yeni=video: money counting
@@ -26,9 +21,3 @@ money_023 ['stock chart down', 'trader screens'] eski=FOTO yeni=FOTO
 money_023 ['stock chart'] eski=FOTO yeni=FOTO
 money_023 ['stock chart growth', 'stock market graph'] eski=FOTO yeni=FOTO
 money_023 ['chess king', 'thinking businessman'] eski=video yeni=video: chess king
-money_024 ['stock market crash', 'red stock chart'] eski=FOTO yeni=video: market decline chart
-money_024 ['power lines', 'energy plant'] eski=video yeni=video: power lines
-money_024 ['paperwork office', 'calculator'] eski=video yeni=video: paperwork office
-money_024 ['bills paperwork', 'office documents'] eski=FOTO yeni=video: office documents
-money_024 ['empty office', 'stock chart down'] eski=video yeni=video: empty office
-money_024 ['chess king', 'thinking businessman'] eski=video yeni=video: chess king
