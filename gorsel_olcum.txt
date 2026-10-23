@@ -1,7 +1,7 @@
 Sahne sayisi: 18
-Eski yontem video bulan: 9
-Yeni yontem video bulan: 13
-Hala fotografa dusen: 5
+Eski yontem video bulan: 13
+Yeni yontem video bulan: 17
+Hala fotografa dusen: 1
 
 finans_023 ['bank building', 'atm machine'] eski=video yeni=video: bank building
 finans_023 ['bank vault', 'loan contract'] eski=FOTO yeni=FOTO
@@ -13,11 +13,11 @@ finans_020 ['paycheck cash', 'wallet cash'] eski=FOTO yeni=video: wallet cash
 finans_020 ['supermarket shelves', 'shopping cart'] eski=FOTO yeni=video: shopping cart
 finans_020 ['calculator money', 'shopping receipt'] eski=video yeni=video: calculator money
 finans_020 ['open wallet', 'coins'] eski=FOTO yeni=video: coins
-finans_020 ['shopping bags', 'takeout food'] eski=FOTO yeni=FOTO
+finans_020 ['shopping bags', 'takeout food'] eski=FOTO yeni=video: shopping mall
 finans_020 ['chess king', 'thinking businessman'] eski=video yeni=video: chess king
-money_023 ['stock market crash', 'red stock chart'] eski=FOTO yeni=video: market decline chart
+money_023 ['stock market crash', 'red stock chart'] eski=video yeni=video: stock market crash
 money_023 ['bank building', 'stock exchange trading floor'] eski=video yeni=video: bank building
-money_023 ['stock chart down', 'trader screens'] eski=FOTO yeni=FOTO
-money_023 ['stock chart'] eski=FOTO yeni=FOTO
-money_023 ['stock chart growth', 'stock market graph'] eski=FOTO yeni=FOTO
+money_023 ['stock chart down', 'trader screens'] eski=video yeni=video: stock chart down
+money_023 ['stock chart'] eski=video yeni=video: stock chart
+money_023 ['stock chart growth', 'stock market graph'] eski=video yeni=video: stock chart growth
 money_023 ['chess king', 'thinking businessman'] eski=video yeni=video: chess king
