@@ -1751,6 +1751,85 @@
     "yapildi": true
   },
   {
+    "id": "025",
+    "kanal": "finans",
+    "muzik": "gerilim",
+    "baslik": "Maaşın Artıyor Ama Neden Her Yıl Fakirleşiyorsun? #shorts",
+    "aciklama": "Maaşına zam gelse bile neden her yıl daha az şey alabildiğini 50 bin liralık basit bir örnekle anlatıyoruz.",
+    "etiketler": [
+      "maaş",
+      "zam",
+      "enflasyon",
+      "alım gücü",
+      "para dersi"
+    ],
+    "kapak": "MAAŞIN ARTIYOR AMA *FAKİRLEŞİYORSUN*",
+    "kapak_gorsel": [
+      "wallet cash",
+      "money counting"
+    ],
+    "sahneler": [
+      {
+        "ekran": "Maaşın *%30* arttı",
+        "konusma": "Maaşın yüzde 30 arttı. Ama sen fakirleştin.",
+        "gorsel": [
+          "paycheck cash",
+          "wallet cash"
+        ]
+      },
+      {
+        "ekran": "ÖRNEK: *50.000* → *65.000* TL",
+        "konusma": "Diyelim ki maaşın 50 binden 65 bine çıktı.",
+        "gorsel": [
+          "money counting",
+          "cash bills hands"
+        ]
+      },
+      {
+        "ekran": "Market ve kira *%40* arttı",
+        "konusma": "Ama market ve kira yüzde 40 arttı.",
+        "gorsel": [
+          "supermarket shelves",
+          "shopping cart"
+        ]
+      },
+      {
+        "ekran": "Dün *50.000* TL, bugün *70.000* TL",
+        "konusma": "Dün 50 bin liraya aldığın her şey, bugün 70 bin lira.",
+        "gorsel": [
+          "calculator money",
+          "shopping receipt"
+        ]
+      },
+      {
+        "ekran": "Rakam *büyüyor*, cep *küçülüyor*",
+        "konusma": "Rakam büyüyor, ama cebin her ay 5 bin lira küçülüyor.",
+        "gorsel": [
+          "empty wallet",
+          "coins"
+        ]
+      },
+      {
+        "ekran": "Herkes geride *kalmıyor*",
+        "konusma": "Ama herkes geride kalmıyor. Fark, parayı nasıl yönettiğinde.",
+        "gorsel": [
+          "businessman thinking",
+          "bank interior"
+        ]
+      }
+    ],
+    "takip": {
+      "ekran": "MGO Finans'a *abone ol*",
+      "konusma": "Nasıl yönetildiğini anlamak istersen, MGO Finans'a abone ol.",
+      "gorsel": [
+        "city skyscrapers",
+        "stock chart"
+      ]
+    },
+    "uzun_aciklama": "Maaşına zam geldiğinde cebine giren rakam büyür. Ama asıl soru şu: o rakamla ne alabiliyorsun?\n\nÖrnek: maaşın 50 bin liradan 65 bin liraya çıktı, yani yüzde 30 zam aldın. Aynı dönemde market, kira ve ulaşım gibi harcamaların yüzde 40 arttı. Eskiden 50 bin liraya aldığın her şey artık 70 bin lira ediyor.\n\nYani maaşın 15 bin lira büyüdü, ama harcamaların 20 bin lira büyüdü. Aradaki fark her ay 5 bin lira. Rakam büyüyor, alım gücün küçülüyor. Bu örnekteki rakamlar varsayımdır, gerçek tutarlar kişiden kişiye ve zamana göre değişir.\n\nHerkes bu fark yüzünden geride kalmaz. Parayı nasıl yönettiğin, zammın gerçek değerini belirler. Bu kanalda parayı her gün kısa ve basit anlatıyoruz. MGO Finans'a abone olarak devamını kaçırma.",
+    "yapildi": false
+  },
+  {
     "id": "024",
     "kanal": "finans",
     "muzik": "merak",
@@ -1889,77 +1968,6 @@
       }
     ],
     "uzun_aciklama": "Bankaya yatırdığın para, bir kasada senin adına beklemez.\n\nBanka mevduatın büyük bölümünü kredi olarak başkalarına verir. Nakit olarak yalnızca küçük bir kısmı elinde tutar. Bu, bankacılığın temel mantığıdır.\n\nHerkes aynı anda parasını isterse nakit yetmeyebilir. Buna bankaya hücum denir. Tarihte pek çok banka krizi böyle başlamıştır.\n\nBu yüzden Türkiye'de TMSF, mevduata belirli bir limite kadar güvence verir. Güncel limiti TMSF'nin sitesinden kontrol edebilirsin.\n\nBu video eğitim amaçlıdır, yatırım tavsiyesi değildir.",
-    "yapildi": false
-  },
-  {
-    "id": "020",
-    "kanal": "finans",
-    "muzik": "merak",
-    "baslik": "Maaşına Zam Gelince Neden Zenginleşmiyorsun? #shorts",
-    "aciklama": "Maaşa zam gelir ama cebe bir şey kalmaz. Zam ile fiyat artışı arasındaki farkı ve alım gücünün nasıl eridiğini basitçe anlatıyoruz.",
-    "etiketler": [
-      "maaş",
-      "zam",
-      "enflasyon",
-      "alım gücü",
-      "para"
-    ],
-    "kapak": "ZAM GELDİ AMA *NEDEN ZENGİN OLMADIN?*",
-    "kapak_gorsel": [
-      "paycheck cash",
-      "wallet cash"
-    ],
-    "sahneler": [
-      {
-        "ekran": "Zam geldi, *cep* aynı",
-        "konusma": "Maaşına zam geldi ama cebinde hiçbir şey değişmedi. Neden?",
-        "gorsel": [
-          "paycheck cash",
-          "wallet cash"
-        ]
-      },
-      {
-        "ekran": "Fiyatlar da *yükseldi*",
-        "konusma": "Çünkü fiyatlar da aynı dönemde yükseldi.",
-        "gorsel": [
-          "supermarket shelves",
-          "shopping cart"
-        ]
-      },
-      {
-        "ekran": "ÖRNEK: maaş *%30*, fiyat *%40*",
-        "konusma": "Diyelim ki maaşın yüzde otuz arttı, market ve kira yüzde kırk arttı.",
-        "gorsel": [
-          "calculator money",
-          "shopping receipt"
-        ]
-      },
-      {
-        "ekran": "Maaş *büyüdü*, güç *küçüldü*",
-        "konusma": "O zaman maaşın büyümüş gibi görünür ama alım gücün düşer.",
-        "gorsel": [
-          "open wallet",
-          "coins"
-        ]
-      },
-      {
-        "ekran": "Harcama da *artar*",
-        "konusma": "Üstüne genelde harcamalar da zamla birlikte sessizce artar.",
-        "gorsel": [
-          "shopping bags",
-          "takeout food"
-        ]
-      },
-      {
-        "ekran": "Zam = *geride kalmamak*",
-        "konusma": "Yani zam, çoğu zaman zenginleşmek değil, geride kalmamak demektir.",
-        "gorsel": [
-          "chess king",
-          "thinking businessman"
-        ]
-      }
-    ],
-    "uzun_aciklama": "Maaşına zam geldi ama ay sonunda cebinde değişen bir şey yok. Bunun nedeni genelde basit bir hesap.\n\nMaaş yüzde otuz artarken market, kira ve faturalar yüzde kırk artıyorsa, rakam büyür ama alım gücü küçülür.\n\nÜstüne zamla birlikte harcamalar da çoğu zaman sessizce artar. Daha pahalı bir ev, daha sık dışarıda yemek, küçük yükseltmeler derken fark kaybolur.\n\nÖnemli olan maaşın kaç lira olduğu değil, o parayla ne alabildiğindir. Zam, fiyatların gerisinde kalıyorsa zenginleşme değil, yerinde sayma demektir.\n\nBu video eğitim amaçlıdır, yatırım tavsiyesi değildir.",
     "yapildi": false
   },
   {
@@ -2179,6 +2187,85 @@
     ],
     "uzun_aciklama": "You get a raise. A few months later you're saving the same amount as before, or less. There's a name for that: lifestyle inflation.\n\nIt's when spending rises quietly with income: a bigger apartment, a nicer car, more takeout. Each upgrade feels small.\n\nTogether they swallow the raise. Your paycheck grows, but the gap between what you earn and what you spend stays the same.\n\nThat gap is what builds wealth, not the salary itself. Raises also arrive after taxes, so they can feel smaller than expected.\n\nOne idea: decide before the raise hits, and send half of it to savings automatically.\n\nThe other half is yours to enjoy. The goal isn't to never upgrade, it's to upgrade on purpose. This is education, not financial advice.",
     "yapildi": true
+  },
+  {
+    "id": "025",
+    "kanal": "money",
+    "muzik": "merak",
+    "baslik": "Would You Take $1 Million or a Penny That Doubles for 30 Days? #shorts",
+    "aciklama": "One million dollars today, or a penny that doubles every day for 30 days? The answer shows how compounding works.",
+    "etiketler": [
+      "compound interest",
+      "doubling",
+      "investing basics",
+      "money math",
+      "penny"
+    ],
+    "kapak": "$1 MILLION OR A *PENNY*?",
+    "kapak_gorsel": [
+      "coins stack",
+      "penny coin"
+    ],
+    "sahneler": [
+      {
+        "ekran": "$1 MILLION or a *penny*?",
+        "konusma": "Would you take one million dollars today, or a penny that doubles every day for thirty days?",
+        "gorsel": [
+          "coins stack",
+          "piggy bank"
+        ]
+      },
+      {
+        "ekran": "Day *10*: $5",
+        "konusma": "On day ten, your penny is worth just five dollars.",
+        "gorsel": [
+          "money counting",
+          "coins"
+        ]
+      },
+      {
+        "ekran": "Day *20*: $5,243",
+        "konusma": "On day twenty, it's about five thousand dollars.",
+        "gorsel": [
+          "dollar bills",
+          "cash bills hands"
+        ]
+      },
+      {
+        "ekran": "Day *30*: $5.4 *MILLION*",
+        "konusma": "But on day thirty, that single day is worth over five million dollars.",
+        "gorsel": [
+          "stock chart growth",
+          "rising chart"
+        ]
+      },
+      {
+        "ekran": "All 30 days: *$10.7M*",
+        "konusma": "Add up all thirty days, and the penny pays over ten million dollars.",
+        "gorsel": [
+          "gold coins",
+          "skyscrapers city"
+        ]
+      },
+      {
+        "ekran": "Growth builds on *itself*",
+        "konusma": "That's compounding: growth that keeps building on its own growth.",
+        "gorsel": [
+          "businessman thinking",
+          "laptop work"
+        ]
+      }
+    ],
+    "takip": {
+      "ekran": "Follow *MGO Money*",
+      "konusma": "Want to understand how money grows? Follow MGO Money.",
+      "gorsel": [
+        "bank building",
+        "stock chart"
+      ]
+    },
+    "uzun_aciklama": "Here's a famous money puzzle: would you take one million dollars today, or a single penny that doubles in value every day for thirty days?\n\nMost people pick the million. But start with one cent on day one and keep doubling. On day ten you have about five dollars. On day twenty, about five thousand. On day thirty, that single day is worth more than five million dollars.\n\nAdd up all thirty days and the total passes ten million dollars. The math: one cent doubled twenty-nine times is $5,368,709.12 on the last day, and every day before it adds up to the rest.\n\nThat's the power of compounding: growth that keeps building on its own growth. It rewards time more than size. Follow MGO Money to understand money in under a minute.",
+    "yapildi": false
   },
   {
     "id": "023",

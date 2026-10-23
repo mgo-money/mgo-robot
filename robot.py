@@ -5,6 +5,7 @@
 # Format: arka plan videolari + hareketli yazilar + sayaclar + gercek fiyat grafikleri + altyazi
 
 import base64
+import datetime as dt
 import json
 import os
 import subprocess
@@ -1358,6 +1359,37 @@ def ses_testi():
             mesaj(f"HATA {d['ad']}: {e}")
 
 
+# Abone ol cagrisi: bir gun VAR, bir gun YOK (Mustafa karari 2026-10-23; ilk cagrili gun cumartesi 2026-10-24).
+# Cagri sahnesi metinde "takip" alaninda varsa o kullanilir, yoksa kanalin varsayilani.
+TAKIP_ILK_GUN = dt.date(2026, 10, 24)
+VARSAYILAN_TAKIP = {
+    "finans": {"ekran": "MGO Finans'a *abone ol*", "konusma": "Daha fazlası için MGO Finans'a abone ol.",
+               "gorsel": ["city skyscrapers", "stock chart"]},
+    "money": {"ekran": "Follow *MGO Money*", "konusma": "For more, follow MGO Money.",
+              "gorsel": ["bank building", "stock chart"]},
+}
+
+
+def takip_cagrisi_var(bugun=None):
+    zorla = os.environ.get("TAKIP", "").strip()
+    if zorla in ("0", "1"):
+        return zorla == "1"
+    bugun = bugun or dt.datetime.now(dt.timezone(dt.timedelta(hours=3))).date()
+    return (bugun - TAKIP_ILK_GUN).days % 2 == 0
+
+
+def takip_ekle(kanal_kodu, metin, bugun=None):
+    """Cagrili gunlerde videonun sonuna abone ol sahnesi ekler (metinler.json'a dokunmaz)."""
+    if not takip_cagrisi_var(bugun):
+        return metin
+    sahne = metin.get("takip") or VARSAYILAN_TAKIP.get(kanal_kodu)
+    if not sahne:
+        return metin
+    yeni = dict(metin)
+    yeni["sahneler"] = list(metin["sahneler"]) + [sahne]
+    return yeni
+
+
 def main():
     if len(sys.argv) >= 2 and sys.argv[1] == "grafik":
         if os.path.exists(os.path.join(KLASOR, "youtube_gorevi.json")):
@@ -1383,7 +1415,8 @@ def main():
     if sira is None:
         mesaj(f"{kanal_kodu} icin hazir metin kalmadi. Claude'dan yeni metin iste.")
         sys.exit(0)
-    metin = metinler[sira]
+    metin = takip_ekle(kanal_kodu, metinler[sira])
+    mesaj("Abone ol cagrisi: " + ("VAR" if len(metin["sahneler"]) > len(metinler[sira]["sahneler"]) else "YOK"))
     baslangic = time.time()
 
     mesaj(f"Video hazirlaniyor: {metin['baslik']}")
