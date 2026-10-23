@@ -478,9 +478,18 @@ def etiket_uyar(arama, etiketler):
     return eslesen >= gereken
 
 
+# Grafik/borsa aramalarinda grafik videolari neredeyse hep "bitcoin/crypto" etiketli gelir; goruntu yine bir grafiktir
+GRAFIK_KELIMELERI = {"chart", "charts", "graph", "graphs", "candlestick", "trading", "trader", "stock", "market"}
+GRAFIKTE_SERBEST = {"bitcoin", "crypto", "cryptocurrency", "blockchain"}
+
+
 def _yasakli(arama, etiketler):
     kelimeler = {k for e in etiketler.lower().split(",") for k in e.split()}
-    return bool((kelimeler & YASAK_ETIKETLER) - set(arama.lower().split()))
+    arama_kelimeleri = set(arama.lower().split())
+    yasak = YASAK_ETIKETLER
+    if arama_kelimeleri & GRAFIK_KELIMELERI:
+        yasak = yasak - GRAFIKTE_SERBEST
+    return bool((kelimeler & yasak) - arama_kelimeleri)
 
 
 def _pixabay_ara(tur, arama, anahtar, sayfa=1):
@@ -588,6 +597,11 @@ SINONIM = {
     "office workers": ["office team", "business team office", "people working office"],
     "city skyscrapers": ["skyscrapers", "city skyline", "downtown buildings"],
     "money": ["cash", "banknotes", "dollar bills"],
+    "shopping bags": ["shopping mall", "people shopping", "shopping center"],
+    "stock chart down": ["stock market crash", "falling chart", "market decline chart"],
+    "stock chart growth": ["stock market growth", "rising chart", "growth chart"],
+    "red stock chart": ["falling chart", "market decline chart"],
+    "loan contract": ["contract signing", "signing documents", "paperwork signing"],
 }
 
 
