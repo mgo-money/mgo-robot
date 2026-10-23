@@ -24,14 +24,23 @@ def mesaj(y):
     print(("::notice::" if onemli and os.environ.get("GITHUB_ACTIONS") else "") + ">> " + y, flush=True)
 
 
-def _yeniden_ac(kanal):
+def _yuklenmisleri_kapat(kanal):
+    """YouTube'a zaten yuklenmis metinleri 'yapildi' yapar: ayni konu bir daha hazirlanmaz."""
+    ids = {os.path.splitext(x["video"])[0].split("_", 1)[-1]
+           for x in json_oku("yuklenenler.json", []) or []
+           if x.get("kanal") == kanal and x.get("youtube_id") and x.get("video")}
     yol = os.path.join(KLASOR, "metinler.json")
     with open(yol, encoding="utf-8") as f:
         m = json.load(f)
-    son = [e for e in m if e["kanal"] == kanal and e.get("yapildi")][-1]
-    son["yapildi"] = False
-    with open(yol, "w", encoding="utf-8") as f:
-        json.dump(m, f, ensure_ascii=False, indent=2)
+    degisti = False
+    for e in m:
+        if e["kanal"] == kanal and e["id"] in ids and not e.get("yapildi"):
+            e["yapildi"] = True
+            degisti = True
+            mesaj(f"{kanal}: {e['id']} zaten YouTube'da, tekrar yapilmayacak")
+    if degisti:
+        with open(yol, "w", encoding="utf-8") as f:
+            json.dump(m, f, ensure_ascii=False, indent=2)
 
 
 def ayni_metni_ac(kanal, video):
@@ -52,6 +61,7 @@ def ayni_metni_ac(kanal, video):
 
 
 def video_yap(kanal, deneme=2, uyariyi_kabul=False):
+    _yuklenmisleri_kapat(kanal)
     for i in range(deneme):
         once = {p: os.path.getmtime(p) for p in glob.glob(os.path.join(KLASOR, "videolar", f"{kanal}_*.mp4"))}
         r = subprocess.run([sys.executable, os.path.join(KLASOR, "robot.py"), kanal], capture_output=True, text=True)
@@ -66,11 +76,12 @@ def video_yap(kanal, deneme=2, uyariyi_kabul=False):
             return None
         if "KALITE UYARISI" not in r.stdout or (uyariyi_kabul and i == deneme - 1):
             return os.path.basename(sorted(yeni)[-1])
+        # Sadece AZ ONCE yapilan metni geri ac (listedeki son 'yapildi' degil: o baska, yuklenmis bir konu olabilir)
         if i < deneme - 1:
             mesaj(f"{kanal}: kalite uyarisi, farkli goruntulerle tekrar deneniyor")
-            _yeniden_ac(kanal)
+            ayni_metni_ac(kanal, os.path.basename(sorted(yeni)[-1]))
     mesaj(f"{kanal}: kalite uyarisi devam ediyor, yuklenmeyecek (metin bir sonraki deneme icin geri acildi)")
-    _yeniden_ac(kanal)
+    ayni_metni_ac(kanal, os.path.basename(sorted(yeni)[-1]))
     return None
 
 
