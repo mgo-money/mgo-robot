@@ -483,19 +483,23 @@ def _yasakli(arama, etiketler):
     return bool((kelimeler & YASAK_ETIKETLER) - set(arama.lower().split()))
 
 
-def _pixabay_ara(tur, arama, anahtar):
-    anahtar_kelime = (tur, arama)
+def _pixabay_ara(tur, arama, anahtar, sayfa=1):
+    anahtar_kelime = (tur, arama, sayfa)
     if anahtar_kelime in _ARAMA_ONBELLEK:
         return _ARAMA_ONBELLEK[anahtar_kelime]
     if tur == "video":
         url = "https://pixabay.com/api/videos/"
-        params = {"key": anahtar, "q": arama, "per_page": 50, "safesearch": "true", "video_type": "film"}
+        params = {"key": anahtar, "q": arama, "per_page": 50, "safesearch": "true", "video_type": "film",
+                  "page": sayfa}
     else:
         url = "https://pixabay.com/api/"
         params = {"key": anahtar, "q": arama, "per_page": 50, "safesearch": "true", "image_type": "photo",
-                  "min_width": 1000}
+                  "min_width": 1000, "page": sayfa}
     try:
         yanit = requests.get(url, params=params, timeout=30)
+        if yanit.status_code == 429:  # dakikalik istek siniri: biraz bekleyip bir kez daha dene
+            time.sleep(35)
+            yanit = requests.get(url, params=params, timeout=30)
         if yanit.status_code != 200:
             _gunluk_kayit(f"pixabay {tur} '{arama}': {yanit.status_code} {yanit.text[:200]}")
             return []
@@ -543,18 +547,119 @@ def foto_parlakligi(yol):
         return None
 
 
-def arka_plan_bul(arama, gerekli_sure, bu_videoda):
-    """Arama tam haliyle bulunamazsa kelime azaltilarak (en az 2 kelime) tekrar denenir."""
-    kelimeler = arama.split()
-    denenecek = [arama] + [" ".join(kelimeler[:n]) for n in range(len(kelimeler) - 1, 1, -1)]
-    for a in denenecek:
-        k = _arka_plan_bul(a, gerekli_sure, bu_videoda)
+# Bir arama tutmazsa denenecek, ayni konuya uyan alternatif aramalar (gorsel havuzunu genisletir)
+SINONIM = {
+    "gold bars": ["gold bullion", "gold ingots", "gold bar stack"],
+    "gold coins": ["gold coin", "golden coins money"],
+    "gold bullion": ["gold bars", "gold ingots"],
+    "money counting": ["counting cash", "cash bills hands", "counting banknotes"],
+    "dollar bills": ["dollar banknotes", "us dollars cash", "money dollars"],
+    "stock chart": ["stock market graph", "trading graph screen", "financial chart"],
+    "stock chart screen": ["stock market graph", "trading screen"],
+    "trading charts": ["trading screen", "stock market screen", "candlestick chart"],
+    "trader screens": ["trading screen", "trader monitors", "stock trading desk"],
+    "stock market crash": ["falling chart", "stock market red", "market decline chart"],
+    "falling chart": ["stock market crash", "market decline chart"],
+    "businessman thinking": ["thoughtful businessman", "man thinking office", "businessman worried"],
+    "thinking businessman": ["thoughtful businessman", "man thinking office", "businessman worried"],
+    "businessman": ["man in suit", "executive office", "business meeting"],
+    "laptop work": ["working laptop", "typing laptop", "office laptop"],
+    "supermarket aisle": ["supermarket shelves", "grocery store", "supermarket shopping"],
+    "shopping cart groceries": ["grocery shopping", "supermarket cart", "shopping cart supermarket"],
+    "grocery shopping": ["supermarket shopping", "grocery store"],
+    "shopping cart": ["supermarket cart", "shopping trolley"],
+    "calculator money": ["calculator finance", "calculating budget", "calculator coins"],
+    "calculator": ["calculating numbers", "calculator desk"],
+    "coins stack": ["stack of coins", "coin stacks", "coins money"],
+    "piggy bank": ["piggy bank savings", "saving money coins"],
+    "handshake": ["business handshake", "handshake deal", "businessmen handshake"],
+    "bank vault": ["vault door", "safe deposit", "bank safe"],
+    "city skyline night": ["city skyline", "skyscrapers city", "city lights skyline"],
+    "chess king": ["chess strategy", "chess pieces", "chess board"],
+    "credit card": ["credit card payment", "card payment", "paying credit card"],
+    "bank building": ["bank", "financial district", "bank exterior"],
+    "salary": ["paycheck", "receiving salary cash", "counting money"],
+    "inflation": ["rising prices", "grocery prices", "price tags"],
+    "taxes": ["tax paperwork", "tax form calculator"],
+    "investing": ["investor chart", "stock market investing"],
+    "wallet": ["empty wallet", "wallet money", "wallet cash"],
+    "luxury car": ["sports car", "expensive car", "luxury sedan"],
+    "luxury house": ["luxury villa", "modern mansion", "luxury home"],
+    "office workers": ["office team", "business team office", "people working office"],
+    "city skyscrapers": ["skyscrapers", "city skyline", "downtown buildings"],
+    "money": ["cash", "banknotes", "dollar bills"],
+}
+
+
+def sinonimler(arama):
+    q = f" {arama.lower().strip()} "
+    sonuc = []
+    for anahtar, alts in SINONIM.items():
+        if f" {anahtar} " in q:
+            for a in alts:
+                if a not in sonuc:
+                    sonuc.append(a)
+    return sonuc
+
+
+def arama_katmanlari(aramalar):
+    """Sirayla denenecek aramalar: 1) sahnenin kendi aramalari, 2) ayni konuya uyan alternatifler,
+    3) kelime azaltilmis (en az 2 kelime) hali. Konudan sapma artar, o yuzden en sona."""
+    if isinstance(aramalar, str):
+        aramalar = [aramalar]
+    aramalar = [a for a in aramalar if a]
+    sonuc = []
+
+    def ekle(a):
+        if a and a not in sonuc:
+            sonuc.append(a)
+    for a in aramalar:
+        ekle(a)
+    for a in aramalar:
+        for sn in sinonimler(a):
+            ekle(sn)
+    for a in aramalar:
+        k = a.split()
+        for n in range(len(k) - 1, 1, -1):
+            ekle(" ".join(k[:n]))
+    return sonuc
+
+
+def arka_plan_bul_liste(aramalar, gerekli_sure, bu_videoda):
+    """Once TUM aramalarda hareketli video, olmazsa fotograf. (Eskiden ilk aramanin fotografi,
+    ikinci aramanin videosundan once geliyordu -> gereksiz yere hareketsiz goruntu.)"""
+    katmanlar = arama_katmanlari(aramalar)
+    for a in katmanlar:
+        k = _arka_plan_bul(a, gerekli_sure, bu_videoda, "video")
+        if k:
+            return k
+    for a in katmanlar:
+        k = _arka_plan_bul(a, gerekli_sure, bu_videoda, "foto")
         if k:
             return k
     return None
 
 
-def _arka_plan_bul(arama, gerekli_sure, bu_videoda):
+def arka_plan_bul(arama, gerekli_sure, bu_videoda):
+    """Tek aramayla (genel yedek gorseller icin) video, yoksa foto."""
+    return arka_plan_bul_liste([arama], gerekli_sure, bu_videoda)
+
+
+def _video_adaylari(arama, anahtar, bu_videoda):
+    """Etiketi uyan, yasakli etiketi olmayan videolar. Az cikarsa 2. sayfaya da bakilir."""
+    adaylar = []
+    for sayfa in (1, 2):
+        for h in _pixabay_ara("video", arama, anahtar, sayfa):
+            if (etiket_uyar(arama, h.get("tags", "")) and not _yasakli(arama, h.get("tags", ""))
+                    and h["id"] not in _KOTU_VIDEOLAR and h["id"] not in bu_videoda
+                    and h["id"] not in {a["id"] for a in adaylar}):
+                adaylar.append(h)
+        if len(adaylar) >= 4:
+            break
+    return adaylar
+
+
+def _arka_plan_bul(arama, gerekli_sure, bu_videoda, mod="her_ikisi"):
     """Konuya uygun arka plan: once etiketi eslesen video, yoksa hareketlendirilmis fotograf."""
     anahtar = pixabay_anahtari()
     if not anahtar or not arama:
@@ -564,9 +669,7 @@ def _arka_plan_bul(arama, gerekli_sure, bu_videoda):
     eski = _kullanilanlar()
 
     # 1) Video
-    videolar = [h for h in _pixabay_ara("video", arama, anahtar)
-                if etiket_uyar(arama, h.get("tags", "")) and not _yasakli(arama, h.get("tags", ""))
-                and h["id"] not in _KOTU_VIDEOLAR and h["id"] not in bu_videoda]
+    videolar = _video_adaylari(arama, anahtar, bu_videoda) if mod in ("video", "her_ikisi") else []
     videolar.sort(key=lambda h: (h["id"] in eski, -(h.get("downloads", 0) + 20 * h.get("likes", 0))))
     for h in videolar[:5]:
         secim = None
@@ -593,6 +696,8 @@ def _arka_plan_bul(arama, gerekli_sure, bu_videoda):
             _gunluk_kayit(f"pixabay video indirme {h['id']}: {e}")
 
     # 2) Fotograf (hareketlendirilmis)
+    if mod == "video":
+        return None
     fotolar = [h for h in _pixabay_ara("foto", arama, anahtar)
                if etiket_uyar(arama, h.get("tags", "")) and not _yasakli(arama, h.get("tags", ""))
                and ("f" + str(h["id"])) not in bu_videoda and h["id"] not in _KOTU_VIDEOLAR]
@@ -1040,11 +1145,7 @@ def video_yap(kanal_kodu, metin, ses_yolu, hiza, video_yolu):
             aramalar = s.get("gorsel") or GRAFIK_ARKA.get(s.get("grafik"), ["trader screens", "stock chart"])
             if isinstance(aramalar, str):
                 aramalar = [aramalar]
-            klip = None
-            for a in aramalar:
-                klip = arka_plan_bul(a, sure, bu_videoda)
-                if klip:
-                    break
+            klip = arka_plan_bul_liste(aramalar, sure, bu_videoda)
             parca_yollari.append(klip)
             parca_sureleri.append(sure)
             continue
@@ -1054,11 +1155,9 @@ def video_yap(kanal_kodu, metin, ses_yolu, hiza, video_yolu):
         sinirlar = [bas] + cumle_kesimleri(kelimeler, bas, bas + sure) + [bas + sure]
         sahne_klipleri = []
         for j, (x, y) in enumerate(zip(sinirlar, sinirlar[1:])):
-            klip = None
-            for k in range(len(aramalar)):  # once sirasi gelen arama, olmazsa digerleri
-                klip = arka_plan_bul(aramalar[(j + k) % len(aramalar)], y - x, bu_videoda)
-                if klip:
-                    break
+            # sirasi gelen arama basta, digerleri ve alternatifleri arkasindan
+            sirali = [aramalar[(j + k) % len(aramalar)] for k in range(len(aramalar))]
+            klip = arka_plan_bul_liste(sirali, y - x, bu_videoda) if sirali else None
             sahne_klipleri.append(klip)
             parca_sureleri.append(y - x)
         bulunan = [k for k in sahne_klipleri if k]

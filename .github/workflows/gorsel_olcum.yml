@@ -1,0 +1,31 @@
+name: Gorsel olcum
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: gorsel-olcum
+jobs:
+  olc:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pillow
+      - name: Olc
+        env:
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+        run: |
+          printf '%s' "$PIXABAY_KEY" > pixabay.txt
+          python gorsel_olcum.py
+          rm -f pixabay.txt
+      - name: Kaydet
+        run: |
+          git config user.name "MGO Robot"
+          git config user.email "robot@users.noreply.github.com"
+          git add gorsel_olcum.txt
+          git diff --cached --quiet || (git commit -m "gorsel olcum" && git pull --rebase -X theirs && git push)
