@@ -1830,6 +1830,77 @@
     "yapildi": false
   },
   {
+    "id": "026",
+    "kanal": "finans",
+    "muzik": "merak",
+    "baslik": "Bankalar Sana Neden Bedava Kredi Kartı Veriyor? #shorts",
+    "aciklama": "Kredi kartı bedava görünür ama banka bundan nasıl para kazanır? Komisyon ve faiz mantığını basitçe anlatıyoruz.",
+    "etiketler": [
+      "kredi kartı",
+      "banka",
+      "komisyon",
+      "faiz",
+      "para dersi"
+    ],
+    "kapak": "KREDİ KARTI BEDAVA: BANKA NEDEN *VERİYOR?*",
+    "kapak_gorsel": [
+      "credit card",
+      "bank interior"
+    ],
+    "sahneler": [
+      {
+        "ekran": "Kredi kartı *bedava*, banka neden veriyor?",
+        "konusma": "Banka sana kredi kartını bedava veriyor. Peki neden?",
+        "gorsel": [
+          "credit card",
+          "credit cards payment"
+        ]
+      },
+      {
+        "ekran": "Mağaza *komisyon* öder",
+        "konusma": "Çünkü sen alışveriş yaptıkça, mağaza bankaya komisyon öder.",
+        "gorsel": [
+          "payment terminal",
+          "cashier payment"
+        ]
+      },
+      {
+        "ekran": "ÖRNEK: *10.000* TL x %2 = *200* TL",
+        "konusma": "Diyelim ki 10 bin liralık alışveriş yaptın, komisyon yüzde 2. Banka 200 lira kazandı.",
+        "gorsel": [
+          "shopping cart",
+          "calculator money"
+        ]
+      },
+      {
+        "ekran": "Asıl kazanç: *faiz*",
+        "konusma": "Asıl kazanç ise borcunu bitiremeyenlerden gelen faiz.",
+        "gorsel": [
+          "bills paperwork",
+          "bank interior"
+        ]
+      },
+      {
+        "ekran": "Komisyon *fiyata* yansır",
+        "konusma": "Mağazanın ödediği komisyon da çoğu zaman fiyata yansır.",
+        "gorsel": [
+          "supermarket shelves",
+          "price tags"
+        ]
+      },
+      {
+        "ekran": "Bedava değil, *görünmüyor*",
+        "konusma": "Yani kart bedava değil. Bedelini sen görmeden ödüyorsun.",
+        "gorsel": [
+          "businessman thinking",
+          "money counting machine"
+        ]
+      }
+    ],
+    "uzun_aciklama": "Kredi kartı çoğu zaman aidatsız ya da bedava gibi sunulur. Ama banka bundan para kazanmasa kartı vermez.\n\nBirinci kaynak komisyon. Sen kartla alışveriş yaptığında mağaza, bankaya bir komisyon öder. Örnek: 10 bin liralık alışverişte komisyon yüzde 2 olsa, banka 200 lira kazanır. Bu oran örnektir, gerçek oranlar sektöre ve bankaya göre değişir.\n\nİkinci ve asıl büyük kaynak faiz. Borcunu tam kapatamayan ya da sadece asgari ödeyen müşterinin kalan borcuna faiz işler. Bu faiz bankanın en önemli gelirlerinden biridir.\n\nMağazanın ödediği komisyon da çoğu zaman fiyatlara yansır. Yani kart sana bedava görünse de bedelini dolaylı yoldan sen ödersin. Parayı her gün kısa ve basit anlatıyoruz, devamı için MGO Finans'ı takip et.",
+    "yapildi": false
+  },
+  {
     "id": "024",
     "kanal": "finans",
     "muzik": "merak",
