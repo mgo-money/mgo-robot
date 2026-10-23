@@ -1,0 +1,24 @@
+'stock chart': toplam=50 etiket_uymadi=43 yasakli=7 gecen=0 yasak_etiketler={'bitcoin': 7, 'cryptocurrency': 7, 'crypto': 5}
+    ornek etiketler: finance, money, currency, growth, investment, success, financial, banking, accounting, bitcoin, forex, trading, crypto, trader, investor, chart, analysis, market, data, investing, cryptocurrency, stock, computer, graph
+    ornek etiketler: finance, money, currency, growth, investment, success, financial, banking, accounting, bitcoin, forex, trading, crypto, trader, investor, chart, analysis, market, data, investing, cryptocurrency, stock, computer, graph
+    ornek etiketler: stock market, finance, trading, investment, economy, business, money, financial growth, market trends, data analysis, trading charts, stock exchange, wall street, forex, cryptocurrency, bitcoin, investor, business background, financial data, corporate, profit, economics, data visualization
+'stock market graph': toplam=50 etiket_uymadi=43 yasakli=7 gecen=0 yasak_etiketler={'bitcoin': 6, 'cryptocurrency': 6, 'crypto': 5, 'virus': 1, 'pandemic': 1, 'coronavirus': 1}
+    ornek etiketler: finance, money, currency, growth, investment, success, financial, banking, accounting, bitcoin, forex, trading, crypto, trader, investor, chart, analysis, market, data, investing, cryptocurrency, stock, computer, graph
+    ornek etiketler: finance, money, currency, growth, investment, success, financial, banking, accounting, bitcoin, forex, trading, crypto, trader, investor, chart, analysis, market, data, investing, cryptocurrency, stock, computer, graph
+    ornek etiketler: finance, money, currency, growth, investment, success, financial, banking, accounting, bitcoin, forex, trading, crypto, trader, investor, chart, analysis, market, data, investing, cryptocurrency, stock, computer, graph
+'trading screen': toplam=50 etiket_uymadi=50 yasakli=0 gecen=0 yasak_etiketler={}
+    ornek etiketler: phone, smartphone, mobile, portable, screen, digital, communication, texting, business, work
+    ornek etiketler: laptop, notebook, student, studying, typing, writing, computer, technology, business, screen, laptop screen, office, internet, computer technology, computer screen, work, mobile, communication, woman, girl, female
+    ornek etiketler: cat, pet, green screen, green, nature, animal
+'financial chart': toplam=50 etiket_uymadi=43 yasakli=7 gecen=0 yasak_etiketler={'bitcoin': 7, 'cryptocurrency': 7, 'crypto': 5}
+    ornek etiketler: finance, money, currency, growth, investment, success, financial, banking, accounting, bitcoin, forex, trading, crypto, trader, investor, chart, analysis, market, data, investing, cryptocurrency, stock, computer, graph
+    ornek etiketler: finance, money, currency, growth, investment, success, financial, banking, accounting, bitcoin, forex, trading, crypto, trader, investor, chart, analysis, market, data, investing, cryptocurrency, stock, computer, graph
+    ornek etiketler: stock market, finance, trading, investment, economy, business, money, financial growth, market trends, data analysis, trading charts, stock exchange, wall street, forex, cryptocurrency, bitcoin, investor, business background, financial data, corporate, profit, economics, data visualization
+'shopping bags': toplam=50 etiket_uymadi=50 yasakli=0 gecen=0 yasak_etiketler={}
+    ornek etiketler: elevator, shopping center, gold, yellow, the shops, light, speed, clients
+    ornek etiketler: people, beautiful wallpaper, shopping, crowd, many, bokeh, blur, background, shopping mall, shopping center
+    ornek etiketler: shopping mall, liverpool one shopping centre, mall, shopping, liverpool, united kingdom, shops, people, walking, people shopping
+'bank vault': toplam=50 etiket_uymadi=50 yasakli=0 gecen=0 yasak_etiketler={}
+    ornek etiketler: pay, money, dollar, hands, currency, bank note, finance, business, paper money, cash and cash equivalents, bank, seem, award, pension, loose change, flowers, counterfeit money
+    ornek etiketler: ocean, sea, waves, rocks, trip, coast, stone, vault, cliff, wind, climate, season, kennedy, nature
+    ornek etiketler: river, forest, beautiful wallpaper, waterfall, cascade, that, nature, view, trip, stream, wave, vault, background, daytime, sunny, season, summer, spring, beautiful, great, mountain, climate, trees, green
