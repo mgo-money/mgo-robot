@@ -346,12 +346,21 @@ def yayinla(kanallar=KANALLAR):
         if os.environ.get("DENEME") == "1":
             mesaj(f"DENEME: {kanal} indirildi, yukleme yapilmadi: " + str(os.path.exists(os.path.join(KLASOR, "videolar", v))))
             continue
+        # Planli yayin YOK (Mustafa karari 2026-10-24): video yayin saatinde DIREKT herkese acik yuklenir.
+        # Robot erken calisirsa yayin saatine kadar bekler; gec calisirsa hemen yukler.
+        if not kayitta("youtube_id", v):
+            bekle = (yayin - dt.datetime.now(TR)).total_seconds() - 40  # yukleme ~40 sn surer
+            if bekle > 50 * 60:
+                mesaj(f"{kanal}: yayin saatine {int(bekle / 60)} dk var, bu calisma yuklemiyor (sonraki calisma yukler)")
+                continue
+            if bekle > 0:
+                mesaj(f"{kanal}: yayin saatini bekliyor ({int(bekle)} sn)")
+                time.sleep(bekle)
         for deneme in range(3):
             if kayitta("youtube_id", v):
                 break
-            gelecek = yayin if yayin > dt.datetime.now(TR) + dt.timedelta(minutes=3) else None
             try:
-                yy.yukle(v, gelecek.isoformat() if gelecek else None)
+                yy.yukle(v, None)
             except Exception as e:
                 mesaj(f"YouTube hatasi ({kanal}, deneme {deneme + 1}): {e}")
                 time.sleep(30)

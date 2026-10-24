@@ -4,11 +4,10 @@ on:
     - cron: "7 6 * * *"     # 09:07 TR: istatistik + Telegram sabah raporu
     - cron: "0 10 * * *"    # 13:00 TR: videolari hazirla (yayinlama yok)
     - cron: "0 11 * * *"    # 14:00 TR: sert piyasa soku taramasi (sadece fiyat), olay.json; 14:30 Claude kontrolu okur
-    - cron: "23 14 * * *"   # 17:23 TR: MGO Finans yukleme (YouTube 18:00 planli)
+    - cron: "15 14 * * *"   # 17:15 TR (GitHub 25-40 dk gec baslatir): MGO Finans yukleme, 18:00'e kadar bekler, 18:00'de DIREKT herkese acik yukler
     - cron: "17 15 * * *"   # 18:17 TR: MGO Finans yedek (eksik kaldiysa)
     - cron: "17 17 * * *"   # 20:17 TR: MGO Finans son yedek
-    - cron: "23 18 * * *"   # 21:23 TR: MGO Money yukleme (YouTube 22:00 planli)
-    - cron: "17 19 * * *"   # 22:17 TR: MGO Money yedek (eksik kaldiysa)
+    - cron: "15 19 * * *"   # 22:15 TR (GitHub 25-40 dk gec baslatir): MGO Money yukleme, 23:00'e kadar bekler, 23:00'de DIREKT herkese acik yukler
     - cron: "17 20 * * *"   # 23:17 TR: MGO Money son yedek (gece yarisindan once!)
   workflow_dispatch:
     inputs:
@@ -37,7 +36,7 @@ jobs:
     timeout-minutes: 90
     env:
       MOD: ${{ github.event.inputs.mod || (github.event.schedule == '0 10 * * *' && 'hazirla' || (github.event.schedule == '7 6 * * *' && 'istatistik' || (github.event.schedule == '0 11 * * *' && 'olay' || 'yayinla'))) }}
-      KANAL: ${{ github.event.inputs.kanal || ((github.event.schedule == '23 14 * * *' || github.event.schedule == '17 15 * * *' || github.event.schedule == '17 17 * * *') && 'finans') || ((github.event.schedule == '23 18 * * *' || github.event.schedule == '17 19 * * *' || github.event.schedule == '17 20 * * *') && 'money') || '' }}
+      KANAL: ${{ github.event.inputs.kanal || ((github.event.schedule == '15 14 * * *' || github.event.schedule == '17 15 * * *' || github.event.schedule == '17 17 * * *') && 'finans') || ((github.event.schedule == '15 19 * * *' || github.event.schedule == '17 20 * * *') && 'money') || '' }}
       YAYIN_SAATI: ${{ github.event.inputs.yayin_saati || '' }}
       GH_TOKEN: ${{ github.token }}
       DENEME: ${{ github.event.inputs.deneme || '0' }}
