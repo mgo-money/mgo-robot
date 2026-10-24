@@ -587,7 +587,7 @@ SINONIM = {
     "city skyline night": ["city skyline", "skyscrapers city", "city lights skyline"],
     "chess king": ["chess strategy", "chess pieces", "chess board"],
     "credit card": ["credit card payment", "card payment", "paying credit card"],
-    "bank building": ["bank", "financial district", "bank exterior"],
+    "bank building": ["financial district", "wall street", "skyscrapers city"],
     "salary": ["paycheck", "receiving salary cash", "counting money"],
     "inflation": ["rising prices", "grocery prices", "price tags"],
     "taxes": ["tax paperwork", "tax form calculator"],
@@ -1366,7 +1366,7 @@ VARSAYILAN_TAKIP = {
     "finans": {"ekran": "MGO Finans'a *abone ol*", "konusma": "Daha fazlası için MGO Finans'a abone ol.",
                "gorsel": ["city skyscrapers", "stock chart"]},
     "money": {"ekran": "Follow *MGO Money*", "konusma": "For more, follow MGO Money.",
-              "gorsel": ["bank building", "stock chart"]},
+              "gorsel": ["skyscrapers city", "stock chart"]},
 }
 
 

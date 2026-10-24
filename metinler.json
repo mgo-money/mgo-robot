@@ -2282,8 +2282,9 @@
         "ekran": "$1 MILLION or a *penny*?",
         "konusma": "Would you take one million dollars today, or a penny that doubles every day for thirty days?",
         "gorsel": [
-          "coins stack",
-          "piggy bank"
+          "piggy bank",
+          "us dollars cash",
+          "coins stack"
         ]
       },
       {
@@ -2331,12 +2332,12 @@
       "ekran": "Follow *MGO Money*",
       "konusma": "Want to understand how money grows? Follow MGO Money.",
       "gorsel": [
-        "bank building",
+        "skyscrapers city",
         "stock chart"
       ]
     },
     "uzun_aciklama": "Here's a famous money puzzle: would you take one million dollars today, or a single penny that doubles in value every day for thirty days?\n\nMost people pick the million. But start with one cent on day one and keep doubling. On day ten you have about five dollars. On day twenty, about five thousand. On day thirty, that single day is worth more than five million dollars.\n\nAdd up all thirty days and the total passes ten million dollars. The math: one cent doubled twenty-nine times is $5,368,709.12 on the last day, and every day before it adds up to the rest.\n\nThat's the power of compounding: growth that keeps building on its own growth. It rewards time more than size. Follow MGO Money to understand money in under a minute.",
-    "yapildi": true
+    "yapildi": false
   },
   {
     "id": "023",
