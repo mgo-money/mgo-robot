@@ -58,7 +58,7 @@ KAPAK_YASAK = {"shirtless", "naked", "nude", "bare", "chest", "sexy", "erotic", 
                "halloween", "costume", "blood", "gun", "weapon", "smoking", "alcohol", "beer", "wine", "drunk"}
 
 
-KAPAK_KONU_DISI = {"euro", "euros", "cent", "cents", "rupee", "yen", "pound", "lantern", "lanterns", "lamp", "ornament", "ornaments", "decoration", "decorations",
+KAPAK_KONU_DISI = {"euro", "euros", "cent", "cents", "rupee", "yen", "pound", "poland", "polish", "grosz", "groszy", "pln", "zloty", "ruble", "dinar", "yuan", "baht", "peso", "lantern", "lanterns", "lamp", "ornament", "ornaments", "decoration", "decorations",
                    "festival", "christmas", "wedding", "livestock", "sheep", "lamb", "goat", "cow", "cattle",
                    "horse", "farm", "pasture", "meadow", "grass", "animal", "animals", "pet", "dog", "cat",
                    "bird", "fish", "insect", "butterfly", "flower", "flowers", "garden", "forest", "mountain",

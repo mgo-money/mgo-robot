@@ -51,9 +51,10 @@ def main():
             else:
                 def _kel(x):
                     return {w[:5] for w in re.findall(r"[\wçğıöşü$%]+", x.replace("İ", "i").lower().replace("ı", "i").replace("*", "")) if len(w) >= 4}
-                ortak = _kel(m["baslik"].replace("#shorts", "")) & _kel(m["kapak"])
-                if len(ortak) < 2:
-                    notlar.append("KAPAK YAZISI KONUYU ACIKCA SOYLEMIYOR (basliktaki ana kelimelerden en az 2'si kapakta olmali)")
+                baslik_kel = _kel(m["baslik"].replace("#shorts", ""))
+                eksik = baslik_kel - _kel(m["kapak"])
+                if len(baslik_kel) - len(eksik) < 2 or len(eksik) > max(0, int(len(baslik_kel) * 0.15)):
+                    notlar.append("KAPAK YAZISI BASLIGIN TAMAMINI SOYLEMELI (eksik kelimeler: " + ", ".join(sorted(eksik)) + ")")
             ilk_sahne = m["sahneler"][0] if m["sahneler"] else {}
             ilk = ilk_sahne.get("konusma", "")
             ilk_tum = ilk + " " + ilk_sahne.get("ekran", "")

@@ -1763,7 +1763,7 @@
       "alım gücü",
       "para dersi"
     ],
-    "kapak": "MAAŞIN ARTIYOR AMA *FAKİRLEŞİYORSUN*",
+    "kapak": "MAAŞIN ARTIYOR AMA NEDEN HER YIL *FAKİRLEŞİYORSUN?*",
     "kapak_gorsel": [
       "wallet cash",
       "money counting"
@@ -1827,7 +1827,7 @@
       ]
     },
     "uzun_aciklama": "Maaşına zam geldiğinde cebine giren rakam büyür. Ama asıl soru şu: o rakamla ne alabiliyorsun?\n\nÖrnek: maaşın 50 bin liradan 65 bin liraya çıktı, yani yüzde 30 zam aldın. Aynı dönemde market, kira ve ulaşım gibi harcamaların yüzde 40 arttı. Eskiden 50 bin liraya aldığın her şey artık 70 bin lira ediyor.\n\nYani maaşın 15 bin lira büyüdü, ama harcamaların 20 bin lira büyüdü. Aradaki fark her ay 5 bin lira. Rakam büyüyor, alım gücün küçülüyor. Bu örnekteki rakamlar varsayımdır, gerçek tutarlar kişiden kişiye ve zamana göre değişir.\n\nHerkes bu fark yüzünden geride kalmaz. Parayı nasıl yönettiğin, zammın gerçek değerini belirler. Bu kanalda parayı her gün kısa ve basit anlatıyoruz. MGO Finans'a abone olarak devamını kaçırma.",
-    "yapildi": true
+    "yapildi": false
   },
   {
     "id": "026",
@@ -1842,7 +1842,7 @@
       "faiz",
       "para dersi"
     ],
-    "kapak": "KREDİ KARTI BEDAVA: BANKA NEDEN *VERİYOR?*",
+    "kapak": "BANKALAR SANA NEDEN BEDAVA KREDİ KARTI *VERİYOR?*",
     "kapak_gorsel": [
       "credit card",
       "bank interior"
@@ -1913,7 +1913,7 @@
       "para dersi",
       "ekonomi"
     ],
-    "kapak": "YASTIK ALTINDAKİ PARA *HER YIL ERİYOR*",
+    "kapak": "YASTIK ALTINDAKİ PARA NEDEN HER YIL BİRAZ DAHA *AZ ŞEY ALIR?*",
     "kapak_gorsel": [
       "money banknotes",
       "wallet cash"
@@ -1983,7 +1983,7 @@
       "bankaya hücum",
       "para"
     ],
-    "kapak": "HERKES PARASINI ÇEKERSE *BANKA NE OLUR?*",
+    "kapak": "HERKES PARASINI AYNI GÜN BANKADAN ÇEKERSE *NE OLUR?*",
     "kapak_gorsel": [
       "bank vault",
       "bank building"
@@ -2272,7 +2272,7 @@
       "money math",
       "penny"
     ],
-    "kapak": "$1 MILLION OR A *PENNY*?",
+    "kapak": "WOULD YOU TAKE $1 MILLION OR A *PENNY* THAT DOUBLES FOR 30 DAYS?",
     "kapak_gorsel": [
       "coins stack",
       "penny coin"
@@ -2336,7 +2336,7 @@
       ]
     },
     "uzun_aciklama": "Here's a famous money puzzle: would you take one million dollars today, or a single penny that doubles in value every day for thirty days?\n\nMost people pick the million. But start with one cent on day one and keep doubling. On day ten you have about five dollars. On day twenty, about five thousand. On day thirty, that single day is worth more than five million dollars.\n\nAdd up all thirty days and the total passes ten million dollars. The math: one cent doubled twenty-nine times is $5,368,709.12 on the last day, and every day before it adds up to the rest.\n\nThat's the power of compounding: growth that keeps building on its own growth. It rewards time more than size. Follow MGO Money to understand money in under a minute.",
-    "yapildi": true
+    "yapildi": false
   },
   {
     "id": "023",
@@ -2351,7 +2351,7 @@
       "investing",
       "money lesson"
     ],
-    "kapak": "S&P 500 FELL *57%*. WHAT HAPPENED NEXT?",
+    "kapak": "THE S&P 500 FELL *57%*. HERE'S WHAT HAPPENED NEXT",
     "kapak_gorsel": [
       "stock market crash",
       "red stock chart"
@@ -2428,7 +2428,7 @@
       "business history",
       "money lesson"
     ],
-    "kapak": "ENRON: A *$90* STOCK THAT FELL TO $1",
+    "kapak": "ENRON: HOW A *$90* STOCK FELL UNDER $1",
     "kapak_gorsel": [
       "stock market crash",
       "red stock chart"

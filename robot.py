@@ -420,7 +420,7 @@ EN_AZ_PARLAKLIK = 55   # 0-255; bundan karanlik videolar kullanilmaz
 YASAK_ETIKETLER = {"bitcoin", "crypto", "cryptocurrency", "blockchain", "euro", "euros", "rupee",
                    "rupees", "yen", "yuan", "ruble", "pound", "pounds", "dinar", "peso", "baht",
                    "dirham", "riyal", "naira", "shekel", "forint", "zloty",
-                   "koruna", "krone", "kronor", "india", "indian",
+                   "koruna", "krone", "kronor", "india", "indian", "poland", "polish", "grosz", "groszy", "pln",
                    "australian", "australia", "canadian", "aud", "cad", "costume", "vintage", "retro",
                    "dance", "dancing", "dancer", "escalator", "pushpin", "pushpins", "thumbtack", "thumbtacks",
                    "carnival", "halloween", "fur", "traffic", "nightlife", "night", "darkness",
