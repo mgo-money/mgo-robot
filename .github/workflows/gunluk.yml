@@ -109,12 +109,13 @@ jobs:
           git diff --cached --quiet || (git commit -m "$MOD $TARIH" && git pull --rebase -X theirs && git push)
       - name: Deneme kontrol gorselleri
         if: always() && env.DENEME == '1' && env.MOD == 'hazirla'
-        uses: actions/upload-artifact@v4
-        with:
-          name: deneme-kontrol
-          path: kontrol/*.jpg
-          retention-days: 2
-          overwrite: true
+        run: |
+          mkdir -p kontrol/deneme
+          for f in kontrol/${TARIH}_*.jpg; do [ -e "$f" ] && cp "$f" kontrol/deneme/; done
+          git config user.name "MGO Robot"
+          git config user.email "robot@users.noreply.github.com"
+          git add kontrol/deneme
+          git diff --cached --quiet || (git commit -m "deneme kontrol $TARIH" && git pull --rebase -X theirs && git push)
       - name: Video sakla (money)
         if: always() && (env.MOD == 'hazirla' || env.MOD == 'yayinla') && hashFiles('cikti/money/*.mp4') != ''
         uses: actions/upload-artifact@v4
