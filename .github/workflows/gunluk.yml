@@ -107,6 +107,14 @@ jobs:
           for f in metinler.json yuklenenler.json kullanilan_videolar.json son_durum.json istatistik.json istatistik_gecmis.json hazir_money.json hazir_finans.json telegram_chat.txt kapak_ayar.json olay.json liste_sonuc.txt; do if [ -e "$f" ]; then git add "$f"; fi; done
           git add -A kontrol fontlar 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "$MOD $TARIH" && git pull --rebase -X theirs && git push)
+      - name: Deneme kontrol gorselleri
+        if: always() && env.DENEME == '1' && env.MOD == 'hazirla'
+        uses: actions/upload-artifact@v4
+        with:
+          name: deneme-kontrol
+          path: kontrol/*.jpg
+          retention-days: 2
+          overwrite: true
       - name: Video sakla (money)
         if: always() && (env.MOD == 'hazirla' || env.MOD == 'yayinla') && hashFiles('cikti/money/*.mp4') != ''
         uses: actions/upload-artifact@v4

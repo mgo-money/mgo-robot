@@ -740,9 +740,81 @@ def arama_katmanlari(aramalar):
     return sonuc
 
 
+def _onayli_bul(aramalar, gerekli_sure, bu_videoda):
+    """ONCE onayli kutuphaneden (sahne_kutuphane.json, Claude'un gozle kontrol ettigi gorseller)."""
+    try:
+        import random
+        import sahne_kutuphane as sk
+        adaylar = sk.onayli_adaylar(aramalar)
+    except Exception as e:
+        _gunluk_kayit(f"onayli kutuphane okunamadi: {e}")
+        return None
+    if not adaylar:
+        return None
+    anahtar = pixabay_anahtari()
+    if not anahtar:
+        return None
+    eski = _kullanilanlar()
+
+    def ad(x):  # kullanilan/bu_videoda kayit bicimi: video int, foto "f123"
+        return int(x[1:]) if x[0] == "v" else x
+    uygun = [x for x in adaylar if ad(x) not in bu_videoda and int(x[1:]) not in _KOTU_VIDEOLAR
+             and x not in _KOTU_VIDEOLAR]
+    yeni = [x for x in uygun if ad(x) not in eski]
+    kullanilmis = [x for x in uygun if ad(x) in eski]
+    random.shuffle(yeni)
+    random.shuffle(kullanilmis)
+    onbellek = os.path.join(GECICI_KLASOR, "pixabay")
+    os.makedirs(onbellek, exist_ok=True)
+    for x in (yeni + kullanilmis)[:8]:
+        no = int(x[1:])
+        try:
+            if x[0] == "v":
+                hits = requests.get("https://pixabay.com/api/videos/", params={"key": anahtar, "id": no},
+                                    timeout=30).json().get("hits", [])
+                if not hits:
+                    continue
+                secim = None
+                for boy in ["large", "medium", "small"]:
+                    v = (hits[0].get("videos") or {}).get(boy) or {}
+                    if v.get("url") and 0 < v.get("size", 0) < 40_000_000:
+                        secim = v
+                        break
+                if not secim:
+                    continue
+                yol = os.path.join(onbellek, f"{no}.mp4")
+                if not _indir(secim["url"], yol):
+                    continue
+                p = video_parlakligi(yol)
+                if p is not None and p < EN_AZ_PARLAKLIK:
+                    continue
+                bu_videoda.add(no)
+                _kullanilan_ekle(no)
+                return yol
+            hits = requests.get("https://pixabay.com/api/", params={"key": anahtar, "id": no},
+                                timeout=30).json().get("hits", [])
+            if not hits:
+                continue
+            url = hits[0].get("largeImageURL") or hits[0].get("webformatURL")
+            foto = os.path.join(onbellek, f"foto_{no}.jpg")
+            if not url or not _indir(url, foto):
+                continue
+            klip = os.path.join(onbellek, f"foto_{no}_{int(gerekli_sure * 10)}.mp4")
+            if not os.path.exists(klip) and not foto_klibi_yap(foto, gerekli_sure + 0.5, klip, no):
+                continue
+            bu_videoda.add(x)
+            _kullanilan_ekle(x)
+            return klip
+        except Exception as e:
+            _gunluk_kayit(f"onayli gorsel {x}: {e}")
+    return None
+
+
 def arka_plan_bul_liste(aramalar, gerekli_sure, bu_videoda):
-    """Once TUM aramalarda hareketli video, olmazsa fotograf. (Eskiden ilk aramanin fotografi,
-    ikinci aramanin videosundan once geliyordu -> gereksiz yere hareketsiz goruntu.)"""
+    """Once ONAYLI kutuphane, sonra TUM aramalarda hareketli video, olmazsa fotograf."""
+    k = _onayli_bul([aramalar] if isinstance(aramalar, str) else aramalar, gerekli_sure, bu_videoda)
+    if k:
+        return k
     katmanlar = arama_katmanlari(aramalar)
     for yeni in (True, False):   # once HIC KULLANILMAMIS gorseller (cesitlilik), olmazsa eskiler
         for a in katmanlar:
