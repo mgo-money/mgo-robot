@@ -740,6 +740,9 @@ def arama_katmanlari(aramalar):
     return sonuc
 
 
+_TUR_SAYAC = [0]   # onayli kutuphanede hareketli video / foto sirayla (yaklasik %50-%50)
+
+
 def _onayli_bul(aramalar, gerekli_sure, bu_videoda):
     """ONCE onayli kutuphaneden (sahne_kutuphane.json, Claude'un gozle kontrol ettigi gorseller)."""
     try:
@@ -764,6 +767,13 @@ def _onayli_bul(aramalar, gerekli_sure, bu_videoda):
     kullanilmis = [x for x in uygun if ad(x) in eski]
     random.shuffle(yeni)
     random.shuffle(kullanilmis)
+    # Mustafa karari: hareketli video ve fotograf YAKLASIK ESIT oranda. Sirayla video, foto, video, foto...
+    tercih = "v" if _TUR_SAYAC[0] % 2 == 0 else "f"
+
+    sirali = ([x for x in yeni if x[0] == tercih] + [x for x in kullanilmis if x[0] == tercih] +
+              [x for x in yeni if x[0] != tercih] + [x for x in kullanilmis if x[0] != tercih])
+    yeni, kullanilmis = sirali, []
+    _TUR_SAYAC[0] += 1
     onbellek = os.path.join(GECICI_KLASOR, "pixabay")
     os.makedirs(onbellek, exist_ok=True)
     for x in (yeni + kullanilmis)[:8]:
@@ -1334,6 +1344,7 @@ def video_yap(kanal_kodu, metin, ses_yolu, hiza, video_yolu):
     mesaj("   arka plan videolari araniyor (Pixabay)...")
     kelimeler = [w for p in parcalar for w in p["kelimeler"]]
     bu_videoda = set()
+    _TUR_SAYAC[0] = 0
     parca_yollari, parca_sureleri = [], []
     for s, bas, sure in zip(sahneler, sahne_baslari, sureler):
         if s.get("grafik"):
