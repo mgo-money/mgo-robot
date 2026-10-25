@@ -12,7 +12,7 @@ on:
   workflow_dispatch:
     inputs:
       mod:
-        description: "hazirla / yayinla / istatistik / olay / kapak_test / telegram_test / kapak_aday"
+        description: "hazirla / yayinla / istatistik / olay / kapak_test / telegram_test / kapak_aday / sahne_aday"
         default: "hazirla"
       kanal:
         description: "bos = ikisi, ya da money / finans"
@@ -90,6 +90,9 @@ jobs:
         env:
           ARAMALAR: ${{ github.event.inputs.video }}
         run: python kapak.py aday
+      - name: Sahne gorsel adaylari
+        if: env.MOD == 'sahne_aday'
+        run: python sahne_kutuphane.py aday "${{ github.event.inputs.video }}"
       - name: Telegram testi
         if: env.MOD == 'telegram_test'
         run: python telegram.py test

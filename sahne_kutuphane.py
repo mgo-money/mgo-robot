@@ -1,0 +1,182 @@
+# Onayli sahne gorsel kutuphanesi
+#
+# Robot gorsele BAKAMAZ, sadece Pixabay etiketlerini okur. Etiketler yanlis olabilir (gol fotografina "bank").
+# Bu yuzden her konu icin adaylar bir kez toplanir, Claude tablolari GOZLE kontrol eder ve uygun olanlar
+# sahne_kutuphane.json'a yazilir. Robot sahne gorselini ONCE bu onayli listeden secer.
+#
+#   python sahne_kutuphane.py aday [kategori,kategori]  -> kontrol/sahne_aday/<kategori>.jpg + .json
+#
+import io
+import json
+import os
+import re
+import sys
+
+import requests
+from PIL import Image, ImageDraw, ImageFont
+
+KLASOR = os.path.dirname(os.path.abspath(__file__))
+KUTUPHANE = os.path.join(KLASOR, "sahne_kutuphane.json")
+
+# kategori: (Pixabay'de aranacaklar, sahne aramasinda bu kelimeler gecerse bu kategori kullanilir)
+KATEGORILER = {
+    "kredi_karti": (["credit card payment", "credit card", "card payment", "payment terminal", "contactless payment"],
+                    ["credit card", "card", "payment terminal", "pos", "contactless", "paying"]),
+    "para_sayma": (["counting money", "counting cash", "money counting machine", "banknotes"],
+                   ["counting", "banknote", "banknotes", "cash", "money"]),
+    "dolar": (["dollar bills", "us dollar", "hundred dollar"], ["dollar", "dollars"]),
+    "euro": (["euro banknotes", "euro money"], ["euro"]),
+    "altin": (["gold bars", "gold bullion", "gold coins"], ["gold", "bullion"]),
+    "banka": (["bank building", "bank interior", "bank branch", "atm machine"],
+              ["bank", "atm", "vault", "teller"]),
+    "borsa": (["stock market chart", "trading screen", "stock exchange", "candlestick chart", "trader monitors"],
+              ["stock", "trading", "trader", "traders", "chart", "charts", "exchange", "candlestick", "graph", "crash"]),
+    "is_toplantisi": (["business meeting", "business handshake", "signing contract", "business negotiation"],
+                      ["meeting", "handshake", "deal", "contract", "signing", "negotiation", "agreement", "boardroom"]),
+    "ofis": (["office work", "businessman laptop", "office team", "businessman thinking"],
+             ["office", "laptop", "businessman", "businesswoman", "executive", "thinking", "businessmen"]),
+    "plaza": (["skyscrapers", "financial district", "corporate building", "business district"],
+              ["skyscraper", "skyscrapers", "plaza", "district", "skyline", "corporate", "wall street"]),
+    "market": (["supermarket shopping", "grocery store", "price tags", "shopping cart", "supermarket checkout"],
+               ["supermarket", "grocery", "price", "prices", "cart", "checkout", "cashier", "inflation", "groceries"]),
+    "alisveris": (["shopping mall", "shopping bags", "online shopping"],
+                  ["shopping", "mall", "bags", "online", "ecommerce"]),
+    "hesap_fatura": (["calculator finance", "paying bills", "budget planning", "tax documents"],
+                     ["calculator", "bill", "bills", "budget", "tax", "taxes", "invoice", "paperwork", "documents", "receipt"]),
+    "birikim": (["piggy bank", "coins stack", "saving money", "coins"],
+                ["piggy", "coins", "coin", "saving", "savings"]),
+    "cuzdan": (["wallet money", "empty wallet", "salary"], ["wallet", "salary", "paycheck"]),
+    "luks": (["luxury car", "luxury villa", "yacht", "private jet"],
+             ["luxury", "mansion", "villa", "yacht", "jet", "sports car", "rich", "wealth", "millionaire", "billionaire"]),
+    "emlak": (["house keys", "real estate", "house for sale", "apartment building"],
+              ["house", "home", "real estate", "rent", "apartment", "mortgage", "keys"]),
+    "kripto": (["bitcoin", "cryptocurrency"], ["bitcoin", "crypto", "cryptocurrency"]),
+    "eticaret": (["delivery boxes", "warehouse packages", "online store"],
+                 ["delivery", "package", "packages", "warehouse", "dropshipping", "store"]),
+}
+
+
+def kategoriler(arama):
+    """Sahne aramasina uyan kategoriler (once en cok kelimeyle eslesen)."""
+    q = " " + re.sub(r"[^a-z ]", " ", arama.lower()) + " "
+    puan = []
+    for kat, (_, anahtarlar) in KATEGORILER.items():
+        p = sum(len(a.split()) for a in anahtarlar if f" {a} " in q)
+        if p:
+            puan.append((-p, kat))
+    return [k for _, k in sorted(puan)]
+
+
+def kutuphane():
+    try:
+        return json.load(open(KUTUPHANE, encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def onayli_adaylar(aramalar):
+    """Sahnenin aramalarina gore onayli gorsel kimlikleri (sirali, tekrarsiz). 'v123' video, 'f123' foto."""
+    kut = kutuphane()
+    sonuc = []
+    for a in aramalar:
+        for kat in kategoriler(a):
+            for x in kut.get(kat, []):
+                if x not in sonuc:
+                    sonuc.append(x)
+    return sonuc
+
+
+# ------------------------------------------------------------- aday tablolari
+
+def _anahtar():
+    try:
+        return open(os.path.join(KLASOR, "pixabay.txt"), encoding="utf-8-sig").read().strip()
+    except Exception:
+        return None
+
+
+def _font(b):
+    for y in ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "C:/Windows/Fonts/arialbd.ttf"]:
+        if os.path.exists(y):
+            return ImageFont.truetype(y, b)
+    return ImageFont.load_default()
+
+
+def _resim(url):
+    r = requests.get(url, timeout=30, headers={"User-Agent": "Mozilla/5.0"})
+    return Image.open(io.BytesIO(r.content)).convert("RGB")
+
+
+def aday(secilen=None):
+    anahtar = _anahtar()
+    if not anahtar:
+        print("pixabay anahtari yok")
+        return
+    hedef = os.path.join(KLASOR, "kontrol", "sahne_aday")
+    os.makedirs(hedef, exist_ok=True)
+    for kat, (aramalar, _) in KATEGORILER.items():
+        if secilen and kat not in secilen:
+            continue
+        liste, gorulen = [], set()
+        for a in aramalar:      # hareketli videolar
+            for sayfa in (1, 2):
+                try:
+                    hits = requests.get("https://pixabay.com/api/videos/", params={
+                        "key": anahtar, "q": a, "per_page": 50, "safesearch": "true", "video_type": "film",
+                        "page": sayfa}, timeout=30).json().get("hits", [])
+                except Exception:
+                    hits = []
+                for h in hits:
+                    v = (h.get("videos") or {})
+                    th = (v.get("medium") or {}).get("thumbnail") or (v.get("small") or {}).get("thumbnail")
+                    if th and ("v%d" % h["id"]) not in gorulen:
+                        gorulen.add("v%d" % h["id"])
+                        liste.append({"id": "v%d" % h["id"], "arama": a, "etiket": h.get("tags", ""), "resim": th,
+                                      "begeni": h.get("likes", 0) * 20 + h.get("downloads", 0)})
+        liste.sort(key=lambda x: -x["begeni"])
+        videolar = liste[:40]
+        fotolar = []
+        for a in aramalar[:2]:  # birkac dikey fotograf (videosu az konular icin)
+            try:
+                hits = requests.get("https://pixabay.com/api/", params={
+                    "key": anahtar, "q": a, "per_page": 30, "safesearch": "true", "image_type": "photo",
+                    "orientation": "vertical", "min_width": 1000, "order": "popular"}, timeout=30).json().get("hits", [])
+            except Exception:
+                hits = []
+            for h in hits[:6]:
+                if ("f%d" % h["id"]) not in gorulen:
+                    gorulen.add("f%d" % h["id"])
+                    fotolar.append({"id": "f%d" % h["id"], "arama": a, "etiket": h.get("tags", ""),
+                                    "resim": h.get("webformatURL")})
+        hepsi = videolar + fotolar[:8]
+        # tablo: 8 sutun, kare 240x240, numarali
+        K = 240
+        sutun = 8
+        satir = max(1, (len(hepsi) + sutun - 1) // sutun)
+        tablo = Image.new("RGB", (K * sutun, K * satir), (20, 20, 20))
+        d = ImageDraw.Draw(tablo)
+        for i, x in enumerate(hepsi):
+            try:
+                im = _resim(x["resim"])
+                o = max(K / im.width, K / im.height)
+                im = im.resize((int(im.width * o) + 1, int(im.height * o) + 1))
+                l, t = (im.width - K) // 2, (im.height - K) // 2
+                tablo.paste(im.crop((l, t, l + K, t + K)), ((i % sutun) * K, (i // sutun) * K))
+            except Exception:
+                pass
+            px, py = (i % sutun) * K, (i // sutun) * K
+            d.rectangle([px, py, px + 62, py + 40], fill=(0, 0, 0))
+            d.text((px + 5, py + 3), str(i), font=_font(32), fill=(255, 230, 0) if x["id"][0] == "v" else (0, 220, 255))
+        tablo.save(os.path.join(hedef, f"{kat}.jpg"), quality=78)
+        json.dump(hepsi, open(os.path.join(hedef, f"{kat}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+        print(f"{kat}: {len(videolar)} video + {len(fotolar[:8])} foto")
+
+
+if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "aday":
+        sec = sys.argv[2].split(",") if len(sys.argv) > 2 and sys.argv[2] else None
+        aday(sec)
+    else:
+        for t in ["credit card payment", "bank counter", "counting cash", "business deal", "stock market crash",
+                  "supermarket shelves", "luxury car", "piggy bank"]:
+            print(t, "->", kategoriler(t))
