@@ -44,7 +44,7 @@ KATEGORILER = {
     "hesap_fatura": (["calculator finance", "paying bills", "budget planning", "tax documents"],
                      ["calculator", "bill", "bills", "budget", "tax", "taxes", "invoice", "paperwork", "documents", "receipt"]),
     "birikim": (["piggy bank", "coins stack", "saving money", "coins"],
-                ["piggy", "coins", "coin", "saving", "savings"]),
+                ["piggy bank", "piggy", "coins", "coin", "saving", "savings"]),
     "cuzdan": (["wallet money", "empty wallet", "salary"], ["wallet", "salary", "paycheck"]),
     "luks": (["luxury car", "luxury villa", "yacht", "private jet"],
              ["luxury", "mansion", "villa", "yacht", "jet", "sports car", "rich", "wealth", "millionaire", "billionaire"]),
@@ -107,6 +107,18 @@ def _resim(url):
     return Image.open(io.BytesIO(r.content)).convert("RGB")
 
 
+def _uyar(arama, etiket):
+    """Aramanin TUM kelimeleri etikette gecmeli (kok hali dahil)."""
+    def kok(k):
+        for ek in ("ies", "es", "s"):
+            if k.endswith(ek) and len(k) - len(ek) >= 3:
+                return k[:-len(ek)] + ("y" if ek == "ies" else "")
+        return k
+    et = {kok(t) for e in etiket.lower().split(",") for t in e.split()}
+    kel = [kok(k) for k in arama.lower().split() if len(k) >= 3]
+    return all(k in et for k in kel)
+
+
 def aday(secilen=None):
     anahtar = _anahtar()
     if not anahtar:
@@ -119,7 +131,7 @@ def aday(secilen=None):
             continue
         liste, gorulen = [], set()
         for a in aramalar:      # hareketli videolar
-            for sayfa in (1, 2):
+            for sayfa in (1, 2, 3):
                 try:
                     hits = requests.get("https://pixabay.com/api/videos/", params={
                         "key": anahtar, "q": a, "per_page": 50, "safesearch": "true", "video_type": "film",
@@ -129,12 +141,15 @@ def aday(secilen=None):
                 for h in hits:
                     v = (h.get("videos") or {})
                     th = (v.get("medium") or {}).get("thumbnail") or (v.get("small") or {}).get("thumbnail")
-                    if th and ("v%d" % h["id"]) not in gorulen:
+                    if th and ("v%d" % h["id"]) not in gorulen and _uyar(a, h.get("tags", "")):
                         gorulen.add("v%d" % h["id"])
                         liste.append({"id": "v%d" % h["id"], "arama": a, "etiket": h.get("tags", ""), "resim": th,
                                       "begeni": h.get("likes", 0) * 20 + h.get("downloads", 0)})
-        liste.sort(key=lambda x: -x["begeni"])
-        videolar = liste[:40]
+        # arama sirasi korunur (Pixabay alaka sirasi); her aramadan dengeli al
+        videolar = []
+        for a in aramalar:
+            videolar += [x for x in liste if x["arama"] == a][:max(6, 40 // len(aramalar))]
+        videolar = videolar[:40]
         fotolar = []
         for a in aramalar[:2]:  # birkac dikey fotograf (videosu az konular icin)
             try:
@@ -143,11 +158,11 @@ def aday(secilen=None):
                     "orientation": "vertical", "min_width": 1000, "order": "popular"}, timeout=30).json().get("hits", [])
             except Exception:
                 hits = []
-            for h in hits[:6]:
+            for h in [h for h in hits if _uyar(a, h.get("tags", ""))][:4]:
                 if ("f%d" % h["id"]) not in gorulen:
                     gorulen.add("f%d" % h["id"])
                     fotolar.append({"id": "f%d" % h["id"], "arama": a, "etiket": h.get("tags", ""),
-                                    "resim": h.get("webformatURL")})
+                                    "resim": h.get("webformatURL") or h.get("previewURL")})
         hepsi = videolar + fotolar[:8]
         # tablo: 8 sutun, kare 240x240, numarali
         K = 240
