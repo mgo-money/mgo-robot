@@ -415,6 +415,10 @@ def _kullanilan_ekle(vid):
 
 _ARAMA_ONBELLEK = {}
 _KOTU_VIDEOLAR = set()
+try:  # elle isaretlenen konu disi gorseller (kotu_gorseller.json: [id, ...]) asla kullanilmaz
+    _KOTU_VIDEOLAR |= set(json.load(open(os.path.join(KLASOR, "kotu_gorseller.json"), encoding="utf-8")))
+except Exception:
+    pass
 EN_AZ_PARLAKLIK = 55   # 0-255; bundan karanlik videolar kullanilmaz
 # Sorguda acikca istenmedikce bu etiketli videolar kullanilmaz
 YASAK_ETIKETLER = {"bitcoin", "crypto", "cryptocurrency", "blockchain", "euro", "euros", "rupee",
@@ -475,8 +479,30 @@ def etiket_uyar(arama, etiketler):
         return True
     etiket_kelimeleri = {_kok(t) for e in etiketler.lower().split(",") for t in e.split()}
     eslesen = sum(1 for k in kelimeler if _kok(k) in etiket_kelimeleri)
-    gereken = len(kelimeler) if len(kelimeler) <= 2 else len(kelimeler) - 1
-    return eslesen >= gereken
+    return eslesen >= len(kelimeler)   # SIKI: aramadaki TUM kelimeler etikette olmali (eskiden biri eksik olabilirdi)
+
+
+# Aramada insan istenmediyse insan agirlikli fotograf/video kullanilmaz (konu disi "kirmizi kazakli kadin" vb.)
+INSAN_ETIKETLERI = {"woman", "women", "girl", "man", "men", "boy", "people", "person", "portrait", "model", "face",
+                    "smile", "smiling", "happy", "lady", "female", "male", "couple", "family", "student", "teenager",
+                    "child", "kid", "kids", "young", "adult", "beautiful", "pretty", "fashion", "lifestyle"}
+INSAN_ISTENDI = {"businessman", "businessmen", "businesswoman", "people", "person", "man", "woman", "worker", "workers",
+                 "team", "handshake", "cashier", "employee", "customer", "trader", "banker", "meeting", "thinking",
+                 "shoppers", "hand", "hands", "holding", "paying", "counting", "typing", "signing"}
+
+
+def _insan_fazla(arama, etiketler):
+    a = set(arama.lower().split())
+    if a & INSAN_ISTENDI:
+        return False
+    return bool({k for e in etiketler.lower().split(",") for k in e.split()} & INSAN_ETIKETLERI)
+
+
+def _ilk_etikette(arama, etiketler, n=5):
+    """Aramanin kelimeleri etiket listesinin ILK n kelimesinde mi? (yuklenen kisi en alakali etiketi basa yazar)"""
+    kel = [_kok(k) for k in arama.lower().split() if k not in _DOLGU and len(k) >= 3]
+    ilk = {_kok(t) for e in etiketler.lower().split(",")[:n] for t in e.split()}
+    return bool(kel) and all(k in ilk for k in kel)
 
 
 # Grafik/borsa aramalarinda grafik videolari neredeyse hep "bitcoin/crypto" etiketli gelir; goruntu yine bir grafiktir
@@ -490,7 +516,7 @@ def _yasakli(arama, etiketler):
     yasak = YASAK_ETIKETLER
     if arama_kelimeleri & GRAFIK_KELIMELERI:
         yasak = yasak - GRAFIKTE_SERBEST
-    return bool((kelimeler & yasak) - arama_kelimeleri)
+    return bool((kelimeler & yasak) - arama_kelimeleri) or _insan_fazla(arama, etiketler)
 
 
 def _pixabay_ara(tur, arama, anahtar, sayfa=1):
@@ -685,7 +711,8 @@ def _arka_plan_bul(arama, gerekli_sure, bu_videoda, mod="her_ikisi"):
 
     # 1) Video
     videolar = _video_adaylari(arama, anahtar, bu_videoda) if mod in ("video", "her_ikisi") else []
-    videolar.sort(key=lambda h: (h["id"] in eski, -(h.get("downloads", 0) + 20 * h.get("likes", 0))))
+    videolar.sort(key=lambda h: (not _ilk_etikette(arama, h.get("tags", "")), h["id"] in eski,
+                                 -(h.get("downloads", 0) + 20 * h.get("likes", 0))))
     for h in videolar[:5]:
         secim = None
         for boy in ["large", "medium", "small"]:
@@ -722,7 +749,7 @@ def _arka_plan_bul(arama, gerekli_sure, bu_videoda, mod="her_ikisi"):
         fotolar = dikey
     else:
         fotolar = [h for h in fotolar if h.get("imageHeight", 0) >= h.get("imageWidth", 1) * 0.75]
-    fotolar.sort(key=lambda h: ("f" + str(h["id"]) in eski,
+    fotolar.sort(key=lambda h: (not _ilk_etikette(arama, h.get("tags", "")), "f" + str(h["id"]) in eski,
                                 -(h.get("downloads", 0) + 20 * h.get("likes", 0))))
     for h in fotolar[:6]:
         url = h.get("largeImageURL") or h.get("webformatURL")
@@ -1177,7 +1204,8 @@ def video_yap(kanal_kodu, metin, ses_yolu, hiza, video_yolu):
             parca_sureleri.append(y - x)
         bulunan = [k for k in sahne_klipleri if k]
         if not bulunan:  # hic bulunamazsa genel bir finans gorseli
-            for genel in ["businessman laptop", "stock market chart", "modern office", "money counting", "businessmen handshake", "bank building", "office workers", "city skyscrapers", "luxury car", "credit card payment"]:
+            konu = [a for x in sahneler for a in (x.get("gorsel") or []) if isinstance(a, str)] + list(metin.get("kapak_gorsel") or [])
+            for genel in konu + ["stock market chart", "money counting", "bank building", "city skyscrapers", "credit card payment"]:
                 k = arka_plan_bul(genel, sure, bu_videoda)
                 if k:
                     bulunan = [k]

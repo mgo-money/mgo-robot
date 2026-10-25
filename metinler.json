@@ -1844,16 +1844,18 @@
     ],
     "kapak": "BANKALAR SANA NEDEN BEDAVA KREDİ KARTI *VERİYOR?*",
     "kapak_gorsel": [
-      "credit card",
-      "bank interior"
+      "credit card payment",
+      "credit cards",
+      "bank card",
+      "person holding credit card"
     ],
     "sahneler": [
       {
         "ekran": "Kredi kartı *bedava*, banka neden veriyor?",
         "konusma": "Banka sana kredi kartını bedava veriyor. Peki neden?",
         "gorsel": [
-          "credit card",
-          "credit cards payment"
+          "credit card payment",
+          "credit cards"
         ]
       },
       {
@@ -1876,8 +1878,8 @@
         "ekran": "Asıl kazanç: *faiz*",
         "konusma": "Asıl kazanç ise borcunu bitiremeyenlerden gelen faiz.",
         "gorsel": [
-          "bills paperwork",
-          "bank interior"
+          "credit card bill",
+          "credit cards"
         ]
       },
       {
@@ -1892,13 +1894,13 @@
         "ekran": "Bedava değil, *görünmüyor*",
         "konusma": "Yani kart bedava değil. Bedelini sen görmeden ödüyorsun.",
         "gorsel": [
-          "businessman thinking",
-          "money counting machine"
+          "credit card payment",
+          "money counting"
         ]
       }
     ],
     "uzun_aciklama": "Kredi kartı çoğu zaman aidatsız ya da bedava gibi sunulur. Ama banka bundan para kazanmasa kartı vermez.\n\nBirinci kaynak komisyon. Sen kartla alışveriş yaptığında mağaza, bankaya bir komisyon öder. Örnek: 10 bin liralık alışverişte komisyon yüzde 2 olsa, banka 200 lira kazanır. Bu oran örnektir, gerçek oranlar sektöre ve bankaya göre değişir.\n\nİkinci ve asıl büyük kaynak faiz. Borcunu tam kapatamayan ya da sadece asgari ödeyen müşterinin kalan borcuna faiz işler. Bu faiz bankanın en önemli gelirlerinden biridir.\n\nMağazanın ödediği komisyon da çoğu zaman fiyatlara yansır. Yani kart sana bedava görünse de bedelini dolaylı yoldan sen ödersin. Parayı her gün kısa ve basit anlatıyoruz, devamı için MGO Finans'ı takip et.",
-    "yapildi": true
+    "yapildi": false
   },
   {
     "id": "024",

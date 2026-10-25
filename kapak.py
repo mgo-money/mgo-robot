@@ -66,6 +66,12 @@ KAPAK_KONU_DISI = {"euro", "euros", "cent", "cents", "rupee", "yen", "pound", "p
                    "kitchen", "pizza", "burger", "coffee", "candle", "fireworks", "party", "celebration",
                    "yoga", "gym", "temple", "mosque", "church", "buddha", "religion", "tradition"}
 _DOLGU = {"a", "an", "the", "of", "and", "on", "in", "with", "close", "up", "for", "to"}
+INSAN_ETIKETLERI = {"woman", "women", "girl", "man", "men", "boy", "people", "person", "portrait", "model", "face",
+                    "smile", "smiling", "happy", "lady", "female", "male", "couple", "family", "student", "teenager",
+                    "child", "kid", "kids", "young", "adult", "beautiful", "pretty", "fashion", "lifestyle"}
+INSAN_ISTENDI = {"businessman", "businessmen", "businesswoman", "people", "person", "man", "woman", "worker", "workers",
+                 "team", "handshake", "cashier", "employee", "customer", "trader", "banker", "meeting", "thinking",
+                 "shoppers", "hand", "hands", "holding", "paying", "counting", "typing", "signing"}
 
 
 def _kok(k):
@@ -85,7 +91,18 @@ def _konu_uyar(arama, h):
     if not kel:
         return True
     eslesen = sum(1 for k in kel if k in etiket)
-    return eslesen >= (len(kel) if len(kel) <= 2 else len(kel) - 1)
+    if eslesen < len(kel):          # SIKI: aramadaki TUM kelimeler etikette olmali
+        return False
+    # aramada insan istenmediyse insan agirlikli fotograf kapak olmaz (konu disi "kirmizi kazakli kadin" vb.)
+    if not (set(arama.lower().split()) & INSAN_ISTENDI) and (etiket & INSAN_ETIKETLERI):
+        return False
+    return True
+
+
+def _ilk_etikette(arama, h, n=5):
+    kel = [_kok(k) for k in arama.lower().split() if k not in _DOLGU and len(k) >= 3]
+    ilk = {_kok(t) for e in h.get("tags", "").lower().split(",")[:n] for t in e.split()}
+    return bool(kel) and all(k in ilk for k in kel)
 
 
 def _uygun(h):
@@ -180,7 +197,12 @@ def pixabay_foto(aramalar, hedef):
                     "min_width": 1000, "per_page": 20, "order": "popular"}, timeout=30).json().get("hits", [])
             except Exception:
                 hits = []
-            hits = [h for h in hits if _uygun(h) and _konu_uyar(arama, h)]
+            try:
+                kotu = set(json.load(open(os.path.join(KLASOR, "kotu_gorseller.json"), encoding="utf-8")))
+            except Exception:
+                kotu = set()
+            hits = [h for h in hits if _uygun(h) and _konu_uyar(arama, h) and h["id"] not in kotu]
+            hits.sort(key=lambda h: not _ilk_etikette(arama, h))   # arama kelimeleri ilk etiketlerde olanlar once
             ust = hits[:8]
             random.shuffle(ust)
             for h in ust[:3]:
@@ -189,7 +211,7 @@ def pixabay_foto(aramalar, hedef):
                     if r.ok:
                         yol = f"{hedef}.{len(adaylar)}.jpg"
                         open(yol, "wb").write(r.content)
-                        adaylar.append((_puan(yol), yol))
+                        adaylar.append((_puan(yol) + (60 if _ilk_etikette(arama, h) else 0), yol))
                 except Exception:
                     pass
             if hits:
