@@ -540,14 +540,15 @@ GRAFIKTE_SERBEST = {"bitcoin", "crypto", "cryptocurrency", "blockchain"}
 FINANS_ETIKETLERI = {"money", "cash", "bank", "banking", "banknote", "banknotes", "card", "credit", "debit", "payment", "pay", "paying",
     "business", "businessman", "businessmen", "businesswoman", "office", "finance", "financial", "economy", "economic", "coin", "coins", "currency", "dollar", "dollars",
     "euro", "gold", "bullion", "stock", "stocks", "market", "chart", "graph", "trading", "trader", "invest", "investment", "investing", "investor",
-    "price", "prices", "shopping", "shop", "store", "supermarket", "grocery", "cashier", "calculator", "calculate", "contract", "deal", "handshake",
-    "meeting", "corporate", "skyscraper", "skyscrapers", "building", "buildings", "city", "downtown", "wallet", "salary", "income", "tax", "taxes",
-    "loan", "debt", "interest", "savings", "saving", "atm", "exchange", "wealth", "rich", "profit", "inflation", "budget", "accounting", "invoice",
-    "receipt", "terminal", "checkout", "laptop", "computer", "screen", "desk", "documents", "paperwork", "signing", "team", "teamwork", "work", "working"}
+    "price", "prices", "shopping", "supermarket", "grocery", "cashier", "calculator", "calculate", "contract", "deal", "handshake",
+    "meeting", "corporate", "skyscraper", "skyscrapers", "wallet", "salary", "income", "tax", "taxes",
+    "loan", "debt", "savings", "saving", "atm", "exchange", "wealth", "profit", "inflation", "budget", "accounting", "invoice",
+    "receipt", "terminal", "checkout", "documents", "paperwork", "signing"}
 
 
 def finans_etiketi_var(etiketler):
-    k = {x for e in etiketler.lower().split(",") for x in e.split()}
+    # SIKI: finans kelimesi yuklenenin yazdigi ILK 4 etikette olmali (sonda gecen "money" yetmez)
+    k = {x for e in etiketler.lower().split(",")[:4] for x in e.split()}
     k |= {_kok(x) for x in k}
     return bool(k & FINANS_ETIKETLERI)
 
