@@ -421,7 +421,7 @@ except Exception:
     pass
 EN_AZ_PARLAKLIK = 55   # 0-255; bundan karanlik videolar kullanilmaz
 # Sorguda acikca istenmedikce bu etiketli videolar kullanilmaz
-YASAK_ETIKETLER = {"bitcoin", "crypto", "cryptocurrency", "blockchain", "euro", "euros", "rupee",
+YASAK_ETIKETLER = {"bitcoin", "crypto", "cryptocurrency", "blockchain", "rupee",
                    "rupees", "yen", "yuan", "ruble", "pound", "pounds", "dinar", "peso", "baht",
                    "dirham", "riyal", "naira", "shekel", "forint", "zloty",
                    "koruna", "krone", "kronor", "india", "indian", "poland", "polish", "grosz", "groszy", "pln",
@@ -488,7 +488,10 @@ INSAN_ETIKETLERI = {"woman", "women", "girl", "man", "men", "boy", "people", "pe
                     "child", "kid", "kids", "young", "adult", "beautiful", "pretty", "fashion", "lifestyle"}
 INSAN_ISTENDI = {"businessman", "businessmen", "businesswoman", "people", "person", "man", "woman", "worker", "workers",
                  "team", "handshake", "cashier", "employee", "customer", "trader", "banker", "meeting", "thinking",
-                 "shoppers", "hand", "hands", "holding", "paying", "counting", "typing", "signing"}
+                 "shoppers", "hand", "hands", "holding", "paying", "counting", "typing", "signing",
+                 "office", "business", "boardroom", "corporate", "deal", "agreement", "negotiation", "working",
+                 "teamwork", "partners", "executive", "manager", "colleagues", "discussion", "conference",
+                 "presentation", "interview", "contract", "teller", "clerk", "agent"}
 
 
 def _insan_fazla(arama, etiketler):
@@ -585,6 +588,33 @@ def foto_parlakligi(yol):
 
 # Bir arama tutmazsa denenecek, ayni konuya uyan alternatif aramalar (gorsel havuzunu genisletir)
 SINONIM = {
+    "business deal": ["business handshake", "signing contract", "business meeting", "businessmen handshake"],
+    "business meeting": ["conference room meeting", "office meeting", "business team meeting", "boardroom meeting"],
+    "boardroom meeting": ["conference room meeting", "business meeting", "executives meeting"],
+    "office": ["modern office", "office interior", "open space office", "office desk"],
+    "office meeting": ["business meeting", "team meeting office", "colleagues office"],
+    "business team": ["office team", "business people office", "teamwork office"],
+    "contract signing": ["signing contract", "signing documents", "business agreement"],
+    "plaza": ["corporate building", "business district", "glass skyscraper", "office skyscraper"],
+    "skyscraper": ["glass skyscraper", "office skyscraper", "business district", "corporate building"],
+    "business district": ["financial district", "glass skyscraper", "skyscrapers city"],
+    "bank interior": ["bank branch", "bank counter", "bank lobby", "bank office"],
+    "bank counter": ["bank teller", "bank branch", "bank office"],
+    "bank branch": ["bank counter", "bank lobby", "bank building"],
+    "atm machine": ["cash withdrawal", "atm cash", "atm card"],
+    "euro": ["euro banknotes", "euro cash", "euro money"],
+    "euro banknotes": ["euro cash", "euro money", "euro bills"],
+    "dollar": ["dollar bills", "us dollars cash", "money dollars"],
+    "euro dollar": ["euro and dollar banknotes", "currency bills", "currency exchange"],
+    "currency exchange": ["money exchange", "exchange office", "currency bills"],
+    "counting money": ["counting cash", "money counting machine", "counting banknotes", "cash bills hands"],
+    "money counting machine": ["banknote counter", "counting cash", "counting banknotes"],
+    "trading floor": ["stock exchange", "traders screens", "trading desk"],
+    "stock exchange": ["trading floor", "stock market screen", "financial district"],
+    "credit card payment": ["card payment", "paying credit card", "payment terminal"],
+    "payment terminal": ["card payment", "contactless payment", "paying credit card"],
+    "cashier payment": ["paying at cashier", "supermarket checkout", "card payment"],
+    "price tags": ["supermarket prices", "shopping prices", "price labels"],
     "gold bars": ["gold bullion", "gold ingots", "gold bar stack"],
     "gold coins": ["gold coin", "golden coins money"],
     "gold bullion": ["gold bars", "gold ingots"],

@@ -1855,7 +1855,8 @@
         "konusma": "Banka sana kredi kartını bedava veriyor. Peki neden?",
         "gorsel": [
           "credit card payment",
-          "credit cards"
+          "credit cards",
+          "bank card"
         ]
       },
       {
@@ -1863,14 +1864,16 @@
         "konusma": "Çünkü sen alışveriş yaptıkça, mağaza bankaya komisyon öder.",
         "gorsel": [
           "payment terminal",
-          "cashier payment"
+          "cashier payment",
+          "card payment"
         ]
       },
       {
         "ekran": "ÖRNEK: *10.000* TL x %2 = *200* TL",
         "konusma": "Diyelim ki 10 bin liralık alışveriş yaptın, komisyon yüzde 2. Banka 200 lira kazandı.",
         "gorsel": [
-          "shopping cart",
+          "counting cash",
+          "money counting machine",
           "calculator money"
         ]
       },
@@ -1878,8 +1881,9 @@
         "ekran": "Asıl kazanç: *faiz*",
         "konusma": "Asıl kazanç ise borcunu bitiremeyenlerden gelen faiz.",
         "gorsel": [
+          "bank counter",
           "credit card bill",
-          "credit cards"
+          "bank interior"
         ]
       },
       {
@@ -1887,7 +1891,8 @@
         "konusma": "Mağazanın ödediği komisyon da çoğu zaman fiyata yansır.",
         "gorsel": [
           "supermarket shelves",
-          "price tags"
+          "price tags",
+          "shopping cart"
         ]
       },
       {
@@ -1895,7 +1900,8 @@
         "konusma": "Yani kart bedava değil. Bedelini sen görmeden ödüyorsun.",
         "gorsel": [
           "credit card payment",
-          "money counting"
+          "counting cash",
+          "business deal"
         ]
       }
     ],

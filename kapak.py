@@ -58,7 +58,7 @@ KAPAK_YASAK = {"shirtless", "naked", "nude", "bare", "chest", "sexy", "erotic", 
                "halloween", "costume", "blood", "gun", "weapon", "smoking", "alcohol", "beer", "wine", "drunk"}
 
 
-KAPAK_KONU_DISI = {"euro", "euros", "cent", "cents", "rupee", "yen", "pound", "poland", "polish", "grosz", "groszy", "pln", "zloty", "ruble", "dinar", "yuan", "baht", "peso", "lantern", "lanterns", "lamp", "ornament", "ornaments", "decoration", "decorations",
+KAPAK_KONU_DISI = {"cent", "cents", "rupee", "yen", "pound", "poland", "polish", "grosz", "groszy", "pln", "zloty", "ruble", "dinar", "yuan", "baht", "peso", "lantern", "lanterns", "lamp", "ornament", "ornaments", "decoration", "decorations",
                    "festival", "christmas", "wedding", "livestock", "sheep", "lamb", "goat", "cow", "cattle",
                    "horse", "farm", "pasture", "meadow", "grass", "animal", "animals", "pet", "dog", "cat",
                    "bird", "fish", "insect", "butterfly", "flower", "flowers", "garden", "forest", "mountain",
@@ -71,7 +71,10 @@ INSAN_ETIKETLERI = {"woman", "women", "girl", "man", "men", "boy", "people", "pe
                     "child", "kid", "kids", "young", "adult", "beautiful", "pretty", "fashion", "lifestyle"}
 INSAN_ISTENDI = {"businessman", "businessmen", "businesswoman", "people", "person", "man", "woman", "worker", "workers",
                  "team", "handshake", "cashier", "employee", "customer", "trader", "banker", "meeting", "thinking",
-                 "shoppers", "hand", "hands", "holding", "paying", "counting", "typing", "signing"}
+                 "shoppers", "hand", "hands", "holding", "paying", "counting", "typing", "signing",
+                 "office", "business", "boardroom", "corporate", "deal", "agreement", "negotiation", "working",
+                 "teamwork", "partners", "executive", "manager", "colleagues", "discussion", "conference",
+                 "presentation", "interview", "contract", "teller", "clerk", "agent"}
 
 
 def _kok(k):
