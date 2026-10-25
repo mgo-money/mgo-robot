@@ -56,6 +56,20 @@ KATEGORILER = {
 }
 
 
+# Ikinci tur aday aramalari (ilk turda az cikan konular)
+EK_ARAMA = {
+    "kredi_karti": ["credit card", "credit cards", "visa card", "mastercard", "card terminal", "paying card",
+                    "contactless", "bank card"],
+    "banka": ["bank", "bank office", "bank teller", "atm", "bank safe", "bank vault"],
+    "is_toplantisi": ["handshake", "business people", "meeting room", "negotiation", "contract", "business partners",
+                      "boardroom"],
+    "ofis": ["office", "office worker", "businessman", "business office", "corporate", "working office"],
+    "hesap_fatura": ["calculator", "bills", "invoice", "tax", "budget", "accounting"],
+    "cuzdan": ["wallet", "empty wallet", "leather wallet"],
+    "altin": ["gold", "gold bar", "gold coin", "gold jewelry"],
+}
+
+
 def kategoriler(arama):
     """Sahne aramasina uyan kategoriler (once en cok kelimeyle eslesen)."""
     q = " " + re.sub(r"[^a-z ]", " ", arama.lower()) + " "
@@ -130,6 +144,9 @@ def aday(secilen=None):
         if secilen and kat not in secilen:
             continue
         liste, gorulen = [], set()
+        ek = EK_ARAMA.get(kat) if secilen else None   # ikinci tur sadece kategori secilerek calistirilinca
+        if ek:
+            aramalar = ek
         for a in aramalar:      # hareketli videolar
             for sayfa in (1, 2, 3):
                 try:
@@ -151,19 +168,19 @@ def aday(secilen=None):
             videolar += [x for x in liste if x["arama"] == a][:max(6, 40 // len(aramalar))]
         videolar = videolar[:40]
         fotolar = []
-        for a in aramalar[:2]:  # birkac dikey fotograf (videosu az konular icin)
+        for a in (aramalar if ek else aramalar[:2]):  # dikey fotograflar (videosu az konular icin)
             try:
                 hits = requests.get("https://pixabay.com/api/", params={
                     "key": anahtar, "q": a, "per_page": 30, "safesearch": "true", "image_type": "photo",
                     "orientation": "vertical", "min_width": 1000, "order": "popular"}, timeout=30).json().get("hits", [])
             except Exception:
                 hits = []
-            for h in [h for h in hits if _uyar(a, h.get("tags", ""))][:4]:
+            for h in [h for h in hits if _uyar(a, h.get("tags", ""))][:(6 if ek else 4)]:
                 if ("f%d" % h["id"]) not in gorulen:
                     gorulen.add("f%d" % h["id"])
                     fotolar.append({"id": "f%d" % h["id"], "arama": a, "etiket": h.get("tags", ""),
                                     "resim": h.get("webformatURL") or h.get("previewURL")})
-        hepsi = videolar + fotolar[:8]
+        hepsi = videolar + fotolar[:(32 if ek else 8)]
         # tablo: 8 sutun, kare 240x240, numarali
         K = 240
         sutun = 8
