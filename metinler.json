@@ -1873,8 +1873,8 @@
         "konusma": "Diyelim ki 10 bin liralık alışveriş yaptın, komisyon yüzde 2. Banka 200 lira kazandı.",
         "gorsel": [
           "counting cash",
-          "money counting machine",
-          "calculator money"
+          "counting banknotes",
+          "money counting machine"
         ]
       },
       {
@@ -1899,14 +1899,14 @@
         "ekran": "Bedava değil, *görünmüyor*",
         "konusma": "Yani kart bedava değil. Bedelini sen görmeden ödüyorsun.",
         "gorsel": [
-          "credit card payment",
-          "counting cash",
-          "business deal"
+          "paying credit card",
+          "card payment",
+          "credit card payment"
         ]
       }
     ],
     "uzun_aciklama": "Kredi kartı çoğu zaman aidatsız ya da bedava gibi sunulur. Ama banka bundan para kazanmasa kartı vermez.\n\nBirinci kaynak komisyon. Sen kartla alışveriş yaptığında mağaza, bankaya bir komisyon öder. Örnek: 10 bin liralık alışverişte komisyon yüzde 2 olsa, banka 200 lira kazanır. Bu oran örnektir, gerçek oranlar sektöre ve bankaya göre değişir.\n\nİkinci ve asıl büyük kaynak faiz. Borcunu tam kapatamayan ya da sadece asgari ödeyen müşterinin kalan borcuna faiz işler. Bu faiz bankanın en önemli gelirlerinden biridir.\n\nMağazanın ödediği komisyon da çoğu zaman fiyatlara yansır. Yani kart sana bedava görünse de bedelini dolaylı yoldan sen ödersin. Parayı her gün kısa ve basit anlatıyoruz, devamı için MGO Finans'ı takip et.",
-    "yapildi": true
+    "yapildi": false
   },
   {
     "id": "024",
