@@ -274,14 +274,14 @@ def telegram_red_oku(tarih):
     json_yaz("onay.json", onay)
 
 
-def artifact_indir(kanal):
+def artifact_indir(kanal, tarih=None):
     """Bugun hazirlanan videoyu GitHub artifact'tan indirir."""
     import io
     import zipfile
     import requests
     depo = os.environ.get("GITHUB_REPOSITORY")
     tok = os.environ.get("GH_TOKEN")
-    ad = f"hazir-{bugun().isoformat()}-{kanal}"
+    ad = f"hazir-{(tarih or bugun()).isoformat()}-{kanal}"
     bas = {"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json"}
     r = requests.get(f"https://api.github.com/repos/{depo}/actions/artifacts", params={"name": ad, "per_page": 5},
                      headers=bas, timeout=30).json()
@@ -335,7 +335,12 @@ def yayinla(kanallar=KANALLAR):
         if not h.get("video"):
             durum["youtube"][kanal] = "HATA (video yapilamadi)"
             continue
-        if not hazir_simdi and not artifact_indir(kanal):
+        if h.get("video") and kayitta("youtube_id", h["video"]):
+            # Bu video zaten yuklendi: indirme/yeniden uretme yok (gece yarisindan sonraki yedek calismalar icin)
+            mesaj(f"{kanal}: {h['video']} zaten yuklenmis, yapilacak is yok")
+            durum["youtube"][kanal] = "tamam"
+            continue
+        if not hazir_simdi and not artifact_indir(kanal, tarih):
             mesaj(f"{kanal}: hazir video indirilemedi, ayni metinden yeniden yapiliyor")
             ayni_metni_ac(kanal, h["video"])
             hazirla([kanal], zorla=True)
