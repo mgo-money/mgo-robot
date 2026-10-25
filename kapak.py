@@ -186,6 +186,19 @@ def _puan(yol):
     return doy + min(parlak, 170) * 0.6
 
 
+_kapak_id = {}
+
+
+def _kapak_kullanildi(foto_id):
+    yol = os.path.join(KLASOR, "kullanilan_kapaklar.json")
+    try:
+        k = set(json.load(open(yol, encoding="utf-8")))
+    except Exception:
+        k = set()
+    k.add(foto_id)
+    json.dump(sorted(k), open(yol, "w", encoding="utf-8"))
+
+
 def pixabay_foto(aramalar, hedef):
     try:
         anahtar = open(os.path.join(KLASOR, "pixabay.txt"), encoding="utf-8-sig").read().strip()
@@ -204,7 +217,12 @@ def pixabay_foto(aramalar, hedef):
                 kotu = set(json.load(open(os.path.join(KLASOR, "kotu_gorseller.json"), encoding="utf-8")))
             except Exception:
                 kotu = set()
-            hits = [h for h in hits if _uygun(h) and _konu_uyar(arama, h) and h["id"] not in kotu]
+            try:
+                eski_kapak = set(json.load(open(os.path.join(KLASOR, "kullanilan_kapaklar.json"), encoding="utf-8")))
+            except Exception:
+                eski_kapak = set()
+            yeniler = [h for h in hits if h["id"] not in eski_kapak]
+            hits = [h for h in (yeniler or hits) if _uygun(h) and _konu_uyar(arama, h) and h["id"] not in kotu]
             hits.sort(key=lambda h: not _ilk_etikette(arama, h))   # arama kelimeleri ilk etiketlerde olanlar once
             ust = hits[:8]
             random.shuffle(ust)
@@ -215,6 +233,7 @@ def pixabay_foto(aramalar, hedef):
                         yol = f"{hedef}.{len(adaylar)}.jpg"
                         open(yol, "wb").write(r.content)
                         adaylar.append((_puan(yol) + (60 if _ilk_etikette(arama, h) else 0), yol))
+                        _kapak_id[yol] = h["id"]
                 except Exception:
                     pass
             if hits:
@@ -224,6 +243,8 @@ def pixabay_foto(aramalar, hedef):
     if not adaylar:
         return None
     en_iyi = max(adaylar)[1]
+    if en_iyi in _kapak_id:
+        _kapak_kullanildi(_kapak_id[en_iyi])
     os.replace(en_iyi, hedef)
     for _, y in adaylar:
         if os.path.exists(y):

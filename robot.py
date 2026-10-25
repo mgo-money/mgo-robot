@@ -501,6 +501,22 @@ def _insan_fazla(arama, etiketler):
     return bool({k for e in etiketler.lower().split(",") for k in e.split()} & INSAN_ETIKETLERI)
 
 
+def _cesitle(liste, sinif, n=12):
+    """Ayni siniftaki (alakali + yeni/kullanilmis) ilk n adayi karistirir: hep ayni en populer klip secilmesin."""
+    import random
+    cikti, i = [], 0
+    while i < len(liste):
+        j = i
+        while j < len(liste) and sinif(liste[j]) == sinif(liste[i]):
+            j += 1
+        blok = liste[i:j]
+        ust, alt = blok[:n], blok[n:]
+        random.shuffle(ust)
+        cikti += ust + alt
+        i = j
+    return cikti
+
+
 def _ilk_etikette(arama, etiketler, n=5):
     """Aramanin kelimeleri etiket listesinin ILK n kelimesinde mi? (yuklenen kisi en alakali etiketi basa yazar)"""
     kel = [_kok(k) for k in arama.lower().split() if k not in _DOLGU and len(k) >= 3]
@@ -700,14 +716,15 @@ def arka_plan_bul_liste(aramalar, gerekli_sure, bu_videoda):
     """Once TUM aramalarda hareketli video, olmazsa fotograf. (Eskiden ilk aramanin fotografi,
     ikinci aramanin videosundan once geliyordu -> gereksiz yere hareketsiz goruntu.)"""
     katmanlar = arama_katmanlari(aramalar)
-    for a in katmanlar:
-        k = _arka_plan_bul(a, gerekli_sure, bu_videoda, "video")
-        if k:
-            return k
-    for a in katmanlar:
-        k = _arka_plan_bul(a, gerekli_sure, bu_videoda, "foto")
-        if k:
-            return k
+    for yeni in (True, False):   # once HIC KULLANILMAMIS gorseller (cesitlilik), olmazsa eskiler
+        for a in katmanlar:
+            k = _arka_plan_bul(a, gerekli_sure, bu_videoda, "video", yeni)
+            if k:
+                return k
+        for a in katmanlar:
+            k = _arka_plan_bul(a, gerekli_sure, bu_videoda, "foto", yeni)
+            if k:
+                return k
     return None
 
 
@@ -719,18 +736,18 @@ def arka_plan_bul(arama, gerekli_sure, bu_videoda):
 def _video_adaylari(arama, anahtar, bu_videoda):
     """Etiketi uyan, yasakli etiketi olmayan videolar. Az cikarsa 2. sayfaya da bakilir."""
     adaylar = []
-    for sayfa in (1, 2):
+    for sayfa in (1, 2, 3):
         for h in _pixabay_ara("video", arama, anahtar, sayfa):
             if (etiket_uyar(arama, h.get("tags", "")) and not _yasakli(arama, h.get("tags", ""))
                     and h["id"] not in _KOTU_VIDEOLAR and h["id"] not in bu_videoda
                     and h["id"] not in {a["id"] for a in adaylar}):
                 adaylar.append(h)
-        if len(adaylar) >= 4:
+        if len(adaylar) >= 10:
             break
     return adaylar
 
 
-def _arka_plan_bul(arama, gerekli_sure, bu_videoda, mod="her_ikisi"):
+def _arka_plan_bul(arama, gerekli_sure, bu_videoda, mod="her_ikisi", yeni_zorunlu=False):
     """Konuya uygun arka plan: once etiketi eslesen video, yoksa hareketlendirilmis fotograf."""
     anahtar = pixabay_anahtari()
     if not anahtar or not arama:
@@ -741,8 +758,11 @@ def _arka_plan_bul(arama, gerekli_sure, bu_videoda, mod="her_ikisi"):
 
     # 1) Video
     videolar = _video_adaylari(arama, anahtar, bu_videoda) if mod in ("video", "her_ikisi") else []
+    if yeni_zorunlu:
+        videolar = [h for h in videolar if h["id"] not in eski]
     videolar.sort(key=lambda h: (not _ilk_etikette(arama, h.get("tags", "")), h["id"] in eski,
                                  -(h.get("downloads", 0) + 20 * h.get("likes", 0))))
+    videolar = _cesitle(videolar, lambda h: (not _ilk_etikette(arama, h.get("tags", "")), h["id"] in eski))
     for h in videolar[:5]:
         secim = None
         for boy in ["large", "medium", "small"]:
@@ -779,8 +799,11 @@ def _arka_plan_bul(arama, gerekli_sure, bu_videoda, mod="her_ikisi"):
         fotolar = dikey
     else:
         fotolar = [h for h in fotolar if h.get("imageHeight", 0) >= h.get("imageWidth", 1) * 0.75]
+    if yeni_zorunlu:
+        fotolar = [h for h in fotolar if ("f" + str(h["id"])) not in eski]
     fotolar.sort(key=lambda h: (not _ilk_etikette(arama, h.get("tags", "")), "f" + str(h["id"]) in eski,
                                 -(h.get("downloads", 0) + 20 * h.get("likes", 0))))
+    fotolar = _cesitle(fotolar, lambda h: (not _ilk_etikette(arama, h.get("tags", "")), "f" + str(h["id"]) in eski))
     for h in fotolar[:6]:
         url = h.get("largeImageURL") or h.get("webformatURL")
         if not url:
