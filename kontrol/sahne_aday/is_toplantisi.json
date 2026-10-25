@@ -1,72 +1,264 @@
 [
 {
+"id": "v62216",
+"arama": "handshake",
+"etiket": "handshake, greeting, deal, thanks, trust, hello, welcome",
+"resim": "https://cdn.pixabay.com/video/2021/01/17/62216-502889164_medium.jpg",
+"begeni": 79891
+},
+{
+"id": "v211204",
+"arama": "handshake",
+"etiket": "meeting, business, office, people, handshake, hello, partnership",
+"resim": "https://cdn.pixabay.com/video/2024/05/08/211204_medium.jpg",
+"begeni": 14685
+},
+{
+"id": "v318026",
+"arama": "handshake",
+"etiket": "handshake, business, meeting, corporate, finance, city, rooftop, hello, building",
+"resim": "https://cdn.pixabay.com/video/2025/11/25/318026_medium.jpg",
+"begeni": 1873
+},
+{
+"id": "v318027",
+"arama": "handshake",
+"etiket": "handshake, business, meeting, corporate, hello, finance, city, rooftop, building",
+"resim": "https://cdn.pixabay.com/video/2025/11/25/318027_medium.jpg",
+"begeni": 338
+},
+{
 "id": "v2340",
-"arama": "business meeting",
+"arama": "business people",
 "etiket": "meeting, planning, marketing, business, team, people, office, teamwork, group, discussion, business meeting, group meeting, office meeting, team meeting, communication, corporate, talking, plan",
 "resim": "https://cdn.pixabay.com/video/2016/02/29/2340-157269921_medium.jpg",
 "begeni": 413865
 },
 {
+"id": "v38084",
+"arama": "business people",
+"etiket": "woman, phone, smartphone, technology, mobile, telephone, cellphone, person, female, wireless, device, media, communication, people, holding, business",
+"resim": "https://cdn.pixabay.com/video/2020/05/04/38084-416330724_medium.jpg",
+"begeni": 311285
+},
+{
+"id": "v1360",
+"arama": "business people",
+"etiket": "social media, smart phone, mobile, internet, technology, media, business, network, communication, social, social media icons, telephone, screen, social media icons vector, phone, people, social media business, global, social media background, wireless, design, connection, social media people, web, smart, icon, set, group, symbol, information, messaging, social media icon set, email",
+"resim": "https://cdn.pixabay.com/video/2015/11/25/1360-147055409_medium.jpg",
+"begeni": 946827
+},
+{
+"id": "v4723",
+"arama": "business people",
+"etiket": "busy, office, people, indoors, business, work, office people, occupation, working people, corporate, modern, start-up",
+"resim": "https://cdn.pixabay.com/video/2016/08/22/4723-179738625_medium.jpg",
+"begeni": 83003
+},
+{
 "id": "v1035",
-"arama": "business meeting",
+"arama": "business people",
 "etiket": "meeting, conference, talk, blur, bokeh, business, people, corporate, group, presentation, business meeting, office, corporate meeting, meeting people, room, discussion, communication, professional, teamwork, office meeting",
 "resim": "https://cdn.pixabay.com/video/2015/10/16/1035-142621331_medium.jpg",
 "begeni": 67607
 },
 {
-"id": "v268230",
-"arama": "business meeting",
-"etiket": "business, office, computer, man, laptop, company, corporate, meeting, work, marketing, team, technology, people, internet, planning, professional, working, project, web, startup, building, young, students, plan",
-"resim": "https://cdn.pixabay.com/video/2025/03/28/268230_medium.jpg",
-"begeni": 44746
+"id": "v22109",
+"arama": "business people",
+"etiket": "marketing, office, cartoon, people, doodle, conceptual, employee, businessman, business",
+"resim": "https://cdn.pixabay.com/video/2019/03/19/22109-325253551_medium.jpg",
+"begeni": 74393
 },
 {
-"id": "v8252",
-"arama": "business meeting",
-"etiket": "discussion, desk, people, office, team, meeting, business, businessman, brainstorming, group, table, workplace, worker, corporate, creative, discussing, communication, teamwork, talking",
-"resim": "https://cdn.pixabay.com/video/2017/03/08/8252-207598592_medium.jpg",
-"begeni": 217170
+"id": "v1191",
+"arama": "meeting room",
+"etiket": "conference room, furniture, modern, equipment, conference, business, chair, table, interior, boardroom, workplace, board, contemporary, elegant, meetings, place, room, empty, 133411649",
+"resim": "https://cdn.pixabay.com/video/2015/10/27/1191-143842658_medium.jpg",
+"begeni": 44267
 },
 {
-"id": "v39890",
-"arama": "business meeting",
-"etiket": "office, people, business, work, team, human, corporate, the meeting, planning, project, young, plan",
-"resim": "https://cdn.pixabay.com/video/2020/05/23/39890-423345734_medium.jpg",
-"begeni": 94426
+"id": "v33632",
+"arama": "meeting room",
+"etiket": "class room, class, classroom, seminar, training, room, learning, school, meeting, education, teacher, coaching, introduction, teaching, students",
+"resim": "https://cdn.pixabay.com/video/2020/03/13/33632-398856307_medium.jpg",
+"begeni": 32901
 },
 {
-"id": "v137265",
-"arama": "business meeting",
-"etiket": "office, business, contemporary, computer, work, desk, table, technology, specialist, internet, meeting, group, professional, teamwork, brainstorming, strategy, team, laptop, communication, businessman, discussion, success, indoors, talking, executive",
-"resim": "https://cdn.pixabay.com/video/2022/10/31/137265-766326232_medium.jpg",
-"begeni": 106486
+"id": "v141256",
+"arama": "meeting room",
+"etiket": "cafe, christmas, chill, room, meeting place",
+"resim": "https://cdn.pixabay.com/video/2022/12/01/141256-777517807_medium.jpg",
+"begeni": 868
 },
 {
-"id": "v710",
-"arama": "business meeting",
-"etiket": "board, write, man, memo, memory, chalk, meeting, meet, office, business, team",
-"resim": "https://cdn.pixabay.com/video/2015/09/07/710-138550857_medium.jpg",
-"begeni": 7205
+"id": "v129422",
+"arama": "negotiation",
+"etiket": "hand, beautiful wallpaper, help, company partner, modern style, offer friendship, partnership agreement, peace negotiations, polite reaching, positive, professional respect, society occupation, staff acquaintance, student hire, success arrangement, successful business, support representative, team communication, trust gesture, background, support, kindness",
+"resim": "https://cdn.pixabay.com/video/2022/08/28/129422-744370591_medium.jpg",
+"begeni": 105601
 },
 {
-"id": "v32246",
-"arama": "business meeting",
-"etiket": "coffee, coffee shop, cafe, drink, espresso, mug, tea, cup, people, shop, beverage, barista, meeting, communication, restaurant, starbucks, business, store",
-"resim": "https://cdn.pixabay.com/video/2020/02/11/32246-390923732_medium.jpg",
-"begeni": 28733
+"id": "v198901",
+"arama": "contract",
+"etiket": "attorney, law, judge, legal, entrepreneur, sign, warning, contract, agreement, firm, business",
+"resim": "https://cdn.pixabay.com/video/2024/02/02/198901-909564558_medium.jpg",
+"begeni": 70572
 },
 {
-"id": "v137263",
-"arama": "business meeting",
-"etiket": "office, business, contemporary, computer, work, desk, table, technology, specialist, internet, meeting, group, professional, teamwork, brainstorming, strategy, team, laptop, communication, businessman, discussion, success, indoors, talking, executive",
-"resim": "https://cdn.pixabay.com/video/2022/10/31/137263-766326223_medium.jpg",
-"begeni": 26906
+"id": "v198890",
+"arama": "contract",
+"etiket": "contract, agreement, firm, business, office, balance, attorney, law, legal",
+"resim": "https://cdn.pixabay.com/video/2024/02/02/198890-909564521_medium.jpg",
+"begeni": 69876
 },
 {
-"id": "v377601",
-"arama": "business meeting",
-"etiket": "women, vietnam, feminism, friends, nature, computer, business, office, laptop, work, working, writing, man, study, technology, desk, typing, coffee, meeting",
-"resim": "https://cdn.pixabay.com/video/2026/09/19/377601_medium.jpg",
-"begeni": 227
+"id": "f733239",
+"arama": "handshake",
+"etiket": "handshake, hands, welcome, farewell, shake, handshake, handshake, handshake, handshake, handshake",
+"resim": "https://pixabay.com/get/g9876a5a384b9d9bf9aacdd3cd75e0e4edcccc9eb6fa7c317a0a526f30a466bcc5cdfa51f85d26b99706d2e2d9e10a78c_640.jpg"
+},
+{
+"id": "f3147067",
+"arama": "handshake",
+"etiket": "shake hands, handshake, helping hand, shaking hands, friendship, welcome, contract, trust, together, negotiation, collaboration, business people, cooperation, business, greet, doll, wood, flexible, shake hands, shake hands, handshake, handshake, handshake, handshake, handshake, shaking hands, shaking hands, shaking hands, contract, contract, negotiation, negotiation, negotiation, negotiation, collaboration, cooperation, cooperation",
+"resim": "https://pixabay.com/get/ge0a4aa4f0732aa691eb078f14e316f30c3c29b7d0a247c3c2d37f81547442b694721ba7dad75cb3e2edc659d4eb94a26d1e429ce23ae1512b484605ad651c3e2_640.jpg"
+},
+{
+"id": "f4714363",
+"arama": "handshake",
+"etiket": "dog, handshake, friendship, human, paw, pet, animal, love, sweet, nature, portrait, friend, husky",
+"resim": "https://pixabay.com/get/g9eda9cb9442f1b07b408c7b06fa5970f71e74a84589933fa74a48abbc8a2d603443cfb25f70aa4b43eba13d8111db348cb15fd4f22c4377881ee17fe373ad478_640.jpg"
+},
+{
+"id": "f10222194",
+"arama": "handshake",
+"etiket": "meeting, conference, business, office, team, collaboration, agreement, handshake, partnership, corporate, professional, discussion, presentation, chart, graph, laptop, documents, strategy, negotiation, success, leadership, workplace, formal",
+"resim": "https://pixabay.com/get/g95dd7fafddaabd6c32440e463d453dca73095b38216c29a56d9cf1c7f1c90cf67bdb574c425cb9beeb7e8864cac06314122a3784d992ac67da4608edb03d4f39_640.png"
+},
+{
+"id": "f2730650",
+"arama": "handshake",
+"etiket": "shaking hands, shake hands, welcome, tolerate, handshake, friendship, conclusion of contract, conclusion, seal, shake, hands, give, contract, reception, isolated, handshake, handshake, handshake, handshake, handshake, conclusion, conclusion, conclusion, conclusion, contract, contract, contract",
+"resim": "https://pixabay.com/get/gcbb60d2a50ff5515fc1b307537015548c55ed754afde713665c9150b12bf88abd3de22559c166cc678c2c090d46458c482282f6635288e74285b614f75bfcf21_640.png"
+},
+{
+"id": "f5315852",
+"arama": "business people",
+"etiket": "woman, business, cellular, women, technology, people, to write, job, corporate, professional, internet",
+"resim": "https://pixabay.com/get/gd87824fd77c824699d34e34ccae957c2890418899b9ab4f6325f2b70d51f8161ad1818f8ee1071fb15e2c3e061abc81d73085d2eefd1a2f8e447253f84070546_640.jpg"
+},
+{
+"id": "f6059945",
+"arama": "business people",
+"etiket": "man, model, smile, business man, marketing, success, planning, business, meeting, people, man, business man, business man, business man, business man, business man, meeting, people",
+"resim": "https://pixabay.com/get/g86c3c3ab515e238ace6cd93f2bc362d2c137d345fa1065e585990c030ce235d6bff617cc365755e7d345f030c0b24835a3d1d6b2170993609d369d3a1bc44cca_640.jpg"
+},
+{
+"id": "f7475016",
+"arama": "business people",
+"etiket": "sunset, cityscape, people, road, pedestrian, business, crowd, nature, buildings, crowd, crowd, crowd, crowd, crowd",
+"resim": "https://pixabay.com/get/g2f896960d07edc6185b3c04efbce1ebb6394c2fd6544983c700106a94226f064f67e8e410a54a2b59c784de74ef01d5c53f9fc43619be78c5f52e22e579e982f_640.jpg"
+},
+{
+"id": "f4821601",
+"arama": "business people",
+"etiket": "epl, macbook, notebook, office, work, design, business, computer, the internet, technology, people, glasses, company, sofa",
+"resim": "https://pixabay.com/get/g23324ee64ad89a90237bffcb9adca9047a79ec673efe21647b371966fc8dee7cd3a38e6d95fa853e63c6b56aa80bdc0ea19f62d378306e704b5a4cfc85ada7fa_640.jpg"
+},
+{
+"id": "f4821604",
+"arama": "business people",
+"etiket": "epl, macbook, notebook, office, work, design, business, computer, the internet, technology, people, glasses, company, office chair, office chair, office chair, office chair, office chair, office chair",
+"resim": "https://pixabay.com/get/gf6797395d58d9833342ad965b229fce4e73191fcc75d408bfceacffeb1c8f3f8042342475cf67ec7d823dec0d831bb1c1a1b4bb18a973b3ee9a947128b458c66_640.jpg"
+},
+{
+"id": "f4438572",
+"arama": "business people",
+"etiket": "men, case, business, desk, the man, work, people, suit, person, professional, tie, success",
+"resim": "https://pixabay.com/get/g374f0ef424ded768c2468f71b5d2156c7a6f8a2597233430aaeb7a2e314a7adead2c9e9970752d8fef00ed8595ee14535f4bace4c12b809bf6d15a25f77d0f86_640.jpg"
+},
+{
+"id": "f10486917",
+"arama": "meeting room",
+"etiket": "business, woman, professional, meeting, office, discussion, communication, manager, meeting room, plenary, collaboration, leadership, consultation, strategy, negotiation, presentation, corporate, workplace, teamwork",
+"resim": "https://pixabay.com/get/g5d2be3b07c0ce43caba1e2c9fefd084dc206577f0f00b3fbc465017b1975dce23330cc6bf1eb9e668b1a189538f79d61a3879d982941e143f2f16813b3ef0653_640.jpg"
+},
+{
+"id": "f5453288",
+"arama": "meeting room",
+"etiket": "boardroom, london, office, meeting room, meeting, table, conference room, space, office space, boardroom, boardroom, boardroom, boardroom, boardroom, meeting room",
+"resim": "https://pixabay.com/get/gfc609b5c43a4b2bf24a77bd19c58fb35d01eedb1220ee38ac059aa952a718fc87e8ee5ed3ceae889731736fb944b8b41cb51cbe0553af198891cdf49e27fb9f3_640.jpg"
+},
+{
+"id": "f6756396",
+"arama": "meeting room",
+"etiket": "business, conference room, boardroom, office, meeting, presentation, seminar, teamwork, armchairs, company, conference, corporate, boardroom, boardroom, boardroom, boardroom, boardroom",
+"resim": "https://pixabay.com/get/g7beba6d5500b3ee6ca2a53b8279e2148dcb872252f3a2c378d3799662709424101c8df830dff2b039f903e81c821900511057d2b54e20400b33e32dccc011dc0_640.jpg"
+},
+{
+"id": "f6756397",
+"arama": "meeting room",
+"etiket": "business, conference room, boardroom, office, meeting, presentation, seminar, teamwork, armchairs, company, conference, corporate, boardroom, boardroom, boardroom, boardroom, boardroom",
+"resim": "https://pixabay.com/get/g88c2f26b8fe045468108137c26cbf2031420b639742510ec31d2cc8b5c8e6be4eab40d25f31e1e2ab4f2b958ac6bbeb026031ccfb09614a41636ed2460ea3b44_640.jpg"
+},
+{
+"id": "f6657322",
+"arama": "meeting room",
+"etiket": "business, armchairs, meeting, seminar, board, board room, chairs, company, conference, corporate, business, business, business, meeting, seminar, seminar, board room, board room, board room, board room, board room, company, corporate, corporate",
+"resim": "https://pixabay.com/get/g9669edbea7edd7e98121d72a58d019a9bbd68b5c30d4ab09922c19604207ea3a4e69c75e566f17dfe60554b26171034a565b0ee98b9da26bdd169e1a32aa539d_640.jpg"
+},
+{
+"id": "f6657316",
+"arama": "meeting room",
+"etiket": "chair, meeting, workplace, board room, office chair, office, furniture, table",
+"resim": "https://pixabay.com/get/gdb90e1b79d950d99b0e006edd056f93e25e5388ad477cc03fd9a49e27b0af50789fe7203416c14250e2c9ff263cf6399281679980dc0a08f54093f0f5c58660e_640.jpg"
+},
+{
+"id": "f4643414",
+"arama": "negotiation",
+"etiket": "pair, love, parisienne, woman, man, business, negotiation, a meeting",
+"resim": "https://pixabay.com/get/g61948cc37ee53ae539e3cdc064d15b35caada62336715fe6390277c819f2a3a0fe029dbb8ef3236e4c63f8ead3abed519e90cb51f58df0b2460fe54f4098584a_640.jpg"
+},
+{
+"id": "f942991",
+"arama": "negotiation",
+"etiket": "marketing, woman, undertake, business, office, dialogue, negotiation, portrait, dialogue, negotiation, negotiation, negotiation, negotiation, negotiation",
+"resim": "https://pixabay.com/get/gd7980197ae7034fa0b1b6f0187867e9861607981751484feab987dadc282bf0d9aeeea8cad3195a70fcc3d4d23057441_640.jpg"
+},
+{
+"id": "f7939596",
+"arama": "negotiation",
+"etiket": "military uniform, military woman, woman, portrait, beret, lance sergeant, ussr, history, vintage, historical reconstruction, internal troops, field training uniform, 70s, radio operator, walkie-talkie, signalman, negotiation",
+"resim": "https://pixabay.com/get/g4545978034e755be412fe5149bd5981214d36d0a343d61a91402176e58af1a582816bbdbdc28cf1f19d425a3d8ec3aa1dbd8c4c87e1ad0b50a43f9f5a23d2428_640.jpg"
+},
+{
+"id": "f2654081",
+"arama": "contract",
+"etiket": "signature contract, close-up, tool, sign, contract, signature, pen, office, business, note, notary, service, pencil, paper, purchase, writing, message, testament, text, letter, closeup, communication, conclusion, certificate, career, corporation, agreement, handwriting, document, finance, bank contract, gray office, gray paper, gray writing, gray community, gray finance, gray communication, gray bank, gray letter, gray tools, gray document, gray note, gray service, contract, notary, notary, notary, notary, notary",
+"resim": "https://pixabay.com/get/g625239d08c66048145e2ff54e93692d0fce3fc96286dcffb709bd9ee19e2b9ae8948074b3b436183982c873a53fdd0ee9ede0d23ec0ed7c95a3d3a36f0992882_640.jpg"
+},
+{
+"id": "f1463732",
+"arama": "contract",
+"etiket": "seal, sealing wax, rubber stamp, red, notarize, contract, seal, seal, seal, seal, sealing wax, sealing wax, sealing wax, sealing wax, sealing wax, notarize, notarize, contract, contract, contract, contract, contract",
+"resim": "https://pixabay.com/get/gbf2b52d7899fd3dcf0b8715b8681918f53430ea23ff4da366794e86c480bf058f914c67bc16660639e0065a1e49add6b950ee4bbc0f01892393442e1b676f1ec_640.jpg"
+},
+{
+"id": "f1168746",
+"arama": "contract",
+"etiket": "paperwork, paper, contract, business, document, agreement, legal, deal, businessman, office, work, male, desk, financial, insurance, people, signing, official, man, document management, meeting, brown meeting, brown desk, brown conference, brown businessman, brown document, brown management, paperwork, paperwork, paperwork, paperwork, paperwork, contract, contract, contract, legal, deal, insurance, insurance, insurance, people",
+"resim": "https://pixabay.com/get/g9a7afe49b179f005e31157166ad8ca5b12d4a717e1981cde2ebd1aad016a8ecf25b9f3ef9c17930c3223614416d73d482618f45e125dd5ee4c92bf721caee2f5_640.jpg"
+},
+{
+"id": "f4724336",
+"arama": "contract",
+"etiket": "buildings, building, architecture, modern, city, facade, real estate, glass, window, housing, high, company, urban, outside, london, contract, apartment, structure, houses",
+"resim": "https://pixabay.com/get/g0c00968e23bf1ac820f95cc89779699906b306c36c7c9de262bb20b5a7d00f341bf017e350cafddd2229f76b31ce9184e751522ef453423beaaa8d6c1033fc8f_640.jpg"
+},
+{
+"id": "f6795457",
+"arama": "boardroom",
+"etiket": "computer, desk, desktop, contemporary, occupation, working, architecture, armchair, boardroom, business, chair, coffee, company, conference, corporate, data, education, empty, firm, furniture, indoors, internet, computer, desktop, boardroom, boardroom, boardroom, boardroom, boardroom, data, data, education, firm, indoors, internet, internet",
+"resim": "https://pixabay.com/get/gbc01bbb6b88ab28e5370a372ce1f9c504aecb4cb64d8c8cce137c2e2f47e0ab3186a92ab48e1f940151cdf43e6e1312d82cf4ef95d99526e5f7ee66853591a21_640.jpg"
 }
 ]
