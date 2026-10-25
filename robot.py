@@ -537,7 +537,24 @@ GRAFIK_KELIMELERI = {"chart", "charts", "graph", "graphs", "candlestick", "tradi
 GRAFIKTE_SERBEST = {"bitcoin", "crypto", "cryptocurrency", "blockchain"}
 
 
+FINANS_ETIKETLERI = {"money", "cash", "bank", "banking", "banknote", "banknotes", "card", "credit", "debit", "payment", "pay", "paying",
+    "business", "businessman", "businessmen", "businesswoman", "office", "finance", "financial", "economy", "economic", "coin", "coins", "currency", "dollar", "dollars",
+    "euro", "gold", "bullion", "stock", "stocks", "market", "chart", "graph", "trading", "trader", "invest", "investment", "investing", "investor",
+    "price", "prices", "shopping", "shop", "store", "supermarket", "grocery", "cashier", "calculator", "calculate", "contract", "deal", "handshake",
+    "meeting", "corporate", "skyscraper", "skyscrapers", "building", "buildings", "city", "downtown", "wallet", "salary", "income", "tax", "taxes",
+    "loan", "debt", "interest", "savings", "saving", "atm", "exchange", "wealth", "rich", "profit", "inflation", "budget", "accounting", "invoice",
+    "receipt", "terminal", "checkout", "laptop", "computer", "screen", "desk", "documents", "paperwork", "signing", "team", "teamwork", "work", "working"}
+
+
+def finans_etiketi_var(etiketler):
+    k = {x for e in etiketler.lower().split(",") for x in e.split()}
+    k |= {_kok(x) for x in k}
+    return bool(k & FINANS_ETIKETLERI)
+
+
 def _yasakli(arama, etiketler):
+    if not finans_etiketi_var(etiketler):
+        return True
     kelimeler = {k for e in etiketler.lower().split(",") for k in e.split()}
     kelimeler |= {_kok(k) for k in kelimeler}   # candles -> candle, lakes -> lake
     arama_kelimeleri = set(arama.lower().split())

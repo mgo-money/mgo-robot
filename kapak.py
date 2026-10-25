@@ -84,8 +84,25 @@ def _kok(k):
     return k
 
 
+FINANS_ETIKETLERI = {"money", "cash", "bank", "banking", "banknote", "banknotes", "card", "credit", "debit", "payment", "pay", "paying",
+    "business", "businessman", "businessmen", "businesswoman", "office", "finance", "financial", "economy", "economic", "coin", "coins", "currency", "dollar", "dollars",
+    "euro", "gold", "bullion", "stock", "stocks", "market", "chart", "graph", "trading", "trader", "invest", "investment", "investing", "investor",
+    "price", "prices", "shopping", "shop", "store", "supermarket", "grocery", "cashier", "calculator", "calculate", "contract", "deal", "handshake",
+    "meeting", "corporate", "skyscraper", "skyscrapers", "building", "buildings", "city", "downtown", "wallet", "salary", "income", "tax", "taxes",
+    "loan", "debt", "interest", "savings", "saving", "atm", "exchange", "wealth", "rich", "profit", "inflation", "budget", "accounting", "invoice",
+    "receipt", "terminal", "checkout", "laptop", "computer", "screen", "desk", "documents", "paperwork", "signing", "team", "teamwork", "work", "working"}
+
+
+def finans_etiketi_var(etiketler):
+    k = {x for e in etiketler.lower().split(",") for x in e.split()}
+    k |= {_kok(x) for x in k}
+    return bool(k & FINANS_ETIKETLERI)
+
+
 def _konu_uyar(arama, h):
     """Gorselin etiketleri aramayla TAM KELIME olarak uyusmali; konu disi etiket varsa reddedilir."""
+    if not finans_etiketi_var(h.get("tags", "")):
+        return False
     etiket = {_kok(k.strip()) for e in h.get("tags", "").lower().split(",") for k in e.split()}
     sorgu = {_kok(k) for k in arama.lower().split()}
     if (etiket & {_kok(x) for x in KAPAK_KONU_DISI}) - sorgu:
