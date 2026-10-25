@@ -64,7 +64,7 @@ KAPAK_KONU_DISI = {"cent", "cents", "rupee", "yen", "pound", "poland", "polish",
                    "bird", "fish", "insect", "butterfly", "flower", "flowers", "garden", "forest", "mountain",
                    "waterfall", "beach", "sunset", "baby", "child", "children", "kids", "food", "cooking",
                    "kitchen", "pizza", "burger", "coffee", "candle", "fireworks", "party", "celebration",
-                   "yoga", "gym", "temple", "mosque", "church", "buddha", "religion", "tradition"}
+                   "yoga", "gym", "lake", "river", "riverbank", "lakeside", "shore", "sea", "ocean", "water", "pond", "nature", "landscape", "scenery", "tree", "trees", "wood", "woods", "field", "countryside", "rural", "wildlife", "plant", "leaf", "moss", "fog", "mist", "wax", "flame", "fire", "silhouette", "sunrise", "island", "valley", "hill", "mountains", "autumn", "rain", "storm", "poker", "casino", "gambling", "gamble", "playing", "dice", "tarot", "joker", "ace", "game", "games", "lottery", "jackpot", "slot", "roulette", "temple", "mosque", "church", "buddha", "religion", "tradition"}
 _DOLGU = {"a", "an", "the", "of", "and", "on", "in", "with", "close", "up", "for", "to"}
 INSAN_ETIKETLERI = {"woman", "women", "girl", "man", "men", "boy", "people", "person", "portrait", "model", "face",
                     "smile", "smiling", "happy", "lady", "female", "male", "couple", "family", "student", "teenager",

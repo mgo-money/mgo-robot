@@ -439,7 +439,15 @@ YASAK_ETIKETLER = {"bitcoin", "crypto", "cryptocurrency", "blockchain", "rupee",
                    "garden", "forest", "mountain", "waterfall", "beach", "sunset", "lantern", "lanterns",
                    "lamp", "ornament", "ornaments", "decoration", "decorations", "festival", "christmas",
                    "wedding", "baby", "child", "children", "kids", "cooking", "food", "kitchen", "pizza",
-                   "burger", "coffee", "candle", "fireworks", "party", "celebration", "yoga", "gym"}
+                   "burger", "coffee", "candle", "fireworks", "party", "celebration", "yoga", "gym",
+                   # doga/manzara: finans videosunda asla (nehir kenari "bank" etiketi gol/nehir getiriyordu)
+                   "lake", "river", "riverbank", "lakeside", "shore", "shoreline", "sea", "ocean", "water", "pond",
+                   "nature", "landscape", "scenery", "tree", "trees", "wood", "woods", "jungle", "field", "fields",
+                   "countryside", "rural", "wildlife", "plant", "plants", "leaf", "leaves", "moss", "fog", "mist",
+                   "wax", "flame", "fire", "bonfire", "silhouette", "sunrise", "dawn", "dusk", "clouds", "island",
+                   "valley", "hill", "hills", "mountains", "autumn", "spring", "summer", "rain", "storm",
+                   "poker", "casino", "gambling", "gamble", "playing", "dice", "tarot", "joker", "game", "games",
+                   "lottery", "jackpot", "slot", "roulette"}
 
 
 def kare_parlakliklari(video_yolu, saniyeler):
@@ -531,7 +539,9 @@ GRAFIKTE_SERBEST = {"bitcoin", "crypto", "cryptocurrency", "blockchain"}
 
 def _yasakli(arama, etiketler):
     kelimeler = {k for e in etiketler.lower().split(",") for k in e.split()}
+    kelimeler |= {_kok(k) for k in kelimeler}   # candles -> candle, lakes -> lake
     arama_kelimeleri = set(arama.lower().split())
+    arama_kelimeleri |= {_kok(k) for k in arama_kelimeleri}
     yasak = YASAK_ETIKETLER
     if arama_kelimeleri & GRAFIK_KELIMELERI:
         yasak = yasak - GRAFIKTE_SERBEST
