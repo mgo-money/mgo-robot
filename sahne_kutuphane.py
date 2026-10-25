@@ -116,6 +116,22 @@ def _font(b):
     return ImageFont.load_default()
 
 
+def _api(url, params):
+    """Pixabay istegi: dakikalik sinira takilirsa bekleyip tekrar dener."""
+    import time
+    for _ in range(4):
+        time.sleep(0.8)
+        try:
+            r = requests.get(url, params=params, timeout=30)
+            if r.status_code == 429:
+                time.sleep(30)
+                continue
+            return r.json().get("hits", [])
+        except Exception:
+            time.sleep(5)
+    return []
+
+
 def _resim(url):
     r = requests.get(url, timeout=30, headers={"User-Agent": "Mozilla/5.0"})
     return Image.open(io.BytesIO(r.content)).convert("RGB")
@@ -149,12 +165,9 @@ def aday(secilen=None):
             aramalar = ek
         for a in aramalar:      # hareketli videolar
             for sayfa in (1, 2, 3):
-                try:
-                    hits = requests.get("https://pixabay.com/api/videos/", params={
-                        "key": anahtar, "q": a, "per_page": 50, "safesearch": "true", "video_type": "film",
-                        "page": sayfa}, timeout=30).json().get("hits", [])
-                except Exception:
-                    hits = []
+                hits = _api("https://pixabay.com/api/videos/", {
+                    "key": anahtar, "q": a, "per_page": 50, "safesearch": "true", "video_type": "film",
+                    "page": sayfa})
                 for h in hits:
                     v = (h.get("videos") or {})
                     th = (v.get("medium") or {}).get("thumbnail") or (v.get("small") or {}).get("thumbnail")
@@ -169,12 +182,9 @@ def aday(secilen=None):
         videolar = videolar[:40]
         fotolar = []
         for a in (aramalar if ek else aramalar[:2]):  # dikey fotograflar (videosu az konular icin)
-            try:
-                hits = requests.get("https://pixabay.com/api/", params={
-                    "key": anahtar, "q": a, "per_page": 30, "safesearch": "true", "image_type": "photo",
-                    "orientation": "vertical", "min_width": 1000, "order": "popular"}, timeout=30).json().get("hits", [])
-            except Exception:
-                hits = []
+            hits = _api("https://pixabay.com/api/", {
+                "key": anahtar, "q": a, "per_page": 30, "safesearch": "true", "image_type": "photo",
+                "orientation": "vertical", "min_width": 1000, "order": "popular"})
             for h in [h for h in hits if _uyar(a, h.get("tags", ""))][:(6 if ek else 4)]:
                 if ("f%d" % h["id"]) not in gorulen:
                     gorulen.add("f%d" % h["id"])
