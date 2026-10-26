@@ -2493,5 +2493,68 @@
   ],
   "uzun_aciklama": "In August 2000, Enron's stock traded around $90, and the company was praised as America's most innovative. A little over a year later it was worth less than $1.\n\nEnron was a huge energy trader. Its reported profits relied heavily on accounting that counted expected future gains as income today, even before the cash arrived.\n\nIt also moved billions of dollars of debt into separate entities, so investors couldn't see how risky the company really was.\n\nWhen the truth came out, Enron filed for bankruptcy in December 2001. Thousands of employees lost their jobs, and many lost retirement savings tied to company stock.\n\nThe lesson: ask where the cash actually comes from. A profit on paper is not the same as money in the bank.\n\nThis is for education, not investment advice.",
   "yapildi": false
+ },
+ {
+  "id": "027",
+  "kanal": "finans",
+  "muzik": "merak",
+  "baslik": "Dolar Para Kazandırır mı, Yoksa Sadece Değer mi Korur? #shorts",
+  "aciklama": "Dolar gerçekten para kazandırır mı, yoksa sadece değer mi korur? Basit anlatım.",
+  "etiketler": [
+   "dolar",
+   "para kazanma",
+   "kur",
+   "alım gücü",
+   "ekonomi"
+  ],
+  "kapak": "DOLAR PARA KAZANDIRIR MI, YOKSA SADECE *DEĞER Mİ KORUR?*",
+  "kapak_gorsel": [
+   "us dollar",
+   "dollar bills"
+  ],
+  "sahneler": [
+   {
+    "ekran": "Dolar para *üretmez*",
+    "konusma": "Dolar para kazandırır mı? Aslında dolar para üretmez, sadece parayı korur.",
+    "gorsel": [
+     "us dollar",
+     "dollar bills"
+    ]
+   },
+   {
+    "ekran": "1000 dolar = *1000 dolar*",
+    "konusma": "Bin dolar bir yıl sonra yine bin dolardır. Ne faiz getirir ne kira.",
+    "gorsel": [
+     "hundred dollar",
+     "wallet money"
+    ]
+   },
+   {
+    "ekran": "Lira düşünce *dolar* yükselir",
+    "konusma": "Ama lira değer kaybedince, doların liradaki karşılığı artar. Kazanç gibi görünür.",
+    "gorsel": [
+     "banknotes",
+     "counting cash"
+    ]
+   },
+   {
+    "ekran": "Kazanç değil, *koruma*",
+    "konusma": "Yani dolar para kazandırmaz, değer kaybından korur. Ve kur her zaman yükselmek zorunda değil.",
+    "gorsel": [
+     "piggy bank",
+     "coins stack"
+    ]
+   },
+   {
+    "ekran": "Farkı bilen *öndedir*",
+    "konusma": "Ancak farkı bilen, paranın ne işe yaradığını bilir. Daha fazlası için abone ol.",
+    "gorsel": [
+     "saving money",
+     "coins"
+    ]
+   }
+  ],
+  "uzun_aciklama": "Dolar tek başına faiz, kira ya da temettü getirmez. Bin dolar bir yıl sonra yine bin dolardır.\n\nLira değer kaybettiğinde ise doların liradaki karşılığı artar. Bu, para kazanmak değil, alım gücünün korunması anlamına gelir.\n\nKur her zaman yükselmek zorunda da değildir; dolar zaman zaman liraya karşı değer kaybedebilir.\n\nDers: bir şeyin 'değer korumak' ile 'para kazandırmak' olduğunu ayırt et.\n\nBu video eğitim amaçlıdır.",
+  "yapildi": false
  }
 ]
