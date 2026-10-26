@@ -1963,14 +1963,14 @@
     "konusma": "Yüz bin liran yerinde durur ama otuz üç bini uçar.",
     "gorsel": [
      "open wallet",
-     "coins"
+     "banknotes"
     ]
    },
    {
     "ekran": "Hırsızı gören *kilitler*",
     "konusma": "İyi haber şu ki, hırsızı gören kapıyı kilitlemeyi öğrenir. Daha fazlası için abone ol.",
     "gorsel": [
-     "shopping receipt",
+     "piggy bank",
      "coins stack"
     ]
    }
