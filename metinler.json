@@ -2351,7 +2351,7 @@
       "money math",
       "penny"
     ],
-    "kapak": "WOULD YOU TAKE $1 MILLION OR A *PENNY* THAT DOUBLES FOR 30 DAYS?",
+    "kapak": "99% OF BUFFETT'S WEALTH CAME AFTER AGE 50. *HERE'S WHY*",
     "kapak_gorsel": [
       "coins stack",
       "penny coin"
@@ -2837,6 +2837,216 @@
       }
     ],
     "uzun_aciklama": "Aktif gelir, çalışarak kazandığın gelirdir: maaş, saatlik ücret gibi. Çalışmayı bıraktığında durur.\n\nPasif gelir, varlıklarının sana getirdiği gelirdir: kira, faiz, temettü gibi. Her gün çalışmasan da gelir.\n\nÖrnek (gerçek değil, anlatım için): ayda 50.000 lira kira geliri olan biri, bu geliri maaşından bağımsız harcayabilir.\n\nDers: gelirini yalnızca 'ne kadar kazanıyorum' diye değil, 'çalışmasam da gelir sürer mi' diye de değerlendir.\n\nBu video eğitim amaçlıdır.",
+    "yapildi": false
+  },
+  {
+    "id": "025",
+    "kanal": "money",
+    "muzik": "merak",
+    "baslik": "99% of Buffett's Wealth Came After Age 50. Here's Why #shorts",
+    "aciklama": "About 99% of Warren Buffett's wealth came after his 50th birthday. Here is what that teaches about compounding.",
+    "etiketler": [
+      "warren buffett",
+      "compound interest",
+      "investing basics",
+      "money lesson",
+      "patience"
+    ],
+    "kapak": "99% OF BUFFETT'S WEALTH CAME AFTER AGE 50. *HERE'S WHY*",
+    "kapak_gorsel": [
+      "stock market chart",
+      "businessman thinking"
+    ],
+    "sahneler": [
+      {
+        "ekran": "*99%* after age 50",
+        "konusma": "About ninety-nine percent of Warren Buffett's wealth came after his fiftieth birthday. Why?",
+        "gorsel": [
+          "stock market chart",
+          "trading screen"
+        ]
+      },
+      {
+        "ekran": "Started at *11*",
+        "konusma": "He bought his first stock at eleven. For decades, his money grew slowly.",
+        "gorsel": [
+          "businessman thinking",
+          "office work"
+        ]
+      },
+      {
+        "ekran": "Gains earn *gains*",
+        "konusma": "But growth builds on itself. Gains earn their own gains, and the curve gets steeper every year.",
+        "gorsel": [
+          "coins stack",
+          "saving money"
+        ]
+      },
+      {
+        "ekran": "Doubling *again and again*",
+        "konusma": "Say your money doubles every ten years. One hundred thousand becomes two hundred, four hundred, then eight hundred thousand in thirty years.",
+        "gorsel": [
+          "banknotes",
+          "counting money"
+        ],
+        "sayac": {
+          "bas": 100,
+          "bit": 800,
+          "on": "$",
+          "son": "K",
+          "etiket": "doubling every 10 years (example)"
+        }
+      },
+      {
+        "ekran": "Start *today*",
+        "konusma": "So time matters more than any single great year. And starting today beats starting later.",
+        "gorsel": [
+          "piggy bank",
+          "coins"
+        ]
+      }
+    ],
+    "uzun_aciklama": "About 99% of Warren Buffett's net worth came after his 50th birthday, according to Morgan Housel's book The Psychology of Money ($84.2 billion of $84.5 billion at the time).\n\nHe bought his first stock at age 11, but compounding needs decades to show its real power.\n\nExample (hypothetical, not a forecast): if money doubles every ten years, $100,000 becomes about $800,000 in thirty years.\n\nLesson: time in the market matters more than any single great year.",
+    "yapildi": false
+  },
+  {
+    "id": "026",
+    "kanal": "money",
+    "muzik": "merak",
+    "baslik": "The Rule of 72: How Fast Does Your Money Double? #shorts",
+    "aciklama": "A simple trick to estimate how fast your money doubles: divide 72 by the yearly return.",
+    "etiketler": [
+      "rule of 72",
+      "compound interest",
+      "investing basics",
+      "money lesson",
+      "saving"
+    ],
+    "kapak": "THE RULE OF 72: HOW FAST DOES YOUR *MONEY DOUBLE?*",
+    "kapak_gorsel": [
+      "coins stack",
+      "banknotes"
+    ],
+    "sahneler": [
+      {
+        "ekran": "Divide *72*",
+        "konusma": "How fast does your money double? Divide seventy-two by your yearly return.",
+        "gorsel": [
+          "calculator finance",
+          "counting money"
+        ]
+      },
+      {
+        "ekran": "8% = *9 years*",
+        "konusma": "At eight percent, your money doubles in nine years. At two percent, it takes thirty-six.",
+        "gorsel": [
+          "stock market chart",
+          "trading screen"
+        ],
+        "sayac": {
+          "bas": 9,
+          "bit": 36,
+          "on": "",
+          "son": " yrs",
+          "etiket": "years to double: 8% vs 2%"
+        }
+      },
+      {
+        "ekran": "A few points = *4x* the wait",
+        "konusma": "Same money, same patience, four times the wait. That is why a few percentage points matter.",
+        "gorsel": [
+          "coins stack",
+          "saving money"
+        ]
+      },
+      {
+        "ekran": "Debt doubles *too*",
+        "konusma": "It works for debt too. A credit card charging twenty-four percent doubles what you owe in three years.",
+        "gorsel": [
+          "credit card payment",
+          "paying bills"
+        ]
+      },
+      {
+        "ekran": "Make it *work for you*",
+        "konusma": "So the rule cuts both ways. Let it work for you, and your money grows quietly, even while you sleep.",
+        "gorsel": [
+          "piggy bank",
+          "coins"
+        ]
+      }
+    ],
+    "uzun_aciklama": "The Rule of 72 is a quick estimate: divide 72 by the annual return to see roughly how many years it takes money to double.\n\nExamples: at 8% a year, about 9 years. At 2%, about 36 years. At 24% (a typical credit card rate), debt can double in about 3 years.\n\nIt is an approximation, not an exact calculation, and real returns vary.\n\nLesson: small differences in rate create big differences in time.",
+    "yapildi": false
+  },
+  {
+    "id": "027",
+    "kanal": "money",
+    "muzik": "merak",
+    "baslik": "Starting at 25 vs 35: What $200 a Month Really Becomes #shorts",
+    "aciklama": "What happens if you invest $200 a month starting at 25 versus 35? A simple hypothetical example.",
+    "etiketler": [
+      "compound interest",
+      "investing for beginners",
+      "money lesson",
+      "saving",
+      "time value"
+    ],
+    "kapak": "STARTING AT 25 VS 35: WHAT *$200 A MONTH* REALLY BECOMES",
+    "kapak_gorsel": [
+      "coins stack",
+      "saving money"
+    ],
+    "sahneler": [
+      {
+        "ekran": "25 vs 35: *2x+*",
+        "konusma": "Starting at twenty-five instead of thirty-five turns two hundred dollars a month into more than double.",
+        "gorsel": [
+          "saving money",
+          "coins stack"
+        ]
+      },
+      {
+        "ekran": "$200/mo at *7%*",
+        "konusma": "Say you invest two hundred dollars a month and earn seven percent a year. This is a hypothetical example.",
+        "gorsel": [
+          "calculator finance",
+          "banknotes"
+        ]
+      },
+      {
+        "ekran": "Start at 25: *$525K*",
+        "konusma": "Start at twenty-five, and by sixty-five you have about five hundred twenty-five thousand dollars.",
+        "gorsel": [
+          "stock market chart",
+          "trading screen"
+        ],
+        "sayac": {
+          "bas": 0,
+          "bit": 525,
+          "on": "$",
+          "son": "K",
+          "etiket": "start at 25 (hypothetical, 7%/yr)"
+        }
+      },
+      {
+        "ekran": "Start at 35: *$244K*",
+        "konusma": "Start at thirty-five, and you get about two hundred forty-four thousand. Ten years later means less than half.",
+        "gorsel": [
+          "businessman thinking",
+          "office work"
+        ]
+      },
+      {
+        "ekran": "Time did *the rest*",
+        "konusma": "You only added twenty-four thousand dollars more. Time did the rest. And starting today still beats starting tomorrow.",
+        "gorsel": [
+          "piggy bank",
+          "coins"
+        ]
+      }
+    ],
+    "uzun_aciklama": "Hypothetical example: investing $200 a month at a 7% annual return, compounded monthly, until age 65.\n\nStart at 25: about $525,000 (you contribute $96,000).\nStart at 35: about $244,000 (you contribute $72,000).\n\nStarting ten years earlier means only $24,000 more contributed, but more than double the result. Real returns vary and are never guaranteed.\n\nLesson: time in the market can matter more than the amount.",
     "yapildi": false
   }
 ]
