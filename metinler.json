@@ -2578,7 +2578,7 @@
   "sahneler": [
    {
     "ekran": "Yılda *145 bin* kurtar",
-    "konusma": "Cebinden giden 3 küçük harcamayı yakalarsan, yılda yüz kırk beş bin lira kurtarırsın.",
+    "konusma": "Cebinden giden 3 küçük harcamayı yakalarsan, yılda yüz kırk beş bin kurtarırsın.",
     "gorsel": [
      "wallet money",
      "banknotes"
@@ -2594,7 +2594,7 @@
    },
    {
     "ekran": "2) Kullanılmayan *abonelik*",
-    "konusma": "İkincisi: kullanmadığın abonelikler. Ayda bin lira, yılda on iki bin.",
+    "konusma": "İkincisi: kullanmadığın abonelikler. Ayda bin, yılda on iki bin.",
     "gorsel": [
      "calculator finance",
      "paying bills"
