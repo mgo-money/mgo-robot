@@ -58,6 +58,9 @@ def main():
             ilk_sahne = m["sahneler"][0] if m["sahneler"] else {}
             ilk = ilk_sahne.get("konusma", "")
             ilk_tum = ilk + " " + ilk_sahne.get("ekran", "")
+            _bk = _kel(m["baslik"].replace("#shorts", "")) if "_kel" in dir() else set()
+            if _bk and len(_bk & _kel(ilk)) < 2:
+                notlar.append("ILK CUMLE BASLIKLA UYUMSUZ (basliktaki kelimeleri tekrar etmeli)")
             if "?" not in ilk and not re.search(r"\d", ilk_tum):
                 notlar.append("ILK SAHNEDE MERAK SORUSU YA DA SOMUT RAKAM YOK")
             if len(ilk.split()) > ILK_SINIR[kanal]:

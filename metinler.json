@@ -1999,7 +1999,7 @@
   "sahneler": [
    {
     "ekran": "Herkes *parasını* çekerse?",
-    "konusma": "Herkes parasını aynı gün bankadan çekmeye kalksa ne olur?",
+    "konusma": "Herkes parasını aynı gün bankadan çekerse ne olur? Çünkü paranın büyük kısmı bankada değil.",
     "gorsel": [
      "bank building",
      "atm machine"
@@ -2007,7 +2007,7 @@
    },
    {
     "ekran": "Para kasada *değil*",
-    "konusma": "Banka paranın hepsini kasada tutmaz. Çoğunu kredi olarak verir.",
+    "konusma": "Banka paranı kasada saklamaz. Çoğunu başkasına kredi verir.",
     "gorsel": [
      "bank vault",
      "loan contract"
@@ -2015,7 +2015,7 @@
    },
    {
     "ekran": "ÖRNEK: *100* TL'nin az kısmı nakit",
-    "konusma": "Diyelim ki bankada yüz lira var. Nakit olarak yalnızca küçük kısmı bekler.",
+    "konusma": "Diyelim ki yüz lira yatırdın. Kasada sadece birkaç lira bekler.",
     "gorsel": [
      "money counting",
      "coins stack"
@@ -2023,7 +2023,7 @@
    },
    {
     "ekran": "Nakit *yetmez*",
-    "konusma": "Herkes aynı anda gelirse nakit yetmez. Buna bankaya hücum denir.",
+    "konusma": "Herkes çekmeye kalkarsa nakit yetmez. Buna bankaya hücum denir.",
     "gorsel": [
      "bank interior",
      "bank counter"
@@ -2031,22 +2031,14 @@
    },
    {
     "ekran": "Devlet *güvence* verir",
-    "konusma": "Bu yüzden Türkiye'de TMSF, mevduata belli limite kadar güvence verir.",
+    "konusma": "İyi haber şu ki, TMSF her bankadaki paranı bir milyon iki yüz bin liraya kadar korur. Daha fazlası için abone ol.",
     "gorsel": [
      "shield protection",
      "government building"
     ]
-   },
-   {
-    "ekran": "Paran şu an *başkasının* elinde",
-    "konusma": "Yani paranın çoğu zaman büyük kısmı, o an başkasının elindedir.",
-    "gorsel": [
-     "chess king",
-     "thinking businessman"
-    ]
    }
   ],
-  "uzun_aciklama": "Bankaya yatırdığın para, bir kasada senin adına beklemez.\n\nBanka mevduatın büyük bölümünü kredi olarak başkalarına verir. Nakit olarak yalnızca küçük bir kısmı elinde tutar. Bu, bankacılığın temel mantığıdır.\n\nHerkes aynı anda parasını isterse nakit yetmeyebilir. Buna bankaya hücum denir. Tarihte pek çok banka krizi böyle başlamıştır.\n\nBu yüzden Türkiye'de TMSF, mevduata belirli bir limite kadar güvence verir. Güncel limiti TMSF'nin sitesinden kontrol edebilirsin.\n\nBu video eğitim amaçlıdır, yatırım tavsiyesi değildir.",
+  "uzun_aciklama": "Bankaya yatırdığın para, bir kasada senin adına beklemez.\n\nBanka mevduatın büyük bölümünü kredi olarak başkalarına verir. Nakit olarak yalnızca küçük bir kısmı elinde tutar. Bu, bankacılığın temel mantığıdır.\n\nHerkes aynı anda parasını isterse nakit yetmeyebilir. Buna bankaya hücum denir. Tarihte pek çok banka krizi böyle başlamıştır.\n\nBu yüzden Türkiye'de TMSF, mevduata belirli bir limite kadar güvence verir. 2026 için limit banka başına 1.200.000 TL'dir; güncel limiti TMSF'nin sitesinden kontrol edebilirsin.\n\nBu video eğitim amaçlıdır.",
   "yapildi": false
  },
  {
