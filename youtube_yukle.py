@@ -75,7 +75,7 @@ CAGRI = {
     "money": ("If you really want to learn money, how to manage it and how to make more of it, come along for the "
               "ride. Don't forget to subscribe and hit like! 💰"),
 }
-UYARI = {"finans": "Eğitim amaçlıdır, yatırım tavsiyesi değildir.", "money": "Educational only, not financial advice."}
+UYARI = {"finans": "Eğitim amaçlıdır.", "money": "Educational only, not financial advice."}
 
 
 def _metin(kanal, video_adi):

@@ -32,7 +32,7 @@ KANALLAR = {
     "finans": {
         "ad": "MGO FİNANS",
         "renk": (227, 179, 65),
-        "uyari": "Sadece eğitim amaçlıdır. Yatırım tavsiyesi değildir.",
+        "uyari": "Sadece eğitim amaçlıdır.",
         "ses_id": "7VqWGAWwo2HMrylfKrcm",  # Fatih Yildirim (Turkce)
         "model": "eleven_v3",
         "turkce": True,
@@ -1446,7 +1446,7 @@ ACIKLAMA_SABLONU = {
     "finans": ("{ozet}\n\n"
                "MGO Finans: piyasalar, para ve yatırım — sade ve anlaşılır.\n"
                "Her gün kısa ve net finans videoları için abone ol.\n\n"
-               "⚠️ Bu video sadece eğitim amaçlıdır. Yatırım tavsiyesi değildir.\n"
+               "⚠️ Bu video sadece eğitim amaçlıdır.\n"
                "Görseller ve müzik: Pixabay. Fiyat verileri: halka açık piyasa verileri.\n\n"
                "{hashtagler}"),
     "money": ("{ozet}\n\n"
