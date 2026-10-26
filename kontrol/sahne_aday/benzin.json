@@ -4,6 +4,7 @@
 "arama": "gas station",
 "etiket": "gas station, fuel, petrol station, buttons, pressing button, hand, touch, select, choice, octane",
 "resim": "https://cdn.pixabay.com/video/2015/08/09/175-135788388_medium.jpg",
+"video": "https://cdn.pixabay.com/video/2015/08/09/175-135788388_tiny.mp4",
 "begeni": 14424
 },
 {
@@ -11,6 +12,7 @@
 "arama": "gas station",
 "etiket": "road, cars, night, vehicle, petrol station, gas station, street",
 "resim": "https://cdn.pixabay.com/video/2023/04/19/159708-819368955_medium.jpg",
+"video": "https://cdn.pixabay.com/video/2023/04/19/159708-819368955_tiny.mp4",
 "begeni": 2571
 },
 {
@@ -18,6 +20,7 @@
 "arama": "gas station",
 "etiket": "gas station, morocco, casablanca, total, africa",
 "resim": "https://cdn.pixabay.com/video/2020/04/06/35190-407130570_medium.jpg",
+"video": "https://cdn.pixabay.com/video/2020/04/06/35190-407130570_tiny.mp4",
 "begeni": 1850
 },
 {
@@ -25,6 +28,7 @@
 "arama": "fuel pump",
 "etiket": "road, fuel station, petrol pump, night road, night, highway, vehicle, car",
 "resim": "https://cdn.pixabay.com/video/2023/04/19/159710-819368959_medium.jpg",
+"video": "https://cdn.pixabay.com/video/2023/04/19/159710-819368959_tiny.mp4",
 "begeni": 3842
 },
 {
@@ -32,6 +36,7 @@
 "arama": "refueling",
 "etiket": "ship filling station, boat refueling, speedboat, fuel, sea, mountains, dramatic, cargo ship, harbor, crane",
 "resim": "https://cdn.pixabay.com/video/2022/04/27/115236-704347432_medium.jpg",
+"video": "https://cdn.pixabay.com/video/2022/04/27/115236-704347432_tiny.mp4",
 "begeni": 400
 },
 {
@@ -39,42 +44,43 @@
 "arama": "fuel nozzle",
 "etiket": "aircraft, fan, engine, turn, rotation, rotate, blade, passenger aircraft, jet engine, nozzle, boost, reverse thrust, rattle, turbine, technology, flying, cfm 56, fuel, kerosene, jet, boeing, airbus, cargo aircraft",
 "resim": "https://cdn.pixabay.com/video/2020/10/16/52536-469383927_medium.jpg",
+"video": "https://cdn.pixabay.com/video/2020/10/16/52536-469383927_tiny.mp4",
 "begeni": 5723
 },
 {
 "id": "f7615046",
 "arama": "gas station",
 "etiket": "gas station, gas pump, retro, petrol, energy, fuel, frankfurt",
-"resim": "https://pixabay.com/get/g906c023a6453df075f15424959a5a23ec96655ec72cc38a566da11382a6fd07b674a8ce45a4f55995229be5b5c03f582af5a3b92b3eea01964414599aadd7297_640.jpg"
+"resim": "https://pixabay.com/get/g8e1a6985f2784f34501043e2ca3ef5df4cb774fab61ada9e866b4b6d2dfb77a95666b3abd0172d5188338183620980c49ffd8ec368eb642124657c7ecc4c42de_640.jpg"
 },
 {
 "id": "f7615045",
 "arama": "gas station",
 "etiket": "gas station, gas pump, retro, petrol, energy, fuel, frankfurt, gas station, gas station, gas station, gas station, gas station, petrol",
-"resim": "https://pixabay.com/get/g385d44caff7336160a98ca5ebcfed4e298b4204935c295e085a2cafe5ff54929a827276e2a1ed0c2da6f697987d22a0cebaa839421fc8878e13e9eb52ab63068_640.jpg"
+"resim": "https://pixabay.com/get/g01b2f1b9c993ad96956142c96c251ecaa659333b10d73123b9cf6bd1a7878cdf9e1d3910b5d7000a8695be987768f061754d9ecdb28db762005fb5ff8f8a8fc3_640.jpg"
 },
 {
 "id": "f7615044",
 "arama": "gas station",
 "etiket": "gas station, gas pump, retro, petrol, energy, fuel, frankfurt",
-"resim": "https://pixabay.com/get/g432583df2974a29607641cbc6a34786aa64adfd059350c68af4eb4773febdc65e265af09e601a250763220ffea2fb29934f8a492dbe2823f17fae1dfec2a8828_640.jpg"
+"resim": "https://pixabay.com/get/g971fdfc8742d8f471ac8dcba59c9d9be61a2de32ae54a797d2c956ccc15539bde225276f906cec0199d20dc6dcb853f866a8942f44ed22df38c55544d861687d_640.jpg"
 },
 {
 "id": "f3731379",
 "arama": "gas station",
 "etiket": "gas pump, gas station, petrol, refuel, fuel, historical, retro, vintage, automobile, gas pump, gas pump, gas pump, gas pump, gas pump, petrol",
-"resim": "https://pixabay.com/get/gfc648d20ffa2c3bf5fe4b1d1d06d0330561e22bed8ff159f688c57a9a60734f85f945e349645b8607525eb2413ddd7904732a74da83848a7388c18927f93915c_640.jpg"
+"resim": "https://pixabay.com/get/g2d0017256bae78ed4a2c53e5c9ea437f7674898d25583c5f90b794d6156455fb7509ce7a1052b47cd8cb6954443a6962b25e0156c3e05cf164d0fa7faf7f1108_640.jpg"
 },
 {
 "id": "f4590178",
 "arama": "fuel pump",
 "etiket": "fuel pump, petrol, refuel, design, art deco, fuel, gas pump, historical, old, traffic, advertisement, nozzle, fuel pump, fuel pump, fuel pump, fuel pump, fuel pump, art deco, art deco, art deco, gas pump, gas pump, gas pump",
-"resim": "https://pixabay.com/get/g3210e5f0f122b306196ff5ca2b83ff990577fb90916bb93af2fe2ea074604321400b051fd75ad6b73ed7d4b4cf51783637c9fcf1f24b189c657a23dbca729790_640.jpg"
+"resim": "https://pixabay.com/get/g6a8cfb1e18b2274b59a8cc83a27bd7d91422a69ed43dbc0f79db2a2fa41ab43a3deaf85103af5bc28bdec70b83731ac0c6a0c1f9469b9d276c997f4e0fad4d38_640.jpg"
 },
 {
 "id": "f2721325",
 "arama": "fuel pump",
 "etiket": "old, petrol, pump, gasoline, fuel, gas, station, oil, vintage, service, energy, transportation, retro, petroleum, travel, power, gallon, equipment, nozzle, nostalgic, antique",
-"resim": "https://pixabay.com/get/g720cce1342c1a85083a636a0b9a18004c05d3be904c5a6e7512e07d3529911284927bdaf41f15fe15bac00fc6d97e1e7b3ec0771b5f79b7bcdaa12d147b76293_640.png"
+"resim": "https://pixabay.com/get/g529349f45d2390c6d37095d53c0236e8f6ef240f57677ee301830fd4ce116adb519d0a5c3143170449ecf2cbade59169d3e8fc8767de23461537ae28f4a1635a_640.png"
 }
 ]
