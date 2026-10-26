@@ -1912,8 +1912,8 @@
   "id": "024",
   "kanal": "finans",
   "muzik": "merak",
-  "baslik": "Yastık Altındaki 100.000 TL Bir Yılda Ne Kadar Kaybeder? #shorts",
-  "aciklama": "100.000 TL yastık altında durunca bir yılda neden değer kaybeder? Basit örnekle.",
+  "baslik": "Yastığının Altında Bir Hırsız Var, Üstünde Uyuyorsun #shorts",
+  "aciklama": "Yastık altındaki para sessizce nasıl değer kaybeder? Enflasyon hırsızını basit örnekle anlatıyoruz.",
   "etiketler": [
    "enflasyon",
    "alım gücü",
@@ -1921,23 +1921,23 @@
    "para dersi",
    "ekonomi"
   ],
-  "kapak": "YASTIK ALTINDAKİ 100.000 TL BİR YILDA *NE KADAR KAYBEDER?*",
+  "kapak": "YASTIĞININ ALTINDA BİR *HIRSIZ* VAR, ÜSTÜNDE UYUYORSUN",
   "kapak_gorsel": [
    "money banknotes",
    "wallet cash"
   ],
   "sahneler": [
    {
-    "ekran": "Dokunmadan *33 bin* kayıp",
-    "konusma": "Yastığın altındaki yüz bin lira, dokunmadan bir yılda otuz üç bin lira kaybeder.",
+    "ekran": "Yastığın altında *hırsız* var",
+    "konusma": "Yastığının altında bir hırsız var, ve sen üstünde uyuyorsun.",
     "gorsel": [
      "money banknotes",
      "wallet cash"
     ]
    },
    {
-    "ekran": "Fiyatlar *yükselir*",
-    "konusma": "Diyelim ki enflasyon yüzde elli. Yüz liralık sepet, yıl sonunda yüz elli lira olur.",
+    "ekran": "Hırsızın adı: *enflasyon*",
+    "konusma": "Kilit kırmaz, alarm çalmaz. Sadece fiyat etiketlerine sinsice zam yapar. Adı enflasyon.",
     "gorsel": [
      "supermarket shelves",
      "shopping cart"
@@ -1945,7 +1945,7 @@
    },
    {
     "ekran": "ÖRNEK: *100 → 150* TL",
-    "konusma": "Yani fiyatlar yüzde elli yükselir.",
+    "konusma": "Diyelim ki yüzde elli. Yüz liralık sepet, yıl sonunda yüz elli lira olur.",
     "sayac": {
      "bas": 100,
      "bit": 150,
@@ -1959,16 +1959,16 @@
     ]
    },
    {
-    "ekran": "Sepet *küçüldü*",
-    "konusma": "Cebindeki para aynı, ama sepetin sadece üçte ikisini alır.",
+    "ekran": "100 bin duruyor, *33 bin uçtu*",
+    "konusma": "Yüz bin liran yerinde durur ama otuz üç bini sessizce uçar.",
     "gorsel": [
      "open wallet",
      "coins"
     ]
    },
    {
-    "ekran": "Bildiysen *öndesin*",
-    "konusma": "Ama güzel haber var: bunu şimdi öğrendin, çoğu insan yıllarca fark etmez. Paranı korumanın yolları var. Devamı için takip et.",
+    "ekran": "Hırsızı gören *kilitler*",
+    "konusma": "İyi haber: hırsızı gören, kapıyı kilitlemeyi de öğrenir. Sen gördün. Devamı için takip et.",
     "gorsel": [
      "shopping receipt",
      "coins stack"
