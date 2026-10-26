@@ -2701,7 +2701,7 @@
   "id": "030",
   "kanal": "finans",
   "muzik": "merak",
-  "baslik": "Zenginler Lüks Arabayı Maaşla Değil, Neyle Alır? #shorts",
+  "baslik": "Zenginler Lüks Eşyaları Maaşla Değil, Neyle Alır? #shorts",
   "aciklama": "Aktif gelir ile pasif gelir arasındaki fark, basit bir örnekle.",
   "etiketler": [
    "pasif gelir",
@@ -2710,18 +2710,18 @@
    "para dersi",
    "ekonomi"
   ],
-  "kapak": "ZENGİNLER LÜKS ARABAYI MAAŞLA DEĞİL, *NEYLE ALIR?*",
+  "kapak": "ZENGİNLER LÜKS EŞYALARI MAAŞLA DEĞİL, *NEYLE ALIR?*",
   "kapak_gorsel": [
    "luxury car",
-   "sports car"
+   "yacht"
   ],
   "sahneler": [
    {
     "ekran": "Maaşla *değil*, neyle?",
-    "konusma": "Zenginler lüks arabayı maaşla değil, uyurken kazandıkları parayla alır. Peki nasıl?",
+    "konusma": "Zenginler lüks eşyaları maaşla değil, uyurken kazandıkları parayla alır. Peki nasıl?",
     "gorsel": [
      "luxury car",
-     "sports car"
+     "yacht"
     ]
    },
    {
