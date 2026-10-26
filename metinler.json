@@ -1929,7 +1929,7 @@
   "sahneler": [
    {
     "ekran": "Yastığın altında *hırsız* var",
-    "konusma": "Yastığının altında bir hırsız var, sen üstünde uyuyorsun. Peki yılda ne kadar çalıyor?",
+    "konusma": "Yastığının altında bir hırsız var, sen üstünde uyuyorsun. Peki ne kadar çalıyor?",
     "gorsel": [
      "money banknotes",
      "wallet cash"
@@ -1968,7 +1968,7 @@
    },
    {
     "ekran": "Hırsızı gören *kilitler*",
-    "konusma": "İyi haber şu ki, hırsızı gören kapıyı kilitlemeyi de öğrenir. Daha fazlası için abone ol.",
+    "konusma": "İyi haber şu ki, hırsızı gören kapıyı kilitlemeyi öğrenir. Daha fazlası için abone ol.",
     "gorsel": [
      "shopping receipt",
      "coins stack"
