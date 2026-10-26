@@ -4,11 +4,13 @@ on:
     - cron: "7 6 * * *"     # 09:07 TR: istatistik + Telegram sabah raporu
     - cron: "0 10 * * *"    # 13:00 TR: videolari hazirla (yayinlama yok)
     - cron: "0 11 * * *"    # 14:00 TR: sert piyasa soku taramasi (sadece fiyat), olay.json; 14:30 Claude kontrolu okur
-    - cron: "15 14 * * *"   # 17:15 TR (GitHub 25-40 dk gec baslatir): MGO Finans yukleme, 18:00'e kadar bekler, 18:00'de DIREKT herkese acik yukler
-    - cron: "17 15 * * *"   # 18:17 TR: MGO Finans yedek (eksik kaldiysa)
+    # GitHub zamanli calismalari bazen hic baslatmiyor (26 Ekim: 17:15 ve 18:17 atlandi, video 25 dk gec cikti).
+    # Bu yuzden her 10 dk bir deneme var: yayin saatine >50 dk varsa hemen cikar, <=50 dk ise yayin saatine kadar bekler, gecse hemen yukler.
+    - cron: "*/10 14 * * *"   # 17:00-17:50 TR: MGO Finans yayin denemeleri (18:00 yayin)
+    - cron: "0,10,20 15 * * *"   # 18:00-18:20 TR: MGO Finans yedek denemeleri (kacirildiysa hemen yukler)
     - cron: "17 17 * * *"   # 20:17 TR: MGO Finans son yedek
-    - cron: "15 21 * * *"   # 00:15 TR (GitHub 25-40 dk gec baslatir): MGO Money yukleme, 01:00'e kadar bekler, 01:00'de (ABD Dogu 18:00) DIREKT herkese acik yukler
-    - cron: "17 22 * * *"   # 01:17 TR: MGO Money yedek (eksik kaldiysa)
+    - cron: "*/10 21 * * *"   # 00:00-00:50 TR: MGO Money yayin denemeleri (01:00 TR = ABD Dogu 18:00)
+    - cron: "0,10,20 22 * * *"   # 01:00-01:20 TR: MGO Money yedek denemeleri
   workflow_dispatch:
     inputs:
       mod:
@@ -36,7 +38,7 @@ jobs:
     timeout-minutes: 90
     env:
       MOD: ${{ github.event.inputs.mod || (github.event.schedule == '0 10 * * *' && 'hazirla' || (github.event.schedule == '7 6 * * *' && 'istatistik' || (github.event.schedule == '0 11 * * *' && 'olay' || 'yayinla'))) }}
-      KANAL: ${{ github.event.inputs.kanal || ((github.event.schedule == '15 14 * * *' || github.event.schedule == '17 15 * * *' || github.event.schedule == '17 17 * * *') && 'finans') || ((github.event.schedule == '15 21 * * *' || github.event.schedule == '17 22 * * *') && 'money') || '' }}
+      KANAL: ${{ github.event.inputs.kanal || ((contains(github.event.schedule, ' 14 * * *') || contains(github.event.schedule, ' 15 * * *') || github.event.schedule == '17 17 * * *') && 'finans') || ((contains(github.event.schedule, ' 21 * * *') || contains(github.event.schedule, ' 22 * * *')) && 'money') || '' }}
       YAYIN_SAATI: ${{ github.event.inputs.yayin_saati || '' }}
       GH_TOKEN: ${{ github.token }}
       DENEME: ${{ github.event.inputs.deneme || '0' }}
