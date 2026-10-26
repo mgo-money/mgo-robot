@@ -1968,7 +1968,7 @@
       },
       {
         "ekran": "Hırsızı gören *kilitler*",
-        "konusma": "İyi haber şu ki, hırsızı gören kapıyı kilitlemeyi öğrenir. Daha fazlası için abone ol.",
+        "konusma": "İyi haber şu ki, hırsızı gören kapıyı kilitlemeyi öğrenir.",
         "gorsel": [
           "piggy bank",
           "coins stack"
@@ -1976,7 +1976,7 @@
       }
     ],
     "uzun_aciklama": "Birikimin sayısı aynı kalsa bile, o sayıyla alabildiğin şey zamanla azalabilir. Buna alım gücünün erimesi denir.\n\nSebebi enflasyondur: ürün ve hizmetlerin fiyatlarının genel olarak yükselmesi.\n\nÖrnek hesap (gerçek oran değil, anlatım için): yıllık enflasyon yüzde 50 olsun. Bugün 100 liraya aldığın sepet bir yıl sonra 150 lira olur. Cebindeki 100 lira ise sepetin yalnızca üçte ikisini alır.\n\nBu yüzden parayı hiç değerlendirmeden bekletmek, enflasyonun yüksek olduğu dönemlerde çoğu zaman alım gücü kaybı demektir. Gerçek enflasyon oranını TÜİK ve TCMB verilerinden takip edebilirsin.\n\nDers: parayı sadece 'kaç lira' olarak değil, 'ne alabilirim' olarak ölç.\n\nBu içerik eğitim amaçlıdır.",
-    "yapildi": true,
+    "yapildi": false,
     "kapak_foto": 1428594
   },
   {
