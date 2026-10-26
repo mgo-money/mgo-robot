@@ -1980,6 +1980,76 @@
     "kapak_foto": 1428594
   },
   {
+    "id": "031",
+    "kanal": "finans",
+    "muzik": "merak",
+    "baslik": "Merkez Bankası Faiz İndirdi, Peki Şimdi Paranı Ne Bekliyor? #shorts",
+    "aciklama": "TCMB politika faizini yüzde 37'den yüzde 36'ya indirdi. Mevduat, dolar ve enflasyon açısından ne anlama geliyor?",
+    "etiketler": [
+      "merkez bankası",
+      "faiz indirimi",
+      "mevduat",
+      "dolar",
+      "ekonomi"
+    ],
+    "kapak": "MERKEZ BANKASI FAİZ İNDİRDİ, PEKİ ŞİMDİ PARANI *NE BEKLİYOR?*",
+    "kapak_gorsel": [
+      "bank building",
+      "banknotes"
+    ],
+    "sahneler": [
+      {
+        "ekran": "Faiz *indi*, sırada ne var?",
+        "konusma": "Merkez Bankası faiz indirdi, peki şimdi paranı ne bekliyor?",
+        "gorsel": [
+          "bank building",
+          "bank interior"
+        ]
+      },
+      {
+        "ekran": "%37 → *%36*",
+        "konusma": "Faiz yüzde otuz yediden otuz altıya düştü. Mevduat getirisi zamanla düşebilir.",
+        "sayac": {
+          "bas": 37,
+          "bit": 36,
+          "on": "%",
+          "son": "",
+          "etiket": "politika faizi (22 Ekim 2026)"
+        },
+        "gorsel": [
+          "coins stack",
+          "saving money"
+        ]
+      },
+      {
+        "ekran": "1 puan = *10 bin ₺* az",
+        "konusma": "Diyelim ki bir milyon liran var. Faiz bir puan düşerse, yılda yaklaşık on bin lira az kazanırsın.",
+        "gorsel": [
+          "banknotes",
+          "counting money"
+        ]
+      },
+      {
+        "ekran": "Dolara talep *artabilir*",
+        "konusma": "Dolara talep artabilir. Ama bunlar sadece ihtimal.",
+        "gorsel": [
+          "us dollar",
+          "dollar bills"
+        ]
+      },
+      {
+        "ekran": "Fiyatlar *düşmez*",
+        "konusma": "Ancak faiz indirimi fiyatları düşürmez. Önemli olan, paranın nerede durduğunu bilmek.",
+        "gorsel": [
+          "piggy bank",
+          "coins"
+        ]
+      }
+    ],
+    "uzun_aciklama": "Merkez Bankası 22 Ekim 2026'da politika faizini yüzde 37'den yüzde 36'ya indirdi.\n\nFaiz düşünce bankaların mevduata verdiği getiri de zamanla düşebilir. Örnek hesap (gerçek değil, anlatım için): 1.000.000 lira mevduatta faiz 1 puan düşerse, yıllık getiri yaklaşık 10.000 lira azalır.\n\nTL'nin faiz getirisi azaldığında dolara talep artabilir, ancak bu doların yükseleceği anlamına gelmez.\n\nFaiz indirimi tek başına fiyatları düşürmez; talep fazla canlanırsa enflasyon üzerinde baskı da oluşturabilir.\n\nDers: faiz kararını duyduğunda 'paran nerede duruyor' diye düşün.\n\nBu video eğitim amaçlıdır.",
+    "yapildi": false
+  },
+  {
     "id": "023",
     "kanal": "finans",
     "muzik": "gerilim",
