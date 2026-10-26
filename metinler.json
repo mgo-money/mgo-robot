@@ -1959,7 +1959,7 @@
     ]
    },
    {
-    "ekran": "Cebin *aynı*, sepet *küçük*",
+    "ekran": "Sepet *küçüldü*",
     "konusma": "Cebindeki para aynı, ama sepetin sadece üçte ikisini alır.",
     "gorsel": [
      "open wallet",
@@ -1967,8 +1967,8 @@
     ]
    },
    {
-    "ekran": "Asıl risk: *hiç dokunmamak*",
-    "konusma": "Bazen asıl risk, parayı hiç oynatmamak. Bunu bilmek ilk adım. Yeni dersler için takip et.",
+    "ekran": "Bildiysen *öndesin*",
+    "konusma": "Ama güzel haber var: bunu şimdi öğrendin, çoğu insan yıllarca fark etmez. Paranı korumanın yolları var. Devamı için takip et.",
     "gorsel": [
      "shopping receipt",
      "coins stack"
