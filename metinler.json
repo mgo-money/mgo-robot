@@ -1929,7 +1929,7 @@
   "sahneler": [
    {
     "ekran": "Dokunmadan *33 bin* kayıp",
-    "konusma": "Yastığının altındaki yüz bin lira, hiç dokunmadan bir yılda otuz üç bin lira kaybeder. Nasıl mı?",
+    "konusma": "Yastığın altındaki yüz bin lira, dokunmadan bir yılda otuz üç bin lira kaybeder.",
     "gorsel": [
      "money banknotes",
      "wallet cash"
@@ -1937,7 +1937,7 @@
    },
    {
     "ekran": "Fiyatlar *yükselir*",
-    "konusma": "Diyelim ki yıllık enflasyon yüzde elli. Bugün yüz liralık sepet, bir yıl sonra yüz elli lira olur.",
+    "konusma": "Diyelim ki enflasyon yüzde elli. Yüz liralık sepet, yıl sonunda yüz elli lira olur.",
     "gorsel": [
      "supermarket shelves",
      "shopping cart"
@@ -1945,7 +1945,7 @@
    },
    {
     "ekran": "ÖRNEK: *100 → 150* TL",
-    "konusma": "Yani fiyatlar bir yılda yüzde elli yükselir. Buna enflasyon denir.",
+    "konusma": "Yani fiyatlar yüzde elli yükselir.",
     "sayac": {
      "bas": 100,
      "bit": 150,
@@ -1960,7 +1960,7 @@
    },
    {
     "ekran": "Cebin *aynı*, sepet *küçük*",
-    "konusma": "Cebindeki yüz bin lira aynı kalır, ama artık sepetin sadece üçte ikisini alır. Üçte biri sessizce uçup gitti.",
+    "konusma": "Cebindeki para aynı, ama sepetin sadece üçte ikisini alır.",
     "gorsel": [
      "open wallet",
      "coins"
@@ -1968,7 +1968,7 @@
    },
    {
     "ekran": "Asıl risk: *hiç dokunmamak*",
-    "konusma": "Yani bazen asıl risk parayı oynatmak değil, hiç oynatmamak. Güzel haber şu: bunu bilen artık bilinçli karar verir. Her gün yeni bir para dersi için takip et.",
+    "konusma": "Bazen asıl risk, parayı hiç oynatmamak. Bunu bilmek ilk adım. Yeni dersler için takip et.",
     "gorsel": [
      "shopping receipt",
      "coins stack"
