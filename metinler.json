@@ -2556,5 +2556,75 @@
   ],
   "uzun_aciklama": "Dolar tek başına faiz, kira ya da temettü getirmez. Bin dolar bir yıl sonra yine bin dolardır.\n\nLira değer kaybettiğinde ise doların liradaki karşılığı artar. Bu, para kazanmak değil, alım gücünün korunması anlamına gelir.\n\nKur her zaman yükselmek zorunda da değildir; dolar zaman zaman liraya karşı değer kaybedebilir.\n\nDers: bir şeyin 'değer korumak' ile 'para kazandırmak' olduğunu ayırt et.\n\nBu video eğitim amaçlıdır.",
   "yapildi": false
+ },
+ {
+  "id": "028",
+  "kanal": "finans",
+  "muzik": "merak",
+  "baslik": "Farkında Olmadan Cebinden Giden 3 Küçük Günlük Harcama #shorts",
+  "aciklama": "Kahve, abonelik ve plansız market: küçük harcamaların yıllık hesabı.",
+  "etiketler": [
+   "tasarruf",
+   "birikim",
+   "harcama",
+   "bütçe",
+   "para dersi"
+  ],
+  "kapak": "FARKINDA OLMADAN CEBİNDEN GİDEN *3 KÜÇÜK GÜNLÜK HARCAMA*",
+  "kapak_gorsel": [
+   "wallet money",
+   "banknotes"
+  ],
+  "sahneler": [
+   {
+    "ekran": "Yılda *145 bin* kurtar",
+    "konusma": "Cebinden giden 3 küçük harcamayı yakalarsan, yılda yüz kırk beş bin lira kurtarırsın.",
+    "gorsel": [
+     "wallet money",
+     "banknotes"
+    ]
+   },
+   {
+    "ekran": "1) Günlük *kahve*",
+    "konusma": "Birincisi: günlük kahve. Diyelim ki iki yüz lira, yılda yetmiş üç bin.",
+    "gorsel": [
+     "credit card payment",
+     "contactless payment"
+    ]
+   },
+   {
+    "ekran": "2) Kullanılmayan *abonelik*",
+    "konusma": "İkincisi: kullanmadığın abonelikler. Ayda bin lira, yılda on iki bin.",
+    "gorsel": [
+     "calculator finance",
+     "paying bills"
+    ]
+   },
+   {
+    "ekran": "3) Plansız *market*",
+    "konusma": "Üçüncüsü: plansız market. Gereksiz alışveriş ayda beş bin, yılda altmış bin.",
+    "gorsel": [
+     "supermarket shopping",
+     "shopping cart"
+    ]
+   },
+   {
+    "ekran": "Toplam: *145 bin* TL",
+    "konusma": "Toplam yüz kırk beş bin. Ancak fark ettiğin an, bu parayı geri kazanırsın. Daha fazlası için abone ol.",
+    "sayac": {
+     "bas": 0,
+     "bit": 145,
+     "on": "",
+     "son": " bin",
+     "etiket": "örnek: yılda kurtarılabilecek para (₺)"
+    },
+    "gorsel": [
+     "saving money",
+     "piggy bank"
+    ]
+   }
+  ],
+  "uzun_aciklama": "Küçük günlük harcamalar yıl sonunda büyük bir rakama dönüşebilir.\n\nÖrnek hesap (gerçek değil, anlatım için): günlük 200 lira kahve yılda 73.000 lira, ayda 1.000 lira kullanılmayan abonelik yılda 12.000 lira, ayda 5.000 lira plansız market alışverişi yılda 60.000 lira eder. Toplam 145.000 lira.\n\nKendi harcamalarını bir ay boyunca not alırsan hangi kalemin sana ne kadar kaybettirdiğini net görürsün.\n\nDers: küçük harcamaları yıllık hesapla; rakam çoğu zaman şaşırtır.\n\nBu video eğitim amaçlıdır.",
+  "yapildi": false
  }
 ]
