@@ -1945,7 +1945,7 @@
    },
    {
     "ekran": "ÖRNEK: *100 → 150* TL",
-    "konusma": "Diyelim ki enflasyon yüzde elli. Yüz liralık sepet, yıl sonunda yüz elli lira olur.",
+    "konusma": "Diyelim ki enflasyon yüzde elli. Yüz liralık sepet, yıl sonunda yüz elli olur.",
     "sayac": {
      "bas": 100,
      "bit": 150,
