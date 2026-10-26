@@ -2007,8 +2007,8 @@
         ]
       },
       {
-        "ekran": "%37 → *%36*",
-        "konusma": "Faiz yüzde otuz yediden otuz altıya düştü. Mevduat getirisi zamanla düşebilir.",
+        "ekran": "1) *Mevduat*: %37 → %36",
+        "konusma": "Faiz yüzde otuz yediden otuz altıya düştü. Birincisi, mevduat: getirisi zamanla düşebilir.",
         "sayac": {
           "bas": 37,
           "bit": 36,
@@ -2022,7 +2022,7 @@
         ]
       },
       {
-        "ekran": "1 puan = *10 bin ₺* az",
+        "ekran": "1) 1 puan = *10 bin ₺* az",
         "konusma": "Diyelim ki bir milyon liran var. Faiz bir puan düşerse, yılda yaklaşık on bin lira az kazanırsın.",
         "gorsel": [
           "banknotes",
@@ -2030,11 +2030,19 @@
         ]
       },
       {
-        "ekran": "Dolara talep *artabilir*",
-        "konusma": "Dolara talep artabilir. Ama bunlar sadece ihtimal.",
+        "ekran": "2) *Dolar*: talep artabilir",
+        "konusma": "İkincisi, dolar: talep artabilir.",
         "gorsel": [
           "us dollar",
           "dollar bills"
+        ]
+      },
+      {
+        "ekran": "3) *Borsa*: ucuz kredi",
+        "konusma": "Üçüncüsü, borsa: ucuzlayan kredi şirketlere destek olabilir.",
+        "gorsel": [
+          "stock market chart",
+          "trading screen"
         ]
       },
       {
