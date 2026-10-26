@@ -300,6 +300,8 @@ def _satirlara_bol(kelimeler, f, genislik, ciz):
 def kapak_yap(kanal, metin, cikis, foto=None):
     yazi = metin.get("kapak") or metin.get("baslik", "").replace("#shorts", "").replace("#Shorts", "").strip()
     kim = KIMLIK[kanal]
+    if not foto and metin.get("kapak_dosya") and os.path.exists(os.path.join(KLASOR, metin["kapak_dosya"])):
+        foto = os.path.join(KLASOR, metin["kapak_dosya"])
     if not foto and metin.get("kapak_foto"):
         foto = pixabay_id_foto(metin["kapak_foto"], os.path.join(KLASOR, "gecici_kapak.jpg"))
     if not foto:

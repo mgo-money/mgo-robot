@@ -46,7 +46,7 @@ def main():
             kapak_yazi = " ".join(m.get("kapak_gorsel") or []).lower()
             if any(k in kapak_yazi for k in KIMLIK_YASAK):
                 notlar.append("KAPAK GORSELINDE BASKA PLATFORM ADI (youtube/tiktok/instagram) YOK OLMALI")
-            if not m.get("kapak") or not (m.get("kapak_gorsel") or m.get("kapak_foto")):
+            if not m.get("kapak") or not (m.get("kapak_gorsel") or m.get("kapak_foto") or m.get("kapak_dosya")):
                 notlar.append("KAPAK YOK")
             else:
                 def _kel(x):

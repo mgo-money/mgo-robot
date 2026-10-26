@@ -1980,6 +1980,78 @@
     "kapak_foto": 1428594
   },
   {
+    "id": "032",
+    "kanal": "finans",
+    "muzik": "merak",
+    "baslik": "Gerçekte Kuryeler Ne Kadar Kazanıyor? #shorts",
+    "aciklama": "Kuryenin kazancı ile cebine kalan para aynı mı? Örnek bir aylık hesap.",
+    "etiketler": [
+      "kurye",
+      "motokurye",
+      "kazanç",
+      "maaş",
+      "para dersi"
+    ],
+    "kapak": "GERÇEKTE KURYELER NE KADAR *KAZANIYOR?*",
+    "kapak_dosya": "ozel/kurye_01.jpg",
+    "kapak_gorsel": [
+      "motorcycle rider",
+      "banknotes"
+    ],
+    "sahneler": [
+      {
+        "ekran": "*35 paket* x 70 TL",
+        "konusma": "Gerçekte kuryeler ne kadar kazanıyor? Günde otuz beş paket, paket başı yetmiş lira.",
+        "gorsel": [
+          "dosya:ozel/kurye_01.jpg",
+          "dosya:ozel/kurye_02.jpg"
+        ]
+      },
+      {
+        "ekran": "Ayda *63.700 TL*",
+        "konusma": "Ayda yirmi altı gün: altmış üç bin yedi yüz lira.",
+        "gorsel": [
+          "dosya:ozel/kurye_03.jpg",
+          "dosya:ozel/kurye_04.jpg"
+        ]
+      },
+      {
+        "ekran": "Benzin: *-12.700 TL*",
+        "konusma": "Benzin ayda on iki bin yedi yüz lira.",
+        "gorsel": [
+          "dosya:ozel/kurye_05.jpg",
+          "dosya:ozel/kurye_06.jpg"
+        ]
+      },
+      {
+        "ekran": "Sabit masraflar: *-18.000 TL*",
+        "konusma": "Bağkur, bakım, sigorta, muhasebe: on sekiz bin lira.",
+        "gorsel": [
+          "dosya:ozel/kurye_07.jpg",
+          "dosya:ozel/kurye_08.jpg",
+          "dosya:ozel/kurye_09.jpg"
+        ]
+      },
+      {
+        "ekran": "Elde kalan: *32.960 TL*",
+        "konusma": "Elinde otuz iki bin dokuz yüz lira kalıyor. Kazancın neredeyse yarısı gidiyor.",
+        "gorsel": [
+          "dosya:ozel/kurye_10.jpg",
+          "dosya:ozel/kurye_11.jpg"
+        ]
+      },
+      {
+        "ekran": "Elinde *ne kaldığını* bil",
+        "konusma": "Kazanmak yetmez, elde ne kaldığını bil. Bu hesapları her gün anlatıyoruz.",
+        "gorsel": [
+          "dosya:ozel/kurye_12.jpg"
+        ]
+      }
+    ],
+    "uzun_aciklama": "Bir kuryenin kazandığı para ile cebine kalan para aynı değildir.\n\nÖrnek hesap (gerçek değil, anlatım için): günde 35 paket, paket başına 70 lira, ayda 26 gün çalışınca 63.700 lira kazanç görünür. Benzin ayda 12.700 lira, Bağkur, muhasebeci, bakım ve sigorta gibi sabit masraflar 18.000 lira olursa elde yaklaşık 32.960 lira kalır.\n\nGerçek rakamlar şehre, çalışma şekline ve işverene göre değişir. Kendi gelir ve giderini ayrı ayrı yazarak gerçek kazancını görebilirsin.\n\nDers: kazancı değil, elde kalanı bilmek önemlidir.\n\nBu video eğitim amaçlıdır. Videodaki görseller yapay zekâ ile üretilmiştir.",
+    "yapildi": false
+  },
+  {
     "id": "031",
     "kanal": "finans",
     "muzik": "merak",

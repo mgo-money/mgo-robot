@@ -620,6 +620,20 @@ def foto_klibi_yap(foto_yolu, sure, cikis, yon):
     return True
 
 
+def ozel_klip(yol, sure, yon):
+    """Mustafa'nin kendi hazirladigi gorsel (repo icinde, ornek: ozel/kurye_01.jpg) -> yavas kayan klip."""
+    foto = os.path.join(KLASOR, yol)
+    if not os.path.exists(foto):
+        _gunluk_kayit(f"ozel gorsel bulunamadi: {yol}")
+        return None
+    klasor = os.path.join(GECICI_KLASOR, "ozel")
+    os.makedirs(klasor, exist_ok=True)
+    klip = os.path.join(klasor, f"{os.path.basename(yol)}_{int(sure * 10)}.mp4")
+    if not os.path.exists(klip) and not foto_klibi_yap(foto, sure + 0.5, klip, yon):
+        return None
+    return klip
+
+
 def foto_parlakligi(yol):
     try:
         with Image.open(yol) as im:
@@ -1358,6 +1372,13 @@ def video_yap(kanal_kodu, metin, ses_yolu, hiza, video_yolu):
         aramalar = s.get("gorsel") or []
         if isinstance(aramalar, str):
             aramalar = [aramalar]
+        if aramalar and all(isinstance(a, str) and a.startswith("dosya:") for a in aramalar):
+            # kendi gorsellerim: sahne suresi gorsel sayisina esit bolunur, sirayla gosterilir
+            n_o = len(aramalar)
+            for j, a in enumerate(aramalar):
+                parca_yollari.append(ozel_klip(a[6:], sure / n_o, j))
+                parca_sureleri.append(sure / n_o)
+            continue
         sinirlar = [bas] + cumle_kesimleri(kelimeler, bas, bas + sure) + [bas + sure]
         sahne_klipleri = []
         for j, (x, y) in enumerate(zip(sinirlar, sinirlar[1:])):
