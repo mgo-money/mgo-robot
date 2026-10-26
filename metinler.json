@@ -2626,5 +2626,75 @@
   ],
   "uzun_aciklama": "Küçük günlük harcamalar yıl sonunda büyük bir rakama dönüşebilir.\n\nÖrnek hesap (gerçek değil, anlatım için): günlük 200 lira kahve yılda 73.000 lira, ayda 1.000 lira kullanılmayan abonelik yılda 12.000 lira, ayda 5.000 lira plansız market alışverişi yılda 60.000 lira eder. Toplam 145.000 lira.\n\nKendi harcamalarını bir ay boyunca not alırsan hangi kalemin sana ne kadar kaybettirdiğini net görürsün.\n\nDers: küçük harcamaları yıllık hesapla; rakam çoğu zaman şaşırtır.\n\nBu video eğitim amaçlıdır.",
   "yapildi": false
+ },
+ {
+  "id": "029",
+  "kanal": "finans",
+  "muzik": "merak",
+  "baslik": "Altın mı, Borsa mı, Mevduat mı? Hangisi Daha Çok Kazandırdı? #shorts",
+  "aciklama": "100 bin lira 10 yıl önce altına, borsaya ve mevduata yatsaydı bugün ne olurdu? Geçmiş rakamlarla.",
+  "etiketler": [
+   "altın",
+   "borsa",
+   "mevduat",
+   "getiri",
+   "ekonomi"
+  ],
+  "kapak": "ALTIN MI, BORSA MI, MEVDUAT MI? HANGİSİ *DAHA ÇOK KAZANDIRDI?*",
+  "kapak_gorsel": [
+   "gold bars",
+   "stock exchange"
+  ],
+  "sahneler": [
+   {
+    "ekran": "Hangisi *kazandırdı?*",
+    "konusma": "Altın mı, borsa mı, mevduat mı? Hangisi daha çok kazandırdı?",
+    "gorsel": [
+     "gold bars",
+     "trading screen"
+    ]
+   },
+   {
+    "ekran": "10 yıl önce *100 bin* TL",
+    "konusma": "Diyelim ki on yıl önce üçüne de yüz bin lira yatırdın.",
+    "gorsel": [
+     "banknotes",
+     "counting money"
+    ]
+   },
+   {
+    "ekran": "Altın: *6 milyon* TL",
+    "konusma": "Altın, on yılda yaklaşık altı milyon lira olmuş.",
+    "sayac": {
+     "bas": 0,
+     "bit": 6,
+     "on": "",
+     "son": " milyon",
+     "etiket": "altın: 10 yılda 100 bin ₺'nin değeri"
+    },
+    "gorsel": [
+     "gold bullion",
+     "gold coins"
+    ]
+   },
+   {
+    "ekran": "Borsa *1,5 milyon* · Mevduat *670 bin*",
+    "konusma": "Borsa yaklaşık bir milyon beş yüz elli bin, mevduat yaklaşık altı yüz yetmiş bin lira.",
+    "gorsel": [
+     "stock market chart",
+     "bank building"
+    ]
+   },
+   {
+    "ekran": "Geçmiş geleceği *göstermez*",
+    "konusma": "Yani en çok altın kazandırdı. Ancak geçmiş, geleceği göstermez. Daha fazlası için abone ol.",
+    "gorsel": [
+     "saving money",
+     "piggy bank"
+    ]
+   }
+  ],
+  "uzun_aciklama": "Aynı 100.000 lirayı 2015 sonunda altına, borsaya ve mevduata yatırsaydın 2025 sonunda ne olurdu?\n\nGram altın 99,30 TL'den yaklaşık 5.984 TL'ye çıktı (yaklaşık 60 kat). BIST 100 endeksi yaklaşık 15,7 kat arttı. Mevduat, yıllık ortalama yaklaşık yüzde 21 getiriyle yaklaşık 6,7 kat yaptı (kaba hesap).\n\nSonuç: 100.000 lira altında yaklaşık 6 milyon, borsada yaklaşık 1,5 milyon, mevduatta yaklaşık 670 bin liraya ulaştı.\n\nGeçmiş getiri gelecekteki getirinin kanıtı değildir. Bu video yalnızca geçmiş verileri anlatır.\n\nBu video eğitim amaçlıdır.",
+  "yapildi": false
  }
 ]
