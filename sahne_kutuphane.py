@@ -51,9 +51,9 @@ KATEGORILER = {
     "emlak": (["house keys", "real estate", "house for sale", "apartment building"],
               ["house", "home", "real estate", "rent", "apartment", "mortgage", "keys"]),
     "kripto": (["bitcoin", "cryptocurrency"], ["bitcoin", "crypto", "cryptocurrency"]),
-    "kurye_motor": (["motorcycle delivery", "delivery scooter", "motorcycle rider", "scooter ride", "delivery courier"],
+    "kurye_motor": (["motorcycle delivery", "delivery scooter", "food delivery", "delivery rider", "motorcycle rider", "scooter ride"],
                     ["motorcycle", "motorbike", "scooter", "courier", "rider", "moped"]),
-    "paket_teslim": (["package delivery", "delivery man", "parcel delivery", "delivering package", "courier package"],
+    "paket_teslim": (["package delivery", "delivery man", "parcel delivery", "delivering package", "courier package", "delivery courier"],
                      ["delivery", "courier", "parcel", "package", "deliveryman", "doorstep"]),
     "benzin": (["gas station", "fuel pump", "refueling", "petrol pump", "fuel nozzle"],
                ["fuel", "petrol", "gas station", "refueling", "pump", "gasoline"]),
@@ -140,9 +140,22 @@ def _api(url, params):
     return []
 
 
-def _resim(url):
-    r = requests.get(url, timeout=30, headers={"User-Agent": "Mozilla/5.0"})
-    return Image.open(io.BytesIO(r.content)).convert("RGB")
+def _resim(url, video=None):
+    try:
+        r = requests.get(url, timeout=30, headers={"User-Agent": "Mozilla/5.0", "Referer": "https://pixabay.com/"})
+        r.raise_for_status()
+        return Image.open(io.BytesIO(r.content)).convert("RGB")
+    except Exception:
+        if not video:
+            raise
+    # kucuk resim inmediyse videodan kare al
+    import subprocess, tempfile
+    with tempfile.TemporaryDirectory() as t:
+        mp4, jpg = os.path.join(t, "v.mp4"), os.path.join(t, "k.jpg")
+        r = requests.get(video, timeout=60, headers={"User-Agent": "Mozilla/5.0", "Referer": "https://pixabay.com/"})
+        open(mp4, "wb").write(r.content)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "1", "-i", mp4, "-frames:v", "1", jpg], check=True)
+        return Image.open(jpg).convert("RGB")
 
 
 def _uyar(arama, etiket):
@@ -182,6 +195,7 @@ def aday(secilen=None):
                     if th and ("v%d" % h["id"]) not in gorulen and _uyar(a, h.get("tags", "")):
                         gorulen.add("v%d" % h["id"])
                         liste.append({"id": "v%d" % h["id"], "arama": a, "etiket": h.get("tags", ""), "resim": th,
+                                      "video": ((v.get("tiny") or v.get("small") or v.get("medium") or {}).get("url")),
                                       "begeni": h.get("likes", 0) * 20 + h.get("downloads", 0)})
         # arama sirasi korunur (Pixabay alaka sirasi); her aramadan dengeli al
         videolar = []
@@ -207,7 +221,7 @@ def aday(secilen=None):
         d = ImageDraw.Draw(tablo)
         for i, x in enumerate(hepsi):
             try:
-                im = _resim(x["resim"])
+                im = _resim(x["resim"], x.get("video"))
                 o = max(K / im.width, K / im.height)
                 im = im.resize((int(im.width * o) + 1, int(im.height * o) + 1))
                 l, t = (im.width - K) // 2, (im.height - K) // 2
