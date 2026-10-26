@@ -2032,7 +2032,7 @@
       },
       {
         "ekran": "Devlet *güvence* verir",
-        "konusma": "İyi haber şu ki, TMSF her bankadaki paranı bir milyon iki yüz bin liraya kadar korur. Daha fazlası için abone ol.",
+        "konusma": "İyi haber şu ki, TMSF her bankadaki paranı bir milyon iki yüz bin liraya kadar korur.",
         "gorsel": [
           "shield protection",
           "government building"
@@ -2548,7 +2548,7 @@
       },
       {
         "ekran": "Farkı bilen *öndedir*",
-        "konusma": "Ancak farkı bilen, paranın ne işe yaradığını bilir. Daha fazlası için abone ol.",
+        "konusma": "Ancak farkı bilen, paranın ne işe yaradığını bilir.",
         "gorsel": [
           "saving money",
           "coins"
@@ -2611,7 +2611,7 @@
       },
       {
         "ekran": "Toplam: *145 bin* TL",
-        "konusma": "Toplam yüz kırk beş bin. Ancak fark ettiğin an, bu parayı geri kazanırsın. Daha fazlası için abone ol.",
+        "konusma": "Toplam yüz kırk beş bin. Ancak fark ettiğin an, bu parayı geri kazanırsın.",
         "sayac": {
           "bas": 0,
           "bit": 145,
@@ -2688,7 +2688,7 @@
       },
       {
         "ekran": "Geçmiş geleceği *göstermez*",
-        "konusma": "Yani en çok altın kazandırdı. Ancak geçmiş, geleceği göstermez. Daha fazlası için abone ol.",
+        "konusma": "Yani en çok altın kazandırdı. Ancak geçmiş, geleceği göstermez.",
         "gorsel": [
           "saving money",
           "piggy bank"
@@ -2751,7 +2751,7 @@
       },
       {
         "ekran": "Küçük başla, *büyüt*",
-        "konusma": "Ancak herkes küçük adımla başlayabilir. Daha fazlası için abone ol.",
+        "konusma": "Ancak herkes küçük adımla başlayabilir.",
         "gorsel": [
           "piggy bank",
           "coins"
