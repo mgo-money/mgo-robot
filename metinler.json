@@ -1999,7 +1999,7 @@
     ],
     "sahneler": [
       {
-        "ekran": "Faiz *indi*, sırada ne var?",
+        "ekran": "Faiz indi, *sırada ne var?*",
         "konusma": "Merkez Bankası faiz indirdi, peki şimdi paranı ne bekliyor?",
         "gorsel": [
           "bank building",
@@ -2007,8 +2007,8 @@
         ]
       },
       {
-        "ekran": "1) *Mevduat*: %37 → %36",
-        "konusma": "Faiz yüzde otuz yediden otuz altıya düştü. Birincisi, mevduat: getirisi zamanla düşebilir.",
+        "ekran": "Faiz: *%37 → %36*",
+        "konusma": "Faiz yüzde otuz yediden otuz altıya düştü.",
         "sayac": {
           "bas": 37,
           "bit": 36,
@@ -2017,16 +2017,16 @@
           "etiket": "politika faizi (22 Ekim 2026)"
         },
         "gorsel": [
-          "coins stack",
-          "saving money"
+          "banknotes",
+          "counting money"
         ]
       },
       {
-        "ekran": "1) 1 puan = *10 bin ₺* az",
-        "konusma": "Diyelim ki bir milyon liran var. Faiz bir puan düşerse, yılda yaklaşık on bin lira az kazanırsın.",
+        "ekran": "1) *Mevduat*: 1 puan = 10 bin ₺",
+        "konusma": "Birincisi, mevduat: getirisi düşebilir. Bir milyon liran varsa, faiz bir puan düşünce yılda yaklaşık on bin lira az kazanırsın.",
         "gorsel": [
-          "banknotes",
-          "counting money"
+          "coins stack",
+          "saving money"
         ]
       },
       {
@@ -2038,16 +2038,16 @@
         ]
       },
       {
-        "ekran": "3) *Borsa*: ucuz kredi",
-        "konusma": "Üçüncüsü, borsa: ucuzlayan kredi şirketlere destek olabilir.",
+        "ekran": "3) *Borsa*: olumlu etkilenebilir",
+        "konusma": "Üçüncüsü, borsa: şirketlerin kredi maliyeti azalır, borsa olumlu etkilenebilir.",
         "gorsel": [
           "stock market chart",
           "trading screen"
         ]
       },
       {
-        "ekran": "Fiyatlar *düşmez*",
-        "konusma": "Ancak faiz indirimi fiyatları düşürmez. Önemli olan, paranın nerede durduğunu bilmek.",
+        "ekran": "Paran *nerede* duruyor?",
+        "konusma": "Önemli olan, paranın nerede durduğunu bilmek.",
         "gorsel": [
           "piggy bank",
           "coins"
