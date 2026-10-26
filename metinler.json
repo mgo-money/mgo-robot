@@ -2713,7 +2713,7 @@
   "kapak": "ZENGİNLER LÜKS EŞYALARI MAAŞLA DEĞİL, *NEYLE ALIR?*",
   "kapak_gorsel": [
    "luxury car",
-   "luxury villa"
+   "sports car"
   ],
   "sahneler": [
    {
@@ -2721,7 +2721,7 @@
     "konusma": "Zenginler lüks eşyaları maaşla değil, uyurken kazandıkları parayla alır. Peki nasıl?",
     "gorsel": [
      "luxury car",
-     "luxury villa"
+     "sports car"
     ]
    },
    {
