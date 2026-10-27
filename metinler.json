@@ -2055,7 +2055,7 @@
       }
     ],
     "uzun_aciklama": "Merkez Bankası 22 Ekim 2026'da politika faizini yüzde 37'den yüzde 36'ya indirdi.\n\nFaiz düşünce bankaların mevduata verdiği getiri de zamanla düşebilir. Örnek hesap (gerçek değil, anlatım için): 1.000.000 lira mevduatta faiz 1 puan düşerse, yıllık getiri yaklaşık 10.000 lira azalır.\n\nTL'nin faiz getirisi azaldığında dolara talep artabilir, ancak bu doların yükseleceği anlamına gelmez.\n\nFaiz indirimi tek başına fiyatları düşürmez; talep fazla canlanırsa enflasyon üzerinde baskı da oluşturabilir.\n\nDers: faiz kararını duyduğunda 'paran nerede duruyor' diye düşün.\n\nBu video eğitim amaçlıdır.",
-    "yapildi": false
+    "yapildi": true
   },
   {
     "id": "023",
@@ -2979,7 +2979,7 @@
       }
     ],
     "uzun_aciklama": "About 99% of Warren Buffett's net worth came after his 50th birthday, according to Morgan Housel's book The Psychology of Money ($84.2 billion of $84.5 billion at the time).\n\nHe bought his first stock at age 11, but compounding needs decades to show its real power.\n\nExample (hypothetical, not a forecast): if money doubles every ten years, $100,000 becomes about $800,000 in thirty years.\n\nLesson: time in the market matters more than any single great year.",
-    "yapildi": false
+    "yapildi": true
   },
   {
     "id": "026",
@@ -3049,7 +3049,7 @@
       }
     ],
     "uzun_aciklama": "The Rule of 72 is a quick estimate: divide 72 by the annual return to see roughly how many years it takes money to double.\n\nExamples: at 8% a year, about 9 years. At 2%, about 36 years. At 24% (a typical credit card rate), debt can double in about 3 years.\n\nIt is an approximation, not an exact calculation, and real returns vary.\n\nLesson: small differences in rate create big differences in time.",
-    "yapildi": false
+    "yapildi": true
   },
   {
     "id": "027",
