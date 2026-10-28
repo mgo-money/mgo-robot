@@ -85,7 +85,7 @@ def video_yap(kanal, deneme=2, uyariyi_kabul=False):
     return None
 
 
-KANALLAR = ("money", "finans")
+KANALLAR = ("finans",)  # MGO Money durduruldu (Mustafa karari 2026-10-29): video yok, duzenleme yok
 
 
 def bugun():

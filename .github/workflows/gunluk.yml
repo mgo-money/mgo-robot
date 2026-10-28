@@ -9,8 +9,6 @@ on:
     - cron: "*/10 14 * * *"   # 17:00-17:50 TR: MGO Finans yayin denemeleri (18:00 yayin)
     - cron: "0,10,20 15 * * *"   # 18:00-18:20 TR: MGO Finans yedek denemeleri (kacirildiysa hemen yukler)
     - cron: "17 17 * * *"   # 20:17 TR: MGO Finans son yedek
-    - cron: "*/10 21 * * *"   # 00:00-00:50 TR: MGO Money yayin denemeleri (01:00 TR = ABD Dogu 18:00)
-    - cron: "0,10,20 22 * * *"   # 01:00-01:20 TR: MGO Money yedek denemeleri
   workflow_dispatch:
     inputs:
       mod:

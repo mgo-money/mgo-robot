@@ -48,7 +48,7 @@ def istatistik():
     with open(os.path.join(KLASOR, "yuklenenler.json"), encoding="utf-8") as f:
         liste = json.load(f)
     sonuc = {"tarih": dt.date.today().isoformat(), "videolar": []}
-    for kanal in ("money", "finans"):
+    for kanal in ("finans",):  # Money durduruldu 2026-10-29
         ids = [x["youtube_id"] for x in liste if x.get("kanal") == kanal and x.get("youtube_id")]
         if ids:
             try:

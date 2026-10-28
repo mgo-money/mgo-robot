@@ -126,7 +126,7 @@ def main():
     fiyatlar = fiyat_bak(hatalar)
     cikti = {"tarih": simdi.date().isoformat(), "saat": simdi.strftime("%H:%M"), "alarm": {}, "neden": {},
              "fiyatlar": fiyatlar, "hata": hatalar}
-    for kanal in ("finans", "money"):
+    for kanal in ("finans",):  # Money durduruldu 2026-10-29
         nedenler = [f"{ad} {f['degisim_yuzde']:+.1f}% (esik {f['esik']}%)"
                     for ad, f in fiyatlar.items() if f["alarm"] and kanal in f["kanallar"]]
         cikti["alarm"][kanal] = bool(nedenler)

@@ -103,7 +103,7 @@ def rapor():
         if simdi - z >= dt.timedelta(hours=20):
             onceki = g
     satirlar = ["Günaydın! Dünün rakamları:"]
-    for kanal in ("finans", "money"):
+    for kanal in ("finans",):  # Money durduruldu 2026-10-29
         yt = [v for v in d["videolar"] if v["platform"] == "youtube" and v["kanal"] == kanal]
         toplam = sum(v.get("izlenme", 0) for v in yt)
         artis = ""
