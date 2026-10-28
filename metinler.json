@@ -2118,7 +2118,7 @@
       }
     ],
     "uzun_aciklama": "Bankaya yatırdığın para, bir kasada senin adına beklemez.\n\nBanka mevduatın büyük bölümünü kredi olarak başkalarına verir. Nakit olarak yalnızca küçük bir kısmı elinde tutar. Bu, bankacılığın temel mantığıdır.\n\nHerkes aynı anda parasını isterse nakit yetmeyebilir. Buna bankaya hücum denir. Tarihte pek çok banka krizi böyle başlamıştır.\n\nBu yüzden Türkiye'de TMSF, mevduata belirli bir limite kadar güvence verir. 2026 için limit banka başına 1.200.000 TL'dir; güncel limiti TMSF'nin sitesinden kontrol edebilirsin.\n\nBu video eğitim amaçlıdır.",
-    "yapildi": false
+    "yapildi": true
   },
   {
     "id": "020",
@@ -3119,6 +3119,6 @@
       }
     ],
     "uzun_aciklama": "Hypothetical example: investing $200 a month at a 7% annual return, compounded monthly, until age 65.\n\nStart at 25: about $525,000 (you contribute $96,000).\nStart at 35: about $244,000 (you contribute $72,000).\n\nStarting ten years earlier means only $24,000 more contributed, but more than double the result. Real returns vary and are never guaranteed.\n\nLesson: time in the market can matter more than the amount.",
-    "yapildi": false
+    "yapildi": true
   }
 ]
