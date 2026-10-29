@@ -157,6 +157,15 @@ def yukle(video_adi, yayin=None):
             mesaj("   KAPAK yuklendi")
         except Exception as e:
             mesaj(f"KAPAK: YouTube kapagi yuklenemedi: {str(e)[:250]}")
+    # Videonun altina konuyla ilgili bir soru yorumu yaz (videonun icinde soru yok; sabitleme elle yapilir)
+    if m.get("yorum"):
+        try:
+            yt.commentThreads().insert(part="snippet", body={"snippet": {
+                "videoId": vid,
+                "topLevelComment": {"snippet": {"textOriginal": m["yorum"]}}}}).execute()
+            mesaj("   YORUM yazildi (Studio'dan sabitleyebilirsin)")
+        except Exception as e:
+            mesaj(f"YORUM: yazilamadi (video yine yayinda): {str(e)[:250]}")
     kayit = os.path.join(KLASOR, "yuklenenler.json")
     try:
         with open(kayit, encoding="utf-8") as f:
