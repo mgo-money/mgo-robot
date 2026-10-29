@@ -218,6 +218,57 @@ def sesi_olustur(metin, kanal, ses_yolu):
     return {"harfler": list(metin), "baslar": baslar, "bitisler": bitisler}
 
 
+SES_HIZI = 1.05          # konusma hafif hizlansin (akici, tempolu)
+ES_EN_FAZLA = 0.22       # cumle arasi bosluk en fazla bu kadar (sn)
+
+
+def sesi_sikilastir(ses_yolu, hiza):
+    """Konusma 0. saniyede baslasin, aralardaki uzun esler kisalsin, hafif hizlansin.
+    Altyazi zamanlari da ayni oranda kaydirilir. Hata olursa ses oldugu gibi kalir."""
+    import re
+    try:
+        ff = ffmpeg_yolu()
+        r = subprocess.run([ff, "-i", ses_yolu, "-af", "silencedetect=noise=-38dB:d=0.28", "-f", "null", "-"],
+                           capture_output=True, text=True, errors="ignore")
+        bas = [float(x) for x in re.findall(r"silence_start: (-?[\d.]+)", r.stderr)]
+        bit = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", r.stderr)]
+        toplam = ses_suresi(ses_yolu)
+        if len(bit) < len(bas):
+            bit.append(toplam)
+        kesilen = []   # (a, b): silinecek aralik
+        for b0, b1 in zip(bas, bit):
+            b0 = max(b0, 0.0)
+            if b0 <= 0.01:
+                a, b = 0.0, b1 - 0.03          # bastaki bosluk
+            elif b1 >= toplam - 0.05:
+                continue                        # sondaki bosluga dokunma
+            else:
+                a, b = b0 + ES_EN_FAZLA, b1 - 0.04
+            if b - a > 0.05:
+                kesilen.append((a, b))
+        if not kesilen:
+            return hiza
+        ifade = "+".join(f"between(t,{a:.3f},{b:.3f})" for a, b in kesilen)
+        gecici = ses_yolu + ".yeni.mp3"
+        af = f"aselect='not({ifade})',asetpts=N/SR/TB,atempo={SES_HIZI}"
+        r = subprocess.run([ff, "-y", "-i", ses_yolu, "-af", af, "-b:a", "128k", gecici],
+                           capture_output=True, text=True, errors="ignore")
+        if r.returncode != 0 or not os.path.exists(gecici) or ses_suresi(gecici) < 3:
+            return hiza
+
+        def esle(t):
+            return (t - sum(max(0.0, min(t, b) - a) for a, b in kesilen)) / SES_HIZI
+        yeni = {"harfler": hiza["harfler"],
+                "baslar": [esle(t) for t in hiza["baslar"]],
+                "bitisler": [esle(t) for t in hiza["bitisler"]]}
+        os.replace(gecici, ses_yolu)
+        mesaj(f"Ses sikilastirildi: {toplam:.1f} sn -> {ses_suresi(ses_yolu):.1f} sn")
+        return yeni
+    except Exception as e:
+        mesaj(f"Not: ses sikilastirilamadi ({e}), oldugu gibi kullaniliyor.")
+        return hiza
+
+
 def ses_suresi(ses_yolu):
     import re
     sonuc = subprocess.run([ffmpeg_yolu(), "-i", ses_yolu], capture_output=True, text=True, errors="ignore")
@@ -1637,6 +1688,7 @@ def main():
     ses_yolu = os.path.join(GECICI_KLASOR, "ses.mp3")
     mesaj("1/2 Ses olusturuluyor (ElevenLabs)...")
     hiza = sesi_olustur(tam_metin, KANALLAR[kanal_kodu], ses_yolu)
+    hiza = sesi_sikilastir(ses_yolu, hiza)
 
     video_adi = f"{kanal_kodu}_{metin['id']}.mp4"
     video_yolu = os.path.join(VIDEO_KLASORU, video_adi)
