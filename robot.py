@@ -1094,6 +1094,11 @@ class Cizici:
             bosluk = d.textlength(" ", font=f)
             satirlar, satir, gen = [], [], 0
             for k, v in kelimeler:
+                if k == "|":   # zorunlu satir sonu
+                    if satir:
+                        satirlar.append(satir)
+                    satir, gen = [], 0
+                    continue
                 w = d.textlength(k, font=f)
                 ek = w if not satir else gen + bosluk + w
                 if satir and ek > G - 180:
@@ -1114,7 +1119,9 @@ class Cizici:
             y = y0 + i * sy
             for k, v, w in satir:
                 if v:
-                    d.rounded_rectangle([x - 14, y + int(boyut * 0.12), x + w + 14, y + int(boyut * 1.14)],
+                    # Ust noktali/cizgili harfler (İ Ü Ö Ğ) kutunun disina tasmasin
+                    ust = -0.02 if any(c in k for c in "İÜÖĞ") else 0.12
+                    d.rounded_rectangle([x - 14, y + int(boyut * ust), x + w + 14, y + int(boyut * 1.14)],
                                         radius=14, fill=self.renk)
                     d.text((x, y), k, font=f, fill=self.p["zemin"])
                 else:
