@@ -2634,7 +2634,7 @@
       }
     ],
     "uzun_aciklama": "Dolar tek başına faiz, kira ya da temettü getirmez. Bin dolar bir yıl sonra yine bin dolardır.\n\nLira değer kaybettiğinde ise doların liradaki karşılığı artar. Bu, para kazanmak değil, alım gücünün korunması anlamına gelir.\n\nKur her zaman yükselmek zorunda da değildir; dolar zaman zaman liraya karşı değer kaybedebilir.\n\nDers: bir şeyin 'değer korumak' ile 'para kazandırmak' olduğunu ayırt et.\n\nBu video eğitim amaçlıdır.",
-    "yapildi": false
+    "yapildi": true
   },
   {
     "id": "032",
