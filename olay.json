@@ -1,18 +1,16 @@
 {
- "tarih": "2026-10-28",
- "saat": "14:36",
+ "tarih": "2026-10-29",
+ "saat": "14:37",
  "alarm": {
-  "finans": false,
-  "money": false
+  "finans": false
  },
  "neden": {
-  "finans": [],
-  "money": []
+  "finans": []
  },
  "fiyatlar": {
   "BTC": {
-   "son": 81303.06,
-   "degisim_yuzde": 1.93,
+   "son": 80047.96,
+   "degisim_yuzde": -1.44,
    "esik": 6.0,
    "alarm": false,
    "kanallar": [
@@ -22,8 +20,8 @@
    "kaynak": "coinbase:BTC-USD"
   },
   "ALTIN": {
-   "son": 4048.75,
-   "degisim_yuzde": 0.76,
+   "son": 4031.59,
+   "degisim_yuzde": -0.35,
    "esik": 3.0,
    "alarm": false,
    "kanallar": [
@@ -33,8 +31,8 @@
    "kaynak": "coinbase:PAXG-USD"
   },
   "DOLAR/TL": {
-   "son": 49.79,
-   "degisim_yuzde": 0.05,
+   "son": 49.84,
+   "degisim_yuzde": 0.1,
    "esik": 3.0,
    "alarm": false,
    "kanallar": [
@@ -53,8 +51,8 @@
    "kaynak": "cnbc:.XU100"
   },
   "S&P500": {
-   "son": 7722.6,
-   "degisim_yuzde": 0.6,
+   "son": 7743.98,
+   "degisim_yuzde": 0.28,
    "esik": 3.0,
    "alarm": false,
    "kanallar": [
@@ -64,8 +62,8 @@
    "kaynak": "cnbc:.SPX"
   },
   "NASDAQ": {
-   "son": 26477.81,
-   "degisim_yuzde": 1.18,
+   "son": 26549.85,
+   "degisim_yuzde": 0.27,
    "esik": 3.0,
    "alarm": false,
    "kanallar": [
