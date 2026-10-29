@@ -128,13 +128,27 @@ def yukle(video_adi, yayin=None):
         govde["status"]["publishAt"] = yayin
     else:  # yayin saati gecmisse hemen herkese acik
         govde["status"]["privacyStatus"] = "public"
-    medya = MediaFileUpload(video_yolu, mimetype="video/mp4", chunksize=4 * 1024 * 1024, resumable=True)
-    istek = yt.videos().insert(part="snippet,status", body=govde, media_body=medya)
+    # Gercekci yapay zeka gorseli olan videolarda YouTube'un "degistirilmis/sentetik icerik" kutusu isaretlenir
+    if m.get("yapay_icerik"):
+        govde["status"]["containsSyntheticMedia"] = True
     cevap = None
-    while cevap is None:
-        durum, cevap = istek.next_chunk()
-        if durum:
-            mesaj(f"   yukleniyor %{int(durum.progress() * 100)}")
+    for deneme in range(2):
+        medya = MediaFileUpload(video_yolu, mimetype="video/mp4", chunksize=4 * 1024 * 1024, resumable=True)
+        istek = yt.videos().insert(part="snippet,status", body=govde, media_body=medya)
+        try:
+            while cevap is None:
+                durum, cevap = istek.next_chunk()
+                if durum:
+                    mesaj(f"   yukleniyor %{int(durum.progress() * 100)}")
+            break
+        except Exception as e:
+            # Etiket alani reddedilirse video etiketsiz de olsa yayina cik (yayin saati kacmasin)
+            if deneme == 0 and "containsSyntheticMedia" in govde["status"]:
+                mesaj(f"Not: yapay icerik etiketi reddedildi ({str(e)[:150]}), etiketsiz yukleniyor.")
+                del govde["status"]["containsSyntheticMedia"]
+                cevap = None
+                continue
+            raise
     vid = cevap["id"]
     kapak = os.path.splitext(video_yolu)[0] + "_kapak.jpg"
     if os.path.exists(kapak):
