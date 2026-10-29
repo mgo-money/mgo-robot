@@ -63,6 +63,26 @@ def gonder(yazi, foto=None):
         return False
 
 
+def gonder_video(yazi, video):
+    """Hazir videoyu (sesli) Telegram'a yollar. Hata verirse robotu durdurmaz."""
+    t, c = _token(), _chat()
+    if not t or not c or not video or not os.path.exists(video):
+        return False
+    if os.path.getsize(video) > 49 * 1024 * 1024:   # Telegram bot siniri 50 MB
+        not_yaz("Video Telegram icin cok buyuk, gonderilmedi.")
+        return False
+    try:
+        with open(video, "rb") as f:
+            r = requests.post(f"https://api.telegram.org/bot{t}/sendVideo",
+                              data={"chat_id": c, "caption": yazi[:1000], "supports_streaming": "true",
+                                    "width": 1080, "height": 1920},
+                              files={"video": f}, timeout=180)
+        return r.ok
+    except Exception as e:
+        print(f">> Telegram video gonderilemedi: {e}")
+        return False
+
+
 def red_mesajlari(tarih):
     """Bugun Mustafa'nin yazdigi 'red', 'red finans', 'red money' mesajlarindan kanal listesi dondurur."""
     import datetime as dt

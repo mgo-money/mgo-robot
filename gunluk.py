@@ -252,6 +252,18 @@ def hazirla(kanallar, zorla=False):
            kapak_yolu if os.path.exists(kapak_yolu) else kontrol_resmi)
         if os.path.exists(kontrol_resmi) and os.path.exists(kapak_yolu):
             tg("👆 Üstte kapak, altta videonun sahneleri:", kontrol_resmi)
+        tg_video("▶️ Videonun kendisi (sesli): " + (bilgi.get("baslik") or "").replace(" #shorts", ""), yol)
+
+
+def tg_video(yazi, video):
+    """Hazir videoyu Telegram'a yollar (deneme modunda yollanmaz, hata robotu durdurmaz)."""
+    if os.environ.get("DENEME") == "1":
+        return
+    try:
+        import telegram
+        telegram.gonder_video(yazi, video)
+    except Exception as e:
+        print(f">> Telegram video: {e}")
 
 
 def telegram_red_oku(tarih):
