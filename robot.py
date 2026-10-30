@@ -1570,7 +1570,7 @@ def kalite_kontrolu(video_yolu, ses_yolu, haric=()):
     konusma = ses_suresi(ses_yolu)
     if sure < konusma:
         sorunlar.append(f"video ({sure:.1f}s) konusmadan ({konusma:.1f}s) kisa")
-    if not 12 <= sure <= 60:
+    if not 12 <= sure <= 90:   # hikaye videolari (Trendyol gibi) 60 sn'yi asabilir; Shorts siniri 3 dk
         sorunlar.append(f"sure uygun degil: {sure:.1f}s")
     anlar = [0.1] + [x * 1.0 for x in range(1, int(sure))]
     parlaklik = kare_parlakliklari(video_yolu, anlar)
