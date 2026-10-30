@@ -2760,7 +2760,7 @@
   {
     "id": "032",
     "kanal": "finans",
-    "muzik": "merak",
+    "muzik": "merak", "yapay_icerik": true, "uyari_kabul": true,
     "baslik": "Gerçekte Kuryeler Ne Kadar Kazanıyor? #shorts",
     "aciklama": "Kuryenin kazancı ile cebine kalan para aynı mı? Örnek bir aylık hesap.",
     "etiketler": [
@@ -2811,8 +2811,8 @@
         ]
       },
       {
-        "ekran": "Elde kalan: *32.960 TL*",
-        "konusma": "Elinde otuz iki bin dokuz yüz lira kalıyor. Kazancın neredeyse yarısı gidiyor.",
+        "ekran": "Elde kalan: *33.000 TL*",
+        "konusma": "Elinde otuz üç bin lira kalıyor. Kazancın neredeyse yarısı gidiyor.",
         "gorsel": [
           "dosya:ozel/kurye_10.jpg",
           "dosya:ozel/kurye_11.jpg"
@@ -2826,7 +2826,7 @@
         ]
       }
     ],
-    "uzun_aciklama": "Bir kuryenin kazandığı para ile cebine kalan para aynı değildir.\n\nÖrnek hesap (gerçek değil, anlatım için): günde 35 paket, paket başına 70 lira, ayda 26 gün çalışınca 63.700 lira kazanç görünür. Benzin ayda 12.700 lira, Bağkur, muhasebeci, bakım ve sigorta gibi sabit masraflar 18.000 lira olursa elde yaklaşık 32.960 lira kalır.\n\nGerçek rakamlar şehre, çalışma şekline ve işverene göre değişir. Kendi gelir ve giderini ayrı ayrı yazarak gerçek kazancını görebilirsin.\n\nDers: kazancı değil, elde kalanı bilmek önemlidir.\n\nBu video eğitim amaçlıdır. Videodaki görseller yapay zekâ ile üretilmiştir.",
+    "uzun_aciklama": "Bir kuryenin kazandığı para ile cebine kalan para aynı değildir.\n\nÖrnek hesap (gerçek değil, anlatım için): günde 35 paket, paket başına 70 lira, ayda 26 gün çalışınca 63.700 lira kazanç görünür. Benzin ayda 12.700 lira, Bağkur, muhasebeci, bakım ve sigorta gibi sabit masraflar 18.000 lira olursa elde yaklaşık 33.000 lira kalır.\n\nGerçek rakamlar şehre, çalışma şekline ve işverene göre değişir. Kendi gelir ve giderini ayrı ayrı yazarak gerçek kazancını görebilirsin.\n\nDers: kazancı değil, elde kalanı bilmek önemlidir.\n\nBu video eğitim amaçlıdır. Videodaki görseller yapay zekâ ile üretilmiştir.",
     "yapildi": false,
     "yorum": "Sence bir kurye ayda gerçekte ne kadar kazanıyor? Tahminini yaz 👇\nMerak ettiğin soruyu da yaz, analizlerle elimizden geldiğince cevaplayalım."
   },
