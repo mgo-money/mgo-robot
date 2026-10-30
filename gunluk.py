@@ -62,6 +62,14 @@ def ayni_metni_ac(kanal, video):
 
 def video_yap(kanal, deneme=2, uyariyi_kabul=False):
     _yuklenmisleri_kapat(kanal)
+    # Metinde "uyari_kabul": true varsa kalite uyarisi (ornek: bilerek koyu gorsel) videoyu engellemez
+    try:
+        with open(os.path.join(KLASOR, "metinler.json"), encoding="utf-8") as f:
+            _ilk = next((e for e in json.load(f) if e["kanal"] == kanal and not e.get("yapildi")), None)
+        if _ilk and _ilk.get("uyari_kabul"):
+            uyariyi_kabul, deneme = True, 1
+    except Exception:
+        pass
     for i in range(deneme):
         once = {p: os.path.getmtime(p) for p in glob.glob(os.path.join(KLASOR, "videolar", f"{kanal}_*.mp4"))}
         r = subprocess.run([sys.executable, os.path.join(KLASOR, "robot.py"), kanal], capture_output=True, text=True)
