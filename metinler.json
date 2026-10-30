@@ -2677,8 +2677,16 @@
         ]
       },
       {
+        "ekran": "Satıcı arttı, *müşteri* geldi",
+        "konusma": "Satıcı arttıkça müşteri geldi, müşteri arttıkça yeni satıcı geldi.",
+        "gorsel": [
+          "online shopping",
+          "shopping bags"
+        ]
+      },
+      {
         "ekran": "Günde *1 milyon* paket",
-        "konusma": "Satıcı arttıkça müşteri geldi, müşteri arttıkça yeni satıcı geldi. 2021'de 140 bin satıcı, 30 milyon alıcı ve günde yaklaşık 1 milyon paket vardı.",
+        "konusma": "2021'de 140 bin satıcı, 30 milyon alıcı ve günde yaklaşık 1 milyon paket vardı.",
         "gorsel": [
           "dosya:ozel/trendyol_04.jpg"
         ]
@@ -2691,17 +2699,33 @@
         ]
       },
       {
+        "ekran": "2018: *Alibaba* ortak oldu",
+        "konusma": "2018'de dev Çin şirketi Alibaba çoğunluk hissesini aldı.",
+        "gorsel": [
+          "skyscrapers",
+          "financial district"
+        ]
+      },
+      {
         "ekran": "*16,5 MİLYAR $*",
-        "konusma": "2018'de dev Çin şirketi Alibaba çoğunluk hissesini aldı. 2021'de 1,5 milyar dolarlık yeni yatırım geldi ve değeri 16,5 milyar dolara çıktı. Türkiye'nin ilk bu kadar değerli girişimi oldu.",
+        "konusma": "2021'de 1,5 milyar dolarlık yeni yatırım geldi ve değeri 16,5 milyar dolara çıktı. Türkiye'nin ilk bu kadar değerli girişimi oldu.",
         "gorsel": [
           "dosya:ozel/trendyol_kapak.jpg"
         ]
       },
       {
         "ekran": "Süper Lig'in adı: *Trendyol*",
-        "konusma": "Sonra sürpriz geldi: 2023'te Süper Lig'in isim sponsoru oldu. Bunun için 700 milyon lira ödedi.",
+        "konusma": "Sonra sürpriz geldi: 2023'te Süper Lig'in isim sponsoru oldu.",
         "gorsel": [
           "dosya:ozel/trendyol_07.jpg"
+        ]
+      },
+      {
+        "ekran": "*700 milyon* lira",
+        "konusma": "Bunun için 700 milyon lira ödedi.",
+        "gorsel": [
+          "counting money",
+          "banknotes"
         ]
       },
       {
@@ -2715,12 +2739,13 @@
         "ekran": "Küçük siteden *dünyaya*",
         "konusma": "Küçük bir internet sitesi olarak başlayan şirket bugün dünyaya mal satıyor. Doğru fikir ve doğru zaman, küçük bir siteyi bile dev yapabiliyor.",
         "gorsel": [
-          "dosya:ozel/trendyol_01.jpg"
+          "delivery boxes",
+          "warehouse packages"
         ]
       }
     ],
     "uzun_aciklama": "Trendyol, 2010'da moda ürünleri satan küçük bir internet sitesi olarak başladı. Fikir, satıcıları tek bir yerde toplamak ve müşterinin her şeyi telefonundan almasını sağlamaktı.\n\n2021'de şirketin 140 binden fazla satıcısı, yaklaşık 30 milyon alıcısı ve günde yaklaşık 1 milyon paketi vardı.\n\n2018'de Alibaba şirketin çoğunluk hissesini aldı. 2021'de yeni bir yatırım turuyla değeri 16,5 milyar dolara çıktı ve Türkiye'nin ilk bu kadar değerli girişimi oldu. 2023'te Süper Lig'in isim sponsoru oldu.\n\nBu videodaki görsellerin tamamı yapay zekâ ile hazırlanmış çizimlerdir. Anlatım örnektir, eğitim amaçlıdır.",
-    "yapildi": true,
+    "yapildi": false,
     "yorum": "Trendyol'un hikâyesinde seni en çok hangisi şaşırttı: küçük bir moda sitesinden başlaması mı, 16,5 milyar dolar mı, yoksa Süper Lig sponsorluğu mu? 👇\nMerak ettiğin soruyu da yaz, analizlerle elimizden geldiğince cevaplayalım.",
     "uyari_kabul": true
   },
