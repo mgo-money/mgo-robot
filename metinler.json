@@ -2821,8 +2821,8 @@
         ]
       },
       {
-        "ekran": "Elinde *ne kaldığını* bil",
-        "konusma": "Kazanmak yetmez, elde ne kaldığını bil. Bu hesapları her gün anlatıyoruz.",
+        "ekran": "En çok hangi meslek *kazandırıyor?*",
+        "konusma": "En çok hangi mesleğin kazandırdığını merak ediyorsan, yorumlara yaz. Yeni videoda detaylı anlatalım.",
         "gorsel": [
           "dosya:ozel/kurye_12.jpg"
         ]
@@ -2830,7 +2830,7 @@
     ],
     "uzun_aciklama": "Bir kuryenin kazandığı para ile cebine kalan para aynı değildir.\n\nÖrnek hesap (gerçek değil, anlatım için): günde 35 paket, paket başına 70 lira, ayda 26 gün çalışınca 63.700 lira kazanç görünür. Benzin ayda 12.700 lira, Bağkur, muhasebeci, bakım ve sigorta gibi sabit masraflar 18.000 lira olursa elde yaklaşık 33.000 lira kalır.\n\nGerçek rakamlar şehre, çalışma şekline ve işverene göre değişir. Kendi gelir ve giderini ayrı ayrı yazarak gerçek kazancını görebilirsin.\n\nDers: kazancı değil, elde kalanı bilmek önemlidir.\n\nBu video eğitim amaçlıdır. Videodaki görseller yapay zekâ ile üretilmiştir.",
     "yapildi": true,
-    "yorum": "Sence bir kurye ayda gerçekte ne kadar kazanıyor? Tahminini yaz 👇\nMerak ettiğin soruyu da yaz, analizlerle elimizden geldiğince cevaplayalım."
+    "yorum": "En çok hangi mesleğin kazandırdığını merak ediyorsan yaz 👇 Yeni videoda detaylı anlatalım.\nMerak ettiğin başka soruları da yazabilirsin, analizlerle elimizden geldiğince cevaplayalım."
   },
   {
     "id": "030",
