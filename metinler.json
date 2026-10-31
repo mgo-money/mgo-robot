@@ -2835,6 +2835,103 @@
     "yorum": "İstanbul'da günde 10-12 saat çalışan bir kurye için 50 bin TL iyi bir kazanç mı? 👇\nEn çok merak ettiğin mesleği yaz, ne kadar kazandırdığını yeni videoda detaylı anlatalım."
   },
   {
+    "id": "034",
+    "kanal": "finans",
+    "muzik": "merak",
+    "yapay_icerik": true,
+    "uyari_kabul": true,
+    "baslik": "A101 Nasıl Oluyor da Her Şeyi Satıyor? A101'in Sırrı Ne? #shorts",
+    "aciklama": "Marketler neden tekne, iPhone, karavan gibi şaşırtıcı ürünler satar? Çekici ürün stratejisi ve kıtlık etkisi.",
+    "etiketler": [
+      "a101",
+      "aktüel",
+      "market",
+      "pazarlama",
+      "çekici ürün",
+      "kıtlık etkisi",
+      "para dersi"
+    ],
+    "kapak": "A101 ÇILDIRMIŞ! *HER ŞEYİ SATIYOR*",
+    "kapak_dosya": "ozel/a101_kapak.jpg",
+    "sahneler": [
+      {
+        "ekran": "A101'de *TEKNE* satıldı?!",
+        "konusma": "A101'de bir zamanlar tekne bile satıldı. Evet, yanlış duymadın!",
+        "gorsel": [
+          "dosya:ozel/a101_tekne.jpg"
+        ]
+      },
+      {
+        "ekran": "*iPhone* da",
+        "konusma": "iPhone da sattı,",
+        "gorsel": [
+          "dosya:ozel/a101_iphone.jpg"
+        ]
+      },
+      {
+        "ekran": "*Karavan* da",
+        "konusma": "karavan da,",
+        "gorsel": [
+          "dosya:ozel/a101_karavan.jpg"
+        ]
+      },
+      {
+        "ekran": "*ATV* de",
+        "konusma": "ATV de.",
+        "gorsel": [
+          "dosya:ozel/a101_atv.jpg"
+        ]
+      },
+      {
+        "ekran": "Hem de *indirimli* fiyatlarla",
+        "konusma": "Hem de indirimli fiyatlarla.",
+        "gorsel": [
+          "dosya:ozel/a101_indirim.jpg"
+        ]
+      },
+      {
+        "ekran": "Market bunu *neden* yapar?",
+        "konusma": "Peki bir market bunu neden yapar?",
+        "gorsel": [
+          "supermarket shopping",
+          "shopping cart"
+        ]
+      },
+      {
+        "ekran": "*ÇEKİCİ ÜRÜN* stratejisi",
+        "konusma": "Bunun pazarlamada bir adı var: çekici ürün stratejisi. Amaç o ürünü satmak değil, seni mağazaya getirmek.",
+        "gorsel": [
+          "dosya:ozel/a101_kalabalik.jpg"
+        ]
+      },
+      {
+        "ekran": "*KITLIK* etkisi",
+        "konusma": "Üstelik bu ürünler sınırlı sayıda ve belli günlerde çıkıyor. Buna da kıtlık etkisi deniyor. Kaçırırsam bir daha gelmez diyorsun ve o gün markete gidiyorsun.",
+        "gorsel": [
+          "dosya:ozel/a101_magaza.jpg"
+        ]
+      },
+      {
+        "ekran": "Asıl sır: *SEPET*",
+        "konusma": "İşte sır bu: mağazaya giren kimse sadece o ürünü almıyor. Sepet, çoğu zaman başka şeylerle doluyor. Marketin asıl kazancı orada.",
+        "gorsel": [
+          "shopping cart",
+          "supermarket checkout"
+        ]
+      },
+      {
+        "ekran": "Hangi marka seni *çekiyor?*",
+        "konusma": "Sence hangi marka seni farkında olmadan bu taktiklerle mağazaya çekiyor? Yorumlara yaz, yeni videoda inceleyelim.",
+        "gorsel": [
+          "dosya:ozel/a101_soru.jpg"
+        ]
+      }
+    ],
+    "uzun_aciklama": "Marketler neden tekne, iPhone, karavan, ATV gibi şaşırtıcı ürünler satar?\n\nBunun pazarlamada bir adı var: çekici ürün stratejisi. Marka, dikkat çeken bir ürünle seni mağazaya getirir; asıl kazanç sepetteki diğer ürünlerden gelir. Ürünlerin sınırlı sayıda ve belli günlerde çıkması ise kıtlık etkisi yaratır: kaçırma korkusuyla acele edersin.\n\nA101 bir zamanlar tekne bile sattı. Bu video eğitim amaçlıdır.\n\nVideodaki görseller yapay zekâ ile üretilmiştir.",
+    "yapildi": false,
+    "yorum": "Hangi marka seni farkında olmadan mağazaya çekiyor? 👇\nMerak ettiğin markayı yaz, yeni videoda inceleyelim."
+  },
+  {
     "id": "030",
     "kanal": "finans",
     "muzik": "merak",
