@@ -2833,6 +2833,70 @@
     "yorum": "Sence bir kurye ayda gerçekte ne kadar kazanıyor? Tahminini yaz 👇\nMerak ettiğin soruyu da yaz, analizlerle elimizden geldiğince cevaplayalım."
   },
   {
+    "id": "030",
+    "kanal": "finans",
+    "muzik": "merak",
+    "baslik": "Zenginler Lüks Eşyaları Maaşla Değil, Neyle Alır? #shorts",
+    "aciklama": "Aktif gelir ile pasif gelir arasındaki fark, basit bir örnekle.",
+    "etiketler": [
+      "pasif gelir",
+      "aktif gelir",
+      "kira geliri",
+      "para dersi",
+      "ekonomi"
+    ],
+    "kapak": "ZENGİNLER LÜKS EŞYALARI MAAŞLA DEĞİL, *NEYLE ALIR?*",
+    "kapak_gorsel": [
+      "luxury car",
+      "sports car"
+    ],
+    "sahneler": [
+      {
+        "ekran": "Maaşla *değil*, neyle?",
+        "konusma": "Zenginler lüks eşyaları maaşla değil, uyurken kazandıkları parayla alır. Peki nasıl?",
+        "gorsel": [
+          "luxury car",
+          "sports car"
+        ]
+      },
+      {
+        "ekran": "Parasının *getirisi*",
+        "konusma": "Cevap: paralarının getirisi. Buna pasif gelir denir.",
+        "gorsel": [
+          "coins stack",
+          "saving money"
+        ]
+      },
+      {
+        "ekran": "Aktif gelir: *çalışırsan*",
+        "konusma": "Aktif gelir, çalıştıkça gelir. Çalışmayı bırakınca durur.",
+        "gorsel": [
+          "office work",
+          "businessman laptop"
+        ]
+      },
+      {
+        "ekran": "Pasif gelir: *kira*",
+        "konusma": "Pasif gelir ise kira gibi, sen uyurken de gelir. Diyelim ki ayda elli bin lira kira alıyorsun.",
+        "gorsel": [
+          "real estate",
+          "apartment building"
+        ]
+      },
+      {
+        "ekran": "Küçük başla, *büyüt*",
+        "konusma": "Ancak herkes küçük adımla başlayabilir.",
+        "gorsel": [
+          "piggy bank",
+          "coins"
+        ]
+      }
+    ],
+    "uzun_aciklama": "Aktif gelir, çalışarak kazandığın gelirdir: maaş, saatlik ücret gibi. Çalışmayı bıraktığında durur.\n\nPasif gelir, varlıklarının sana getirdiği gelirdir: kira, faiz, temettü gibi. Her gün çalışmasan da gelir.\n\nÖrnek (gerçek değil, anlatım için): ayda 50.000 lira kira geliri olan biri, bu geliri maaşından bağımsız harcayabilir.\n\nDers: gelirini yalnızca 'ne kadar kazanıyorum' diye değil, 'çalışmasam da gelir sürer mi' diye de değerlendir.\n\nBu video eğitim amaçlıdır.",
+    "yapildi": false,
+    "yorum": "Sence pasif gelire başlamak için en kolay ilk adım ne? 👇\nMerak ettiğin soruyu da yaz, analizlerle elimizden geldiğince cevaplayalım."
+  },
+  {
     "id": "028",
     "kanal": "finans",
     "muzik": "merak",
@@ -2973,70 +3037,6 @@
     "uzun_aciklama": "Aynı 100.000 lirayı 2015 sonunda altına, borsaya ve mevduata yatırsaydın 2025 sonunda ne olurdu?\n\nGram altın 99,30 TL'den yaklaşık 5.984 TL'ye çıktı (yaklaşık 60 kat). BIST 100 endeksi yaklaşık 15,7 kat arttı. Mevduat, yıllık ortalama yaklaşık yüzde 21 getiriyle yaklaşık 6,7 kat yaptı (kaba hesap).\n\nSonuç: 100.000 lira altında yaklaşık 6 milyon, borsada yaklaşık 1,5 milyon, mevduatta yaklaşık 670 bin liraya ulaştı.\n\nGeçmiş getiri gelecekteki getirinin kanıtı değildir. Bu video yalnızca geçmiş verileri anlatır.\n\nBu video eğitim amaçlıdır.",
     "yapildi": false,
     "yorum": "Sen birikimini en çok hangisinde tutuyorsun: altın, borsa, mevduat? 👇\nMerak ettiğin soruyu da yaz, analizlerle elimizden geldiğince cevaplayalım."
-  },
-  {
-    "id": "030",
-    "kanal": "finans",
-    "muzik": "merak",
-    "baslik": "Zenginler Lüks Eşyaları Maaşla Değil, Neyle Alır? #shorts",
-    "aciklama": "Aktif gelir ile pasif gelir arasındaki fark, basit bir örnekle.",
-    "etiketler": [
-      "pasif gelir",
-      "aktif gelir",
-      "kira geliri",
-      "para dersi",
-      "ekonomi"
-    ],
-    "kapak": "ZENGİNLER LÜKS EŞYALARI MAAŞLA DEĞİL, *NEYLE ALIR?*",
-    "kapak_gorsel": [
-      "luxury car",
-      "sports car"
-    ],
-    "sahneler": [
-      {
-        "ekran": "Maaşla *değil*, neyle?",
-        "konusma": "Zenginler lüks eşyaları maaşla değil, uyurken kazandıkları parayla alır. Peki nasıl?",
-        "gorsel": [
-          "luxury car",
-          "sports car"
-        ]
-      },
-      {
-        "ekran": "Parasının *getirisi*",
-        "konusma": "Cevap: paralarının getirisi. Buna pasif gelir denir.",
-        "gorsel": [
-          "coins stack",
-          "saving money"
-        ]
-      },
-      {
-        "ekran": "Aktif gelir: *çalışırsan*",
-        "konusma": "Aktif gelir, çalıştıkça gelir. Çalışmayı bırakınca durur.",
-        "gorsel": [
-          "office work",
-          "businessman laptop"
-        ]
-      },
-      {
-        "ekran": "Pasif gelir: *kira*",
-        "konusma": "Pasif gelir ise kira gibi, sen uyurken de gelir. Diyelim ki ayda elli bin lira kira alıyorsun.",
-        "gorsel": [
-          "real estate",
-          "apartment building"
-        ]
-      },
-      {
-        "ekran": "Küçük başla, *büyüt*",
-        "konusma": "Ancak herkes küçük adımla başlayabilir.",
-        "gorsel": [
-          "piggy bank",
-          "coins"
-        ]
-      }
-    ],
-    "uzun_aciklama": "Aktif gelir, çalışarak kazandığın gelirdir: maaş, saatlik ücret gibi. Çalışmayı bıraktığında durur.\n\nPasif gelir, varlıklarının sana getirdiği gelirdir: kira, faiz, temettü gibi. Her gün çalışmasan da gelir.\n\nÖrnek (gerçek değil, anlatım için): ayda 50.000 lira kira geliri olan biri, bu geliri maaşından bağımsız harcayabilir.\n\nDers: gelirini yalnızca 'ne kadar kazanıyorum' diye değil, 'çalışmasam da gelir sürer mi' diye de değerlendir.\n\nBu video eğitim amaçlıdır.",
-    "yapildi": false,
-    "yorum": "Sence pasif gelire başlamak için en kolay ilk adım ne? 👇\nMerak ettiğin soruyu da yaz, analizlerle elimizden geldiğince cevaplayalım."
   },
   {
     "id": "025",
