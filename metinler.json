@@ -2892,7 +2892,7 @@
       }
     ],
     "uzun_aciklama": "Aktif gelir, çalışarak kazandığın gelirdir: maaş, saatlik ücret gibi. Çalışmayı bıraktığında durur.\n\nPasif gelir, varlıklarının sana getirdiği gelirdir: kira, faiz, temettü gibi. Her gün çalışmasan da gelir.\n\nÖrnek (gerçek değil, anlatım için): ayda 50.000 lira kira geliri olan biri, bu geliri maaşından bağımsız harcayabilir.\n\nDers: gelirini yalnızca 'ne kadar kazanıyorum' diye değil, 'çalışmasam da gelir sürer mi' diye de değerlendir.\n\nBu video eğitim amaçlıdır.",
-    "yapildi": false,
+    "yapildi": true,
     "yorum": "Sence pasif gelire başlamak için en kolay ilk adım ne? 👇\nMerak ettiğin soruyu da yaz, analizlerle elimizden geldiğince cevaplayalım."
   },
   {
