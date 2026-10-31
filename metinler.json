@@ -2760,7 +2760,9 @@
   {
     "id": "032",
     "kanal": "finans",
-    "muzik": "merak", "yapay_icerik": true, "uyari_kabul": true,
+    "muzik": "merak",
+    "yapay_icerik": true,
+    "uyari_kabul": true,
     "baslik": "Gerçekte Kuryeler Ne Kadar Kazanıyor? #shorts",
     "aciklama": "Kuryenin kazancı ile cebine kalan para aynı mı? Örnek bir aylık hesap.",
     "etiketler": [
@@ -2778,8 +2780,8 @@
     ],
     "sahneler": [
       {
-        "ekran": "*35 paket* x 70 TL",
-        "konusma": "Gerçekte kuryeler ne kadar kazanıyor? Günde otuz beş paket, paket başı yetmiş lira.",
+        "ekran": "Kurye *63.700 TL* kazanıyor | ama cebine *ne kalıyor?*",
+        "konusma": "Kurye ayda altmış üç bin lira kazanıyor. Ama cebine kalan para seni şaşırtacak. Hesap çok basit: günde otuz beş paket, paket başı yetmiş lira.",
         "gorsel": [
           "dosya:ozel/kurye_01.jpg",
           "dosya:ozel/kurye_02.jpg"
