@@ -2772,7 +2772,7 @@
       "kazanç",
       "para dersi"
     ],
-    "kapak": "İSTANBUL'DA MOTOKURYE AYDA *NE KADAR KAZANIYOR?*",
+    "kapak": "MOTOKURYE AYDA *100 BİN TL* Mİ?",
     "kapak_dosya": "ozel/kurye_13.jpg",
     "kapak_gorsel": [
       "motorcycle rider",
@@ -2780,34 +2780,35 @@
     ],
     "sahneler": [
       {
-        "ekran": "Kurye *87.750 TL* kazanıyor | ama cebine *ne kalıyor?*",
-        "konusma": "İstanbul'da motokurye ayda seksen yedi bin lira kazanıyor görünüyor. Peki cebine gerçekten ne kalıyor? Hesaplayalım.",
+        "ekran": "Motokurye ayda *100 BİN TL* mi?",
+        "konusma": "İstanbul'da motokurye ayda yüz bin lira kazanıyor diyorlar. Peki cebine gerçekten ne kalıyor? Hesaplayalım.",
         "gorsel": [
           "dosya:ozel/kurye_13.jpg",
           "dosya:ozel/kurye_01.jpg"
         ]
       },
       {
-        "ekran": "Ayda *87.750 TL*",
-        "konusma": "Günde kırk beş sipariş, ayda yirmi altı gün, sipariş başı yetmiş beş lira: aylık seksen yedi bin yedi yüz elli lira.",
+        "ekran": "Günde *45 sipariş*, ayda *26 gün*",
+        "konusma": "Kendi motoruyla çalışan kurye günde kırk beş sipariş teslim ediyor. Ayda yirmi altı gün: bin yüz yetmiş sipariş.",
         "gorsel": [
           "dosya:ozel/kurye_14.jpg",
-          "dosya:ozel/kurye_03.jpg",
-          "dosya:ozel/kurye_04.jpg"
+          "dosya:ozel/kurye_03.jpg"
         ]
       },
       {
-        "ekran": "Benzin + bakım: *-17.000 TL*",
-        "konusma": "Benzin ve motor bakımı: on yedi bin lira.",
+        "ekran": "Sipariş başı 75 TL = *87.750 TL*",
+        "konusma": "Sipariş başına yetmiş beş lira. Aylık seksen yedi bin yedi yüz elli lira.",
+        "gorsel": [
+          "dosya:ozel/kurye_04.jpg",
+          "dosya:ozel/kurye_02.jpg"
+        ]
+      },
+      {
+        "ekran": "Giderler: *-37.000 TL*",
+        "konusma": "Ama paranın tamamı cebine kalmıyor. Benzin, bakım, Bağkur, muhasebe ve vergi: toplam otuz yedi bin lira.",
         "gorsel": [
           "dosya:ozel/kurye_05.jpg",
-          "dosya:ozel/kurye_06.jpg"
-        ]
-      },
-      {
-        "ekran": "Bağkur, vergi, muhasebe: *-20.000 TL*",
-        "konusma": "Bağkur, vergi ve muhasebe: yirmi bin lira.",
-        "gorsel": [
+          "dosya:ozel/kurye_06.jpg",
           "dosya:ozel/kurye_07.jpg",
           "dosya:ozel/kurye_08.jpg",
           "dosya:ozel/kurye_09.jpg"
@@ -2815,22 +2816,22 @@
       },
       {
         "ekran": "Elde kalan: *50.750 TL*",
-        "konusma": "Toplam gider otuz yedi bin lira. Elinde elli bin yedi yüz elli lira kalıyor.",
+        "konusma": "Elinde yaklaşık elli bin yedi yüz elli lira kalıyor. Üstelik motorun yıpranması ve kaza riski bu hesapta yok.",
         "gorsel": [
           "dosya:ozel/kurye_10.jpg",
           "dosya:ozel/kurye_11.jpg"
         ]
       },
       {
-        "ekran": "En çok hangi meslek *kazandırıyor?*",
-        "konusma": "En çok hangi mesleğin kazandırdığını merak ediyorsan, yorumlara yaz. Yeni videoda detaylı anlatalım.",
+        "ekran": "50 bin TL *yeter mi?*",
+        "konusma": "Sence on iki saat çalışan biri için elli bin lira iyi mi? En çok hangi meslek kazandırıyor, merak ediyorsan yaz, yeni videoda anlatalım.",
         "gorsel": [
           "dosya:ozel/kurye_12.jpg"
         ]
       }
     ],
     "uzun_aciklama": "İstanbul'da bir motokuryenin kazandığı para ile cebine kalan para aynı değildir.\n\nÖrnek hesap (gerçek değil, anlatım için): günde 45 sipariş, ayda 26 gün çalışınca 1.170 sipariş, sipariş başına 75 lira ile aylık 87.750 lira görünür. Benzin 12.000, motor bakımı ve lastik 5.000, Bağkur 11.000, muhasebe ve telefon 3.000, tahmini vergi 6.000; toplam gider 37.000 lira. Elde yaklaşık 50.750 lira kalır. Motorun yıpranması, kaza riski ve çalışamadığı günler bu hesapta yok.\n\nGerçek rakamlar kişiye, çalışma şekline ve işverene göre değişir.\n\nBu video eğitim amaçlıdır. Videodaki görseller yapay zekâ ile üretilmiştir.",
-    "yapildi": true,
+    "yapildi": false,
     "yorum": "İstanbul'da günde 10-12 saat çalışan bir kurye için 50 bin TL iyi bir kazanç mı? 👇\nEn çok hangi mesleğin kazandırdığını merak ediyorsan yaz, yeni videoda detaylı anlatalım."
   },
   {
