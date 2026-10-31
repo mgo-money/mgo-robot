@@ -2772,7 +2772,7 @@
       "kazanç",
       "para dersi"
     ],
-    "kapak": "MOTOKURYE AYDA *100 BİN TL* Mİ?",
+    "kapak": "MOTOKURYE GERÇEKTEN AYDA *100 BİN TL* KAZANIR MI?",
     "kapak_dosya": "ozel/kurye_13.jpg",
     "kapak_gorsel": [
       "motorcycle rider",
@@ -2780,8 +2780,8 @@
     ],
     "sahneler": [
       {
-        "ekran": "Motokurye ayda *100 BİN TL* mi?",
-        "konusma": "İstanbul'da motokurye ayda yüz bin lira kazanıyor diyorlar. Peki cebine gerçekten ne kalıyor? Hesaplayalım.",
+        "ekran": "Motokurye gerçekten ayda *100 BİN TL* kazanır mı?",
+        "konusma": "Motokurye gerçekten ayda yüz bin lira kazanır mı? Hesaplayalım.",
         "gorsel": [
           "dosya:ozel/kurye_13.jpg",
           "dosya:ozel/kurye_01.jpg"
@@ -2831,7 +2831,7 @@
       }
     ],
     "uzun_aciklama": "İstanbul'da bir motokuryenin kazandığı para ile cebine kalan para aynı değildir.\n\nÖrnek hesap (gerçek değil, anlatım için): günde 45 sipariş, ayda 26 gün çalışınca 1.170 sipariş, sipariş başına 75 lira ile aylık 87.750 lira görünür. Benzin 12.000, motor bakımı ve lastik 5.000, Bağkur 11.000, muhasebe ve telefon 3.000, tahmini vergi 6.000; toplam gider 37.000 lira. Elde yaklaşık 50.750 lira kalır. Motorun yıpranması, kaza riski ve çalışamadığı günler bu hesapta yok.\n\nGerçek rakamlar kişiye, çalışma şekline ve işverene göre değişir.\n\nBu video eğitim amaçlıdır. Videodaki görseller yapay zekâ ile üretilmiştir.",
-    "yapildi": true,
+    "yapildi": false,
     "yorum": "İstanbul'da günde 10-12 saat çalışan bir kurye için 50 bin TL iyi bir kazanç mı? 👇\nEn çok merak ettiğin mesleği yaz, ne kadar kazandırdığını yeni videoda detaylı anlatalım."
   },
   {
