@@ -2763,49 +2763,50 @@
     "muzik": "merak",
     "yapay_icerik": true,
     "uyari_kabul": true,
-    "baslik": "Gerçekte Kuryeler Ne Kadar Kazanıyor? #shorts",
-    "aciklama": "Kuryenin kazancı ile cebine kalan para aynı mı? Örnek bir aylık hesap.",
+    "baslik": "İstanbul'da Motokuryeler Ayda Ne Kadar Kazanıyor? #shorts",
+    "aciklama": "İstanbul'da motokurye ayda kaç lira kazanıyor, cebine ne kalıyor? Örnek bir aylık hesap.",
     "etiketler": [
       "kurye",
       "motokurye",
+      "İstanbul",
       "kazanç",
-      "maaş",
       "para dersi"
     ],
-    "kapak": "GERÇEKTE KURYELER NE KADAR *KAZANIYOR?*",
-    "kapak_dosya": "ozel/kurye_01.jpg",
+    "kapak": "İSTANBUL'DA MOTOKURYE AYDA *NE KADAR KAZANIYOR?*",
+    "kapak_dosya": "ozel/kurye_13.jpg",
     "kapak_gorsel": [
       "motorcycle rider",
       "banknotes"
     ],
     "sahneler": [
       {
-        "ekran": "Kurye *63.700 TL* kazanıyor | ama cebine *ne kalıyor?*",
-        "konusma": "Kurye ayda altmış üç bin lira kazanıyor. Ama cebine kalan para seni şaşırtacak. Hesap çok basit: günde otuz beş paket, paket başı yetmiş lira.",
+        "ekran": "Kurye *87.750 TL* kazanıyor | ama cebine *ne kalıyor?*",
+        "konusma": "İstanbul'da motokurye ayda seksen yedi bin lira kazanıyor görünüyor. Peki cebine gerçekten ne kalıyor? Hesaplayalım.",
         "gorsel": [
-          "dosya:ozel/kurye_01.jpg",
-          "dosya:ozel/kurye_02.jpg"
+          "dosya:ozel/kurye_13.jpg",
+          "dosya:ozel/kurye_01.jpg"
         ]
       },
       {
-        "ekran": "Ayda *63.700 TL*",
-        "konusma": "Ayda yirmi altı gün: altmış üç bin yedi yüz lira.",
+        "ekran": "Ayda *87.750 TL*",
+        "konusma": "Günde kırk beş sipariş, ayda yirmi altı gün, sipariş başı yetmiş beş lira: aylık seksen yedi bin yedi yüz elli lira.",
         "gorsel": [
+          "dosya:ozel/kurye_14.jpg",
           "dosya:ozel/kurye_03.jpg",
           "dosya:ozel/kurye_04.jpg"
         ]
       },
       {
-        "ekran": "Benzin: *-12.700 TL*",
-        "konusma": "Benzin ayda on iki bin yedi yüz lira.",
+        "ekran": "Benzin + bakım: *-17.000 TL*",
+        "konusma": "Benzin ve motor bakımı: on yedi bin lira.",
         "gorsel": [
           "dosya:ozel/kurye_05.jpg",
           "dosya:ozel/kurye_06.jpg"
         ]
       },
       {
-        "ekran": "Sabit masraflar: *-18.000 TL*",
-        "konusma": "Bağkur, bakım, sigorta, muhasebe: on sekiz bin lira.",
+        "ekran": "Bağkur, vergi, muhasebe: *-20.000 TL*",
+        "konusma": "Bağkur, vergi ve muhasebe: yirmi bin lira.",
         "gorsel": [
           "dosya:ozel/kurye_07.jpg",
           "dosya:ozel/kurye_08.jpg",
@@ -2813,8 +2814,8 @@
         ]
       },
       {
-        "ekran": "Elde kalan: *33.000 TL*",
-        "konusma": "Elinde otuz üç bin lira kalıyor. Kazancın neredeyse yarısı gidiyor.",
+        "ekran": "Elde kalan: *50.750 TL*",
+        "konusma": "Toplam gider otuz yedi bin lira. Elinde elli bin yedi yüz elli lira kalıyor.",
         "gorsel": [
           "dosya:ozel/kurye_10.jpg",
           "dosya:ozel/kurye_11.jpg"
@@ -2828,9 +2829,9 @@
         ]
       }
     ],
-    "uzun_aciklama": "Bir kuryenin kazandığı para ile cebine kalan para aynı değildir.\n\nÖrnek hesap (gerçek değil, anlatım için): günde 35 paket, paket başına 70 lira, ayda 26 gün çalışınca 63.700 lira kazanç görünür. Benzin ayda 12.700 lira, Bağkur, muhasebeci, bakım ve sigorta gibi sabit masraflar 18.000 lira olursa elde yaklaşık 33.000 lira kalır.\n\nGerçek rakamlar şehre, çalışma şekline ve işverene göre değişir. Kendi gelir ve giderini ayrı ayrı yazarak gerçek kazancını görebilirsin.\n\nDers: kazancı değil, elde kalanı bilmek önemlidir.\n\nBu video eğitim amaçlıdır. Videodaki görseller yapay zekâ ile üretilmiştir.",
-    "yapildi": true,
-    "yorum": "En çok hangi mesleğin kazandırdığını merak ediyorsan yaz 👇 Yeni videoda detaylı anlatalım.\nMerak ettiğin başka soruları da yazabilirsin, analizlerle elimizden geldiğince cevaplayalım."
+    "uzun_aciklama": "İstanbul'da bir motokuryenin kazandığı para ile cebine kalan para aynı değildir.\n\nÖrnek hesap (gerçek değil, anlatım için): günde 45 sipariş, ayda 26 gün çalışınca 1.170 sipariş, sipariş başına 75 lira ile aylık 87.750 lira görünür. Benzin 12.000, motor bakımı ve lastik 5.000, Bağkur 11.000, muhasebe ve telefon 3.000, tahmini vergi 6.000; toplam gider 37.000 lira. Elde yaklaşık 50.750 lira kalır. Motorun yıpranması, kaza riski ve çalışamadığı günler bu hesapta yok.\n\nGerçek rakamlar kişiye, çalışma şekline ve işverene göre değişir.\n\nBu video eğitim amaçlıdır. Videodaki görseller yapay zekâ ile üretilmiştir.",
+    "yapildi": false,
+    "yorum": "İstanbul'da günde 10-12 saat çalışan bir kurye için 50 bin TL iyi bir kazanç mı? 👇\nEn çok hangi mesleğin kazandırdığını merak ediyorsan yaz, yeni videoda detaylı anlatalım."
   },
   {
     "id": "030",
