@@ -2791,8 +2791,8 @@
         "ekran": "Ayda *63.700 TL*",
         "konusma": "Ayda yirmi altı gün: altmış üç bin yedi yüz lira.",
         "gorsel": [
-          "dosya:ozel/kurye_03.jpg",
-          "dosya:ozel/kurye_04.jpg"
+          "counting money",
+          "banknotes"
         ]
       },
       {
@@ -2807,9 +2807,8 @@
         "ekran": "Sabit masraflar: *-18.000 TL*",
         "konusma": "Bağkur, bakım, sigorta, muhasebe: on sekiz bin lira.",
         "gorsel": [
-          "dosya:ozel/kurye_07.jpg",
-          "dosya:ozel/kurye_08.jpg",
-          "dosya:ozel/kurye_09.jpg"
+          "paying bills",
+          "calculator finance"
         ]
       },
       {
