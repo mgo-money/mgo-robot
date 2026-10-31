@@ -2791,8 +2791,8 @@
         "ekran": "Ayda *63.700 TL*",
         "konusma": "Ayda yirmi altı gün: altmış üç bin yedi yüz lira.",
         "gorsel": [
-          "counting money",
-          "banknotes"
+          "dosya:ozel/kurye_03.jpg",
+          "dosya:ozel/kurye_04.jpg"
         ]
       },
       {
@@ -2807,8 +2807,9 @@
         "ekran": "Sabit masraflar: *-18.000 TL*",
         "konusma": "Bağkur, bakım, sigorta, muhasebe: on sekiz bin lira.",
         "gorsel": [
-          "paying bills",
-          "calculator finance"
+          "dosya:ozel/kurye_07.jpg",
+          "dosya:ozel/kurye_08.jpg",
+          "dosya:ozel/kurye_09.jpg"
         ]
       },
       {
@@ -2828,7 +2829,7 @@
       }
     ],
     "uzun_aciklama": "Bir kuryenin kazandığı para ile cebine kalan para aynı değildir.\n\nÖrnek hesap (gerçek değil, anlatım için): günde 35 paket, paket başına 70 lira, ayda 26 gün çalışınca 63.700 lira kazanç görünür. Benzin ayda 12.700 lira, Bağkur, muhasebeci, bakım ve sigorta gibi sabit masraflar 18.000 lira olursa elde yaklaşık 33.000 lira kalır.\n\nGerçek rakamlar şehre, çalışma şekline ve işverene göre değişir. Kendi gelir ve giderini ayrı ayrı yazarak gerçek kazancını görebilirsin.\n\nDers: kazancı değil, elde kalanı bilmek önemlidir.\n\nBu video eğitim amaçlıdır. Videodaki görseller yapay zekâ ile üretilmiştir.",
-    "yapildi": true,
+    "yapildi": false,
     "yorum": "En çok hangi mesleğin kazandırdığını merak ediyorsan yaz 👇 Yeni videoda detaylı anlatalım.\nMerak ettiğin başka soruları da yazabilirsin, analizlerle elimizden geldiğince cevaplayalım."
   },
   {
