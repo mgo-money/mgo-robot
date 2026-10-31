@@ -1262,7 +1262,7 @@ class Cizici:
 
 # ---------------------------------------------------------------- muzik ve ses efektleri
 
-MUZIK_SESI = 0.30          # muzigin temel sesi; konusma basladiginda ayrica otomatik kisilir
+MUZIK_SESI = 0.45          # muzigin temel sesi; konusma basladiginda ayrica otomatik kisilir
 EFEKT_SESI = 0.45
 VARSAYILAN_MUZIK = {"finans": "gerilim", "money": "merak"}
 
@@ -1365,7 +1365,7 @@ def ses_filtresi(muzik_var, olay_sayisi, toplam_sure, ilk_efekt_girdisi):
         parcalar.append(
             f"[3:a]{stereo},volume={MUZIK_SESI},afade=t=in:d=0.8,"
             f"afade=t=out:st={max(0, toplam_sure - 1.6):.2f}:d=1.6[m0]")
-        parcalar.append("[m0][yan]sidechaincompress=threshold=0.015:ratio=12:attack=10:release=450[muzik]")
+        parcalar.append("[m0][yan]sidechaincompress=threshold=0.02:ratio=6:attack=10:release=450[muzik]")
         karisim.append("[muzik]")
     else:
         parcalar.append("[yan]anullsink")
