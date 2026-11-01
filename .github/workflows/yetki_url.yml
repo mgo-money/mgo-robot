@@ -1,0 +1,23 @@
+name: Yetki adresi
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  url:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests google-auth google-auth-oauthlib google-api-python-client
+      - name: Adres
+        env:
+          ELEVENLABS_KEY: ${{ secrets.ELEVENLABS_KEY }}
+        run: |
+          printf '%s' "$ELEVENLABS_KEY" > anahtar.txt
+          python yetki.py url
+          rm -f anahtar.txt youtube_izin_*.json
