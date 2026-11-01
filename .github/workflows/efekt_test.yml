@@ -1,0 +1,50 @@
+name: Efekt testi
+# Sadece elle calistirilir. Canli robota, kuyruga ve YouTube'a dokunmaz; sonucu "efekt-test" dalina yazar.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: efekt-test
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kurulum
+        run: |
+          pip install -q requests pillow imageio-ffmpeg numpy
+          sudo apt-get install -y -q fonts-dejavu-core >/dev/null
+      - name: Anahtarlar
+        env:
+          ELEVENLABS_KEY: ${{ secrets.ELEVENLABS_KEY }}
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+        run: |
+          printf '%s' "$ELEVENLABS_KEY" > anahtar.txt
+          printf '%s' "$PIXABAY_KEY" > pixabay.txt
+      - name: Test videosunu hazirla
+        run: python efekt_testi/apple_test.py
+      - name: Yukle (artifact)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: efekt-test
+          path: efekt_testi/cikti/
+          retention-days: 3
+      - name: efekt-test dalina yaz
+        if: success()
+        run: |
+          mkdir -p /tmp/cikti && cp efekt_testi/cikti/* /tmp/cikti/
+          git config user.name "MGO Robot"
+          git config user.email "robot@users.noreply.github.com"
+          git checkout --orphan efekt-test
+          git rm -rf --quiet . || true
+          cp /tmp/cikti/* .
+          git add -f .
+          git commit -q -m "efekt testi videosu"
+          git push -f origin efekt-test
