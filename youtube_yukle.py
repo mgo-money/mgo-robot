@@ -14,6 +14,7 @@ KAPSAM = ["https://www.googleapis.com/auth/youtube.upload",
           "https://www.googleapis.com/auth/youtube.readonly"]
 # Yeni izinde istenenler: video yonetimi (baslik/gorunurluk) + izlenme analizi (izleyici ne zaman kaydirdi)
 KAPSAM_YENI = KAPSAM + ["https://www.googleapis.com/auth/youtube",
+                        "https://www.googleapis.com/auth/youtube.force-ssl",
                         "https://www.googleapis.com/auth/yt-analytics.readonly"]
 
 
