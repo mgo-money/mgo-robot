@@ -1,5 +1,5 @@
 {
- "tarih": "2026-10-31",
+ "tarih": "2026-11-01",
  "saat": "14:28",
  "alarm": {
   "finans": false
@@ -9,8 +9,8 @@
  },
  "fiyatlar": {
   "BTC": {
-   "son": 77319.35,
-   "degisim_yuzde": 0.1,
+   "son": 77862.19,
+   "degisim_yuzde": 0.51,
    "esik": 6.0,
    "alarm": false,
    "kanallar": [
@@ -20,8 +20,8 @@
    "kaynak": "coinbase:BTC-USD"
   },
   "ALTIN": {
-   "son": 3893.58,
-   "degisim_yuzde": -1.81,
+   "son": 3893.75,
+   "degisim_yuzde": -0.02,
    "esik": 3.0,
    "alarm": false,
    "kanallar": [
