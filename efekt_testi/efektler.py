@@ -138,39 +138,73 @@ def _logo(boyut=110):
     return k
 
 
+def _parmak(boyut=200):
+    """Dokunan el: isaret parmagi yukari-sola egik, basparmak yanda, kalan parmaklar kapali."""
+    k = 4
+    W = boyut * k
+    im = Image.new("RGBA", (W, W), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    u = W / 200
+    kon, dol = (30, 30, 40, 255), (255, 255, 255, 255)
+    d.rounded_rectangle([46 * u, 96 * u, 150 * u, 196 * u], radius=36 * u, fill=dol, outline=kon, width=int(5 * u))
+    for x in (66, 92, 118):                            # kapali parmaklar (alt kenarda bogumlar)
+        d.rounded_rectangle([x * u, 120 * u, (x + 26) * u, 168 * u], radius=13 * u, fill=dol, outline=kon, width=int(4 * u))
+    d.rounded_rectangle([50 * u, 112 * u, 92 * u, 152 * u], radius=20 * u, fill=dol, outline=kon, width=int(4 * u))  # basparmak
+    d.rounded_rectangle([60 * u, 6 * u, 98 * u, 130 * u], radius=19 * u, fill=dol, outline=kon, width=int(5 * u))   # isaret
+    im = im.rotate(24, resample=Image.BICUBIC, center=(80 * u, 40 * u))
+    return im.resize((boyut, boyut), Image.LANCZOS)
+
+
 def ciz_abone(img, t, sure=3.4, kanal="MGO FİNANS", tik_an=1.25, merkez_y=1270):
-    """Alttan pop ile gelen abone kutusu: Abone ol -> Abone olundu + zil sallanir."""
+    """Alttan pop ile gelen abone kutusu: kirmizi ABONE OL -> parmak basar -> ABONE OLUNDU + zil sallanir."""
     if t < 0 or t > sure:
         return
     gir = geri(t / 0.45)
     cik = yumusak((t - (sure - 0.4)) / 0.4)
     w, h = 900, 200
-    kat = Image.new("RGBA", (w + 60, h + 60), (0, 0, 0, 0))
-    golge_kutu(kat, [30, 20, 30 + w, 20 + h], 44, (18, 24, 44, 245), (90, 105, 150, 255), 3)
-    d = ImageDraw.Draw(kat)
-    kat.alpha_composite(_logo(124), (60, 58))
+    ek = 150                                             # parmak icin alt/ust bos alan
+    kat = Image.new("RGBA", (w + 60, h + 60 + 2 * ek), (0, 0, 0, 0))
+    kart = Image.new("RGBA", (w + 60, h + 60), (0, 0, 0, 0))
+    golge_kutu(kart, [30, 20, 30 + w, 20 + h], 44, (18, 24, 44, 245), (90, 105, 150, 255), 3)
+    d = ImageDraw.Draw(kart)
+    kart.alpha_composite(_logo(124), (60, 58))
     yazi(d, (215, 86), kanal, anton(52), YAZI, "lm")
     yazi(d, (215, 142), "Finans · Ekonomi", kalin(28), SOLUK, "lm")
-    bastı = t >= tik_an
+    basti = t >= tik_an
     bx0, by0, bx1, by1 = 575, 70, 30 + w - 40, 170
-    if not bastı:
-        d.rounded_rectangle([bx0, by0, bx1, by1], radius=50, fill=(255, 255, 255, 255))
-        yazi(d, ((bx0 + bx1) / 2, (by0 + by1) / 2), "Abone ol", kalin(36), (15, 15, 15), "mm")
+    bm = ((bx0 + bx1) / 2, (by0 + by1) / 2)
+    if not basti:
+        d.rounded_rectangle([bx0, by0, bx1, by1], radius=50, fill=(204, 0, 0, 255))
+        yazi(d, bm, "ABONE OL", anton(44), (255, 255, 255), "mm")
     else:
         d.rounded_rectangle([bx0, by0, bx1, by1], radius=50, fill=(60, 66, 90, 255))
-        yazi(d, ((bx0 + bx1) / 2 + 30, (by0 + by1) / 2), "Abone olundu", kalin(30), YAZI, "mm")
+        yazi(d, (bm[0] + 42, bm[1]), "ABONE OLUNDU", kalin(26), YAZI, "mm")
         sal = math.sin((t - tik_an) * 26) * 22 * math.exp(-(t - tik_an) * 1.6)
         z = _zil(52, YAZI).rotate(sal, resample=Image.BICUBIC, expand=True)
-        kat.alpha_composite(z, (bx0 + 18, (by0 + by1) // 2 - z.size[1] // 2))
+        kart.alpha_composite(z, (bx0 + 18, (by0 + by1) // 2 - z.size[1] // 2))
     # dokunus halkasi
     if tik_an - 0.25 <= t <= tik_an + 0.35:
         p = sinir((t - (tik_an - 0.25)) / 0.6)
         r = 20 + 70 * p
-        halka = Image.new("RGBA", kat.size, (0, 0, 0, 0))
+        halka = Image.new("RGBA", kart.size, (0, 0, 0, 0))
         hd = ImageDraw.Draw(halka)
-        cx, cy = (bx0 + bx1) / 2, (by0 + by1) / 2
-        hd.ellipse([cx - r, cy - r, cx + r, cy + r], outline=(255, 255, 255, int(220 * (1 - p))), width=6)
-        kat.alpha_composite(halka)
+        hd.ellipse([bm[0] - r, bm[1] - r, bm[0] + r, bm[1] + r], outline=(255, 255, 255, int(220 * (1 - p))), width=6)
+        kart.alpha_composite(halka)
+    kat.alpha_composite(kart, (0, ek))
+    # parmak: sagdan-alttan gelir, butona basar (tik_an), geri cekilir
+    t0 = tik_an - 0.75
+    if t0 <= t <= tik_an + 0.75:
+        if t < tik_an - 0.15:
+            p = yumusak((t - t0) / 0.6)                    # yaklasma
+            off = (1 - p)
+        elif t < tik_an + 0.15:
+            off = -0.12 * math.sin(math.pi * (t - (tik_an - 0.15)) / 0.3)   # basma (hafif ileri)
+        else:
+            off = yumusak((t - (tik_an + 0.15)) / 0.6)     # cekilme
+        f = _parmak(200)
+        x = int(bm[0] - 60 + 90 * off)
+        y = int(ek + bm[1] - 6 + 150 * off)
+        kat.alpha_composite(f, (x, y))
     olcek = (0.6 + 0.4 * gir) * (1 - 0.1 * cik)
     yapistir(img, kat, (G // 2, merkez_y), olcek=olcek, alfa=sinir(gir) * (1 - cik))
 
@@ -211,29 +245,24 @@ def ciz_sayac(img, t, bas, bit, on="", son="", ondalik=0, baslik="", etiket="", 
 # ---------------------------------------------------------------- 3) kaynak / iddia karti
 
 def ciz_kaynak(img, t, yayin, tarih, satir1, deger, rozet="KESİN", merkez=(G // 2, 900), sure=None, ek=""):
+    """Veri/haber karti: buyuk deger, kucuk rozet, EN ALTTA minnacik kaynak yazisi."""
     gir = geri(t / 0.4)
     cik = 0.0 if sure is None else yumusak((t - (sure - 0.35)) / 0.35)
-    w, h = 900, 580
+    w, h = 900, 400
     kat = Image.new("RGBA", (w + 60, h + 60), (0, 0, 0, 0))
     kesin = rozet == "KESİN"
     ana = YESIL if kesin else TURUNCU
     golge_kutu(kat, [30, 20, 30 + w, 20 + h], 36, PANEL + (250,), ana + (255,), 4)
     d = ImageDraw.Draw(kat)
-    yazi(d, (80, 76), "📄", kalin(1), YAZI, "lm") if False else None
-    d.rounded_rectangle([70, 56, 70 + 200, 56 + 52], radius=14, fill=(40, 52, 90, 255))
-    yazi(d, (170, 82), "KAYNAK", kalin(30), SOLUK, "mm")
-    yazi(d, (80, 160), yayin, anton(60), YAZI, "lm")
-    yazi(d, (80, 218), tarih, kalin(34), SOLUK, "lm")
-    d.line([(80, 262), (30 + w - 50, 262)], fill=CERCEVE + (255,), width=2)
-    yazi(d, (80, 318), satir1, kalin(38), YAZI, "lm")
-    yazi(d, (80, 400), deger, anton(88), ana, "lm", 4)
-    # rozet
+    yazi(d, (80, 128), satir1, kalin(36), YAZI, "lm")
+    yazi(d, (80, 225), deger, anton(104), ana, "lm", 4)
     metin = ("✔ " if kesin else "⚠ ") + rozet
-    rw = d.textlength(metin, font=kalin(34)) + 50
-    d.rounded_rectangle([30 + w - 40 - rw, 20 + h - 80, 30 + w - 40, 20 + h - 24], radius=28, fill=ana + (255,))
-    yazi(d, (30 + w - 40 - rw / 2, 20 + h - 52), metin, kalin(34), (10, 12, 22), "mm")
+    rw = d.textlength(metin, font=kalin(28)) + 40
+    d.rounded_rectangle([30 + w - 36 - rw, 20 + 26, 30 + w - 36, 20 + 26 + 46], radius=23, fill=ana + (255,))
+    yazi(d, (30 + w - 36 - rw / 2, 20 + 49), metin, kalin(28), (10, 12, 22), "mm")
     if ek:
-        yazi(d, (80, 20 + h - 52), ek, kalin(28), SOLUK, "lm")
+        yazi(d, (80, 310), ek, kalin(30), SOLUK, "lm")
+    yazi(d, (80, 20 + h - 30), f"Kaynak: {yayin}" + (f" · {tarih}" if tarih else ""), kalin(20), (140, 150, 175), "lm")
     yapistir(img, kat, merkez, olcek=0.7 + 0.3 * gir - 0.08 * cik, alfa=sinir(gir) * (1 - cik))
 
 

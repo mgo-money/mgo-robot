@@ -34,22 +34,22 @@ G, Y = R.G, R.Y
 
 SAHNELER = [
     {"k": "Apple'ın parasının yarısı tek bir üründen geliyor.",
-     "ara": ["smartphone close up", "mobile phone screen"]},
+     "ck": ["iPhone 17 Pro", "iPhone smartphone"], "ara": ["smartphone close up"]},
     {"k": "O ürün iPhone. Bir çeyrekte yaklaşık yüz dokuz milyar dolarlık gelirin elli dört milyar doları sadece ondan.",
-     "ara": ["stock market chart", "money dollars"]},
+     "ck": [], "ara": ["stock market chart", "money dollars"]},
     {"k": "Şöyle düşünün: dükkânın cirosunun yarısı tek bir ürün. O ürünü yılda bir yenilemezseniz ne olur?",
-     "ara": ["retail store interior", "shopping mall"]},
+     "ck": ["Apple Store interior", "Apple Store"], "ara": ["retail store interior"]},
     {"k": "Müşteri eski telefonla yetinir, satış düşer, şirketin yarısı sallanır.",
-     "ara": []},
+     "ck": [], "ara": []},
     {"k": "O yüzden Apple genellikle her yıl eylülde yeni model çıkarıyor. Mesele sadece yenilik değil, düzenli satış.",
-     "ara": ["calendar", "hand holding smartphone"]},
+     "ck": [], "ara": ["calendar", "hand holding smartphone"]},
     {"k": "Bu şirketi bin dokuz yüz yetmiş altıda kuran isimlerden biri Steve Jobs'tı.",
-     "ara": ["old computer", "garage workshop"]},
-    {"k": "Hatta bir iddiaya göre bu takvim bile bölünüyor: Pro modeller sonbaharda, standart model baharda.",
-     "ara": ["smartphone factory", "technology"]},
+     "ck": ["Apple I computer", "Apple-1 computer"], "ara": ["old computer"]},
+    {"k": "Hatta bu yıl eylülde sadece Pro modeller geldi. Haberlere göre standart model baharı bekliyor.",
+     "ck": ["iPhone 18 Pro", "iPhone 17 Pro Max"], "ara": []},
     {"k": "Sen telefonunu her yıl yeniler misin, yoksa bozulana kadar mı kullanırsın? "
           "Cevap ne olursa olsun, Apple'ın parasının yarısı hâlâ o telefondan geliyor.",
-     "ara": ["person using smartphone", "people phones street"]},
+     "ck": ["iPhone lineup", "iPhones"], "ara": []},
 ]
 
 
@@ -59,35 +59,100 @@ def mesaj(x):
 
 # ---------------------------------------------------------------- Wikimedia Commons (acik lisansli foto)
 
-def commons_foto(sorgu, cikis):
-    """Commons'ta sorguyu arar, acik lisansli ilk uygun fotografi indirir. (yol, kaynak_yazisi) ya da None."""
+YASAK_KELIME = re.compile(r"person|people|woman|women|man\b|men\b|girl|boy|portrait|selfie|crowd|queue|customer|visitor|"
+                          r"jobs|cook|wozniak|ceo|model\b|child|family|lady|guy", re.I)
+UA = {"User-Agent": "MGOFinansTest/1.0 (https://github.com/mgo-money/mgo-robot)"}
+FOTO_KAYITLARI = []     # YouTube aciklamasina yazilacak lisans notlari (videoda GORUNMEZ)
+
+
+def commons_foto(sorgu, cikis, kullanilan):
+    """Commons'ta sorguyu arar, acik lisansli, icinde kisi gecmeyen ilk fotografi indirir. Yol ya da None."""
     try:
         p = {"action": "query", "generator": "search", "gsrnamespace": 6, "gsrsearch": sorgu + " filetype:bitmap",
-             "gsrlimit": 20, "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 1500,
+             "gsrlimit": 30, "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 1500,
              "format": "json"}
-        r = requests.get("https://commons.wikimedia.org/w/api.php", params=p, timeout=30,
-                         headers={"User-Agent": "MGOFinansTest/1.0 (https://github.com/mgo-money/mgo-robot)"})
+        r = requests.get("https://commons.wikimedia.org/w/api.php", params=p, timeout=30, headers=UA)
         sayfalar = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda s: s.get("index", 99))
         for s in sayfalar:
             bilgi = (s.get("imageinfo") or [{}])[0]
-            if bilgi.get("mime") != "image/jpeg" or bilgi.get("width", 0) < 1200:
+            ad = s.get("title", "")
+            if ad in kullanilan or bilgi.get("mime") != "image/jpeg" or bilgi.get("width", 0) < 1200:
                 continue
             meta = bilgi.get("extmetadata", {})
+            aciklama = re.sub(r"<[^>]+>", "", html.unescape((meta.get("ImageDescription", {}).get("value") or "")))
+            if YASAK_KELIME.search(ad) or YASAK_KELIME.search(aciklama[:300]):
+                continue
             lisans = (meta.get("LicenseShortName", {}).get("value") or "")
             if not re.search(r"CC0|Public domain|CC BY", lisans, re.I) or re.search(r"\bND\b|\bNC\b", lisans):
                 continue
             sanatci = re.sub(r"<[^>]+>", "", html.unescape(meta.get("Artist", {}).get("value") or "")).strip()
-            sanatci = (sanatci[:34] + "…") if len(sanatci) > 35 else sanatci
             url = bilgi.get("thumburl") or bilgi.get("url")
-            d = requests.get(url, timeout=60, headers={"User-Agent": "MGOFinansTest/1.0"})
+            d = requests.get(url, timeout=60, headers=UA)
             if d.status_code != 200:
                 continue
             with open(cikis, "wb") as f:
                 f.write(d.content)
-            return cikis, f"Foto: {sanatci or 'bilinmiyor'} · {lisans} · Wikimedia Commons"
+            kullanilan.add(ad)
+            FOTO_KAYITLARI.append(f"{ad} - {sanatci[:60] or 'bilinmiyor'} - {lisans} - Wikimedia Commons")
+            mesaj(f"   Commons: {ad}")
+            return cikis
     except Exception as e:
         mesaj(f"Commons hatasi: {e}")
     return None
+
+
+def commons_dosya(baslik, genislik, cikis):
+    """Belirli bir Commons dosyasini (ornegin SVG logo) PNG olarak indirir."""
+    try:
+        p = {"action": "query", "titles": baslik, "prop": "imageinfo", "iiprop": "url", "iiurlwidth": genislik, "format": "json"}
+        r = requests.get("https://commons.wikimedia.org/w/api.php", params=p, timeout=30, headers=UA)
+        for s in (r.json().get("query") or {}).get("pages", {}).values():
+            bilgi = (s.get("imageinfo") or [{}])[0]
+            d = requests.get(bilgi.get("thumburl") or bilgi.get("url"), timeout=60, headers=UA)
+            if d.status_code == 200:
+                with open(cikis, "wb") as f:
+                    f.write(d.content)
+                return cikis
+    except Exception as e:
+        mesaj(f"Commons dosya hatasi: {e}")
+    return None
+
+
+def kapak_ciz(logo_yolu, foto_yolu):
+    """Kapak (ilk kare): konuya uygun foto + Apple logosu + buyuk yazi."""
+    k = Image.new("RGBA", (G, Y), (8, 12, 26, 255))
+    if foto_yolu:
+        try:
+            f = Image.open(foto_yolu).convert("RGB")
+            o = max(G / f.width, Y / f.height)
+            f = f.resize((int(f.width * o) + 1, int(f.height * o) + 1))
+            x, y = (f.width - G) // 2, (f.height - Y) // 2
+            f = f.crop((x, y, x + G, y + Y)).convert("RGBA")
+            f = Image.blend(f, Image.new("RGBA", (G, Y), (8, 12, 26, 255)), 0.55)
+            k = f
+        except Exception as e:
+            mesaj(f"kapak foto hatasi: {e}")
+    gr = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
+    gd = ImageDraw.Draw(gr)
+    for i in range(Y):
+        a = int(150 * max(0, (i - Y * 0.45) / (Y * 0.55)) + 90 * max(0, 1 - i / (Y * 0.3)))
+        gd.line([(0, i), (G, i)], fill=(5, 8, 20, min(255, a)))
+    k.alpha_composite(gr)
+    d = ImageDraw.Draw(k)
+    if logo_yolu:
+        try:
+            lg = Image.open(logo_yolu).convert("RGBA")
+            beyaz = Image.new("RGBA", lg.size, (255, 255, 255, 255))
+            beyaz.putalpha(lg.getchannel("A") if lg.getchannel("A").getextrema()[0] < 250 else
+                           lg.convert("L").point(lambda v: 255 - v))
+            beyaz = beyaz.resize((330, int(330 * beyaz.height / beyaz.width)))
+            k.alpha_composite(beyaz, ((G - beyaz.width) // 2, 560))
+        except Exception as e:
+            mesaj(f"kapak logo hatasi: {e}")
+    E.yazi(d, (G // 2, 1010), "HER YIL NEDEN", E.anton(150), E.YAZI, "mm", 8)
+    E.yazi(d, (G // 2, 1180), "YENİ iPHONE?", E.anton(190), E.ALTIN, "mm", 9)
+    E.yazi(d, (G // 2, 1360), "APPLE'IN PARASI TEK ÜRÜNDEN", E.kalin(46), E.SOLUK, "mm", 3)
+    return k
 
 
 # ---------------------------------------------------------------- zamanlama yardimcilari
@@ -155,7 +220,7 @@ def main():
     e_sallanir = A("sallanır", t_s4)
     e_takvim = A("eylülde", t_s5) - 1.1
     e_kisi = A("steve", t_s6) - 1.0
-    e_iddia = A("iddiaya", t_s7) - 0.2
+    e_iddia = A("haberlere", t_s7) - 0.2
     e_soru = t_s8 + 0.1
     e_hala = A("hâlâ", t_s8) - 0.1
     e_abone2 = toplam - 3.7
@@ -186,19 +251,23 @@ def main():
         w.setframerate(E.SR)
         w.writeframes((sfx_dizi * 32767).astype("<i2").tobytes())
 
-    # --- arka plan: Commons fotosu (S1) + Pixabay klipleri (digerleri)
+    # --- arka plan: once Commons (konuya uygun gercek foto), yoksa Pixabay, yoksa sade zemin
     mesaj("2/4 Arka plan goruntuleri araniyor...")
-    foto = commons_foto("iPhone smartphone", os.path.join(GECICI, "commons.jpg"))
-    commons_yazi = None
     parca_yollari = []
     bu_videoda = set()
+    kullanilan_ad = set()
+    kapak_foto = commons_foto("iPhone 17 Pro Max", os.path.join(GECICI, "kapak.jpg"), kullanilan_ad)
+    logo = commons_dosya("File:Apple logo black.svg", 600, os.path.join(GECICI, "logo.png"))
     for i, s in enumerate(SAHNELER):
         klip = None
-        if i == 0 and foto:
-            klip_yolu = os.path.join(GECICI, "commons.mp4")
-            if R.foto_klibi_yap(foto[0], sureler[0] + 0.3, klip_yolu, 0):
-                klip, commons_yazi = klip_yolu, foto[1]
-        if klip is None and R.pixabay_anahtari():
+        for q in s.get("ck", []):
+            foto = commons_foto(q, os.path.join(GECICI, f"commons{i}.jpg"), kullanilan_ad)
+            if foto:
+                klip_yolu = os.path.join(GECICI, f"commons{i}.mp4")
+                if R.foto_klibi_yap(foto, sureler[i] + 0.3, klip_yolu, i):
+                    klip = klip_yolu
+                    break
+        if klip is None and s["ara"] and R.pixabay_anahtari():
             try:
                 klip = R.arka_plan_bul_liste(s["ara"], sureler[i], bu_videoda)
             except Exception as e:
@@ -206,6 +275,10 @@ def main():
         parca_yollari.append(klip)
     arka = R.arka_plan_videosu_yap(parca_yollari, sureler, os.path.join(GECICI, "arka.mp4"), "finans")
     mesaj(f"   arka plan: {'tamam' if arka else 'sade zemin'} ({sum(1 for p in parca_yollari if p)}/{len(parca_yollari)} klip)")
+    kapak = kapak_ciz(logo, kapak_foto)
+    kapak.convert("RGB").save(os.path.join(CIKTI, "kapak.jpg"), quality=92)
+    with open(os.path.join(CIKTI, "aciklama_lisanslar.txt"), "w", encoding="utf-8") as f:
+        f.write("Gorseller: " + " | ".join(FOTO_KAYITLARI) + "\n")
 
     # --- muzik
     muzik = R.muzik_sec("merak")
@@ -238,13 +311,12 @@ def main():
         # S2
         if n == 1:
             if e_kaynak <= t < e_kaynak_son:
-                E.ciz_kaynak(fx, t - e_kaynak, "Webrazzi", "31 Temmuz 2026 · Apple mali yıl 3. çeyrek",
-                             "iPhone geliri (Nisan-Haziran)", "54,25 milyar $", "KESİN",
+                E.ciz_kaynak(fx, t - e_kaynak, "Apple (SEC raporu)", "30 Temmuz 2026",
+                             "iPhone geliri (Nisan-Haziran 2026)", "54,25 milyar $", "KESİN",
                              merkez=(G // 2, 820), sure=e_kaynak_son - e_kaynak)
             if t >= e_vs:
-                E.ciz_vs(fx, t - e_vs, 54.25 / 55.15, 1.0,
-                         "iPHONE", "DİĞER HER ŞEY", "54,25 mlr $", "55,15 mlr $", ust=420)
-                E.ciz_etiket(fx, "Kaynak: Webrazzi · diğer = toplam 109,4 − iPhone", (60, 1340))
+                E.ciz_vs(fx, t - e_vs, 54.252 / 55.165, 1.0,
+                         "iPHONE", "DİĞER HER ŞEY", "54,25 mlr $", "55,17 mlr $", ust=420)
         # S3
         if n == 2 and t >= e_balon:
             E.ciz_balon(fx, t - e_balon, ["Cironun yarısı", "= TEK ürün"], sure=e_balon_son - e_balon, merkez=(G // 2, 800))
@@ -271,8 +343,8 @@ def main():
                              sure=bitisler[5] - e_kisi, merkez=(G // 2, 860))
         # S7
         if n == 6 and t >= e_iddia:
-            E.ciz_kaynak(fx, t - e_iddia, "9to5Mac (aktaran DonanımHaber)", "Temmuz 2026 · söylenti",
-                         "iPhone 18 takvimi ikiye bölünebilir", "Apple onaylamadı", "İDDİA EDİLEN",
+            E.ciz_kaynak(fx, t - e_iddia, "basın haberleri", "",
+                         "Standart iPhone 18 ne zaman?", "2027 BAHAR", "İDDİA EDİLEN",
                          merkez=(G // 2, 840), sure=bitisler[6] - e_iddia)
         # S8
         if n == 7:
@@ -292,8 +364,6 @@ def main():
         E.ciz_teaser(fx, t - e_teaser, 3.2)
         # ilerleme cubugu ve kaynak etiketi
         E.ciz_ilerleme(fx, t / toplam)
-        if commons_yazi and n == 0 and t > 1.0:
-            E.ciz_etiket(fx, commons_yazi, (60, 1340))
 
         # sarsinti / zoom (S4 sonu)
         if e_sallanir <= t < sarsinti_son:
@@ -315,6 +385,11 @@ def main():
                 parca = p
         if parca:
             c._altyazi_ciz(ImageDraw.Draw(img), parca, t)
+        if t < 0.9:                                   # kapak: ilk kare, sonra yumusakca kaybolur
+            a = 1.0 if t < 0.55 else max(0.0, 1 - (t - 0.55) / 0.35)
+            kp = kapak.copy()
+            kp.putalpha(kp.getchannel("A").point(lambda v: int(v * a)))
+            img.alpha_composite(kp)
         return img
 
     def _abone(fx, tl):

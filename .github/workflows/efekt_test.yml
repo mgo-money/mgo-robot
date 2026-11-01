@@ -42,7 +42,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           rm -rf /tmp/cikti_repo && mkdir -p /tmp/cikti_repo
-          cp efekt_testi/cikti/*.mp4 efekt_testi/cikti/*.jpg /tmp/cikti_repo/
+          cp efekt_testi/cikti/*.mp4 efekt_testi/cikti/*.jpg efekt_testi/cikti/*.txt /tmp/cikti_repo/
           cd /tmp/cikti_repo
           git init -q -b efekt-test
           git config user.name "MGO Robot"
