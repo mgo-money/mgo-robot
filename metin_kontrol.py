@@ -32,6 +32,9 @@ def main():
         bekleyen = [m for m in metinler if m.get("kanal") == kanal and not m.get("yapildi")]
         print(f"{kanal}: {len(bekleyen)} bekleyen metin")
         for m in bekleyen:
+            if m.get('format') == 'v2':
+                print(f"  {m['id']} (v2 bicimi: ayri kurallar)")
+                continue
             kelime, sure = tahmini_sure(m)
             notlar = []
             if not EN_KISA <= sure <= EN_UZUN:

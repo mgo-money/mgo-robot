@@ -1,0 +1,438 @@
+# MGO "v2" video bicimi: animasyonlu abone kutusu, kaynak kartlari, sayac, takvim, kisi karti, ses efektleri,
+# uretilmis hareketli muzik, konuya uygun Commons/Pixabay/ozel gorseller ve kapak.
+# Sadece metinler.json'da "format": "v2" olan videolar bu yoldan gecer; eskiler aynen eskisi gibi calisir.
+#
+# Sahne alanlari:  konusma (zorunlu), ozel: ["ozel/x.jpg"], ck: [Commons aramalari], ara: [Pixabay aramalari],
+#                  fx: [ {"tip":..., "an":"konusmada gecen ifade", "ofs":sn, "sure":sn, ...} ]
+# fx tipleri: yazi, sayac, kaynak, balon, takvim, kisi, cember, ok, sarsinti, konfeti, yorum
+# Ust duzey: "kapak": {"satirlar":[..], "foto":"ozel/x.jpg" ya da {"ck":"arama"}, "logo":"File:...svg"}
+import html
+import os
+import re
+import subprocess
+import sys
+import wave
+
+import numpy as np
+import requests
+from PIL import Image, ImageDraw
+
+KLASOR = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, KLASOR)
+import efektler as E          # noqa: E402
+import muzik_uret             # noqa: E402
+
+UA = {"User-Agent": "MGOFinans/1.0 (https://github.com/mgo-money/mgo-robot)"}
+YASAK_KELIME = re.compile(r"person|people|woman|women|man\b|men\b|girl|boy|portrait|selfie|crowd|queue|customer|"
+                          r"visitor|ceo|model\b|child|family|lady|guy|jobs|cook|wozniak|musk|huang|buffett", re.I)
+LISANSLAR = []
+
+
+def mesaj(x):
+    print(x, flush=True)
+
+
+# ---------------------------------------------------------------- Wikimedia Commons
+
+def commons_foto(sorgu, cikis, kullanilan):
+    """Acik lisansli, icinde kisi gecmeyen ilk fotografi indirir. Yol ya da None."""
+    try:
+        p = {"action": "query", "generator": "search", "gsrnamespace": 6, "gsrsearch": sorgu + " filetype:bitmap",
+             "gsrlimit": 30, "prop": "imageinfo", "iiprop": "url|extmetadata|size|mime", "iiurlwidth": 1500,
+             "format": "json"}
+        r = requests.get("https://commons.wikimedia.org/w/api.php", params=p, timeout=30, headers=UA)
+        sayfalar = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda s: s.get("index", 99))
+        for s in sayfalar:
+            bilgi = (s.get("imageinfo") or [{}])[0]
+            ad = s.get("title", "")
+            if ad in kullanilan or bilgi.get("mime") != "image/jpeg" or bilgi.get("width", 0) < 1200:
+                continue
+            meta = bilgi.get("extmetadata", {})
+            aciklama = re.sub(r"<[^>]+>", "", html.unescape(meta.get("ImageDescription", {}).get("value") or ""))
+            if YASAK_KELIME.search(ad) or YASAK_KELIME.search(aciklama[:300]):
+                continue
+            lisans = meta.get("LicenseShortName", {}).get("value") or ""
+            if not re.search(r"CC0|Public domain|CC BY", lisans, re.I) or re.search(r"\bND\b|\bNC\b", lisans):
+                continue
+            sanatci = re.sub(r"<[^>]+>", "", html.unescape(meta.get("Artist", {}).get("value") or "")).strip()
+            d = requests.get(bilgi.get("thumburl") or bilgi.get("url"), timeout=60, headers=UA)
+            if d.status_code != 200:
+                continue
+            with open(cikis, "wb") as f:
+                f.write(d.content)
+            kullanilan.add(ad)
+            LISANSLAR.append(f"{ad.replace('File:', '')} - {sanatci[:60] or 'bilinmiyor'} - {lisans} - Wikimedia Commons")
+            return cikis
+    except Exception as e:
+        mesaj(f"   Commons hatasi: {str(e)[:120]}")
+    return None
+
+
+def commons_dosya(baslik, genislik, cikis):
+    try:
+        p = {"action": "query", "titles": baslik, "prop": "imageinfo", "iiprop": "url", "iiurlwidth": genislik, "format": "json"}
+        r = requests.get("https://commons.wikimedia.org/w/api.php", params=p, timeout=30, headers=UA)
+        for s in (r.json().get("query") or {}).get("pages", {}).values():
+            bilgi = (s.get("imageinfo") or [{}])[0]
+            d = requests.get(bilgi.get("thumburl") or bilgi.get("url"), timeout=60, headers=UA)
+            if d.status_code == 200:
+                with open(cikis, "wb") as f:
+                    f.write(d.content)
+                return cikis
+    except Exception as e:
+        mesaj(f"   Commons dosya hatasi: {str(e)[:120]}")
+    return None
+
+
+# ---------------------------------------------------------------- kapak
+
+def _satir_sigdir(d, metin, en, ust=200, alt=70):
+    for b in range(ust, alt, -6):
+        f = E.anton(b)
+        bb = d.textbbox((0, 0), metin, font=f, stroke_width=9)
+        if bb[2] - bb[0] <= en:
+            return f, bb
+    f = E.anton(alt)
+    return f, d.textbbox((0, 0), metin, font=f, stroke_width=9)
+
+
+def kapak_ciz(R, metin, gecici):
+    G, Y = R.G, R.Y
+    ayar = metin.get("kapak") or {}
+    satirlar = ayar.get("satirlar")
+    if not satirlar:
+        kel = metin["baslik"].replace("#shorts", "").strip().upper().split()
+        n = 3 if len(kel) > 5 else 2
+        adim = -(-len(kel) // n)
+        satirlar = [" ".join(kel[i:i + adim]) for i in range(0, len(kel), adim)]
+    zemin = (8, 12, 26, 255)
+    k = Image.new("RGBA", (G, Y), zemin)
+    foto = ayar.get("foto")
+    yol = None
+    if isinstance(foto, str):
+        yol = os.path.join(KLASOR, foto)
+    elif isinstance(foto, dict) and foto.get("ck"):
+        yol = commons_foto(foto["ck"], os.path.join(gecici, "kapak_foto.jpg"), set())
+    if yol and os.path.exists(yol):
+        try:
+            f = Image.open(yol).convert("RGB")
+            o = max(G / f.width, Y / f.height)
+            f = f.resize((int(f.width * o) + 1, int(f.height * o) + 1))
+            x, y = (f.width - G) // 2, (f.height - Y) // 2
+            f = f.crop((x, y, x + G, y + Y)).convert("RGBA")
+            k = Image.blend(f, Image.new("RGBA", (G, Y), zemin), 0.5)
+        except Exception as e:
+            mesaj(f"   kapak foto hatasi: {e}")
+    gr = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
+    gd = ImageDraw.Draw(gr)
+    for i in range(Y):
+        a = int(150 * max(0, (i - Y * 0.45) / (Y * 0.55)) + 90 * max(0, 1 - i / (Y * 0.3)))
+        gd.line([(0, i), (G, i)], fill=(5, 8, 20, min(255, a)))
+    k.alpha_composite(gr)
+    d = ImageDraw.Draw(k)
+    # satirlar: her biri sigdirilir, aralarinda sabit bosluk (ust uste binme yok)
+    olcu = [_satir_sigdir(d, s, 940) for s in satirlar]
+    bosluk = 44
+    yuk = sum(bb[3] - bb[1] for _, bb in olcu) + bosluk * (len(olcu) - 1)
+    y0 = 1010 - yuk // 2 + 40
+    renkler = [E.YAZI, E.ALTIN, E.YAZI, E.ALTIN]
+    for i, (s, (f, bb)) in enumerate(zip(satirlar, olcu)):
+        h = bb[3] - bb[1]
+        d.text((G // 2, y0 - bb[1] + h // 2 - h // 2), s, font=f, fill=renkler[i % 4], anchor="ma",
+               stroke_width=9, stroke_fill=(3, 7, 18))
+        y0 += h + bosluk
+    logo = ayar.get("logo")
+    if logo:
+        lp = commons_dosya(logo, 600, os.path.join(gecici, "kapak_logo.png"))
+        if lp:
+            try:
+                lg = Image.open(lp).convert("RGBA")
+                a = lg.getchannel("A")
+                beyaz = Image.new("RGBA", lg.size, (255, 255, 255, 255))
+                beyaz.putalpha(a if a.getextrema()[0] < 250 else lg.convert("L").point(lambda v: 255 - v))
+                beyaz = beyaz.resize((250, int(250 * beyaz.height / beyaz.width)))
+                ust = max(380, 1010 - yuk // 2 + 40 - beyaz.height - 70)
+                k.alpha_composite(beyaz, ((G - beyaz.width) // 2, ust))
+            except Exception as e:
+                mesaj(f"   kapak logo hatasi: {e}")
+    return k
+
+
+def kapak_yap(metin, yol, R=None):
+    if R is None:
+        import robot as R
+    gecici = os.path.join(KLASOR, "gecici")
+    os.makedirs(gecici, exist_ok=True)
+    kapak_ciz(R, metin, gecici).convert("RGB").save(yol, quality=92)
+
+
+# ---------------------------------------------------------------- zamanlama
+
+def normalize(k):
+    k = k.lower().replace("’", "'")
+    return re.sub(r"[^\wçğıöşü']", "", k)
+
+
+def an_bul(kelimeler, ifade, sonra=0.0):
+    hedef = [normalize(x) for x in ifade.split()]
+    n = len(hedef)
+    norm = [normalize(w["yazi"]) for w in kelimeler]
+    for i in range(len(norm) - n + 1):
+        if norm[i:i + n] == hedef and kelimeler[i]["bas"] >= sonra - 1e-6:
+            return kelimeler[i]["bas"]
+    return None
+
+
+# ---------------------------------------------------------------- fx cizimi
+
+def _fx_ciz(fx, e, t, sahne_son, fk):
+    """Bir efekti o ana kadar gecen sureyle (yerel = t - e['bas']) cizer."""
+    y = t - e["bas"]
+    tip = e["tip"]
+    sure = e.get("sure") or max(0.5, sahne_son - e["bas"])
+    if tip == "yazi":
+        d = ImageDraw.Draw(fx)
+        g = E.geri(y / 0.4)
+        satirlar = e["satirlar"]
+        renkler = [E.YAZI, E.ALTIN, E.YAZI, E.KIRMIZI]
+        yy = e.get("y", {1: 700, 2: 640, 3: 540}.get(len(satirlar), 450))
+        for i, s in enumerate(satirlar):
+            b = e.get("boyut", 170 if i < 2 else 120)
+            for _ in range(20):
+                if d.textlength(s, font=E.anton(b)) <= 960 or b <= 60:
+                    break
+                b -= 6
+            E.yazi(d, (fk["G"] // 2, yy - int(40 * (1 - g))), s, E.anton(b), tuple(e.get("renkler", renkler)[i % 4]), "mm", 8)
+            yy += int(b * 1.15)
+    elif tip == "sayac":
+        E.ciz_sayac(fx, y, 0, e["hedef"], on=e.get("on", ""), son=e.get("son", ""), ondalik=e.get("ondalik", 0),
+                    baslik=e.get("baslik", ""), etiket=e.get("etiket", ""), sure_sayma=e.get("sayma", 1.5),
+                    merkez_y=e.get("y", 820))
+    elif tip == "kaynak":
+        E.ciz_kaynak(fx, y, e.get("yayin", ""), e.get("tarih", ""), e["satir"], e["deger"], e.get("rozet", "KESİN"),
+                     merkez=(fk["G"] // 2, e.get("y", 820)), sure=sure)
+    elif tip == "balon":
+        E.ciz_balon(fx, y, e["satirlar"], baslik=e.get("baslik", "ŞÖYLE DÜŞÜN"), sure=sure,
+                    merkez=(fk["G"] // 2, e.get("y", 800)))
+    elif tip == "takvim":
+        E.ciz_takvim(fx, y, e["yillar"], ay=e.get("ay", ""), merkez_y=e.get("y", 1000), simge=bool(e.get("simge", False)))
+    elif tip == "kisi":
+        E.ciz_kisi_karti(fx, y, e["ad"], e.get("rol", ""), e.get("buyuk", ""), sure=sure, merkez=(fk["G"] // 2, e.get("y", 860)))
+    elif tip == "cember":
+        m = e.get("merkez", [fk["G"] // 2, 795])
+        E.ciz_cember(fx, y, tuple(m), tuple(e.get("yaricap", [400, 150])))
+    elif tip == "ok":
+        E.ciz_ok_rakam(fx, y, bool(e.get("yukari", False)), e.get("metin", ""), tuple(e.get("merkez", [935, 545])))
+    elif tip == "konfeti":
+        E.ciz_konfeti(fx, y, e.get("sure", 2.2))
+    elif tip == "yorum":
+        _yorum_ciz(fx, y, e, fk)
+
+
+def _yorum_ciz(fx, y, e, fk):
+    g = E.geri(y / 0.45)
+    G = fk["G"]
+    kat = Image.new("RGBA", (G, 700), (0, 0, 0, 0))
+    d = ImageDraw.Draw(kat)
+    yy = 150
+    for i, s in enumerate(e["satirlar"]):
+        b = 110
+        while d.textlength(s, font=E.anton(b)) > 920 and b > 50:
+            b -= 6
+        E.yazi(d, (G // 2, yy), s, E.anton(b), E.YAZI if i % 2 == 0 else E.ALTIN, "mm", 7)
+        yy += int(b * 1.2)
+    d.rounded_rectangle([G // 2 - 330, yy + 30, G // 2 + 330, yy + 140], radius=56, fill=E.ALTIN + (255,))
+    E.yazi(d, (G // 2, yy + 85), "YORUMLARA YAZ  👇" if False else "YORUMLARA YAZ", E.anton(64), (10, 14, 28), "mm")
+    E.yapistir(fx, kat, (G // 2, e.get("y", 760)), olcek=0.8 + 0.2 * g, alfa=E.sinir(g))
+
+
+VARSAYILAN_SES = {"yazi": [("whoosh", 0.6)], "sayac": [("tik", 0.4)] * 0, "kaynak": [("pop", 0.8)], "balon": [("pop", 0.9)],
+                  "kisi": [("pop", 0.9)], "cember": [("vurus", 0.7)], "ok": [], "konfeti": [("konfeti", 0.7), ("ding", 0.8)],
+                  "yorum": [("pop", 0.7), ("tik", 0.7)], "takvim": []}
+
+
+# ---------------------------------------------------------------- ana video
+
+def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
+    G, Y, FPS = R.G, R.Y, R.FPS
+    gecici = R.GECICI_KLASOR
+    os.makedirs(gecici, exist_ok=True)
+    LISANSLAR.clear()
+    sahneler = metin["sahneler"]
+    toplam = R.ses_suresi(ses_yolu) + 0.9
+    baslar, bitisler, parcalar = R.zamanlamayi_hesapla(sahneler, hiza, toplam)
+    sureler = [b - a for a, b in zip(baslar, bitisler)]
+    kelimeler = [w for p in parcalar for w in p["kelimeler"]]
+    R.mesaj(f"   v2 bicimi: {toplam:.1f} sn, {len(sahneler)} sahne")
+
+    # --- efektler: zamanlar konusmadaki ifadelere baglanir
+    efektler, sfx = [], [(0.05, "vurus", 0.8), (0.30, "whoosh", 0.7), (0.75, "pop", 0.5), (1.65, "zil", 0.9)]
+    sarsintilar = []
+    for i, s in enumerate(sahneler):
+        for fx in s.get("fx", []):
+            bas = baslar[i]
+            if fx.get("an"):
+                a = an_bul(kelimeler, fx["an"], baslar[i])
+                if a is None:
+                    R.mesaj(f"   UYARI: ifade bulunamadi, efekt atlandi: {fx['an']}")
+                    continue
+                bas = a
+            bas = max(0.0, bas + fx.get("ofs", 0.0))
+            e = dict(fx, bas=bas, sahne=i, sahne_son=bitisler[i])
+            if fx["tip"] == "sarsinti":
+                sarsintilar.append(bas)
+                sfx += [(bas - 0.05, "vurus", 1.0)]
+                continue
+            efektler.append(e)
+            for ad, g in VARSAYILAN_SES.get(fx["tip"], []):
+                sfx.append((bas + (0.5 if ad == "tik" else 0), ad, g))
+            if fx["tip"] == "sayac":
+                for k in range(int(fx.get("sayma", 1.5) / 0.075)):
+                    sfx.append((bas + k * 0.075, "tik", 0.4))
+                sfx.append((bas + fx.get("sayma", 1.5), "ding", 0.9))
+            if fx["tip"] == "takvim":
+                for k in range(len(fx["yillar"])):
+                    sfx.append((bas + 0.2 + k * 0.55, "tiktak" if k % 2 == 0 else "taktuk", 0.9))
+            if fx["tip"] == "ok":
+                sfx.append((bas, "vurus", 0.7))
+    for b in baslar[1:]:
+        sfx.append((b - 0.12, "whoosh", 0.55))
+    e_abone2 = toplam - 3.7
+    sfx += [(e_abone2 + 0.3, "pop", 0.5), (e_abone2 + 1.65, "zil", 0.9), (3.9, "pop", 0.5)]
+    dizi = E.sfx_izi([x for x in sfx if x[1] in E.SFX and 0 <= x[0] < toplam], toplam)
+    sfx_yolu = os.path.join(gecici, "sfx.wav")
+    with wave.open(sfx_yolu, "wb") as w:
+        w.setnchannels(2)
+        w.setsampwidth(2)
+        w.setframerate(E.SR)
+        w.writeframes((dizi * 32767).astype("<i2").tobytes())
+
+    # --- arka plan gorselleri: ozel > Commons > Pixabay > sade zemin
+    R.mesaj("   arka plan gorselleri araniyor...")
+    bu_videoda, kullanilan_ad = set(), set()
+    parca_yollari, parca_sureleri = [], []
+    for i, s in enumerate(sahneler):
+        sure = sureler[i]
+        n = 2 if sure > 7.0 else 1
+        adaylar = []
+        for o in s.get("ozel", []):
+            k = R.ozel_klip(o, sure / n, len(adaylar))
+            if k:
+                adaylar.append(k)
+        for q in s.get("ck", []):
+            if len(adaylar) >= n:
+                break
+            foto = commons_foto(q, os.path.join(gecici, f"cm_{i}_{len(adaylar)}.jpg"), kullanilan_ad)
+            if foto:
+                kp = os.path.join(gecici, f"cm_{i}_{len(adaylar)}.mp4")
+                if R.foto_klibi_yap(foto, sure / n + 0.4, kp, len(adaylar) + i):
+                    adaylar.append(kp)
+        if len(adaylar) < n and s.get("ara") and R.pixabay_anahtari():
+            try:
+                kp = R.arka_plan_bul_liste(s["ara"], sure / n, bu_videoda)
+                if kp:
+                    adaylar.append(kp)
+            except Exception as ex:
+                R.mesaj(f"   Pixabay hatasi: {str(ex)[:100]}")
+        if not adaylar:
+            parca_yollari.append(None)
+            parca_sureleri.append(sure)
+            continue
+        for j in range(n):
+            parca_yollari.append(adaylar[j % len(adaylar)])
+            parca_sureleri.append(sure / n)
+    arka = R.arka_plan_videosu_yap(parca_yollari, parca_sureleri, os.path.join(gecici, "arka_plan.mp4"), kanal_kodu)
+    R.mesaj(f"   arka plan: {sum(1 for p in parca_yollari if p)}/{len(parca_yollari)} klip")
+
+    muzik = muzik_uret.muzik_uret(os.path.join(gecici, "muzik_v2.wav"), int(toplam) + 3)
+    kapak = kapak_ciz(R, metin, gecici)
+    kanal = R.KANALLAR[kanal_kodu]
+    c = R.Cizici(kanal, kanal_kodu)
+    fk = {"G": G, "Y": Y}
+
+    def kare(t):
+        img = c.golge.copy()
+        img.alpha_composite(c.ust, (0, 0))
+        fx = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
+        for e in efektler:
+            if e["bas"] <= t < (e["bas"] + e["sure"] if e.get("sure") else e["sahne_son"]):
+                _fx_ciz(fx, e, t, e["sahne_son"], fk)
+        if 0.3 <= t <= 3.7:
+            E.ciz_abone(fx, t - 0.3, sure=3.4)
+        if e_abone2 <= t <= e_abone2 + 3.4:
+            E.ciz_abone(fx, t - e_abone2, sure=3.4)
+        E.ciz_teaser(fx, t - 3.9, 3.2)
+        E.ciz_ilerleme(fx, t / toplam)
+        for b in sarsintilar:
+            if b <= t < b + 0.9:
+                p = (t - b) / 0.9
+                sal = int(26 * (1 - p))
+                dx, dy = int(np.sin(t * 90) * sal), int(np.cos(t * 77) * sal)
+                zoom = 1 + 0.07 * np.sin(np.pi * min(1, p * 1.6))
+                w2, h2 = int(G * zoom), int(Y * zoom)
+                z = fx.resize((w2, h2), Image.BILINEAR)
+                fx = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
+                fx.alpha_composite(z.crop(((w2 - G) // 2 + dx, (h2 - Y) // 2 + dy, (w2 - G) // 2 + dx + G, (h2 - Y) // 2 + dy + Y)), (0, 0))
+        img.alpha_composite(fx)
+        parca = None
+        for p in parcalar:
+            if p["bas"] <= t:
+                parca = p
+        if parca:
+            c._altyazi_ciz(ImageDraw.Draw(img), parca, t)
+        if t < 0.9:
+            a = 1.0 if t < 0.55 else max(0.0, 1 - (t - 0.55) / 0.35)
+            kp = kapak.copy()
+            kp.putalpha(kp.getchannel("A").point(lambda v: int(v * a)))
+            img.alpha_composite(kp)
+        return img
+
+    ses_f = ("[2:a]loudnorm=I=-16:TP=-2:LRA=7,aresample=44100,aformat=sample_rates=44100:channel_layouts=stereo,apad,asplit=2[ses][yan];"
+             f"[3:a]aformat=sample_rates=44100:channel_layouts=stereo,volume={R.MUZIK_SESI},afade=t=in:d=0.8,"
+             f"afade=t=out:st={max(0, toplam - 1.6):.2f}:d=1.6[m0];"
+             "[m0][yan]sidechaincompress=threshold=0.02:ratio=6:attack=10:release=450[muzik];"
+             "[4:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=0.9[sfx];"
+             "[ses][muzik][sfx]amix=inputs=3:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9,"
+             "aresample=44100,alimiter=limit=0.95[a]")
+    arka_girdi = ["-i", arka] if arka else ["-f", "lavfi", "-i", f"color=c={R.PALET[kanal_kodu]['hex']}:s={G}x{Y}:r={FPS}:d={toplam:.3f}"]
+    komut = [R.ffmpeg_yolu(), "-y", "-loglevel", "error"] + arka_girdi + [
+        "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{G}x{Y}", "-r", str(FPS), "-i", "-",
+        "-i", ses_yolu, "-stream_loop", "-1", "-i", muzik, "-i", sfx_yolu,
+        "-filter_complex", "[0:v][1:v]overlay=format=auto:shortest=1,format=yuv420p[v];" + ses_f,
+        "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+        "-c:a", "aac", "-b:a", "160k", "-t", f"{toplam:.3f}", "-movflags", "+faststart", video_yolu]
+    hata = os.path.join(gecici, "ffmpeg_hata.txt")
+    with open(hata, "wb") as hf:
+        islem = subprocess.Popen(komut, stdin=subprocess.PIPE, stderr=hf)
+        n_kare = int(toplam * FPS)
+        try:
+            for k in range(n_kare):
+                islem.stdin.write(kare(k / FPS).tobytes())
+                if k % (FPS * 5) == 0:
+                    R.mesaj(f"   video %{int(100 * k / n_kare)}")
+        except BrokenPipeError:
+            pass
+        islem.stdin.close()
+        donus = islem.wait()
+    video_yap.grafik_araliklari = []
+    video_yap.lisanslar = list(LISANSLAR)
+    if donus != 0:
+        R.mesaj("HATA: v2 video birlestirilemedi:")
+        print(open(hata, encoding="utf-8", errors="ignore").read()[-1500:])
+        sys.exit(1)
+
+
+def aciklamaya_ekle(video_yolu, lisanslar):
+    """Foto lisans notlari videoda DEGIL, YouTube aciklamasinda gorunur."""
+    if not lisanslar:
+        return
+    import json
+    yol = os.path.splitext(video_yolu)[0] + ".json"
+    try:
+        with open(yol, encoding="utf-8") as f:
+            b = json.load(f)
+        b["aciklama"] = b["aciklama"].rstrip() + "\n\nGörseller: " + " | ".join(lisanslar)
+        with open(yol, "w", encoding="utf-8") as f:
+            json.dump(b, f, ensure_ascii=False, indent=2)
+    except Exception as e:
+        mesaj(f"   lisans notu eklenemedi: {e}")

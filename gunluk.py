@@ -236,7 +236,12 @@ def hazirla(kanallar, zorla=False):
         kapak_yolu = os.path.splitext(yol)[0] + "_kapak.jpg"
         try:
             import kapak
-            kapak.kapak_yap(kanal, metin_bul(v), kapak_yolu)
+            _m = metin_bul(v)
+            if _m.get("format") == "v2":
+                import yeni_video
+                yeni_video.kapak_yap(_m, kapak_yolu)
+            else:
+                kapak.kapak_yap(kanal, _m, kapak_yolu)
             ilk_kareye_koy(yol, kapak_yolu)
             shutil.copy(kapak_yolu, os.path.join(KLASOR, "kontrol", f"{tarih}_{kanal}_kapak.jpg"))
         except Exception as e:

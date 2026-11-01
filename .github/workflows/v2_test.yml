@@ -1,0 +1,58 @@
+name: V2 test
+# Sadece elle calistirilir. Canli robota, kuyruga ve YouTube'a dokunmaz; sonucu "efekt-test" dalina yazar.
+on:
+  workflow_dispatch:
+    inputs:
+      idler:
+        description: "yeni_metinler.json id'leri (bosluklu)"
+        required: true
+        default: "bitcoin gumus rolex cocacola nvidia atlasglobal"
+permissions:
+  contents: write
+concurrency: v2-test
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kurulum
+        run: |
+          pip install -q requests pillow imageio-ffmpeg numpy
+          sudo apt-get install -y -q fonts-dejavu-core >/dev/null
+      - name: Anahtarlar
+        env:
+          ELEVENLABS_KEY: ${{ secrets.ELEVENLABS_KEY }}
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+        run: |
+          printf '%s' "$ELEVENLABS_KEY" > anahtar.txt
+          printf '%s' "$PIXABAY_KEY" > pixabay.txt
+      - name: Test videosunu hazirla
+        run: python v2_test.py ${{ github.event.inputs.idler }}
+      - name: Yukle (artifact)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: efekt-test
+          path: efekt_testi/cikti/
+          retention-days: 3
+      - name: efekt-test dalina yaz (sadece videolar, anahtarlar asla)
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          rm -rf /tmp/cikti_repo && mkdir -p /tmp/cikti_repo
+          cp efekt_testi/cikti/*.mp4 efekt_testi/cikti/*.jpg efekt_testi/cikti/*.txt /tmp/cikti_repo/
+          cd /tmp/cikti_repo
+          git init -q -b efekt-test
+          git config user.name "MGO Robot"
+          git config user.email "robot@users.noreply.github.com"
+          git add -A
+          git commit -q -m "efekt testi videosu"
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git push -f origin efekt-test

@@ -1686,8 +1686,9 @@ def main():
     if sira is None:
         mesaj(f"{kanal_kodu} icin hazir metin kalmadi. Claude'dan yeni metin iste.")
         sys.exit(0)
-    metin = takip_ekle(kanal_kodu, metinler[sira])
-    mesaj("Abone ol cagrisi: " + ("VAR" if len(metin["sahneler"]) > len(metinler[sira]["sahneler"]) else "YOK"))
+    v2 = metinler[sira].get("format") == "v2"      # yeni bicim: abone cagrisi animasyonla, konusmada abone ol yok
+    metin = metinler[sira] if v2 else takip_ekle(kanal_kodu, metinler[sira])
+    mesaj("Abone ol cagrisi: " + ("VAR" if len(metin["sahneler"]) > len(metinler[sira]["sahneler"]) else "YOK") + (" (v2 bicimi)" if v2 else ""))
     baslangic = time.time()
 
     mesaj(f"Video hazirlaniyor: {metin['baslik']}")
@@ -1700,9 +1701,16 @@ def main():
     video_adi = f"{kanal_kodu}_{metin['id']}.mp4"
     video_yolu = os.path.join(VIDEO_KLASORU, video_adi)
     mesaj("2/2 Video hazirlaniyor (grafikler + altyazi)...")
-    video_yap(kanal_kodu, metin, ses_yolu, hiza, video_yolu)
+    if v2:
+        import yeni_video
+        yeni_video.video_yap(sys.modules[__name__], kanal_kodu, metin, ses_yolu, hiza, video_yolu)
+        video_yap.grafik_araliklari = []
+    else:
+        video_yap(kanal_kodu, metin, ses_yolu, hiza, video_yolu)
 
     youtube_bilgisi_yaz(kanal_kodu, metin, video_yolu)
+    if v2:
+        yeni_video.aciklamaya_ekle(video_yolu, getattr(yeni_video.video_yap, "lisanslar", []))
     sorunlar = kalite_kontrolu(video_yolu, ses_yolu, getattr(video_yap, "grafik_araliklari", ()))
     if sorunlar:
         mesaj("KALITE UYARISI: " + " | ".join(sorunlar))

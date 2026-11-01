@@ -9,7 +9,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 G, Y = 1080, 1920
-KLASOR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+KLASOR = os.path.dirname(os.path.abspath(__file__))
 
 ALTIN = (227, 179, 65)
 KOYU = (9, 17, 38)
@@ -361,7 +361,7 @@ def ciz_ok_rakam(img, t, yukari, yazi_metin, merkez, renk=None):
 
 # ---------------------------------------------------------------- 7) takvim
 
-def ciz_takvim(img, t, yillar, aralik=0.55, ay="EYLÜL", merkez_y=860):
+def ciz_takvim(img, t, yillar, aralik=0.55, ay="EYLÜL", merkez_y=860, simge=True):
     kat = Image.new("RGBA", (G, 640), (0, 0, 0, 0))
     d = ImageDraw.Draw(kat)
     n = len(yillar)
@@ -379,7 +379,8 @@ def ciz_takvim(img, t, yillar, aralik=0.55, ay="EYLÜL", merkez_y=860):
         yazi(d, (x0 + genislik / 2, y0 + 44), ay, anton(46), YAZI, "mm")
         yazi(d, (x0 + genislik / 2, y0 + 170), str(yil), anton(84), (20, 28, 52), "mm")
         # telefon simgesi
-        d.rounded_rectangle([x0 + genislik / 2 - 20, y0 + 220, x0 + genislik / 2 + 20, y0 + 280], radius=8, outline=(20, 28, 52, 255), width=5)
+        if simge:
+            d.rounded_rectangle([x0 + genislik / 2 - 20, y0 + 220, x0 + genislik / 2 + 20, y0 + 280], radius=8, outline=(20, 28, 52, 255), width=5)
     yapistir(img, kat, (G // 2, merkez_y))
 
 
