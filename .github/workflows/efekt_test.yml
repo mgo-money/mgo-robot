@@ -36,15 +36,18 @@ jobs:
           name: efekt-test
           path: efekt_testi/cikti/
           retention-days: 3
-      - name: efekt-test dalina yaz
+      - name: efekt-test dalina yaz (sadece videolar, anahtarlar asla)
         if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          mkdir -p /tmp/cikti && cp efekt_testi/cikti/* /tmp/cikti/
+          rm -rf /tmp/cikti_repo && mkdir -p /tmp/cikti_repo
+          cp efekt_testi/cikti/*.mp4 efekt_testi/cikti/*.jpg /tmp/cikti_repo/
+          cd /tmp/cikti_repo
+          git init -q -b efekt-test
           git config user.name "MGO Robot"
           git config user.email "robot@users.noreply.github.com"
-          git checkout --orphan efekt-test
-          git rm -rf --quiet . || true
-          cp /tmp/cikti/* .
-          git add -f .
+          git add -A
           git commit -q -m "efekt testi videosu"
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           git push -f origin efekt-test
