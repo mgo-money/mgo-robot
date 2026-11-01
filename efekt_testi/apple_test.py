@@ -33,22 +33,21 @@ FPS = R.FPS
 G, Y = R.G, R.Y
 
 SAHNELER = [
-    {"k": "Apple'ın parasının yarısı tek bir üründen geliyor.",
+    {"k": "Apple her yıl yeni iPhone çıkarıyor. Sence neden?",
      "ck": ["iPhone 17 Pro", "iPhone smartphone"], "ara": ["smartphone close up"]},
-    {"k": "O ürün iPhone. Bir çeyrekte yaklaşık yüz dokuz milyar dolarlık gelirin elli dört milyar doları sadece ondan.",
+    {"k": "Çünkü Apple'ın parasının yarısı tek üründen geliyor: iPhone. Son çeyrekte yüz dokuz milyar dolarlık gelirin elli dört milyarı sadece ondan.",
      "ck": [], "ara": ["stock market chart", "money dollars"]},
-    {"k": "Şöyle düşünün: dükkânın cirosunun yarısı tek bir ürün. O ürünü yılda bir yenilemezseniz ne olur?",
+    {"k": "Şöyle düşün: dükkânının cirosunun yarısı tek bir ürün. O ürün satılmazsa ne olur?",
      "ck": ["Apple Store interior", "Apple Store"], "ara": ["retail store interior"]},
-    {"k": "Müşteri eski telefonla yetinir, satış düşer, şirketin yarısı sallanır.",
+    {"k": "Satış düşer, şirketin yarısı sallanır.",
      "ck": [], "ara": []},
-    {"k": "O yüzden Apple genellikle her yıl eylülde yeni model çıkarıyor. Mesele sadece yenilik değil, düzenli satış.",
+    {"k": "O yüzden Apple her eylül yeni model çıkarıyor. Herkes yenisini alsın, para akmaya devam etsin.",
      "ck": [], "ara": ["calendar", "hand holding smartphone"]},
-    {"k": "Bu şirketi bin dokuz yüz yetmiş altıda kuran isimlerden biri Steve Jobs'tı.",
+    {"k": "Apple bin dokuz yüz yetmiş altıda bilgisayar şirketi olarak kuruldu. Bugün parasının yarısı bir telefondan geliyor.",
      "ck": ["Apple I computer", "Apple-1 computer"], "ara": ["old computer"]},
-    {"k": "Hatta bu yıl eylülde sadece Pro modeller geldi. Haberlere göre standart model baharı bekliyor.",
+    {"k": "Bu yıl eylülde sadece Pro modeller geldi. Haberlere göre standart model baharı bekliyor.",
      "ck": ["iPhone 18 Pro", "iPhone 17 Pro Max"], "ara": []},
-    {"k": "Sen telefonunu her yıl yeniler misin, yoksa bozulana kadar mı kullanırsın? "
-          "Cevap ne olursa olsun, Apple'ın parasının yarısı hâlâ o telefondan geliyor.",
+    {"k": "Sen telefonunu her yıl mı yenilersin, bozulana kadar mı kullanırsın? Yorumlara yaz.",
      "ck": ["iPhone lineup", "iPhones"], "ara": []},
 ]
 
@@ -145,13 +144,13 @@ def kapak_ciz(logo_yolu, foto_yolu):
             beyaz = Image.new("RGBA", lg.size, (255, 255, 255, 255))
             beyaz.putalpha(lg.getchannel("A") if lg.getchannel("A").getextrema()[0] < 250 else
                            lg.convert("L").point(lambda v: 255 - v))
-            beyaz = beyaz.resize((330, int(330 * beyaz.height / beyaz.width)))
-            k.alpha_composite(beyaz, ((G - beyaz.width) // 2, 560))
+            beyaz = beyaz.resize((250, int(250 * beyaz.height / beyaz.width)))
+            k.alpha_composite(beyaz, ((G - beyaz.width) // 2, 400))
         except Exception as e:
             mesaj(f"kapak logo hatasi: {e}")
-    E.yazi(d, (G // 2, 1010), "HER YIL NEDEN", E.anton(150), E.YAZI, "mm", 8)
-    E.yazi(d, (G // 2, 1180), "YENİ iPHONE?", E.anton(190), E.ALTIN, "mm", 9)
-    E.yazi(d, (G // 2, 1360), "APPLE'IN PARASI TEK ÜRÜNDEN", E.kalin(46), E.SOLUK, "mm", 3)
+    E.yazi(d, (G // 2, 900), "NEDEN HER YIL", E.anton(150), E.YAZI, "mm", 8)
+    E.yazi(d, (G // 2, 1080), "YENİ iPHONE", E.anton(200), E.ALTIN, "mm", 9)
+    E.yazi(d, (G // 2, 1260), "ÜRETİLİYOR?", E.anton(170), E.YAZI, "mm", 8)
     return k
 
 
@@ -218,19 +217,16 @@ def main():
     e_balon_son = bitisler[2] - 0.05
     e_dus = A("satış düşer", t_s4) - 0.05
     e_sallanir = A("sallanır", t_s4)
-    e_takvim = A("eylülde", t_s5) - 1.1
-    e_kisi = A("steve", t_s6) - 1.0
+    e_takvim = A("eylül", t_s5) - 0.6
+    e_kisi = A("bin dokuz", t_s6) - 0.1
     e_iddia = A("haberlere", t_s7) - 0.2
     e_soru = t_s8 + 0.1
-    e_hala = A("hâlâ", t_s8) - 0.1
+    e_hala = A("yorumlara", t_s8) - 0.1
     e_abone2 = toplam - 3.7
     e_teaser = 3.9
 
     # --- ses efektleri
     sfx = [(0.05, "vurus", 0.8), (0.30, "whoosh", 0.7), (0.30 + 0.45, "pop", 0.5), (1.35 + 0.3, "zil", 0.9)]
-    for i in range(20):                                  # sayac "tik tik"
-        sfx.append((0.2 + i * 0.075, "tik", 0.45))
-    sfx.append((0.2 + 1.55, "ding", 0.9))
     sfx.append((e_teaser, "pop", 0.5))
     for b in baslar[1:]:
         sfx.append((b - 0.12, "whoosh", 0.55))
@@ -281,7 +277,8 @@ def main():
         f.write("Gorseller: " + " | ".join(FOTO_KAYITLARI) + "\n")
 
     # --- muzik
-    muzik = R.muzik_sec("merak")
+    import muzik_uret
+    muzik = muzik_uret.muzik_uret(os.path.join(GECICI, "muzik.wav"), int(toplam) + 3)
 
     # --- kare cizici
     kanal = R.KANALLAR["finans"]
@@ -306,8 +303,12 @@ def main():
 
         # S1: sayac (yari)
         if n == 0:
-            E.ciz_sayac(fx, t, 0, 49.6, on="%", ondalik=1, baslik=ana_baslik, etiket="APPLE GELİRİNİN PAYI: iPHONE",
-                        merkez_y=800)
+            d1 = ImageDraw.Draw(fx)
+            g1 = E.geri((t - 0.3) / 0.4)
+            E.yazi(d1, (G // 2, 640 - int(40 * (1 - g1))), "HER YIL", E.anton(170), E.YAZI, "mm", 8)
+            E.yazi(d1, (G // 2, 830 - int(40 * (1 - g1))), "YENİ iPHONE", E.anton(190), E.ALTIN, "mm", 9)
+            if t > 1.6:
+                E.yazi(d1, (G // 2, 1010), "SENCE NEDEN?", E.anton(120), E.YAZI, "mm", 7)
         # S2
         if n == 1:
             if e_kaynak <= t < e_kaynak_son:
@@ -339,7 +340,7 @@ def main():
                 E.ciz_takvim(fx, t - e_takvim, [2023, 2024, 2025, 2026], merkez_y=1000)
         # S6
         if n == 5 and t >= e_kisi:
-            E.ciz_kisi_karti(fx, t - e_kisi, "STEVE JOBS", "Apple'ın kurucu ortaklarından biri", "1976",
+            E.ciz_kisi_karti(fx, t - e_kisi, "APPLE", "Bilgisayar şirketi olarak kuruldu", "1976",
                              sure=bitisler[5] - e_kisi, merkez=(G // 2, 860))
         # S7
         if n == 6 and t >= e_iddia:
@@ -348,12 +349,9 @@ def main():
                          merkez=(G // 2, 840), sure=bitisler[6] - e_iddia)
         # S8
         if n == 7:
-            if t < e_hala:
-                E.ciz_soru(fx, t - e_soru, ["TELEFONU", "HER YIL YENİLER MİSİN?"],
-                           [("A", "HER YIL", E.ALTIN), ("B", "BOZULANA KADAR", E.MAVI)], merkez_y=760)
-            else:
-                E.ciz_sayac(fx, t - e_hala, 0, 49.6, on="%", ondalik=1, baslik="APPLE'IN PARASININ|YARISI HÂLÂ iPHONE'DAN",
-                            etiket="", sure_sayma=0.6, merkez_y=850)
+            E.ciz_soru(fx, t - e_soru, ["TELEFONU", "HER YIL YENİLER MİSİN?"],
+                       [("A", "HER YIL", E.ALTIN), ("B", "BOZULANA KADAR", E.MAVI)], merkez_y=760)
+            if t >= e_hala:
                 E.ciz_konfeti(fx, t - e_hala, 2.2)
         # abone kutulari (basta ve sonda)
         if 0.3 <= t <= 0.3 + 3.4:
