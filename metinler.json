@@ -2932,6 +2932,229 @@
     "yorum": "Hangi marka seni farkında olmadan mağazaya çekiyor? 👇\nMerak ettiğin markayı yaz, yeni videoda inceleyelim."
   },
   {
+    "id": "apple",
+    "baslik": "Apple Neden Her Yıl Yeni iPhone Çıkarıyor? #shorts",
+    "aciklama": "Apple'ın gelirinin yarısı tek üründen, iPhone'dan geliyor. Bu yüzden her yıl yeni model çıkarıyor.",
+    "etiketler": [
+      "apple",
+      "iphone",
+      "finans",
+      "teknoloji"
+    ],
+    "kapak": {
+      "satirlar": [
+        "NEDEN HER YIL",
+        "YENİ iPHONE",
+        "ÜRETİLİYOR?"
+      ],
+      "foto": {
+        "ck": "iPhone 17 Pro"
+      },
+      "logo": "File:Apple logo black.svg"
+    },
+    "sahneler": [
+      {
+        "konusma": "Apple her yıl yeni iPhone çıkarıyor. Sence neden?",
+        "ck": [
+          "Apple iPhone",
+          "iPhone 16 Pro"
+        ],
+        "ara": [
+          "iphone"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "APPLE NEDEN",
+              "HER YIL?"
+            ],
+            "ofs": 0.2
+          }
+        ]
+      },
+      {
+        "konusma": "Çünkü Apple'ın parasının yarısı tek üründen geliyor: iPhone. Son çeyrekte yüz dokuz milyar dolarlık gelirin elli dört milyarı sadece ondan.",
+        "ck": [
+          "Apple Park",
+          "Apple Store"
+        ],
+        "ara": [
+          "smartphone"
+        ],
+        "fx": [
+          {
+            "tip": "kaynak",
+            "yayin": "Apple (SEC raporu)",
+            "tarih": "30 Temmuz 2026",
+            "satir": "iPhone geliri / toplam gelir",
+            "deger": "54 / 109 milyar $",
+            "rozet": "KESİN",
+            "an": "son",
+            "ofs": 0.1
+          }
+        ]
+      },
+      {
+        "konusma": "Şöyle düşün: dükkânının cirosunun yarısı tek bir ürün. O ürün satılmazsa ne olur?",
+        "ck": [
+          "iPhone 15",
+          "iPhone 14 Pro"
+        ],
+        "ara": [
+          "shop"
+        ],
+        "fx": [
+          {
+            "tip": "balon",
+            "satirlar": [
+              "Cironun yarısı",
+              "= TEK ürün"
+            ],
+            "an": "şöyle",
+            "ofs": -0.05
+          }
+        ]
+      },
+      {
+        "konusma": "Satış düşer, şirketin yarısı sallanır.",
+        "ck": [
+          "iPhone 13",
+          "iPhone 12"
+        ],
+        "ara": [
+          "phone"
+        ],
+        "fx": [
+          {
+            "tip": "cember",
+            "merkez": [
+              540,
+              795
+            ],
+            "yaricap": [
+              400,
+              150
+            ],
+            "an": "satış",
+            "ofs": 0.0
+          },
+          {
+            "tip": "ok",
+            "yukari": false,
+            "merkez": [
+              935,
+              545
+            ],
+            "an": "satış"
+          },
+          {
+            "tip": "sarsinti",
+            "an": "sallanır",
+            "ofs": 0.0
+          }
+        ]
+      },
+      {
+        "konusma": "O yüzden Apple her eylül yeni model çıkarıyor. Herkes yenisini alsın, para akmaya devam etsin.",
+        "ck": [
+          "iPhone lineup",
+          "iPhone 17"
+        ],
+        "ara": [
+          "smartphone"
+        ],
+        "fx": [
+          {
+            "tip": "takvim",
+            "yillar": [
+              2023,
+              2024,
+              2025,
+              2026
+            ],
+            "ay": "EYLÜL",
+            "an": "eylül",
+            "ofs": 0.0,
+            "y": 1000
+          }
+        ]
+      },
+      {
+        "konusma": "Apple bin dokuz yüz yetmiş altıda bilgisayar şirketi olarak kuruldu. Bugün parasının yarısı bir telefondan geliyor.",
+        "ck": [
+          "Apple I computer",
+          "Apple II"
+        ],
+        "ara": [
+          "computer"
+        ],
+        "fx": [
+          {
+            "tip": "kisi",
+            "ad": "APPLE",
+            "rol": "Bilgisayar şirketi olarak kuruldu",
+            "buyuk": "1976",
+            "an": "bin",
+            "ofs": 0.1
+          }
+        ]
+      },
+      {
+        "konusma": "Bu yıl eylülde sadece Pro modeller geldi. Haberlere göre standart model baharı bekliyor.",
+        "ck": [
+          "iPhone 17 Pro",
+          "iPhone Pro"
+        ],
+        "ara": [
+          "smartphone"
+        ],
+        "fx": [
+          {
+            "tip": "kaynak",
+            "yayin": "basın haberleri",
+            "tarih": "",
+            "satir": "Standart model",
+            "deger": "2027 BAHAR",
+            "rozet": "İDDİA EDİLEN",
+            "an": "haberlere",
+            "ofs": 0.0
+          }
+        ]
+      },
+      {
+        "konusma": "Sen telefonunu her yıl mı yenilersin, bozulana kadar mı kullanırsın? Yorumlara yaz.",
+        "ck": [
+          "iPhone hand",
+          "iPhone camera"
+        ],
+        "ara": [
+          "smartphone"
+        ],
+        "fx": [
+          {
+            "tip": "yorum",
+            "satirlar": [
+              "TELEFONU",
+              "HER YIL YENİLER MİSİN?"
+            ],
+            "an": "sen",
+            "ofs": -0.1
+          },
+          {
+            "tip": "konfeti",
+            "an": "yorumlara",
+            "ofs": 0.0
+          }
+        ]
+      }
+    ],
+    "kanal": "finans",
+    "format": "v2",
+    "muzik": "merak",
+    "yapildi": false
+  },
+  {
     "id": "030",
     "kanal": "finans",
     "muzik": "merak",
