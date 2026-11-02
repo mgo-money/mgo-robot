@@ -54,7 +54,7 @@ jobs:
           python-version: "3.12"
       - name: Kurulum
         run: |
-          pip install -q requests pillow imageio-ffmpeg google-api-python-client google-auth-oauthlib cryptography
+          pip install -q requests pillow imageio-ffmpeg numpy google-api-python-client google-auth-oauthlib cryptography
           sudo apt-get install -y -q fonts-dejavu-core >/dev/null
           echo "TARIH=$(TZ=Europe/Istanbul date +%F)" >> $GITHUB_ENV
       - name: Anahtarlar

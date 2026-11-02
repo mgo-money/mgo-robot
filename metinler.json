@@ -2974,7 +2974,7 @@
         ]
       },
       {
-        "konusma": "Çünkü Apple'ın parasının yarısı tek üründen geliyor: iPhone. Son çeyrekte yüz dokuz milyar dolarlık gelirin elli dört milyarı sadece ondan.",
+        "konusma": "Çünkü Apple'ın parasının yarısı iPhone'dan geliyor. Son çeyrekte yüz dokuz milyar dolarlık gelirin elli dört milyarı sadece ondan.",
         "ck": [
           "Apple Park",
           "Apple Store"
@@ -2996,7 +2996,7 @@
         ]
       },
       {
-        "konusma": "Şöyle düşün: dükkânının cirosunun yarısı tek bir ürün. O ürün satılmazsa ne olur?",
+        "konusma": "Şöyle düşün: cirosunun yarısı tek ürün. O ürün satılmazsa ne olur?",
         "ck": [
           "iPhone 15",
           "iPhone 14 Pro"
@@ -3056,7 +3056,7 @@
         ]
       },
       {
-        "konusma": "O yüzden Apple her eylül yeni model çıkarıyor. Herkes yenisini alsın, para akmaya devam etsin.",
+        "konusma": "O yüzden her eylül yeni model geliyor.",
         "ck": [
           "iPhone lineup",
           "iPhone 17"
@@ -3081,7 +3081,7 @@
         ]
       },
       {
-        "konusma": "Apple bin dokuz yüz yetmiş altıda bilgisayar şirketi olarak kuruldu. Bugün parasının yarısı bir telefondan geliyor.",
+        "konusma": "Apple bin dokuz yüz yetmiş altıda bilgisayar şirketi olarak kuruldu. Bugün parası telefondan geliyor.",
         "ck": [
           "Apple I computer",
           "Apple II"
@@ -3101,7 +3101,7 @@
         ]
       },
       {
-        "konusma": "Bu yıl eylülde sadece Pro modeller geldi. Haberlere göre standart model baharı bekliyor.",
+        "konusma": "Bu yıl sadece Pro modeller geldi. Haberlere göre standart model baharı bekliyor.",
         "ck": [
           "iPhone 17 Pro",
           "iPhone Pro"
@@ -3123,7 +3123,7 @@
         ]
       },
       {
-        "konusma": "Sen telefonunu her yıl mı yenilersin, bozulana kadar mı kullanırsın? Yorumlara yaz.",
+        "konusma": "Sen telefonunu her yıl mı yenilersin? Yorumlara yaz.",
         "ck": [
           "iPhone hand",
           "iPhone camera"
@@ -3215,7 +3215,7 @@
       }
     ],
     "uzun_aciklama": "Aktif gelir, çalışarak kazandığın gelirdir: maaş, saatlik ücret gibi. Çalışmayı bıraktığında durur.\n\nPasif gelir, varlıklarının sana getirdiği gelirdir: kira, faiz, temettü gibi. Her gün çalışmasan da gelir.\n\nÖrnek (gerçek değil, anlatım için): ayda 50.000 lira kira geliri olan biri, bu geliri maaşından bağımsız harcayabilir.\n\nDers: gelirini yalnızca 'ne kadar kazanıyorum' diye değil, 'çalışmasam da gelir sürer mi' diye de değerlendir.\n\nBu video eğitim amaçlıdır.",
-    "yapildi": true,
+    "yapildi": false,
     "yorum": "Sence pasif gelire başlamak için en kolay ilk adım ne? 👇\nMerak ettiğin soruyu da yaz, analizlerle elimizden geldiğince cevaplayalım."
   },
   {

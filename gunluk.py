@@ -253,8 +253,8 @@ def hazirla(kanallar, zorla=False):
             if os.path.exists(os.path.splitext(yol)[0] + uz):
                 shutil.copy(os.path.splitext(yol)[0] + uz, cikti)
         bilgi = json_oku(os.path.join("videolar", os.path.splitext(v)[0] + ".json"), {})
-        if sure and sure > 34:
-            mesaj(f"{kanal}: SORUN video uzun ({sure} sn, hedef 22-34) - metin kisaltilmali")
+        if sure and sure > 44:
+            mesaj(f"{kanal}: SORUN video uzun ({sure} sn, hedef 30-40) - metin kisaltilmali")
         json_yaz(f"hazir_{kanal}.json", {"tarih": tarih, "video": v, "baslik": bilgi.get("baslik"), "sure": sure,
                                           "sorun": list(SORUNLAR)})
         mesaj(f"{kanal}: hazir -> {v} ({sure} sn), kontrol/{tarih}_{kanal}.jpg")
