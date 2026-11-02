@@ -1,6 +1,6 @@
 {
- "tarih": "2026-11-01",
- "saat": "14:28",
+ "tarih": "2026-11-02",
+ "saat": "14:48",
  "alarm": {
   "finans": false
  },
@@ -9,8 +9,8 @@
  },
  "fiyatlar": {
   "BTC": {
-   "son": 77862.19,
-   "degisim_yuzde": 0.51,
+   "son": 77695.3,
+   "degisim_yuzde": -0.17,
    "esik": 6.0,
    "alarm": false,
    "kanallar": [
@@ -20,8 +20,8 @@
    "kaynak": "coinbase:BTC-USD"
   },
   "ALTIN": {
-   "son": 3893.75,
-   "degisim_yuzde": -0.02,
+   "son": 3911.12,
+   "degisim_yuzde": 0.44,
    "esik": 3.0,
    "alarm": false,
    "kanallar": [
@@ -41,8 +41,8 @@
    "kaynak": "frankfurter:USD-TRY"
   },
   "BIST100": {
-   "son": 10759.56,
-   "degisim_yuzde": -3.64,
+   "son": 10908.37,
+   "degisim_yuzde": 1.38,
    "esik": 5.0,
    "alarm": false,
    "kanallar": [
