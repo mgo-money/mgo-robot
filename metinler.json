@@ -2976,11 +2976,11 @@
       {
         "konusma": "Çünkü Apple'ın parasının yarısı iPhone'dan geliyor. Son çeyrekte yüz dokuz milyar dolarlık gelirin elli dört milyarı sadece ondan.",
         "ck": [
-          "Apple Park aerial",
-          "Apple Park Cupertino"
+          "iPhone 16",
+          "iPhone 15 Pro Max"
         ],
         "ara": [
-          "smartphone"
+          "iphone"
         ],
         "fx": [
           {
@@ -3002,7 +3002,7 @@
           "iPhone 14 Pro"
         ],
         "ara": [
-          "shop"
+          "iphone"
         ],
         "fx": [
           {
@@ -3023,7 +3023,7 @@
           "iPhone 12"
         ],
         "ara": [
-          "phone"
+          "iphone"
         ],
         "fx": [
           {
@@ -3062,7 +3062,7 @@
           "iPhone 17"
         ],
         "ara": [
-          "smartphone"
+          "iphone"
         ],
         "fx": [
           {
@@ -3087,7 +3087,7 @@
           "Apple II"
         ],
         "ara": [
-          "computer"
+          "vintage computer"
         ],
         "fx": [
           {
@@ -3107,7 +3107,7 @@
           "iPhone Pro"
         ],
         "ara": [
-          "smartphone"
+          "iphone"
         ],
         "fx": [
           {
@@ -3129,7 +3129,7 @@
           "iPhone 16 Pro"
         ],
         "ara": [
-          "smartphone"
+          "iphone"
         ],
         "fx": [
           {
@@ -3152,7 +3152,7 @@
     "kanal": "finans",
     "format": "v2",
     "muzik": "merak",
-    "yapildi": true
+    "yapildi": false
   },
   {
     "id": "030",

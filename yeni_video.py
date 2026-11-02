@@ -362,7 +362,6 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
         if e_abone2 <= t <= e_abone2 + 3.4:
             E.ciz_abone(fx, t - e_abone2, sure=3.4)
         E.ciz_teaser(fx, t - 3.9, 3.2)
-        E.ciz_ilerleme(fx, t / toplam)
         for b in sarsintilar:
             if b <= t < b + 0.9:
                 p = (t - b) / 0.9
