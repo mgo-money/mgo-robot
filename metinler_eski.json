@@ -1,0 +1,208 @@
+[
+  {
+    "id": "030",
+    "kanal": "finans",
+    "muzik": "merak",
+    "baslik": "Zenginler Lüks Eşyaları Maaşla Değil, Neyle Alır? #shorts",
+    "aciklama": "Aktif gelir ile pasif gelir arasındaki fark, basit bir örnekle.",
+    "etiketler": [
+      "pasif gelir",
+      "aktif gelir",
+      "kira geliri",
+      "para dersi",
+      "ekonomi"
+    ],
+    "kapak": "ZENGİNLER LÜKS EŞYALARI MAAŞLA DEĞİL, *NEYLE ALIR?*",
+    "kapak_gorsel": [
+      "luxury car",
+      "sports car"
+    ],
+    "sahneler": [
+      {
+        "ekran": "Maaşla *değil*, neyle?",
+        "konusma": "Zenginler lüks eşyaları maaşla değil, uyurken kazandıkları parayla alır. Peki nasıl?",
+        "gorsel": [
+          "luxury car",
+          "sports car"
+        ]
+      },
+      {
+        "ekran": "Parasının *getirisi*",
+        "konusma": "Cevap: paralarının getirisi. Buna pasif gelir denir.",
+        "gorsel": [
+          "coins stack",
+          "saving money"
+        ]
+      },
+      {
+        "ekran": "Aktif gelir: *çalışırsan*",
+        "konusma": "Aktif gelir, çalıştıkça gelir. Çalışmayı bırakınca durur.",
+        "gorsel": [
+          "office work",
+          "businessman laptop"
+        ]
+      },
+      {
+        "ekran": "Pasif gelir: *kira*",
+        "konusma": "Pasif gelir ise kira gibi, sen uyurken de gelir. Diyelim ki ayda elli bin lira kira alıyorsun.",
+        "gorsel": [
+          "real estate",
+          "apartment building"
+        ]
+      },
+      {
+        "ekran": "Küçük başla, *büyüt*",
+        "konusma": "Ancak herkes küçük adımla başlayabilir.",
+        "gorsel": [
+          "piggy bank",
+          "coins"
+        ]
+      }
+    ],
+    "uzun_aciklama": "Aktif gelir, çalışarak kazandığın gelirdir: maaş, saatlik ücret gibi. Çalışmayı bıraktığında durur.\n\nPasif gelir, varlıklarının sana getirdiği gelirdir: kira, faiz, temettü gibi. Her gün çalışmasan da gelir.\n\nÖrnek (gerçek değil, anlatım için): ayda 50.000 lira kira geliri olan biri, bu geliri maaşından bağımsız harcayabilir.\n\nDers: gelirini yalnızca 'ne kadar kazanıyorum' diye değil, 'çalışmasam da gelir sürer mi' diye de değerlendir.\n\nBu video eğitim amaçlıdır.",
+    "yapildi": false,
+    "yorum": "Sence pasif gelire başlamak için en kolay ilk adım ne? 👇\nMerak ettiğin soruyu da yaz, analizlerle elimizden geldiğince cevaplayalım."
+  },
+  {
+    "id": "028",
+    "kanal": "finans",
+    "muzik": "merak",
+    "baslik": "Farkında Olmadan Cebinden Giden 3 Küçük Günlük Harcama #shorts",
+    "aciklama": "Kahve, abonelik ve plansız market: küçük harcamaların yıllık hesabı.",
+    "etiketler": [
+      "tasarruf",
+      "birikim",
+      "harcama",
+      "bütçe",
+      "para dersi"
+    ],
+    "kapak": "FARKINDA OLMADAN CEBİNDEN GİDEN *3 KÜÇÜK GÜNLÜK HARCAMA*",
+    "kapak_gorsel": [
+      "wallet money",
+      "banknotes"
+    ],
+    "sahneler": [
+      {
+        "ekran": "Yılda *145 bin* kurtar",
+        "konusma": "Cebinden giden 3 küçük harcamayı yakalarsan, yılda yüz kırk beş bin kurtarırsın.",
+        "gorsel": [
+          "wallet money",
+          "banknotes"
+        ]
+      },
+      {
+        "ekran": "1) Günlük *kahve*",
+        "konusma": "Birincisi: günlük kahve. Diyelim ki iki yüz lira, yılda yetmiş üç bin.",
+        "gorsel": [
+          "credit card payment",
+          "contactless payment"
+        ]
+      },
+      {
+        "ekran": "2) Kullanılmayan *abonelik*",
+        "konusma": "İkincisi: kullanmadığın abonelikler. Ayda bin, yılda on iki bin.",
+        "gorsel": [
+          "calculator finance",
+          "paying bills"
+        ]
+      },
+      {
+        "ekran": "3) Plansız *market*",
+        "konusma": "Üçüncüsü: plansız market. Gereksiz alışveriş ayda beş bin, yılda altmış bin.",
+        "gorsel": [
+          "supermarket shopping",
+          "shopping cart"
+        ]
+      },
+      {
+        "ekran": "Toplam: *145 bin* TL",
+        "konusma": "Toplam yüz kırk beş bin. Ancak fark ettiğin an, bu parayı geri kazanırsın.",
+        "sayac": {
+          "bas": 0,
+          "bit": 145,
+          "on": "",
+          "son": " bin",
+          "etiket": "örnek: yılda kurtarılabilecek para (₺)"
+        },
+        "gorsel": [
+          "saving money",
+          "piggy bank"
+        ]
+      }
+    ],
+    "uzun_aciklama": "Küçük günlük harcamalar yıl sonunda büyük bir rakama dönüşebilir.\n\nÖrnek hesap (gerçek değil, anlatım için): günlük 200 lira kahve yılda 73.000 lira, ayda 1.000 lira kullanılmayan abonelik yılda 12.000 lira, ayda 5.000 lira plansız market alışverişi yılda 60.000 lira eder. Toplam 145.000 lira.\n\nKendi harcamalarını bir ay boyunca not alırsan hangi kalemin sana ne kadar kaybettirdiğini net görürsün.\n\nDers: küçük harcamaları yıllık hesapla; rakam çoğu zaman şaşırtır.\n\nBu video eğitim amaçlıdır.",
+    "yapildi": false,
+    "yorum": "Sen hangi küçük harcamayı fark etmeden en çok yapıyorsun: kahve, abonelik, market? 👇\nMerak ettiğin soruyu da yaz, analizlerle elimizden geldiğince cevaplayalım."
+  },
+  {
+    "id": "029",
+    "kanal": "finans",
+    "muzik": "merak",
+    "baslik": "Altın mı, Borsa mı, Mevduat mı? Hangisi Daha Çok Kazandırdı? #shorts",
+    "aciklama": "100 bin lira 10 yıl önce altına, borsaya ve mevduata yatsaydı bugün ne olurdu? Geçmiş rakamlarla.",
+    "etiketler": [
+      "altın",
+      "borsa",
+      "mevduat",
+      "getiri",
+      "ekonomi"
+    ],
+    "kapak": "ALTIN MI, BORSA MI, MEVDUAT MI? HANGİSİ *DAHA ÇOK KAZANDIRDI?*",
+    "kapak_gorsel": [
+      "gold bars",
+      "stock exchange"
+    ],
+    "sahneler": [
+      {
+        "ekran": "Hangisi *kazandırdı?*",
+        "konusma": "Altın mı, borsa mı, mevduat mı? Hangisi daha çok kazandırdı?",
+        "gorsel": [
+          "gold bars",
+          "trading screen"
+        ]
+      },
+      {
+        "ekran": "10 yıl önce *100 bin* TL",
+        "konusma": "Diyelim ki on yıl önce üçüne de yüz bin lira yatırdın.",
+        "gorsel": [
+          "banknotes",
+          "counting money"
+        ]
+      },
+      {
+        "ekran": "Altın: *6 milyon* TL",
+        "konusma": "Altın, on yılda yaklaşık altı milyon lira olmuş.",
+        "sayac": {
+          "bas": 0,
+          "bit": 6,
+          "on": "",
+          "son": " milyon",
+          "etiket": "altın: 10 yılda 100 bin ₺'nin değeri"
+        },
+        "gorsel": [
+          "gold bullion",
+          "gold coins"
+        ]
+      },
+      {
+        "ekran": "Borsa *1,5 milyon* · Mevduat *670 bin*",
+        "konusma": "Borsa yaklaşık bir milyon beş yüz elli bin, mevduat yaklaşık altı yüz yetmiş bin lira.",
+        "gorsel": [
+          "stock market chart",
+          "bank building"
+        ]
+      },
+      {
+        "ekran": "Geçmiş geleceği *göstermez*",
+        "konusma": "Yani en çok altın kazandırdı. Ancak geçmiş, geleceği göstermez.",
+        "gorsel": [
+          "saving money",
+          "piggy bank"
+        ]
+      }
+    ],
+    "uzun_aciklama": "Aynı 100.000 lirayı 2015 sonunda altına, borsaya ve mevduata yatırsaydın 2025 sonunda ne olurdu?\n\nGram altın 99,30 TL'den yaklaşık 5.984 TL'ye çıktı (yaklaşık 60 kat). BIST 100 endeksi yaklaşık 15,7 kat arttı. Mevduat, yıllık ortalama yaklaşık yüzde 21 getiriyle yaklaşık 6,7 kat yaptı (kaba hesap).\n\nSonuç: 100.000 lira altında yaklaşık 6 milyon, borsada yaklaşık 1,5 milyon, mevduatta yaklaşık 670 bin liraya ulaştı.\n\nGeçmiş getiri gelecekteki getirinin kanıtı değildir. Bu video yalnızca geçmiş verileri anlatır.\n\nBu video eğitim amaçlıdır.",
+    "yapildi": false,
+    "yorum": "Sen birikimini en çok hangisinde tutuyorsun: altın, borsa, mevduat? 👇\nMerak ettiğin soruyu da yaz, analizlerle elimizden geldiğince cevaplayalım."
+  }
+]
