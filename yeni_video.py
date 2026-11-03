@@ -344,7 +344,11 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
     arka = R.arka_plan_videosu_yap(parca_yollari, parca_sureleri, os.path.join(gecici, "arka_plan.mp4"), kanal_kodu)
     R.mesaj(f"   arka plan: {sum(1 for p in parca_yollari if p)}/{len(parca_yollari)} klip")
 
-    muzik = muzik_uret.muzik_uret(os.path.join(gecici, "muzik_v2.wav"), int(toplam) + 3)
+    muzik_yolu = os.path.join(gecici, "muzik_v2.wav")
+    if metin.get("muzik") == "trap":
+        muzik = muzik_uret.trap_uret(muzik_yolu, int(toplam) + 3)
+    else:
+        muzik = muzik_uret.muzik_uret(muzik_yolu, int(toplam) + 3)
     kapak = kapak_ciz(R, metin, gecici)
     kanal = R.KANALLAR[kanal_kodu]
     c = R.Cizici(kanal, kanal_kodu)

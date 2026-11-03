@@ -1048,100 +1048,216 @@
   },
   {
     "id": "dortbuyuk",
-    "baslik": "Salah Bedelsiz Geldi, Peki Trabzonspor'un Kasası Ne Durumda? #shorts",
-    "aciklama": "Trabzonspor Salah'ı bedelsiz aldı ama kulüp zararda. Dört büyükten hiçbiri futboldan kâr etmiyor. Sence hangisi en iyi yönetiliyor?",
+    "baslik": "Dört Büyükten Hangisi Gerçekten En Zengin? Kâr Şampiyonu Şaşırttı #shorts",
+    "aciklama": "Beşiktaş, Fenerbahçe, Galatasaray ve Trabzonspor'un son bilançoları: kâr şampiyonu kim, kim zararda? Sence en iyi yönetilen kulüp hangisi?",
     "etiketler": [
       "trabzonspor",
       "salah",
       "galatasaray",
       "fenerbahçe",
       "beşiktaş",
-      "finans"
+      "finans",
+      "bilanço"
     ],
     "kapak": {
       "satirlar": [
-        "SALAH BEDELSİZ",
-        "GELDİ AMA",
-        "KULÜP ZARARDA"
+        "KÂR ŞAMPİYONU",
+        "FENERBAHÇE",
+        "AMA SAHADA?"
       ],
-      "foto": {
-        "ck": "Papara Park stadium Trabzon"
-      }
+      "foto": "ozel/dortbuyuk_kapak.jpg"
     },
     "sahneler": [
       {
-        "konusma": "Trabzonspor dünya yıldızı Salah'ı bedelsiz aldı. Ama kulübün kasasına bakınca işin rengi değişiyor.",
-        "ck": [
-          "Papara Park Trabzon",
-          "Trabzonspor stadium"
-        ],
-        "ara": [
-          "football stadium"
-        ],
+        "konusma": "Vlahovic,",
         "fx": [
           {
             "tip": "yazi",
             "satirlar": [
-              "SALAH",
-              "BEDELSİZ",
-              "GELDİ"
+              "VLAHOVIC"
             ],
-            "ofs": 0.2
+            "ofs": 0.0,
+            "boyut": 150,
+            "y": 900
           }
+        ],
+        "ozel": [
+          "ozel/dortbuyuk_vlahovic.jpg"
         ]
       },
       {
-        "konusma": "Trabzonspor geçen sezon bir milyar dokuz yüz seksen milyon lira zarar yazdı. Futbol faaliyetlerinden zararı ise dört milyar iki yüz milyon lira.",
-        "ck": [
-          "Trabzonspor fans stadium",
-          "Trabzonspor Papara Park night"
+        "konusma": "Greenwood,",
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "GREENWOOD"
+            ],
+            "ofs": 0.0,
+            "boyut": 130,
+            "y": 900
+          }
+        ],
+        "ozel": [
+          "ozel/dortbuyuk_greenwood.jpg"
+        ]
+      },
+      {
+        "konusma": "Leão,",
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "LEÃO"
+            ],
+            "ofs": 0.0,
+            "boyut": 160,
+            "y": 900
+          }
+        ],
+        "ozel": [
+          "ozel/dortbuyuk_leao.jpg"
+        ]
+      },
+      {
+        "konusma": "Osimhen,",
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "OSIMHEN"
+            ],
+            "ofs": 0.0,
+            "boyut": 140,
+            "y": 900
+          }
+        ],
+        "ozel": [
+          "ozel/dortbuyuk_osimhen.jpg"
+        ]
+      },
+      {
+        "konusma": "Salah... Süper Lig'in dört büyüğü yaz transfer döneminde yıldız yağdırdı.",
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "SALAH"
+            ],
+            "ofs": 0.0,
+            "boyut": 170,
+            "y": 900
+          }
+        ],
+        "ozel": [
+          "ozel/dortbuyuk_salah.jpg"
+        ]
+      },
+      {
+        "konusma": "Ama bu parayı kim çıkarabilir?",
+        "fx": [],
+        "ozel": [
+          "ozel/dortbuyuk_kapak.jpg"
+        ]
+      },
+      {
+        "konusma": "Lig ilk devreyi bitirmeye yaklaşırken puan tablosu şöyle: Galatasaray lider, Trabzonspor üçüncü, Beşiktaş dördüncü.",
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "GALATASARAY 1.",
+              "TRABZONSPOR 3.",
+              "BEŞİKTAŞ 4."
+            ],
+            "an": "puan",
+            "ofs": 0.2,
+            "boyut": 96
+          }
         ],
         "ara": [
-          "soccer stadium crowd"
+          "football stadium",
+          "soccer match"
+        ]
+      },
+      {
+        "konusma": "Fenerbahçe ise altıncı ve liderin dokuz puan gerisinde. Matematiksel olarak şampiyonluk yarışından kopmadı ama görüntü pek iyi değil.",
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "FENERBAHÇE",
+              "6. SIRADA",
+              "9 PUAN GERİDE"
+            ],
+            "ofs": 0.3,
+            "y": 520
+          }
         ],
+        "ozel": [
+          "ozel/dortbuyuk_puan.jpg"
+        ]
+      },
+      {
+        "konusma": "Peki bilançolar ne diyor? Son üç ayda kâr şampiyonu Fenerbahçe oldu: bir milyar dört yüz otuz milyon lira!",
+        "fx": [
+          {
+            "tip": "kaynak",
+            "yayin": "KAP bildirimleri (Haz-Ağu 2026)",
+            "tarih": "",
+            "satir": "Fenerbahçe net dönem kârı",
+            "deger": "1,43 milyar ₺",
+            "rozet": "KESİN",
+            "an": "kâr",
+            "ofs": 0.1,
+            "y": 760
+          }
+        ],
+        "ozel": [
+          "ozel/dortbuyuk_fb_kar.jpg"
+        ]
+      },
+      {
+        "konusma": "Beşiktaş bir milyar lirayı aşkın zarar yazdı. Galatasaray yüz on altı milyon, Trabzonspor sekiz yüz yetmiş milyon lira kâr etti.",
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "BEŞİKTAŞ -1 MİLYAR",
+              "GS +116 MİLYON",
+              "TS +871 MİLYON"
+            ],
+            "an": "beşiktaş",
+            "ofs": 0.0,
+            "boyut": 88
+          }
+        ],
+        "ara": [
+          "football stadium crowd",
+          "soccer"
+        ]
+      },
+      {
+        "konusma": "Ama Fenerbahçe geçen sezonun tamamında dört milyar lira zarar yazmıştı.",
         "fx": [
           {
             "tip": "kaynak",
             "yayin": "KAP bildirimleri (Haz 2025 - May 2026)",
             "tarih": "",
-            "satir": "Trabzonspor net dönem sonucu",
-            "deger": "-1,98 milyar ₺",
+            "satir": "Fenerbahçe net yıllık sonuç",
+            "deger": "-4,17 milyar ₺",
             "rozet": "KESİN",
             "an": "geçen",
-            "ofs": 0.2
+            "ofs": 0.1,
+            "y": 760
           }
+        ],
+        "ozel": [
+          "ozel/dortbuyuk_puan.jpg"
         ]
       },
       {
-        "konusma": "Şöyle düşün: aylık gideri zor ödeyen biri, çok pahalı bir arabayı bedavaya aldı. Yakıt ve bakım masrafı kimde?",
-        "ck": [
-          "Luxury sports car"
-        ],
-        "ara": [
-          "luxury car"
-        ],
-        "fx": [
-          {
-            "tip": "balon",
-            "satirlar": [
-              "Araba bedava",
-              "Masrafı?"
-            ],
-            "an": "şöyle",
-            "ofs": -0.05
-          }
-        ]
-      },
-      {
-        "konusma": "Bedelsiz transfer, bedava demek değil. Basına yansıyan rakama göre Salah'a yıllık yaklaşık on yedi buçuk milyon euro ödenecek.",
-        "ck": [
-          "Euro banknotes",
-          "Football transfer money"
-        ],
-        "ara": [
-          "euro money",
-          "football"
-        ],
+        "konusma": "Salah'ı bedelsiz alan Trabzonspor'un ise, basına yansıyan rakama göre, ona yıllık yaklaşık on yedi buçuk milyon euro ödeyeceği konuşuluyor.",
         "fx": [
           {
             "tip": "kaynak",
@@ -1151,20 +1267,47 @@
             "deger": "~17,5 milyon €",
             "rozet": "İDDİA EDİLEN",
             "an": "basına",
-            "ofs": 0.1
+            "ofs": 0.1,
+            "y": 760
           }
+        ],
+        "ozel": [
+          "ozel/dortbuyuk_salah.jpg"
         ]
       },
       {
-        "konusma": "Diğer üç büyük de farklı değil. Galatasaray Leão'yu, Fenerbahçe Greenwood'u, Beşiktaş Trossard ve Vlahovic'i aldı. Dördü de futboldan zarar yazdı.",
-        "ck": [
-          "Rams Park stadium",
-          "Şükrü Saracoğlu Stadium",
-          "Beşiktaş Park stadium"
+        "konusma": "Galatasaray gelirde en büyük kulüp: yirmi milyar yedi yüz milyon lira. Ama basına yansıyan rakama göre dört büyüğün toplam yükümlülüğü yüz sekiz milyar lirayı aşıyor.",
+        "fx": [
+          {
+            "tip": "kaynak",
+            "yayin": "KAP bildirimleri (Haz 2025 - May 2026)",
+            "tarih": "",
+            "satir": "Galatasaray yıllık gelir",
+            "deger": "20,7 milyar ₺",
+            "rozet": "KESİN",
+            "an": "galatasaray",
+            "ofs": 0.0,
+            "y": 520,
+            "sure": 3.5
+          },
+          {
+            "tip": "kaynak",
+            "yayin": "basın haberleri",
+            "tarih": "",
+            "satir": "Dört büyüğün toplam yükümlülüğü",
+            "deger": "108+ milyar ₺",
+            "rozet": "İDDİA EDİLEN",
+            "an": "basına",
+            "ofs": 0.2,
+            "y": 520
+          }
         ],
-        "ara": [
-          "football stadium"
-        ],
+        "ozel": [
+          "ozel/dortbuyuk_gs_zincir.jpg"
+        ]
+      },
+      {
+        "konusma": "Dört kulüp de futboldan zarar ediyor. Bağımsız denetçiler bile kulüplerin sürekliliği konusunda şüphe belirtiyor.",
         "fx": [
           {
             "tip": "yazi",
@@ -1173,20 +1316,16 @@
               "FUTBOLDAN",
               "ZARARDA"
             ],
-            "an": "dördü",
-            "ofs": 0.0
+            "ofs": 0.1
           }
+        ],
+        "ara": [
+          "football stadium night",
+          "soccer ball"
         ]
       },
       {
-        "konusma": "Sence bu dört kulüpten hangisi en iyi yönetiliyor? Yorumlara yaz.",
-        "ck": [
-          "Football stadium Turkey",
-          "Süper Lig stadium"
-        ],
-        "ara": [
-          "soccer stadium"
-        ],
+        "konusma": "Sence gerçekten en zengin kulüp hangisi, parasını en iyi kim yönetiyor? Yorumlara yaz.",
         "fx": [
           {
             "tip": "yorum",
@@ -1197,12 +1336,15 @@
             "an": "sence",
             "ofs": -0.1
           }
+        ],
+        "ozel": [
+          "ozel/dortbuyuk_final.jpg"
         ]
       }
     ],
     "kanal": "finans",
     "format": "v2",
-    "muzik": "merak",
+    "muzik": "trap",
     "yapildi": false
   }
 ]
