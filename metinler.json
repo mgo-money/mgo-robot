@@ -3305,16 +3305,15 @@
     ],
     "kapak": {
       "satirlar": [
-        "İKİ KARDEŞ DÜNYANIN",
+        "İKİ KARDEŞ",
         "GÜMÜŞ PİYASASINI",
-        "NASIL ELE GEÇİRMEYE",
-        "ÇALIŞTI?"
+        "KUŞATMAK İSTEDİ"
       ],
       "foto": "ozel/gumus_01.jpg"
     },
     "sahneler": [
       {
-        "konusma": "İki kardeş dünyanın gümüş piyasasını nasıl ele geçirmeye çalıştı?",
+        "konusma": "İki Amerikalı kardeş dünyanın gümüş piyasasını kuşatmak istedi ve milyarlarca dolar kaybetti.",
         "ozel": [
           "ozel/gumus_01.jpg"
         ],
@@ -3324,8 +3323,7 @@
             "satirlar": [
               "İKİ KARDEŞ",
               "GÜMÜŞÜ",
-              "ELE GEÇİRMEYE",
-              "ÇALIŞTI"
+              "KUŞATMAK İSTEDİ"
             ],
             "ofs": 0.2,
             "boyut": 150
@@ -3529,10 +3527,9 @@
     ],
     "kapak": {
       "satirlar": [
-        "ROLEX NEDEN",
-        "İSTEDİĞİN SAATİ",
-        "HEMEN SATIN ALMANA",
-        "İZİN VERMİYOR?"
+        "PARAYI VERSEN",
+        "BİLE ROLEX",
+        "SATMIYOR"
       ],
       "foto": {
         "ck": "Rolex Submariner wristwatch"
@@ -3540,7 +3537,7 @@
     },
     "sahneler": [
       {
-        "konusma": "Rolex neden istediğin saati hemen satın almana izin vermiyor?",
+        "konusma": "Rolex, parayı versen bile istediğin saati çoğu zaman sana satmıyor.",
         "ck": [
           "Rolex watch",
           "Rolex Submariner"
@@ -3552,8 +3549,9 @@
           {
             "tip": "yazi",
             "satirlar": [
-              "ROLEX NEDEN",
-              "SATMIYOR?"
+              "PARAYI VERSEN",
+              "BİLE",
+              "SATMIYOR"
             ],
             "ofs": 0.2
           }
@@ -3705,8 +3703,8 @@
     "kapak": {
       "satirlar": [
         "COCA-COLA'NIN",
-        "GİZLİ TARİFİ NEDEN",
-        "BU KADAR MEŞHUR?"
+        "TARİFİNİ ÇOK AZ",
+        "KİŞİ BİLİYOR"
       ],
       "foto": {
         "ck": "Coca-Cola bottle"
@@ -3714,7 +3712,7 @@
     },
     "sahneler": [
       {
-        "konusma": "Coca-Cola'nın gizli tarifi neden bu kadar meşhur?",
+        "konusma": "Dünyanın en ünlü içeceğinin tarifini sadece çok az kişi biliyor.",
         "ck": [
           "Coca-Cola bottle",
           "Coca-Cola can"
@@ -3726,8 +3724,9 @@
           {
             "tip": "yazi",
             "satirlar": [
-              "COCA-COLA'NIN",
-              "GİZLİ TARİFİ"
+              "TARİFİNİ ÇOK",
+              "AZ KİŞİ",
+              "BİLİYOR"
             ],
             "ofs": 0.2
           }
@@ -3858,10 +3857,9 @@
     ],
     "kapak": {
       "satirlar": [
-        "NVIDIA NASIL",
-        "DÜNYANIN TEKNOLOJİ",
-        "DEVLERİNDEN BİRİ",
-        "OLDU?"
+        "OYUN KARTINDAN",
+        "DEVE DÖNÜŞTÜ",
+        "NVIDIA"
       ],
       "foto": {
         "ck": "Nvidia graphics card"
@@ -3869,7 +3867,7 @@
     },
     "sahneler": [
       {
-        "konusma": "NVIDIA nasıl dünyanın teknoloji devlerinden biri oldu?",
+        "konusma": "NVIDIA bir oyun kartı şirketiydi, bugün dünyanın en değerli şirketlerinden biri.",
         "ck": [
           "Nvidia GeForce graphics card",
           "graphics card"
@@ -3883,8 +3881,8 @@
             "tip": "yazi",
             "satirlar": [
               "NVIDIA",
-              "NASIL DEV",
-              "OLDU?"
+              "OYUN KARTINDAN",
+              "DEVE DÖNÜŞTÜ"
             ],
             "ofs": 0.2
           }
@@ -4044,9 +4042,8 @@
     "kapak": {
       "satirlar": [
         "TÜRKİYE'NİN HAVACILIK",
-        "DEVİ OLMAYA ADAYDI!",
-        "ATLASGLOBAL",
-        "NASIL BATTI?"
+        "DEVİ OLMAYA ADAYDI",
+        "UÇUŞLAR DURDU"
       ],
       "foto": {
         "ck": "Airbus A330 airplane"
@@ -4054,7 +4051,7 @@
     },
     "sahneler": [
       {
-        "konusma": "Türkiye'nin havacılık devi olmaya aday Atlasglobal nasıl battı?",
+        "konusma": "Atlasglobal Türkiye'nin havacılık devi olmaya adaydı ama uçuşlarını durdurmak zorunda kaldı.",
         "ck": [
           "Airbus A330 airplane",
           "airplane runway"
@@ -4068,7 +4065,8 @@
             "tip": "yazi",
             "satirlar": [
               "ATLASGLOBAL",
-              "NASIL BATTI?"
+              "UÇUŞLARI",
+              "DURDU"
             ],
             "ofs": 0.2
           }
