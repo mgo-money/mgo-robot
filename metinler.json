@@ -3156,7 +3156,7 @@
   },
   {
     "id": "bitcoin",
-    "baslik": "Bitcoin'i Yaratan Kişi Neden Ortadan Kayboldu? #shorts",
+    "baslik": "Bitcoin'i Yaratan Kişi Kim ve Neden Ortadan Kayboldu? #shorts",
     "aciklama": "Bitcoin'i yaratan Satoshi Nakamoto 2011'de son mesajını yazıp ortadan kayboldu. Kim olduğu hâlâ bilinmiyor.",
     "etiketler": [
       "bitcoin",
@@ -3167,14 +3167,14 @@
     "kapak": {
       "satirlar": [
         "BITCOIN'İ YARATAN",
-        "KİŞİ NEDEN",
+        "KİŞİ KİM VE NEDEN",
         "ORTADAN KAYBOLDU?"
       ],
       "foto": "ozel/bitcoin_01.jpg"
     },
     "sahneler": [
       {
-        "konusma": "Bitcoin'i yaratan kişi neden ortadan kayboldu?",
+        "konusma": "Bitcoin'i yaratan kişi kim ve neden ortadan kayboldu?",
         "ozel": [
           "ozel/bitcoin_01.jpg"
         ],
