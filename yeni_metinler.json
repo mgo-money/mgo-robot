@@ -1161,7 +1161,7 @@
         "fx": []
       },
       {
-        "konusma": "Önce geçen sezonun gelirlerine bakalım. Galatasaray yirmi milyar yedi yüz milyon lirayla açık ara önde. Fenerbahçe on üç buçuk milyar, Beşiktaş yedi milyar, Trabzonspor dört milyar lira gelir elde etti.",
+        "konusma": "Geçen sezon gelirde Galatasaray yirmi milyar yedi yüz milyon lirayla açık ara önde. Fenerbahçe on üç buçuk, Beşiktaş yedi, Trabzonspor dört milyar lira gelir elde etti.",
         "ozel": [
           "ozel/dortbuyuk_kapak.jpg"
         ],
@@ -1200,7 +1200,7 @@
         ]
       },
       {
-        "konusma": "Peki bilançolar ne diyor? Son üç ayda kâr şampiyonu Fenerbahçe oldu: bir milyar dört yüz otuz milyon lira!",
+        "konusma": "Son üç ayda kâr şampiyonu Fenerbahçe oldu: bir milyar dört yüz otuz milyon lira!",
         "ozel": [
           "ozel/dortbuyuk_fb_kar.jpg"
         ],
@@ -1258,7 +1258,7 @@
         ]
       },
       {
-        "konusma": "Ama bütün verilere birlikte bakınca en zengin kulüp Galatasaray: gelirde de, kulübün kendi sermayesinde de birinci. Yine de basına yansıyan rakama göre dört büyüğün toplam yükümlülüğü yüz sekiz milyar lirayı aşıyor.",
+        "konusma": "Bütün verilere bakınca en zengin kulüp Galatasaray: gelirde de, kulübün sermayesinde de birinci. Ama basına yansıyan rakama göre dört büyüğün toplam yükümlülüğü yüz sekiz milyar lirayı aşıyor.",
         "ozel": [
           "ozel/dortbuyuk_gs_zincir.jpg"
         ],
@@ -1285,24 +1285,6 @@
             "an": "basına",
             "ofs": 0.2,
             "y": 520
-          }
-        ]
-      },
-      {
-        "konusma": "Bağımsız denetçiler bile kulüplerin sürekliliği konusunda şüphe belirtiyor.",
-        "ozel": [
-          "ozel/dortbuyuk_kapak.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "DENETÇİLER",
-              "ŞÜPHE",
-              "BELİRTİYOR"
-            ],
-            "ofs": 0.0,
-            "an": "denetçiler"
           }
         ]
       },
