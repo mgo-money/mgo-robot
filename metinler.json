@@ -3191,9 +3191,6 @@
       },
       {
         "konusma": "Adı Satoshi Nakamoto. 2008'de Bitcoin'in raporunu yayınladı, 2009'da ilk Bitcoin'leri üretti.",
-        "ozel": [
-          "ozel/bitcoin_01.jpg"
-        ],
         "fx": [
           {
             "tip": "kisi",
@@ -3203,13 +3200,18 @@
             "an": "adı",
             "ofs": 0.1
           }
+        ],
+        "ck": [
+          "Bitcoin physical coin",
+          "Bitcoin logo"
+        ],
+        "ara": [
+          "bitcoin",
+          "blockchain"
         ]
       },
       {
         "konusma": "2011'de son mesajını yazdı: Başka şeylere geçtim. Bir daha ses çıkarmadı.",
-        "ozel": [
-          "ozel/bitcoin_01.jpg"
-        ],
         "fx": [
           {
             "tip": "balon",
@@ -3221,13 +3223,17 @@
             "an": "başka",
             "ofs": -0.1
           }
+        ],
+        "ck": [
+          "Computer code screen"
+        ],
+        "ara": [
+          "coding dark laptop",
+          "hacker typing"
         ]
       },
       {
         "konusma": "Ona ait olduğu düşünülen yaklaşık bir milyon yüz bin Bitcoin bugüne kadar hiç kıpırdamadı.",
-        "ozel": [
-          "ozel/bitcoin_01.jpg"
-        ],
         "fx": [
           {
             "tip": "kaynak",
@@ -3239,6 +3245,13 @@
             "an": "ona",
             "ofs": 0.1
           }
+        ],
+        "ck": [
+          "Bitcoin coins"
+        ],
+        "ara": [
+          "bitcoin",
+          "cryptocurrency"
         ]
       },
       {
