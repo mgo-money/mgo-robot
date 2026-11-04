@@ -1,0 +1,26 @@
+name: Pixabay test
+on:
+  workflow_dispatch:
+    inputs:
+      aramalar:
+        description: "aramalar (virgulle)"
+        required: true
+        default: "football,stadium,soccer,money,coins,trophy,soccer ball,football stadium"
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pillow imageio-ffmpeg numpy
+      - name: Olc
+        env:
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+        run: |
+          printf '%s' "$PIXABAY_KEY" > pixabay.txt
+          IFS=',' read -ra Q <<< "${{ github.event.inputs.aramalar }}"
+          python pix_test.py "${Q[@]}"
