@@ -96,6 +96,43 @@ def _satir_sigdir(d, metin, en, ust=200, alt=70):
     return f, d.textbbox((0, 0), metin, font=f, stroke_width=9)
 
 
+def serbest_video(R, aramalar, bu_videoda):
+    """Pixabay'dan hareketli video: finans suzgeci OLMADAN (stadyum, futbol, para...). Etiketler aramayla tam eslesmeli."""
+    anahtar = R.pixabay_anahtari()
+    if not anahtar:
+        return None
+    onbellek = os.path.join(R.GECICI_KLASOR, "pixabay")
+    os.makedirs(onbellek, exist_ok=True)
+    yasak = {"kid", "kids", "child", "children", "baby", "toddler", "girl", "boy"}
+    for q in aramalar:
+        hl = [h for h in R._pixabay_ara("video", q, anahtar)
+              if R.etiket_uyar(q, h.get("tags", "")) and h["id"] not in R._KOTU_VIDEOLAR and h["id"] not in bu_videoda
+              and not ({t.strip() for t in h.get("tags", "").lower().replace(",", " ").split()} & yasak)]
+        hl.sort(key=lambda h: -(h.get("downloads", 0) + 20 * h.get("likes", 0)))
+        for h in hl[:6]:
+            secim = None
+            for boy in ("large", "medium", "small"):
+                v = (h.get("videos") or {}).get(boy) or {}
+                if v.get("url") and 0 < v.get("size", 0) < 40_000_000:
+                    secim = v
+                    break
+            if not secim:
+                continue
+            yol = os.path.join(onbellek, f"{h['id']}.mp4")
+            try:
+                if not R._indir(secim["url"], yol):
+                    continue
+                pk = R.video_parlakligi(yol)
+                if pk is not None and pk < R.EN_AZ_PARLAKLIK:
+                    R._KOTU_VIDEOLAR.add(h["id"])
+                    continue
+                bu_videoda.add(h["id"])
+                return yol
+            except Exception as ex:
+                R.mesaj(f"   serbest video hatasi {h['id']}: {str(ex)[:80]}")
+    return None
+
+
 def kapak_ciz(R, metin, gecici):
     G, Y = R.G, R.Y
     ayar = metin.get("kapak") or {}
@@ -120,13 +157,16 @@ def kapak_ciz(R, metin, gecici):
             f = f.resize((int(f.width * o) + 1, int(f.height * o) + 1))
             x, y = (f.width - G) // 2, (f.height - Y) // 2
             f = f.crop((x, y, x + G, y + Y)).convert("RGBA")
-            k = Image.blend(f, Image.new("RGBA", (G, Y), zemin), 0.5)
+            k = Image.blend(f, Image.new("RGBA", (G, Y), zemin), float(ayar.get("karisim", 0.5)))
         except Exception as e:
             mesaj(f"   kapak foto hatasi: {e}")
     gr = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
     gd = ImageDraw.Draw(gr)
     for i in range(Y):
-        a = int(150 * max(0, (i - Y * 0.45) / (Y * 0.55)) + 90 * max(0, 1 - i / (Y * 0.3)))
+        if ayar.get("yazi_y") is not None:      # yazi ustte, alttaki gorsel (armalar) acik kalsin
+            a = int(150 * max(0, 1 - i / (Y * 0.34)))
+        else:
+            a = int(150 * max(0, (i - Y * 0.45) / (Y * 0.55)) + 90 * max(0, 1 - i / (Y * 0.3)))
         gd.line([(0, i), (G, i)], fill=(5, 8, 20, min(255, a)))
     k.alpha_composite(gr)
     d = ImageDraw.Draw(k)
@@ -134,7 +174,7 @@ def kapak_ciz(R, metin, gecici):
     olcu = [_satir_sigdir(d, s, 940) for s in satirlar]
     bosluk = 44
     yuk = sum(bb[3] - bb[1] for _, bb in olcu) + bosluk * (len(olcu) - 1)
-    y0 = 1010 - yuk // 2 + 40
+    y0 = int(ayar["yazi_y"]) if ayar.get("yazi_y") is not None else 1010 - yuk // 2 + 40
     renkler = [E.YAZI, E.ALTIN, E.YAZI, E.ALTIN]
     for i, (s, (f, bb)) in enumerate(zip(satirlar, olcu)):
         h = bb[3] - bb[1]
@@ -313,7 +353,7 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
     parca_yollari, parca_sureleri = [], []
     for i, s in enumerate(sahneler):
         sure = sureler[i]
-        n = 2 if sure > 7.0 else 1
+        n = 2 if (sure > 7.0 or (s.get("hv") and sure > 4.5)) else 1
         adaylar = []
         for o in s.get("ozel", []):
             k = R.ozel_klip(o, sure / n, len(adaylar))
@@ -327,6 +367,10 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
                 kp = os.path.join(gecici, f"cm_{i}_{len(adaylar)}.mp4")
                 if R.foto_klibi_yap(foto, sure / n + 0.4, kp, len(adaylar) + i):
                     adaylar.append(kp)
+        if len(adaylar) < n and s.get("hv"):
+            kp = serbest_video(R, s["hv"], bu_videoda)
+            if kp:
+                adaylar.append(kp)
         if len(adaylar) < n and s.get("ara") and R.pixabay_anahtari():
             try:
                 kp = R.arka_plan_bul_liste(s["ara"], sure / n, bu_videoda)

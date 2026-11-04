@@ -1048,7 +1048,7 @@
   },
   {
     "id": "dortbuyuk",
-    "baslik": "Dört Büyükten En Zengin Kulüp Belli Oldu, Kâr Şampiyonu Başkası! #shorts",
+    "baslik": "En Zengin Kulüp Hangisi? Dört Büyüğün Bilançosu Şaşırttı! #shorts",
     "aciklama": "Beşiktaş, Fenerbahçe, Galatasaray ve Trabzonspor'un bilançoları: en zengin kulüp kim, kâr şampiyonu kim? Sence en iyi yönetilen kulüp hangisi?",
     "etiketler": [
       "galatasaray",
@@ -1062,12 +1062,31 @@
     "kapak": {
       "satirlar": [
         "EN ZENGİN KULÜP",
-        "BELLİ OLDU",
-        "KÂR ŞAMPİYONU BAŞKA"
+        "HANGİSİ?"
       ],
-      "foto": "ozel/dortbuyuk_kapak.jpg"
+      "foto": "ozel/dortbuyuk_kapak.jpg",
+      "karisim": 0.0,
+      "yazi_y": 150
     },
     "sahneler": [
+      {
+        "konusma": "Süper Lig'in dört büyüğü yaz transfer döneminde yıldız yağdırdı:",
+        "ozel": [
+          "ozel/dortbuyuk_kapak.jpg"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "YAZ TRANSFERİ",
+              "YILDIZ YAĞDIRDI"
+            ],
+            "ofs": 0.3,
+            "boyut": 110,
+            "y": 520
+          }
+        ]
+      },
       {
         "konusma": "Vlahovic,",
         "ozel": [
@@ -1137,7 +1156,7 @@
         ]
       },
       {
-        "konusma": "Salah... Süper Lig'in dört büyüğü yaz transfer döneminde yıldız yağdırdı.",
+        "konusma": "Salah. Ama bu parayı kim çıkarabilir?",
         "ozel": [
           "ozel/dortbuyuk_salah.jpg"
         ],
@@ -1152,13 +1171,6 @@
             "y": 900
           }
         ]
-      },
-      {
-        "konusma": "Ama bu parayı kim çıkarabilir?",
-        "ozel": [
-          "ozel/dortbuyuk_final.jpg"
-        ],
-        "fx": []
       },
       {
         "konusma": "Geçen sezon gelirde Galatasaray yirmi milyar yedi yüz milyon lirayla açık ara önde. Fenerbahçe on üç buçuk, Beşiktaş yedi, Trabzonspor dört milyar lira gelir elde etti.",
@@ -1179,6 +1191,10 @@
             "boyut": 84,
             "y": 470
           }
+        ],
+        "hv": [
+          "stadium",
+          "football"
         ]
       },
       {
@@ -1197,6 +1213,10 @@
             "ofs": 0.0,
             "an": "dördü"
           }
+        ],
+        "hv": [
+          "soccer",
+          "stadium"
         ]
       },
       {
@@ -1216,6 +1236,10 @@
             "ofs": 0.1,
             "y": 760
           }
+        ],
+        "hv": [
+          "stadium",
+          "football"
         ]
       },
       {
@@ -1236,6 +1260,10 @@
             "boyut": 88,
             "y": 460
           }
+        ],
+        "hv": [
+          "soccer",
+          "football"
         ]
       },
       {
@@ -1255,6 +1283,10 @@
             "ofs": 0.1,
             "y": 760
           }
+        ],
+        "hv": [
+          "money",
+          "coins"
         ]
       },
       {
@@ -1286,6 +1318,10 @@
             "ofs": 0.2,
             "y": 520
           }
+        ],
+        "hv": [
+          "coins",
+          "money"
         ]
       },
       {
