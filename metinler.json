@@ -3516,6 +3516,307 @@
     "yapildi": false
   },
   {
+    "id": "dortbuyuk",
+    "baslik": "En Zengin Kulüp Hangisi? Dört Büyüğün Bilançosu Şaşırttı! #shorts",
+    "aciklama": "Beşiktaş, Fenerbahçe, Galatasaray ve Trabzonspor'un bilançoları: en zengin kulüp kim, kâr şampiyonu kim? Sence en iyi yönetilen kulüp hangisi?",
+    "etiketler": [
+      "galatasaray",
+      "fenerbahçe",
+      "beşiktaş",
+      "trabzonspor",
+      "salah",
+      "finans",
+      "bilanço"
+    ],
+    "kapak": {
+      "satirlar": [
+        "EN ZENGİN KULÜP",
+        "HANGİSİ?"
+      ],
+      "foto": "ozel/dortbuyuk_kapak.jpg",
+      "karisim": 0.0,
+      "yazi_y": 150
+    },
+    "sahneler": [
+      {
+        "konusma": "Süper Lig'in dört büyüğü yaz transfer döneminde yıldız yağdırdı:",
+        "ozel": [
+          "ozel/dortbuyuk_kapak.jpg"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "YAZ TRANSFERİ",
+              "YILDIZ YAĞDIRDI"
+            ],
+            "ofs": 0.3,
+            "boyut": 110,
+            "y": 520
+          }
+        ]
+      },
+      {
+        "konusma": "Vlahovic,",
+        "ozel": [
+          "ozel/dortbuyuk_vlahovic.jpg"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "VLAHOVIC"
+            ],
+            "ofs": 0.0,
+            "boyut": 150,
+            "y": 900
+          }
+        ]
+      },
+      {
+        "konusma": "Greenwood,",
+        "ozel": [
+          "ozel/dortbuyuk_greenwood.jpg"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "GREENWOOD"
+            ],
+            "ofs": 0.0,
+            "boyut": 130,
+            "y": 900
+          }
+        ]
+      },
+      {
+        "konusma": "Leão,",
+        "ozel": [
+          "ozel/dortbuyuk_leao.jpg"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "LEÃO"
+            ],
+            "ofs": 0.0,
+            "boyut": 160,
+            "y": 900
+          }
+        ]
+      },
+      {
+        "konusma": "Osimhen,",
+        "ozel": [
+          "ozel/dortbuyuk_osimhen.jpg"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "OSIMHEN"
+            ],
+            "ofs": 0.0,
+            "boyut": 140,
+            "y": 900
+          }
+        ]
+      },
+      {
+        "konusma": "Salah. Ama bu parayı kim çıkarabilir?",
+        "ozel": [
+          "ozel/dortbuyuk_salah.jpg"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "SALAH"
+            ],
+            "ofs": 0.0,
+            "boyut": 170,
+            "y": 900
+          }
+        ]
+      },
+      {
+        "konusma": "Geçen sezon gelirde Galatasaray yirmi milyar yedi yüz milyon lirayla açık ara önde. Fenerbahçe on üç buçuk, Beşiktaş yedi, Trabzonspor dört milyar lira gelir elde etti.",
+        "ozel": [
+          "ozel/dortbuyuk_kapak.jpg"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "GS 20,7 MİLYAR ₺",
+              "FB 13,6 MİLYAR ₺",
+              "BJK 7 MİLYAR ₺",
+              "TS 4,1 MİLYAR ₺"
+            ],
+            "ofs": 0.2,
+            "an": "geçen",
+            "boyut": 84,
+            "y": 470
+          }
+        ],
+        "hv": [
+          "stadium",
+          "football"
+        ]
+      },
+      {
+        "konusma": "Ama gelir, zengin olmak demek değil. Dördü de asıl işinden, yani futboldan zarar etti.",
+        "ozel": [
+          "ozel/dortbuyuk_puan.jpg"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "DÖRDÜ DE",
+              "FUTBOLDAN",
+              "ZARARDA"
+            ],
+            "ofs": 0.0,
+            "an": "dördü"
+          }
+        ],
+        "hv": [
+          "soccer",
+          "stadium"
+        ]
+      },
+      {
+        "konusma": "Son üç ayda kâr şampiyonu Fenerbahçe oldu: bir milyar dört yüz otuz milyon lira!",
+        "ozel": [
+          "ozel/dortbuyuk_fb_kar.jpg"
+        ],
+        "fx": [
+          {
+            "tip": "kaynak",
+            "yayin": "KAP bildirimleri (Haz-Ağu 2026)",
+            "tarih": "",
+            "satir": "Fenerbahçe net dönem kârı",
+            "deger": "1,43 milyar ₺",
+            "rozet": "KESİN",
+            "an": "kâr",
+            "ofs": 0.1,
+            "y": 760
+          }
+        ],
+        "hv": [
+          "stadium",
+          "football"
+        ]
+      },
+      {
+        "konusma": "Beşiktaş bir milyar lirayı aşkın zarar yazdı. Galatasaray yüz on altı milyon, Trabzonspor sekiz yüz yetmiş milyon lira kâr etti.",
+        "ozel": [
+          "ozel/dortbuyuk_vlahovic.jpg"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "BEŞİKTAŞ -1 MİLYAR",
+              "GS +116 MİLYON",
+              "TS +871 MİLYON"
+            ],
+            "ofs": 0.0,
+            "an": "beşiktaş",
+            "boyut": 88,
+            "y": 460
+          }
+        ],
+        "hv": [
+          "soccer",
+          "football"
+        ]
+      },
+      {
+        "konusma": "Salah'ı bedelsiz alan Trabzonspor'un ise, basına yansıyan rakama göre, ona yıllık yaklaşık on yedi buçuk milyon euro ödeyeceği konuşuluyor.",
+        "ozel": [
+          "ozel/dortbuyuk_salah.jpg"
+        ],
+        "fx": [
+          {
+            "tip": "kaynak",
+            "yayin": "basın haberleri",
+            "tarih": "",
+            "satir": "Salah'ın yıllık ücreti",
+            "deger": "~17,5 milyon €",
+            "rozet": "İDDİA EDİLEN",
+            "an": "basına",
+            "ofs": 0.1,
+            "y": 760
+          }
+        ],
+        "hv": [
+          "money",
+          "coins"
+        ]
+      },
+      {
+        "konusma": "Bütün verilere bakınca en zengin kulüp Galatasaray: gelirde de, kulübün sermayesinde de birinci. Ama basına yansıyan rakama göre dört büyüğün toplam yükümlülüğü yüz sekiz milyar lirayı aşıyor.",
+        "ozel": [
+          "ozel/dortbuyuk_gs_zincir.jpg"
+        ],
+        "fx": [
+          {
+            "tip": "kaynak",
+            "yayin": "KAP bildirimleri (Haz 2025 - May 2026)",
+            "tarih": "",
+            "satir": "Galatasaray özkaynağı (en yüksek)",
+            "deger": "17 milyar ₺",
+            "rozet": "KESİN",
+            "an": "galatasaray",
+            "ofs": 0.0,
+            "y": 520,
+            "sure": 3.5
+          },
+          {
+            "tip": "kaynak",
+            "yayin": "basın haberleri",
+            "tarih": "",
+            "satir": "Dört büyüğün toplam yükümlülüğü",
+            "deger": "108+ milyar ₺",
+            "rozet": "İDDİA EDİLEN",
+            "an": "basına",
+            "ofs": 0.2,
+            "y": 520
+          }
+        ],
+        "hv": [
+          "coins",
+          "money"
+        ]
+      },
+      {
+        "konusma": "Sence Galatasaray gerçekten en zengin kulüp mü, yoksa başka bir kulüp bu unvanı hak ediyor? Yorumlara yaz.",
+        "ozel": [
+          "ozel/dortbuyuk_final.jpg"
+        ],
+        "fx": [
+          {
+            "tip": "yorum",
+            "satirlar": [
+              "GALATASARAY",
+              "EN ZENGİN Mİ?"
+            ],
+            "an": "sence",
+            "ofs": -0.1
+          }
+        ]
+      }
+    ],
+    "kanal": "finans",
+    "format": "v2",
+    "muzik": "trap",
+    "yapildi": false
+  },
+  {
     "id": "rolex",
     "baslik": "Rolex Neden İstediğin Saati Hemen Satın Almana İzin Vermiyor? #shorts",
     "aciklama": "Rolex'te tek bir bekleme listesi yok. Her yetkili bayi kime satacağına kendisi karar veriyor. Bu da talebi artırıyor.",
