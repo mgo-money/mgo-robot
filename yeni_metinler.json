@@ -352,167 +352,174 @@
   },
   {
     "id": "rolex",
-    "baslik": "Rolex Neden İstediğin Saati Hemen Satın Almana İzin Vermiyor? #shorts",
-    "aciklama": "Rolex'te tek bir bekleme listesi yok. Her yetkili bayi kime satacağına kendisi karar veriyor. Bu da talebi artırıyor.",
+    "baslik": "Rolex'in Akılalmaz Para Kazanma Sırrı #shorts",
+    "aciklama": "Rolex neden istediğin saati çoğu zaman satmıyor? Her bayi kendi listesini tutuyor ve saati kime satacağına kendisi karar veriyor. Sence Rolex bu parayı hak ediyor mu?",
     "etiketler": [
       "rolex",
       "lüks",
+      "saat",
       "bekleme listesi",
-      "saat"
+      "finans"
     ],
     "kapak": {
       "satirlar": [
-        "ROLEX NEDEN",
-        "İSTEDİĞİN SAATİ",
-        "HEMEN SATIN ALMANA",
-        "İZİN VERMİYOR?"
+        "PARAYI VERSEN",
+        "BİLE SATMIYOR"
       ],
-      "foto": {
-        "ck": "Rolex Submariner wristwatch"
-      }
+      "foto": "ozel/rolex_01.jpg",
+      "karisim": 0.0,
+      "yazi_y": 150
     },
     "sahneler": [
       {
-        "konusma": "Rolex neden istediğin saati hemen satın almana izin vermiyor?",
-        "ck": [
-          "Rolex watch",
-          "Rolex Submariner"
-        ],
-        "ara": [
-          "luxury watch"
+        "konusma": "Rolex, parayı versen bile istediğin saati çoğu zaman sana satmıyor.",
+        "ozel": [
+          "ozel/rolex_01.jpg"
         ],
         "fx": [
           {
             "tip": "yazi",
             "satirlar": [
-              "ROLEX NEDEN",
-              "SATMIYOR?"
+              "PARAYI VERSEN",
+              "BİLE SATMIYOR"
             ],
-            "ofs": 0.2
+            "ofs": 0.1,
+            "boyut": 110,
+            "y": 480
           }
         ]
       },
       {
-        "konusma": "Çünkü tek bir bekleme listesi yok.",
-        "ck": [
-          "Rolex Daytona",
-          "Rolex Datejust"
+        "konusma": "Dünyanın en ünlü saat markası, aslında zamanı göstermekten çok daha fazlasını satıyor. Peki nasıl?",
+        "ozel": [
+          "ozel/rolex_02.jpg"
         ],
-        "ara": [
-          "luxury watch close up"
+        "hv": [
+          "watch",
+          "luxury"
+        ]
+      },
+      {
+        "konusma": "Rolex, saatlerini seri üretim ucuz ürünler gibi pazarlamıyor. Marka algısını, işçiliğini ve prestijini yıllarca inşa etti.",
+        "ozel": [
+          "ozel/rolex_04.jpg"
         ],
         "fx": [
           {
             "tip": "yazi",
             "satirlar": [
-              "TEK LİSTE",
-              "YOK"
+              "MARKA ALGISI",
+              "İŞÇİLİK · PRESTİJ"
             ],
-            "ofs": 0.1
+            "ofs": 0.2,
+            "boyut": 90,
+            "y": 520
           }
+        ],
+        "hv": [
+          "jewelry",
+          "watch"
         ]
       },
       {
-        "konusma": "Her yetkili bayi kendi listesini tutar ve saati kime satacağına kendisi karar verir.",
-        "ck": [
-          "Rolex boutique",
-          "Rolex store"
-        ],
-        "ara": [
-          "watch store"
+        "konusma": "Hatta popüler modellerini mağazadan almak kolay değil. Her yetkili bayi kendi listesini tutuyor ve saati kime satacağına kendisi karar veriyor.",
+        "ozel": [
+          "ozel/rolex_01.jpg"
         ],
         "fx": [
           {
             "tip": "yazi",
             "satirlar": [
               "HER BAYİ",
-              "KENDİ KARARINI",
-              "VERİR"
+              "KENDİ LİSTESİNİ TUTUYOR"
             ],
-            "ofs": 0.1,
-            "boyut": 140
+            "ofs": 0.2,
+            "boyut": 90,
+            "y": 520
           }
+        ],
+        "hv": [
+          "luxury",
+          "shopping"
         ]
       },
       {
-        "konusma": "Şöyle düşün: mağazada ürün var ama herkese satılmıyor.",
-        "ck": [
-          "Rolex GMT-Master",
-          "Rolex Oyster"
-        ],
-        "ara": [
-          "luxury shop"
-        ],
-        "fx": [
-          {
-            "tip": "balon",
-            "satirlar": [
-              "Ürün var",
-              "ama herkese",
-              "satılmıyor"
-            ],
-            "an": "şöyle",
-            "ofs": -0.05
-          }
-        ]
-      },
-      {
-        "konusma": "Beklettikçe saat daha değerli görünüyor.",
-        "ck": [
-          "Rolex Explorer",
-          "Rolex wristwatch"
-        ],
-        "ara": [
-          "watch"
+        "konusma": "İnsanlar aylarca, hatta yıllarca bekleyebiliyor.",
+        "ozel": [
+          "ozel/rolex_03.jpg"
         ],
         "fx": [
           {
             "tip": "yazi",
             "satirlar": [
-              "BEKLETTİKÇE",
-              "DEĞERLİ GÖRÜNÜR"
+              "AYLARCA,",
+              "HATTA YILLARCA"
             ],
-            "ofs": 0.1
+            "ofs": 0.2,
+            "boyut": 100,
+            "y": 520
           }
+        ],
+        "hv": [
+          "clock",
+          "watch"
         ]
       },
       {
-        "konusma": "Bazı modeller ikinci elde etiket fiyatının iki katına satılıyor.",
-        "ck": [
-          "Rolex Yacht-Master",
-          "Rolex Sea-Dweller"
-        ],
-        "ara": [
-          "watch"
+        "konusma": "İşin ilginç tarafı şu: Bazı modeller ikinci elde sıfır fiyatından bile pahalıya satılıyor.",
+        "ozel": [
+          "ozel/rolex_05.jpg"
         ],
         "fx": [
           {
-            "tip": "kaynak",
-            "yayin": "gri piyasa fiyat listeleri",
-            "tarih": "",
-            "satir": "İkinci el fiyat / etiket fiyatı",
-            "deger": "~2 KAT",
-            "rozet": "İDDİA EDİLEN",
-            "an": "bazı",
-            "ofs": 0.1
+            "tip": "yazi",
+            "satirlar": [
+              "İKİNCİ EL",
+              "SIFIRDAN PAHALI"
+            ],
+            "ofs": 0.2,
+            "boyut": 100,
+            "y": 520
           }
+        ],
+        "hv": [
+          "money",
+          "coins"
         ]
       },
       {
-        "konusma": "Sence bu ihtiyaç mı, strateji mi? Yorumlara yaz.",
-        "ck": [
-          "Rolex logo",
-          "Rolex crown"
+        "konusma": "Yani Rolex sadece saat üretmedi. Bir saati statü sembolüne dönüştürdü.",
+        "ozel": [
+          "ozel/rolex_03.jpg"
         ],
-        "ara": [
-          "luxury watch"
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "STATÜ",
+              "SEMBOLÜ"
+            ],
+            "ofs": 0.2,
+            "boyut": 120,
+            "y": 520
+          }
+        ],
+        "hv": [
+          "luxury",
+          "city"
+        ]
+      },
+      {
+        "konusma": "Sence Rolex gerçekten bu parayı hak ediyor mu, yoksa insanlar bileklerinde bir servet taşımak mı istiyor? Yorumlara yaz.",
+        "ozel": [
+          "ozel/rolex_02.jpg"
         ],
         "fx": [
           {
             "tip": "yorum",
             "satirlar": [
-              "İHTİYAÇ MI",
-              "STRATEJİ Mİ?"
+              "ROLEX",
+              "HAK EDİYOR MU?"
             ],
             "an": "sence",
             "ofs": -0.1
