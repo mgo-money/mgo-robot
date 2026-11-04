@@ -1339,5 +1339,258 @@
     "format": "v2",
     "muzik": "trap",
     "yapildi": false
+  },
+  {
+    "id": "youtuber",
+    "baslik": "Türkiye'nin En Çok Kazanan YouTuber'ı Kim? Enes Batur Bile Değil! #shorts",
+    "aciklama": "Enes Batur'un 6 milyon lira iddiası, Beter Böcük'ün 52 milyon abonesi ve tahmini reklam gelirleri. Sence Türkiye'nin en zengin YouTuber'ı kim?",
+    "etiketler": [
+      "youtuber",
+      "enes batur",
+      "beter böcük",
+      "ruhi çenet",
+      "czn burak",
+      "finans"
+    ],
+    "kapak": {
+      "satirlar": [
+        "EN ÇOK KAZANAN",
+        "YOUTUBER KİM?"
+      ],
+      "foto": "ozel/yt_kapak.jpg",
+      "karisim": 0.0,
+      "yazi_y": 1380,
+      "alt": true
+    },
+    "sahneler": [
+      {
+        "konusma": "Enes Batur bir günde 6 milyon lira kazandı diye konuşuldu. Ama Türkiye'nin asıl YouTube kralı o bile değil!",
+        "ozel": [
+          "ozel/yt_01.jpg"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "BİR GÜNDE",
+              "6 MİLYON ₺ İDDİASI"
+            ],
+            "ofs": 0.1,
+            "boyut": 100,
+            "y": 330
+          }
+        ],
+        "hv": [
+          "money"
+        ]
+      },
+      {
+        "konusma": "Üç yıl aradan sonra yayınladığı video ilk 24 saatte tam 10 milyon izlendi.",
+        "ozel": [
+          "ozel/yt_02.jpg"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "İLK 24 SAATTE",
+              "10 MİLYON İZLENME"
+            ],
+            "ofs": 0.2,
+            "boyut": 96,
+            "y": 330
+          }
+        ]
+      },
+      {
+        "konusma": "Haberler hemen yetişti: 2 milyon lira reklamdan, 1,5 milyon lira bağıştan, 2,5 milyon lira sponsorluktan, toplam 6 milyon lira kazandığı iddia edildi.",
+        "ozel": [
+          "ozel/yt_01.jpg"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "İDDİA EDİLEN",
+              "6 MİLYON ₺"
+            ],
+            "ofs": 0.2,
+            "boyut": 110,
+            "y": 330
+          }
+        ],
+        "hv": [
+          "money",
+          "coins"
+        ]
+      },
+      {
+        "konusma": "Enes Batur ise \"Tabii ki doğru değil\" dedi ve bağıştan eline geçen paranın sadece 81 bin 193 lira olduğunu açıkladı!",
+        "ozel": [
+          "ozel/yt_02.jpg"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "\"TABİİ Kİ",
+              "DOĞRU DEĞİL\""
+            ],
+            "ofs": 0.2,
+            "boyut": 110,
+            "y": 330
+          }
+        ]
+      },
+      {
+        "konusma": "Peki o zaman Türkiye'nin gerçek YouTube kralı kim?",
+        "ozel": [
+          "ozel/yt_kapak.jpg"
+        ],
+        "hv": [
+          "money"
+        ]
+      },
+      {
+        "konusma": "Orkun Işıtmak, 12,8 milyon aboneyle büyük prodüksiyonlarda zirveyi bırakmıyor.",
+        "ozel": [
+          "ozel/yt_03.jpg"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "ORKUN IŞITMAK",
+              "12,8 MİLYON ABONE"
+            ],
+            "ofs": 0.2,
+            "boyut": 92,
+            "y": 330
+          }
+        ],
+        "hv": [
+          "camera"
+        ]
+      },
+      {
+        "konusma": "Ruhi Çenet belgeselleriyle farklı ülkelerde milyonlara ulaşıyor, kanalları toplam 25 milyon aboneyi geçiyor.",
+        "ozel": [
+          "ozel/yt_04.jpg"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "RUHİ ÇENET",
+              "25+ MİLYON ABONE"
+            ],
+            "ofs": 0.2,
+            "boyut": 92,
+            "y": 330
+          }
+        ],
+        "hv": [
+          "ocean",
+          "iceberg"
+        ]
+      },
+      {
+        "konusma": "CZN Burak ve Enes Batur ise 17 milyon abonenin üstünde, kafa kafaya gidiyor. Tahmini aylık reklam gelirleri ise bu iki isimde on binlerce dolar seviyesinde.",
+        "ozel": [
+          "ozel/yt_05.jpg"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "17+ MİLYON ABONE",
+              "KAFA KAFAYA"
+            ],
+            "ofs": 0.2,
+            "boyut": 92,
+            "y": 330
+          }
+        ]
+      },
+      {
+        "konusma": "Ama listenin zirvesinde şaşırtıcı bir isim var: Beter Böcük! 52 milyondan fazla abone, 16,8 milyar izlenme!",
+        "ozel": [
+          "ozel/yt_06.jpg"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "BETER BÖCÜK",
+              "52+ MİLYON ABONE"
+            ],
+            "ofs": 0.2,
+            "boyut": 96,
+            "y": 330
+          }
+        ]
+      },
+      {
+        "konusma": "Tahmini aylık reklam geliri yaklaşık 638 bin dolar. Yani rakiplerinin onlarca katı!",
+        "ozel": [
+          "ozel/yt_07.jpg"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "~638 BİN $",
+              "TAHMİNİ AYLIK GELİR"
+            ],
+            "ofs": 0.2,
+            "boyut": 100,
+            "y": 700
+          }
+        ],
+        "hv": [
+          "money"
+        ]
+      },
+      {
+        "konusma": "Şu an görünen tabloya göre Türkiye'nin hem en büyük hem de en çok kazanan YouTube kanalı Beter Böcük. Ama YouTube kimsenin gerçek kazancını açıklamıyor, bu yüzden bunlar tahmini rakamlar.",
+        "ozel": [
+          "ozel/yt_06.jpg"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "EN BÜYÜK VE",
+              "EN ÇOK KAZANAN",
+              "(TAHMİNİ)"
+            ],
+            "ofs": 0.2,
+            "boyut": 84,
+            "y": 330
+          }
+        ]
+      },
+      {
+        "konusma": "Sence Türkiye'nin gerçekten en zengin YouTuber'ı kim? Yorumlara yaz.",
+        "ozel": [
+          "ozel/yt_kapak.jpg"
+        ],
+        "fx": [
+          {
+            "tip": "yorum",
+            "satirlar": [
+              "EN ZENGİN",
+              "YOUTUBER KİM?"
+            ],
+            "an": "sence",
+            "ofs": -0.1
+          }
+        ]
+      }
+    ],
+    "kanal": "finans",
+    "format": "v2",
+    "muzik": "trap",
+    "yapildi": false
   }
 ]

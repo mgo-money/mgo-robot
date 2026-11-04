@@ -163,7 +163,9 @@ def kapak_ciz(R, metin, gecici):
     gr = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
     gd = ImageDraw.Draw(gr)
     for i in range(Y):
-        if ayar.get("yazi_y") is not None:      # yazi ustte, alttaki gorsel (armalar) acik kalsin
+        if ayar.get("alt"):                     # yazi altta, ust kisimdaki yuzler acik kalsin
+            a = int(190 * max(0, (i - Y * 0.60) / (Y * 0.40)))
+        elif ayar.get("yazi_y") is not None:      # yazi ustte, alttaki gorsel (armalar) acik kalsin
             a = int(150 * max(0, 1 - i / (Y * 0.34)))
         else:
             a = int(150 * max(0, (i - Y * 0.45) / (Y * 0.55)) + 90 * max(0, 1 - i / (Y * 0.3)))
