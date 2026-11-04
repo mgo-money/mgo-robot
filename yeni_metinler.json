@@ -385,7 +385,7 @@
             ],
             "ofs": 0.1,
             "boyut": 110,
-            "y": 480
+            "y": 900
           }
         ]
       },
@@ -395,8 +395,7 @@
           "ozel/rolex_02.jpg"
         ],
         "hv": [
-          "watch",
-          "luxury"
+          "watch"
         ]
       },
       {
@@ -417,8 +416,8 @@
           }
         ],
         "hv": [
-          "jewelry",
-          "watch"
+          "watch",
+          "clock"
         ]
       },
       {
@@ -435,12 +434,12 @@
             ],
             "ofs": 0.2,
             "boyut": 90,
-            "y": 520
+            "y": 900
           }
         ],
         "hv": [
-          "luxury",
-          "shopping"
+          "watch",
+          "clock"
         ]
       },
       {
@@ -505,8 +504,8 @@
           }
         ],
         "hv": [
-          "luxury",
-          "city"
+          "watch",
+          "money"
         ]
       },
       {
