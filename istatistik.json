@@ -1,5 +1,5 @@
 {
-  "tarih": "2026-11-03",
+  "tarih": "2026-11-04",
   "videolar": [
     {
       "platform": "youtube",
@@ -97,7 +97,7 @@
       "id": "T4-0GVSUCfM",
       "baslik": "Gelir Kapısı #2: Yüzünü Göstermeden YouTube'dan Dolar Kazan #shorts",
       "yayin": "2026-10-19",
-      "izlenme": 1027,
+      "izlenme": 1029,
       "begeni": 6,
       "yorum": 0,
       "saniye": 28,
@@ -142,7 +142,7 @@
       "id": "JyV9lu7EhUQ",
       "baslik": "Kredi Kartında Sadece Asgariyi Ödersen Ne Olur? #shorts",
       "yayin": "2026-10-22",
-      "izlenme": 1299,
+      "izlenme": 1300,
       "begeni": 12,
       "yorum": 0,
       "saniye": 28,
@@ -178,7 +178,7 @@
       "saniye": 31,
       "yayin_saat": "2026-10-24T15:00:04Z",
       "ort_izleme_sn": 18,
-      "izlenme_yuzde": 59.4,
+      "izlenme_yuzde": 59.1,
       "kazandirilan_abone": 2
     },
     {
@@ -193,7 +193,7 @@
       "saniye": 28,
       "yayin_saat": "2026-10-25T15:13:06Z",
       "ort_izleme_sn": 24,
-      "izlenme_yuzde": 86.5,
+      "izlenme_yuzde": 86.4,
       "kazandirilan_abone": 1
     },
     {
@@ -202,7 +202,7 @@
       "id": "PjZqfrgaI_8",
       "baslik": "Yastık Altındaki Paranı Enflasyon Nasıl Çalıyor? #shorts",
       "yayin": "2026-10-26",
-      "izlenme": 1216,
+      "izlenme": 1218,
       "begeni": 14,
       "yorum": 0,
       "saniye": 31,
@@ -217,7 +217,7 @@
       "id": "WIXRhdZMqjY",
       "baslik": "Merkez Bankası Faiz İndirdi, Peki Şimdi Ne Olacak? #shorts",
       "yayin": "2026-10-27",
-      "izlenme": 1272,
+      "izlenme": 1273,
       "begeni": 14,
       "yorum": 2,
       "saniye": 33,
@@ -232,7 +232,7 @@
       "id": "RXKT8w0vZZ0",
       "baslik": "Herkes Parasını Aynı Gün Bankadan Çekerse Ne Olur? #shorts",
       "yayin": "2026-10-28",
-      "izlenme": 1298,
+      "izlenme": 1299,
       "begeni": 9,
       "yorum": 0,
       "saniye": 32,
@@ -247,13 +247,13 @@
       "id": "VlsHh7ZynMQ",
       "baslik": "Türk Şirketi Trendyol 11 Yılda 16,5 Milyar Dolar Nasıl Oldu? #shorts",
       "yayin": "2026-10-30",
-      "izlenme": 2150,
-      "begeni": 65,
+      "izlenme": 2303,
+      "begeni": 71,
       "yorum": 9,
       "saniye": 67,
       "yayin_saat": "2026-10-30T14:59:48Z",
       "ort_izleme_sn": 39,
-      "izlenme_yuzde": 59.2,
+      "izlenme_yuzde": 58.8,
       "kazandirilan_abone": 1
     },
     {
@@ -268,7 +268,7 @@
       "saniye": 37,
       "yayin_saat": "2026-10-31T14:59:40Z",
       "ort_izleme_sn": 33,
-      "izlenme_yuzde": 89.7,
+      "izlenme_yuzde": 89.4,
       "kazandirilan_abone": 0
     },
     {
@@ -277,12 +277,24 @@
       "id": "lOLo4qtX1b0",
       "baslik": "Apple Neden Her Yıl Yeni iPhone Çıkarıyor? #shorts",
       "yayin": "2026-11-02",
-      "izlenme": 959,
+      "izlenme": 1122,
       "begeni": 16,
       "yorum": 1,
       "saniye": 40,
       "yayin_saat": "2026-11-02T14:59:49Z"
+    },
+    {
+      "platform": "youtube",
+      "kanal": "finans",
+      "id": "auUK4zFjJgE",
+      "baslik": "Bitcoin'i Yaratan Kişi Kim ve Neden Ortadan Kayboldu? #shorts",
+      "yayin": "2026-11-03",
+      "izlenme": 109,
+      "begeni": 6,
+      "yorum": 1,
+      "saniye": 29,
+      "yayin_saat": "2026-11-03T14:59:37Z"
     }
   ],
-  "finans_abone": 55
+  "finans_abone": 60
 }
