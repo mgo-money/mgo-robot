@@ -448,7 +448,7 @@ def ciz_etiket(img, metin, xy, renk=SOLUK, alfa=1.0):
     yapistir(img, kat, (xy[0] + 480, xy[1]), alfa=alfa)
 
 
-def ciz_teaser(img, t, sure=3.0, metin="SONUNU KAÇIRMA! SÜRPRİZ VAR"):
+def ciz_teaser(img, t, sure=3.0, metin="SONUNU KAÇIRMA! SÜRPRİZ VAR", y=392):
     if t < 0 or t > sure:
         return
     gir = yumusak(t / 0.3)
@@ -457,7 +457,7 @@ def ciz_teaser(img, t, sure=3.0, metin="SONUNU KAÇIRMA! SÜRPRİZ VAR"):
     d = ImageDraw.Draw(kat)
     d.rounded_rectangle([0, 0, 899, 89], radius=45, fill=KIRMIZI + (235,))
     yazi(d, (450, 45), metin, anton(44), YAZI, "mm")
-    yapistir(img, kat, (G // 2, 392), alfa=gir * (1 - cik), olcek=0.9 + 0.1 * gir)
+    yapistir(img, kat, (G // 2, y), alfa=gir * (1 - cik), olcek=0.9 + 0.1 * gir)
 
 
 def ciz_soru(img, t, soru_satirlari, secenekler, merkez_y=880):
