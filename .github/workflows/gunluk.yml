@@ -6,8 +6,8 @@ on:
     - cron: "0 11 * * *"    # 14:00 TR: sert piyasa soku taramasi (sadece fiyat), olay.json; 14:30 Claude kontrolu okur
     # GitHub zamanli calismalari bazen hic baslatmiyor (26 Ekim: 17:15 ve 18:17 atlandi, video 25 dk gec cikti).
     # Bu yuzden her 10 dk bir deneme var: yayin saatine >50 dk varsa hemen cikar, <=50 dk ise yayin saatine kadar bekler, gecse hemen yukler.
-    - cron: "*/10 14 * * *"   # 17:00-17:50 TR: MGO Finans yayin denemeleri (18:00 yayin)
-    - cron: "0,10,20 15 * * *"   # 18:00-18:20 TR: MGO Finans yedek denemeleri (kacirildiysa hemen yukler)
+    - cron: "*/10 15 * * *"   # 18:00-18:50 TR: MGO Finans yayin denemeleri (19:00 yayin)
+    - cron: "0,10,20 16 * * *"   # 19:00-19:20 TR: MGO Finans yedek denemeleri (kacirildiysa hemen yukler)
     - cron: "17 17 * * *"   # 20:17 TR: MGO Finans son yedek
   workflow_dispatch:
     inputs:

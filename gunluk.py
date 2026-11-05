@@ -323,7 +323,7 @@ def kayitta(anahtar, video):
     return any(x.get("video") == video and x.get(anahtar) for x in json_oku("yuklenenler.json", []))
 
 
-YAYIN_SAATLERI = {"finans": "18:00", "money": "01:00"}  # Money: ABD Dogu 18:00 = TR 01:00, gece yarisindan SONRA (Mustafa karari 2026-10-26)
+YAYIN_SAATLERI = {"finans": "19:00", "money": "01:00"}  # finans 19:00: Mustafa karari 2026-11-05 (izleyici zirvesi 20-22)  # Money: ABD Dogu 18:00 = TR 01:00, gece yarisindan SONRA (Mustafa karari 2026-10-26)
 
 
 def yayinla(kanallar=KANALLAR):
@@ -334,7 +334,7 @@ def yayinla(kanallar=KANALLAR):
         tarih = tarih - dt.timedelta(days=1)
         mesaj(f"gece calismasi: {tarih} gunu icin kontrol ediliyor")
     ozel = os.environ.get("YAYIN_SAATI", "").strip()
-    saat = ozel or YAYIN_SAATLERI.get(kanallar[0], "18:00") if len(kanallar) == 1 else (ozel or "18:00")
+    saat = ozel or YAYIN_SAATLERI.get(kanallar[0], "19:00") if len(kanallar) == 1 else (ozel or "19:00")
     yayin = dt.datetime.combine(tarih, dt.time.fromisoformat(saat), TR)
     if dt.time.fromisoformat(saat) < dt.time(5, 0):
         yayin += dt.timedelta(days=1)   # gece yarisindan sonraki yayin saati: videonun gunu + 1 gun
