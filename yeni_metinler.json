@@ -1338,7 +1338,8 @@
     "kanal": "finans",
     "format": "v2",
     "muzik": "trap",
-    "yapildi": false
+    "yapildi": false,
+    "uyari_kabul": true
   },
   {
     "id": "youtuber",
