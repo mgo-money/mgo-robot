@@ -427,9 +427,23 @@ def yayin_bildir(durum, hazir, onceden, tekrar_var=True):
         tg(yazi)
 
 
+def atlanacak_gun():
+    """atla_gunler.json'daki tarihlerde (YYYY-AA-GG) video uretilmez/yuklenmez (Mustafa karari, ses kredisi icin)."""
+    tarih = bugun()
+    if dt.datetime.now(TR).hour < 5:
+        tarih -= dt.timedelta(days=1)   # gece yarisindan sonraki yedek calisma onceki gunun isidir
+    liste = (json_oku("atla_gunler.json", {}) or {}).get("gunler", [])
+    return tarih.isoformat() if tarih.isoformat() in liste else None
+
+
 def main():
     mod = os.environ.get("MOD", "").strip()
     kanal = os.environ.get("KANAL", "").strip()
+    if mod in ("hazirla", "yayinla"):
+        gun = atlanacak_gun()
+        if gun:
+            mesaj(f"{gun} atlama listesinde: bugun video uretilmiyor ve yuklenmiyor (hata degil).")
+            return
     kanallar = [kanal] if kanal in KANALLAR else list(KANALLAR)
     if mod == "hazirla":
         hazirla(kanallar)
