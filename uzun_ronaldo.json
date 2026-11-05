@@ -1,0 +1,1195 @@
+{
+ "id": "ronaldo",
+ "kanal": "finans",
+ "baslik": "Cristiano Ronaldo: Futbolun Ötesindeki Milyar Dolarlık İmparatorluğu",
+ "aciklama": "Cristiano Ronaldo futbol sahasının dışında nasıl milyarder oldu? CR7 markası, Pestana CR7 otelleri, Nike anlaşması, WHOOP ve Perplexity yatırımları, UD Almería hissesi ve Forbes’un tahmini serveti.\n\nRakamlar Forbes ve basına yansıyan bilgilere dayanan tahminlerdir; yatırım tavsiyesi değildir.\n\nBu videodaki görseller yapay zekâ ile oluşturulmuştur.",
+ "etiketler": [
+  "Cristiano Ronaldo",
+  "Ronaldo serveti",
+  "CR7",
+  "Ronaldo milyarder",
+  "Forbes",
+  "futbolcu serveti",
+  "Pestana CR7",
+  "MGO Finans"
+ ],
+ "outro_sn": 8,
+ "abone_ifadesi": "MGO Finans’a abone",
+ "sahneler": [
+  {
+   "etiket": "01 · GİRİŞ",
+   "satirlar": [
+    "Cristiano Ronaldo…",
+    "Onu tanımayan neredeyse yok.",
+    "Dünyanın en büyük futbol yıldızlarından biri. Yüzlerce gol, sayısız kupa ve milyonlarca hayran…",
+    "Ama bugün size Ronaldo’nun attığı gollerden bahsetmeyeceğiz.",
+    "Çünkü Ronaldo’nun sahada kazandığı başarıların arkasında, çok daha az kişinin bildiği başka bir hikâye var.",
+    "Kendi markaları, otelleri, teknoloji yatırımları, futbol kulübü ortaklığı ve milyarlarca dolarlık serveti…",
+    "Üstelik Forbes’un 2026 tahminlerine göre Ronaldo artık milyarderler arasında.",
+    "[curious] Peki Madeira’da mütevazı bir ailede dünyaya gelen bu çocuk, nasıl dünyanın en zengin sporcularından birine dönüştü?",
+    "[curious] Ve futbolu bıraktığında para kazanmaya devam edebilecek mi?",
+    "İşte Cristiano Ronaldo’nun futbol sahalarının dışındaki imparatorluğu…"
+   ],
+   "plan": [
+    {
+     "g": "kapak",
+     "h": "zi"
+    },
+    {
+     "g": "stadyum",
+     "h": "sag",
+     "an": "Onu tanımayan"
+    },
+    {
+     "g": "rm_ai",
+     "h": "zi",
+     "an": "Dünyanın en büyük"
+    },
+    {
+     "g": "rm_gercek",
+     "h": "zo",
+     "an": "Yüzlerce gol"
+    },
+    {
+     "g": "cl_ai",
+     "h": "zi",
+     "an": "sayısız kupa"
+    },
+    {
+     "g": "sosyal",
+     "h": "sol",
+     "an": "milyonlarca hayran"
+    },
+    {
+     "hv": [
+      "stadium",
+      "soccer"
+     ],
+     "yedek": "mu_ai",
+     "an": "Ama bugün size"
+    },
+    {
+     "g": "ofis",
+     "h": "zi",
+     "an": "Çünkü Ronaldo’nun",
+     "odak": [
+      0.45,
+      0.4
+     ]
+    },
+    {
+     "g": "urunler",
+     "h": "sag",
+     "an": "Kendi markaları"
+    },
+    {
+     "g": "otel_ai",
+     "h": "zi",
+     "an": "otelleri"
+    },
+    {
+     "g": "whoop",
+     "h": "zo",
+     "an": "teknoloji yatırımları",
+     "odak": [
+      0.3,
+      0.4
+     ]
+    },
+    {
+     "g": "almeria",
+     "h": "zi",
+     "an": "futbol kulübü ortaklığı"
+    },
+    {
+     "hv": [
+      "money",
+      "coins"
+     ],
+     "yedek": "servet",
+     "an": "milyarlarca dolarlık"
+    },
+    {
+     "g": "servet",
+     "h": "zi",
+     "an": "Üstelik Forbes’un",
+     "graf": {
+      "tip": "sayac",
+      "hedef": 1.2,
+      "on": "$",
+      "son": " MİLYAR",
+      "ondalik": 1,
+      "baslik": "TAHMİNİ NET SERVET",
+      "kaynak": "Forbes · 2026 tahmini",
+      "an": "milyarderler arasında"
+     }
+    },
+    {
+     "g": "madeira",
+     "h": "zo",
+     "an": "Peki Madeira’da"
+    },
+    {
+     "g": "cocuk",
+     "h": "zi",
+     "an": "bu çocuk"
+    },
+    {
+     "g": "jet",
+     "h": "sol",
+     "an": "nasıl dünyanın"
+    },
+    {
+     "g": "portekiz",
+     "h": "zi",
+     "an": "Ve futbolu bıraktığında"
+    },
+    {
+     "g": "kapak2",
+     "h": "zo",
+     "an": "İşte Cristiano"
+    }
+   ]
+  },
+  {
+   "etiket": "02 · BAŞLANGIÇ",
+   "satirlar": [
+    "Ronaldo’nun hikâyesi lüks otomobillerle, özel jetlerle veya milyon dolarlık evlerle başlamadı.",
+    "1985 yılında Portekiz’e bağlı Madeira Adası’nda, mütevazı bir ailenin çocuğu olarak dünyaya geldi.",
+    "Çocukluğundan itibaren tek bir tutkusu vardı: Futbol.",
+    "Henüz 12 yaşındayken futbol hayallerinin peşinden gitmek için ailesinden ayrılarak Lizbon’a taşındı.",
+    "Sporting altyapısında gösterdiği performans, kısa sürede Avrupa’nın büyük kulüplerinin dikkatini çekti.",
+    "Ve 2003 yılında Manchester United kapıyı çaldı.",
+    "Ancak o günlerde kimse, bu genç futbolcunun yıllar sonra sadece futbolun değil, iş dünyasının da en çok konuşulan isimlerinden biri olacağını tahmin edemezdi."
+   ],
+   "plan": [
+    {
+     "g": "garaj",
+     "h": "zo"
+    },
+    {
+     "g": "jet2",
+     "h": "sag",
+     "an": "özel jetlerle"
+    },
+    {
+     "g": "oda",
+     "h": "zi",
+     "an": "milyon dolarlık evlerle"
+    },
+    {
+     "g": "madeira",
+     "h": "zo",
+     "an": "başlamadı"
+    },
+    {
+     "g": "cocuk2",
+     "h": "sag",
+     "an": "mütevazı bir ailenin"
+    },
+    {
+     "g": "cocuk3",
+     "h": "zi",
+     "an": "Çocukluğundan itibaren"
+    },
+    {
+     "g": "cocuk2",
+     "h": "zo",
+     "an": "Henüz 12",
+     "graf": {
+      "tip": "sayac",
+      "hedef": 12,
+      "on": "",
+      "son": " YAŞ",
+      "ondalik": 0,
+      "baslik": "LİZBON’A TAŞINDIĞINDA YAŞI",
+      "kaynak": "Sporting altyapısı"
+     }
+    },
+    {
+     "g": "sporting",
+     "h": "sol",
+     "an": "Sporting altyapısında"
+    },
+    {
+     "g": "mu_ai",
+     "h": "zi",
+     "an": "Ve 2003"
+    },
+    {
+     "g": "ferguson_ai",
+     "h": "zo",
+     "an": "Ancak o günlerde"
+    },
+    {
+     "g": "ofis",
+     "h": "zi",
+     "an": "iş dünyasının da"
+    }
+   ]
+  },
+  {
+   "etiket": "03 · SAHA",
+   "satirlar": [
+    "Manchester United’da yıldızlaştı.",
+    "Real Madrid’de futbol tarihine geçti.",
+    "Juventus’ta kariyerine devam etti ve yeniden Manchester United’a döndü.",
+    "Ardından Suudi Arabistan’ın Al Nassr takımına transfer oldu.",
+    "Her yeni dönem, Ronaldo’nun kazancını ve dünya çapındaki tanınırlığını daha da büyüttü.",
+    "Özellikle Al Nassr anlaşması, futbol tarihinin en yüksek kazançlı sözleşmelerinden biri olarak öne çıktı.",
+    "Forbes’un 2026 tahminlerine göre Ronaldo’nun son 12 aylık toplam kazancı yaklaşık 300 milyon dolar seviyesindeydi.",
+    "Bunun yaklaşık 235 milyon doları sahadaki kazançlarından, 65 milyon doları ise saha dışındaki gelirlerinden oluşuyordu.",
+    "Ama asıl ilginç olan şu:",
+    "Ronaldo yalnızca futbol oynayarak para kazanmakla yetinmedi.",
+    "Kazandığı parayı kendi ismine, markalarına ve yatırımlarına dönüştürmeye başladı."
+   ],
+   "plan": [
+    {
+     "g": "mu_gercek",
+     "h": "zi"
+    },
+    {
+     "g": "rm_gercek2",
+     "h": "zo",
+     "an": "Real Madrid’de"
+    },
+    {
+     "g": "juve_gercek",
+     "h": "zi",
+     "an": "Juventus’ta"
+    },
+    {
+     "g": "mu_ai",
+     "h": "sag",
+     "an": "yeniden Manchester"
+    },
+    {
+     "g": "alnassr_ai",
+     "h": "zi",
+     "an": "Ardından Suudi"
+    },
+    {
+     "g": "ballon_ai",
+     "h": "zo",
+     "an": "Her yeni dönem",
+     "graf": {
+      "tip": "zaman",
+      "maddeler": [
+       [
+        "1985",
+        "Doğum"
+       ],
+       [
+        "1997",
+        "Sporting"
+       ],
+       [
+        "2003",
+        "Man. United"
+       ],
+       [
+        "2009",
+        "Real Madrid"
+       ],
+       [
+        "2018",
+        "Juventus"
+       ],
+       [
+        "2021",
+        "Man. United"
+       ],
+       [
+        "2023",
+        "Al Nassr"
+       ]
+      ],
+      "y": 520,
+      "an": "Her yeni dönem"
+     }
+    },
+    {
+     "g": "imza_gercek",
+     "h": "zi",
+     "an": "Özellikle Al Nassr"
+    },
+    {
+     "hv": [
+      "money",
+      "coins"
+     ],
+     "yedek": "servet",
+     "an": "Forbes’un 2026"
+    },
+    {
+     "g": "servet",
+     "h": "zo",
+     "an": "Bunun yaklaşık",
+     "graf": {
+      "tip": "cubuk",
+      "baslik": "SON 12 AY KAZANÇ (TAHMİNİ)",
+      "parcalar": [
+       [
+        "SAHADA",
+        235,
+        "235 milyon $"
+       ],
+       [
+        "SAHA DIŞI",
+        65,
+        "65 milyon $"
+       ]
+      ],
+      "toplam": "≈ 300 milyon $",
+      "kaynak": "Forbes · 2026 tahmini",
+      "y": 500
+     }
+    },
+    {
+     "g": "portekiz",
+     "h": "zi",
+     "an": "Ama asıl ilginç"
+    },
+    {
+     "g": "parfum2",
+     "h": "sag",
+     "an": "markalarına"
+    }
+   ]
+  },
+  {
+   "etiket": "04 · CR7 MARKASI",
+   "satirlar": [
+    "Bir düşünün…",
+    "Dünyanın herhangi bir yerinde CR7 yazılı bir ürün gördüğünüzde bunun kime ait olduğunu hemen anlayabiliyorsunuz.",
+    "Ronaldo’nun en önemli ticari hamlelerinden biri tam olarak buydu.",
+    "Kendi ismini bir markaya dönüştürmek.",
+    "CR7 adı altında parfüm, giyim, iç giyim, ayakkabı ve farklı ürün kategorilerinde ticari faaliyetler geliştirdi.",
+    "Burada önemli olan yalnızca ürün satmak değildi.",
+    "Ronaldo, yıllarca oluşturduğu kişisel itibarı ve milyonlarca hayranının ilgisini ticari bir değere dönüştürdü.",
+    "Çünkü bir futbolcunun kariyeri bitebilir.",
+    "Ama güçlü bir marka, sahibi futbolu bıraktıktan sonra da yaşamaya devam edebilir."
+   ],
+   "plan": [
+    {
+     "g": "parfum2",
+     "h": "zi"
+    },
+    {
+     "g": "giyim",
+     "h": "sag",
+     "an": "Dünyanın herhangi"
+    },
+    {
+     "g": "fitness",
+     "h": "zi",
+     "an": "Ronaldo’nun en önemli"
+    },
+    {
+     "g": "kapak2",
+     "h": "zo",
+     "an": "Kendi ismini"
+    },
+    {
+     "g": "urunler",
+     "h": "zi",
+     "an": "CR7 adı altında"
+    },
+    {
+     "g": "parfum",
+     "h": "sag",
+     "an": "parfüm"
+    },
+    {
+     "g": "giyim",
+     "h": "zi",
+     "an": "giyim,"
+    },
+    {
+     "g": "fitness",
+     "h": "zo",
+     "an": "farklı ürün"
+    },
+    {
+     "g": "ofis",
+     "h": "zi",
+     "an": "Burada önemli"
+    },
+    {
+     "g": "sosyal",
+     "h": "zo",
+     "an": "milyonlarca hayranının"
+    },
+    {
+     "hv": [
+      "coins",
+      "money"
+     ],
+     "yedek": "servet",
+     "an": "ticari bir değere"
+    },
+    {
+     "g": "stadyum",
+     "h": "zo",
+     "an": "Çünkü bir futbolcunun"
+    },
+    {
+     "g": "kapak",
+     "h": "zi",
+     "an": "Ama güçlü bir marka"
+    }
+   ]
+  },
+  {
+   "etiket": "05 · OTELLER",
+   "satirlar": [
+    "Ronaldo’nun iş dünyasındaki en dikkat çekici girişimlerinden biri de turizm sektörü oldu.",
+    "Portekizli Pestana Hotel Group ile ortaklık kurarak Pestana CR7 otel markasını hayata geçirdi.",
+    "İlk otellerinden biri Madeira’da açıldı.",
+    "Daha sonra Lizbon, Madrid, New York ve başka önemli turizm noktalarında da bu marka büyüdü.",
+    "Burada Ronaldo’nun yaptığı şey oldukça önemliydi.",
+    "Sadece kendi adını taşıyan bir parfüm veya kıyafet satmıyordu.",
+    "Artık insanların konakladığı, tatil yaptığı ve para ödediği fiziksel işletmelerin içinde de yer alıyordu.",
+    "Bir futbol yıldızının ticari kimliğini farklı bir sektöre taşımasının dikkat çekici örneklerinden biri…"
+   ],
+   "plan": [
+    {
+     "g": "havuz",
+     "h": "sag"
+    },
+    {
+     "g": "otel_ai",
+     "h": "zi",
+     "an": "Portekizli Pestana"
+    },
+    {
+     "g": "madeira",
+     "h": "zo",
+     "an": "İlk otellerinden"
+    },
+    {
+     "g": "oda",
+     "h": "zi",
+     "an": "Daha sonra Lizbon",
+     "graf": {
+      "tip": "oteller",
+      "baslik": "PESTANA CR7 OTELLERİ",
+      "maddeler": [
+       "Funchal · Madeira",
+       "Lizbon",
+       "Madrid",
+       "New York",
+       "+ başka şehirler"
+      ],
+      "y": 500
+     }
+    },
+    {
+     "g": "ofis",
+     "h": "sol",
+     "an": "Burada Ronaldo’nun"
+    },
+    {
+     "g": "parfum",
+     "h": "zi",
+     "an": "Sadece kendi"
+    },
+    {
+     "g": "havuz",
+     "h": "zo",
+     "an": "Artık insanların"
+    },
+    {
+     "g": "kapak",
+     "h": "zo",
+     "an": "Bir futbol yıldızının"
+    }
+   ]
+  },
+  {
+   "etiket": "06 · NIKE",
+   "satirlar": [
+    "Ronaldo’nun ticari gücünü büyüten en önemli unsurlardan biri de küresel markalarla yaptığı anlaşmalar.",
+    "Bunların başında Nike geliyor.",
+    "Ronaldo ile Nike arasındaki ilişki sıradan bir reklam anlaşmasının çok ötesine geçti.",
+    "Nike’ın en tanınan sporcu yüzlerinden biri hâline geldi ve ömür boyu sürecek bir sponsorluk anlaşması yaptı.",
+    "Şimdi düşünün…",
+    "Bir şirket, ürününü tanıtmak için dünyanın dört bir yanında reklam kampanyaları düzenliyor.",
+    "Ama Ronaldo gibi bir isim, tek bir paylaşımıyla bile milyonlarca insana ulaşabiliyor.",
+    "İşte onun marka değerini bu kadar güçlü yapan şeylerden biri de bu."
+   ],
+   "plan": [
+    {
+     "g": "ballon_ai",
+     "h": "zo"
+    },
+    {
+     "g": "nike",
+     "h": "zi",
+     "an": "Bunların başında"
+    },
+    {
+     "g": "nike",
+     "h": "sag",
+     "an": "Ronaldo ile Nike",
+     "odak": [
+      0.8,
+      0.5
+     ]
+    },
+    {
+     "g": "rm_ai",
+     "h": "zi",
+     "an": "Nike’ın en tanınan"
+    },
+    {
+     "g": "nike",
+     "h": "zo",
+     "an": "ömür boyu",
+     "graf": {
+      "tip": "nike",
+      "ust": "NIKE",
+      "alt": "ÖMÜR BOYU ANLAŞMA",
+      "kaynak": "Forbes · giyim sponsorluğu",
+      "y": 500
+     }
+    },
+    {
+     "g": "ofis",
+     "h": "zi",
+     "an": "Şimdi düşünün"
+    },
+    {
+     "g": "giyim",
+     "h": "sol",
+     "an": "Bir şirket"
+    },
+    {
+     "g": "portekiz",
+     "h": "zi",
+     "an": "Ama Ronaldo gibi"
+    },
+    {
+     "g": "kapak2",
+     "h": "zo",
+     "an": "İşte onun"
+    }
+   ]
+  },
+  {
+   "etiket": "07 · SOSYAL MEDYA",
+   "satirlar": [
+    "Ronaldo’nun belki de en güçlü varlıklarından biri, sahip olduğu takipçi kitlesi.",
+    "Instagram başta olmak üzere sosyal medya platformlarında yüz milyonlarca kişiye ulaşıyor.",
+    "Bu, şirketler için inanılmaz bir reklam fırsatı.",
+    "Normal bir şirket, milyonlarca kişiye ulaşabilmek için çok büyük reklam bütçeleri ayırmak zorunda.",
+    "Ronaldo ise kendi hesabından yaptığı bir paylaşımla dünyanın farklı ülkelerindeki insanlara doğrudan ulaşabiliyor.",
+    "Üstelik takipçileri yalnızca futbolseverlerden oluşmuyor.",
+    "Onu spor, moda, yaşam tarzı ve eğlence dünyasından insanlar da takip ediyor.",
+    "Yani Ronaldo’nun sosyal medya hesabı sadece bir hayran sayfası değil.",
+    "Küresel ölçekte çalışan dev bir pazarlama kanalı."
+   ],
+   "plan": [
+    {
+     "g": "portekiz",
+     "h": "zi"
+    },
+    {
+     "g": "sosyal",
+     "h": "sol",
+     "an": "Instagram başta",
+     "graf": {
+      "tip": "takipci",
+      "baslik": "TAKİPÇİ SAYISI (YAKLAŞIK)",
+      "maddeler": [
+       [
+        "Instagram",
+        679
+       ],
+       [
+        "Facebook",
+        174
+       ],
+       [
+        "X",
+        114
+       ],
+       [
+        "YouTube",
+        84
+       ]
+      ],
+      "kaynak": "Kasım 2026 verileri",
+      "y": 520
+     }
+    },
+    {
+     "g": "urunler",
+     "h": "sag",
+     "an": "şirketler için"
+    },
+    {
+     "hv": [
+      "coins",
+      "money"
+     ],
+     "yedek": "servet",
+     "an": "Normal bir şirket"
+    },
+    {
+     "g": "sosyal",
+     "h": "zo",
+     "an": "Ronaldo ise kendi"
+    },
+    {
+     "g": "stadyum",
+     "h": "zi",
+     "an": "Üstelik takipçileri"
+    },
+    {
+     "g": "giyim",
+     "h": "sag",
+     "an": "Onu spor, moda"
+    },
+    {
+     "g": "sosyal",
+     "h": "zi",
+     "an": "Yani Ronaldo’nun"
+    },
+    {
+     "g": "kapak",
+     "h": "zo",
+     "an": "Küresel ölçekte"
+    }
+   ]
+  },
+  {
+   "etiket": "08 · TEKNOLOJİ",
+   "satirlar": [
+    "Ronaldo’nun yatırımlarında dikkat çeken bir diğer alan ise teknoloji.",
+    "Önce WHOOP…",
+    "Sporcuların uyku, toparlanma, aktivite ve performans verilerini takip etmelerine yardımcı olan bir teknoloji şirketi.",
+    "Ronaldo, 2024 yılında WHOOP’a yatırım yaptı ve şirketle ortaklık ilişkisini geliştirdi.",
+    "Daha sonra yapay zekâ dünyasına da adım attı.",
+    "Perplexity…",
+    "Yapay zekâ destekli arama ve bilgi platformu.",
+    "Ronaldo, 2025 yılının sonunda bu şirkete de yatırım yaptı.",
+    "Şimdi burada önemli bir ayrıntı var.",
+    "Ronaldo artık sadece futbol dünyasındaki fırsatlara bakmıyor.",
+    "Spor teknolojileri ve yapay zekâ gibi gelecekte büyüme potansiyeli taşıyan sektörlerde de yer alıyor.",
+    "Elbette bu yatırımların gelecekte ne kadar kazandıracağını şimdiden bilemeyiz.",
+    "Ama Ronaldo’nun yatırım alanını genişlettiğini açıkça görebiliyoruz."
+   ],
+   "plan": [
+    {
+     "g": "portekiz",
+     "h": "zo"
+    },
+    {
+     "g": "whoop",
+     "h": "zi",
+     "an": "Önce WHOOP"
+    },
+    {
+     "g": "whoop",
+     "h": "sol",
+     "an": "Sporcuların uyku",
+     "odak": [
+      0.85,
+      0.5
+     ]
+    },
+    {
+     "g": "fitness",
+     "h": "zi",
+     "an": "Ronaldo, 2024"
+    },
+    {
+     "hv": [
+      "artificial intelligence",
+      "digital brain"
+     ],
+     "yedek": "perp",
+     "an": "Daha sonra"
+    },
+    {
+     "g": "perp",
+     "h": "sag",
+     "an": "Perplexity…",
+     "odak": [
+      0.7,
+      0.5
+     ]
+    },
+    {
+     "g": "perp",
+     "h": "zo",
+     "an": "Yapay zekâ destekli"
+    },
+    {
+     "g": "ofis",
+     "h": "sag",
+     "an": "Ronaldo, 2025",
+     "graf": {
+      "tip": "iki",
+      "maddeler": [
+       [
+        "WHOOP",
+        "Spor teknolojisi",
+        "2024"
+       ],
+       [
+        "Perplexity",
+        "Yapay zekâ arama",
+        "Aralık 2025"
+       ]
+      ],
+      "y": 500
+     }
+    },
+    {
+     "g": "kapak2",
+     "h": "zi",
+     "an": "Şimdi burada"
+    },
+    {
+     "g": "stadyum",
+     "h": "sol",
+     "an": "Ronaldo artık sadece"
+    },
+    {
+     "g": "whoop",
+     "h": "zo",
+     "an": "Spor teknolojileri"
+    },
+    {
+     "g": "ofis",
+     "h": "zi",
+     "an": "Elbette bu"
+    },
+    {
+     "g": "servet",
+     "h": "zo",
+     "an": "Ama Ronaldo’nun yatırım"
+    }
+   ]
+  },
+  {
+   "etiket": "09 · KULÜP",
+   "satirlar": [
+    "Ve şimdi geldik en dikkat çekici yatırımlardan birine.",
+    "Ronaldo bu kez bir futbol kulübüne yatırım yaptı.",
+    "2026 yılında İspanya’nın UD Almería kulübünün yüzde 25 hissesini satın aldı.",
+    "[excited] Evet, yanlış duymadınız.",
+    "Bir zamanlar kulüplerin formasını giyen Ronaldo, artık bir kulübün ortakları arasında.",
+    "Üstelik bu yatırım, onun futbola yalnızca oyuncu olarak değil, iş insanı ve yatırımcı olarak da devam etmek istediğini gösteriyor.",
+    "Burada önemli bir ayrıntı var:",
+    "Ronaldo kulübün tamamını satın almadı. Yüzde 25 hisse aldı.",
+    "Yani artık futbol sahasının dışında da futbol dünyasında söz sahibi olmayı hedefliyor."
+   ],
+   "plan": [
+    {
+     "g": "almeria",
+     "h": "zo"
+    },
+    {
+     "hv": [
+      "football stadium",
+      "stadium"
+     ],
+     "yedek": "almeria",
+     "an": "Ronaldo bu kez"
+    },
+    {
+     "g": "almeria",
+     "h": "zi",
+     "an": "2026 yılında",
+     "odak": [
+      0.5,
+      0.3
+     ],
+     "graf": {
+      "tip": "halka",
+      "oran": 0.25,
+      "baslik": "UD ALMERÍA",
+      "satirlar": [
+       "%25 HİSSE",
+       "Şubat 2026"
+      ],
+      "y": 500,
+      "an": "yüzde 25 hissesini"
+     }
+    },
+    {
+     "g": "kapak",
+     "h": "zi",
+     "an": "Evet, yanlış"
+    },
+    {
+     "g": "rm_ai",
+     "h": "sag",
+     "an": "Bir zamanlar kulüplerin"
+    },
+    {
+     "g": "almeria",
+     "h": "sag",
+     "an": "artık bir kulübün",
+     "odak": [
+      0.6,
+      0.5
+     ]
+    },
+    {
+     "g": "ofis",
+     "h": "zi",
+     "an": "Üstelik bu yatırım"
+    },
+    {
+     "g": "almeria",
+     "h": "zo",
+     "an": "Burada önemli"
+    },
+    {
+     "g": "stadyum",
+     "h": "zi",
+     "an": "Yani artık futbol"
+    }
+   ]
+  },
+  {
+   "etiket": "10 · LÜKS",
+   "satirlar": [
+    "Tabii Ronaldo’nun hayatını anlatırken lüks dünyasını da atlayamayız.",
+    "Bugatti, Ferrari, Rolls-Royce ve daha birçok lüks otomobil…",
+    "Dev malikâneler, özel tatiller, lüks saatler ve özel jet görüntüleri…",
+    "Ronaldo’nun yaşam tarzı, dünyanın en çok konuşulan zengin sporcu hayatlarından biri.",
+    "Ancak burada önemli bir ayrım yapalım.",
+    "Bir otomobil veya lüks ev sahibi olmak, tek başına yatırım yapmak anlamına gelmez.",
+    "Bunların bir kısmı kişisel yaşam tarzı harcamalarıdır.",
+    "Ronaldo’nun finansal gücünü asıl ilginç yapan şey, bu lüks yaşamın yanında oluşturduğu ticari faaliyetler ve yatırımlar."
+   ],
+   "plan": [
+    {
+     "g": "saat",
+     "h": "sag"
+    },
+    {
+     "g": "garaj",
+     "h": "zi",
+     "an": "Bugatti,"
+    },
+    {
+     "g": "havuz",
+     "h": "sol",
+     "an": "Dev malikâneler"
+    },
+    {
+     "g": "saat",
+     "h": "zi",
+     "an": "lüks saatler"
+    },
+    {
+     "g": "jet",
+     "h": "sag",
+     "an": "özel jet"
+    },
+    {
+     "g": "jet2",
+     "h": "zi",
+     "an": "Ronaldo’nun yaşam tarzı"
+    },
+    {
+     "g": "ofis",
+     "h": "zo",
+     "an": "Ancak burada"
+    },
+    {
+     "g": "garaj",
+     "h": "sol",
+     "an": "Bir otomobil"
+    },
+    {
+     "g": "oda",
+     "h": "zi",
+     "an": "Bunların bir kısmı"
+    },
+    {
+     "g": "urunler",
+     "h": "zo",
+     "an": "Ronaldo’nun finansal"
+    },
+    {
+     "g": "whoop",
+     "h": "zi",
+     "an": "ticari faaliyetler"
+    }
+   ]
+  },
+  {
+   "etiket": "11 · SERVET",
+   "satirlar": [
+    "Gelelim herkesin merak ettiği soruya…",
+    "[curious] Ronaldo’nun serveti ne kadar?",
+    "Forbes’un 2026 tahminine göre Ronaldo’nun serveti yaklaşık 1,2 milyar dolar.",
+    "Bu da onu futbol tarihinin milyarder oyuncularından biri yapıyor.",
+    "Ancak burada iki farklı kavramı birbirine karıştırmamak gerekiyor.",
+    "Birincisi, kariyeri boyunca kazandığı toplam para.",
+    "İkincisi ise sahip olduğu varlıklar ve borçlar dikkate alınarak hesaplanan tahmini net serveti.",
+    "Forbes ayrıca Ronaldo’nun kariyeri boyunca saha içi ve saha dışından elde ettiği toplam kazancın 2 milyar doları geçtiğini belirtiyor.",
+    "Yani bugün konuştuğumuz rakamlar yalnızca futbol maaşından ibaret değil.",
+    "Maaşlar, sponsorluklar, ticari faaliyetler ve yatırımlar bu büyük finansal hikâyenin parçaları."
+   ],
+   "plan": [
+    {
+     "g": "ofis",
+     "h": "zi"
+    },
+    {
+     "g": "servet",
+     "h": "zi",
+     "an": "Ronaldo’nun serveti"
+    },
+    {
+     "hv": [
+      "money"
+     ],
+     "yedek": "servet",
+     "an": "Forbes’un 2026",
+     "graf": {
+      "tip": "sayac",
+      "hedef": 1.2,
+      "on": "$",
+      "son": " MİLYAR",
+      "ondalik": 1,
+      "baslik": "TAHMİNİ NET SERVET",
+      "kaynak": "Forbes · 2026 tahmini",
+      "an": "yaklaşık 1,2"
+     }
+    },
+    {
+     "g": "kapak",
+     "h": "zi",
+     "an": "Bu da onu"
+    },
+    {
+     "g": "ofis",
+     "h": "zo",
+     "an": "Ancak burada iki",
+     "graf": {
+      "tip": "kavram",
+      "kartlar": [
+       [
+        "TOPLAM KAZANÇ",
+        "KARİYER",
+        "hayatı boyunca kazandığı para"
+       ],
+       [
+        "TAHMİNİ NET SERVET",
+        "VARLIK",
+        "sahip olduğu − borçları"
+       ]
+      ],
+      "alt_an": [
+       "Birincisi",
+       "İkincisi"
+      ],
+      "y": 500,
+      "an": "Birincisi"
+     }
+    },
+    {
+     "g": "servet",
+     "h": "sag",
+     "an": "Forbes ayrıca",
+     "graf": {
+      "tip": "sayac",
+      "hedef": 2.1,
+      "on": "$",
+      "son": " MİLYAR+",
+      "ondalik": 1,
+      "baslik": "KARİYER BOYUNCA TOPLAM KAZANÇ",
+      "kaynak": "Forbes · saha içi + saha dışı",
+      "an": "2 milyar"
+     }
+    },
+    {
+     "g": "stadyum",
+     "h": "zo",
+     "an": "Yani bugün"
+    },
+    {
+     "hv": [
+      "coins"
+     ],
+     "yedek": "urunler",
+     "an": "Maaşlar,"
+    }
+   ]
+  },
+  {
+   "etiket": "12 · SONRASI",
+   "satirlar": [
+    "Peki asıl soruya gelelim.",
+    "[curious] Ronaldo yarın futbolu bıraksa ne olur?",
+    "Artık sahaya çıkmayacak.",
+    "Gol atmayacak.",
+    "Her hafta milyonlarca insan onu maçlarda izlemeyecek.",
+    "Ama bu, gelirlerinin tamamen biteceği anlamına gelmiyor.",
+    "Çünkü arkasında CR7 markası, otel ortaklığı, sponsorluk anlaşmaları, teknoloji yatırımları ve futbol kulübündeki hissesi var.",
+    "Bunların her biri farklı ticari fırsatlar sunuyor.",
+    "Elbette her yatırımın riski var. Her marka sonsuza kadar büyümez.",
+    "Ancak Ronaldo’nun yaptığı en önemli şey, futbol kariyerinin dışında da ekonomik bir yapı oluşturmaya başlaması."
+   ],
+   "plan": [
+    {
+     "g": "kapak2",
+     "h": "zo"
+    },
+    {
+     "g": "stadyum",
+     "h": "zi",
+     "an": "Ronaldo yarın"
+    },
+    {
+     "g": "portekiz",
+     "h": "zo",
+     "an": "Artık sahaya"
+    },
+    {
+     "g": "rm_ai",
+     "h": "zi",
+     "an": "Gol atmayacak"
+    },
+    {
+     "hv": [
+      "stadium"
+     ],
+     "yedek": "stadyum",
+     "an": "Her hafta"
+    },
+    {
+     "g": "ofis",
+     "h": "zi",
+     "an": "Ama bu,"
+    },
+    {
+     "g": "parfum2",
+     "h": "sag",
+     "an": "CR7 markası"
+    },
+    {
+     "g": "otel_ai",
+     "h": "zi",
+     "an": "otel ortaklığı"
+    },
+    {
+     "g": "nike",
+     "h": "sol",
+     "an": "sponsorluk"
+    },
+    {
+     "g": "whoop",
+     "h": "zi",
+     "an": "teknoloji yatırımları"
+    },
+    {
+     "g": "almeria",
+     "h": "zi",
+     "an": "futbol kulübündeki"
+    },
+    {
+     "g": "servet",
+     "h": "zo",
+     "an": "Bunların her biri"
+    },
+    {
+     "g": "ofis",
+     "h": "sol",
+     "an": "Elbette her"
+    },
+    {
+     "g": "kapak",
+     "h": "zi",
+     "an": "Ancak Ronaldo’nun yaptığı"
+    }
+   ]
+  },
+  {
+   "etiket": "FİNAL",
+   "satirlar": [
+    "Madeira’da mütevazı bir hayatla başlayan hikâye…",
+    "Dünyanın en büyük futbol sahalarına, oradan da milyarderler dünyasına uzandı.",
+    "Cristiano Ronaldo yalnızca attığı gollerle değil, kendi ismini küresel bir markaya dönüştürmesiyle de dikkat çekiyor.",
+    "Belki bir gün futbolu bırakacak.",
+    "Ama kurduğu ticari yapı büyümeye devam ederse, Ronaldo’nun hikâyesi futbol sahalarının dışında da uzun yıllar devam edecek.",
+    "[curious] Peki sizce Ronaldo’nun en akıllıca hamlesi hangisiydi?",
+    "Kendi markasını kurması mı, otellere yatırım yapması mı, teknoloji şirketlerine ortak olması mı, yoksa bir futbol kulübünün hissedarı olması mı?",
+    "Yorumlarda buluşalım.",
+    "MGO Finans’a abone olmayı ve videoyu beğenmeyi unutmayın."
+   ],
+   "plan": [
+    {
+     "g": "madeira",
+     "h": "zo"
+    },
+    {
+     "g": "rm_ai",
+     "h": "zi",
+     "an": "Dünyanın en büyük"
+    },
+    {
+     "g": "servet",
+     "h": "zi",
+     "an": "milyarderler dünyasına"
+    },
+    {
+     "g": "urunler",
+     "h": "sag",
+     "an": "Cristiano Ronaldo yalnızca"
+    },
+    {
+     "g": "kapak",
+     "h": "zi",
+     "an": "küresel bir markaya"
+    },
+    {
+     "g": "stadyum",
+     "h": "zo",
+     "an": "Belki bir gün"
+    },
+    {
+     "g": "ofis",
+     "h": "zi",
+     "an": "Ama kurduğu"
+    },
+    {
+     "g": "kapak2",
+     "h": "zo",
+     "an": "Peki sizce",
+     "graf": {
+      "tip": "soru",
+      "baslik": "EN AKILLICA HAMLE HANGİSİ?",
+      "secenekler": [
+       "Kendi markasını kurması",
+       "Otellere yatırım yapması",
+       "Teknoloji şirketlerine ortak olması",
+       "Futbol kulübü hissedarı olması"
+      ],
+      "alt_an": [
+       "Kendi markasını",
+       "otellere",
+       "teknoloji şirketlerine",
+       "yoksa bir"
+      ],
+      "y": 500
+     }
+    },
+    {
+     "g": "kapak",
+     "h": "zi",
+     "an": "Yorumlarda buluşalım"
+    }
+   ]
+  }
+ ]
+}
