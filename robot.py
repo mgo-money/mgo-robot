@@ -1635,7 +1635,7 @@ def ses_testi():
     cikis = os.path.join(KLASOR, "ses_denemeleri")
     os.makedirs(cikis, exist_ok=True)
     for d in gorev["denemeler"]:
-        govde = {"text": gorev["metin"], "model_id": d["model"]}
+        govde = {"text": d.get("metin") or gorev["metin"], "model_id": d["model"]}
         if d.get("ayarlar"):
             govde["voice_settings"] = d["ayarlar"]
         try:
@@ -1652,7 +1652,7 @@ def ses_testi():
                         v = yanit.json()
                         f.write(base64.b64decode(v["audio_base64"]))
                         hz = v.get("alignment") or v.get("normalized_alignment")
-                        mesaj(f"   zaman bilgisi: {'VAR' if hz and hz.get('characters') else 'YOK'} ({d['ad']})")
+                        mesaj(f"   zaman bilgisi: {'VAR' if hz and hz.get('characters') else 'YOK'} ({d['ad']}); etiket harfleri zamanda: {'EVET' if hz and '[' in ''.join(hz.get('characters', [])) else 'HAYIR'}")
                     else:
                         f.write(yanit.content)
                 mesaj(f"Hazir: {d['ad']}")

@@ -2,31 +2,36 @@
  "metin": "Bankadaki paran aslında bankada değil. Sen parayı yatırırsın, banka onu hemen başkasına kredi olarak verir.",
  "denemeler": [
   {
-   "ad": "A_v3_simdiki",
-   "ses_id": "EgF7injBZVzS0D9gdMLg",
-   "model": "eleven_v3"
-  },
-  {
-   "ad": "B_v3_yaratici",
-   "ses_id": "EgF7injBZVzS0D9gdMLg",
-   "model": "eleven_v3",
-   "ayarlar": {
-    "stability": 0.0,
-    "similarity_boost": 0.8
-   }
-  },
-  {
-   "ad": "C_v4_varsayilan",
+   "ad": "H_v4_etiketli",
    "ses_id": "EgF7injBZVzS0D9gdMLg",
    "model": "eleven_v4",
+   "metin": "[excited] Bankadaki paran aslında bankada değil! [serious] Sen parayı yatırırsın, banka onu hemen başkasına kredi olarak verir.",
    "zamanli": true
   },
   {
-   "ad": "D_v4_dusuk_stabilite",
+   "ad": "I_v4_etiketli_dusuk",
+   "ses_id": "EgF7injBZVzS0D9gdMLg",
+   "model": "eleven_v4",
+   "metin": "[excited] Bankadaki paran aslında bankada değil! [serious] Sen parayı yatırırsın, banka onu hemen başkasına kredi olarak verir.",
+   "ayarlar": {
+    "stability": 0.3,
+    "similarity_boost": 0.8
+   },
+   "zamanli": true
+  },
+  {
+   "ad": "J_v4_vurgulu_yazim",
+   "ses_id": "EgF7injBZVzS0D9gdMLg",
+   "model": "eleven_v4",
+   "metin": "Bankadaki paran... aslında bankada DEĞİL! Sen parayı yatırırsın, banka onu hemen başkasına kredi olarak verir.",
+   "zamanli": true
+  },
+  {
+   "ad": "K_v4_cok_dusuk",
    "ses_id": "EgF7injBZVzS0D9gdMLg",
    "model": "eleven_v4",
    "ayarlar": {
-    "stability": 0.3,
+    "stability": 0.15,
     "similarity_boost": 0.8
    },
    "zamanli": true
