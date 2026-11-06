@@ -1705,6 +1705,27 @@
     ]
    },
    {
+    "konusma": "Üstelik hücum, bir söylentiyle bile başlayabilir. Biri korkar, diğerleri de ona bakıp koşar.",
+    "ck": [
+     "crowd outside bank",
+     "worried people"
+    ],
+    "ara": [
+     "crowd",
+     "people running"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "BİR SÖYLENTİ",
+       "YETER"
+      ],
+      "ofs": 0.1
+     }
+    ]
+   },
+   {
     "konusma": "2023'te Silicon Valley Bank'ın müşterileri tek günde yaklaşık 42 milyar dolar çekmeye çalıştı.",
     "ck": [
      "Silicon Valley Bank headquarters",
@@ -1738,6 +1759,27 @@
       "satirlar": [
        "ERTESİ GÜN",
        "BATTI"
+      ],
+      "ofs": 0.1
+     }
+    ]
+   },
+   {
+    "konusma": "Bu yüzden bankalar, zorunlu karşılık denen bir payı kasada tutmak zorundadır.",
+    "ck": [
+     "central bank building",
+     "bank vault"
+    ],
+    "ara": [
+     "vault",
+     "bank"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "ZORUNLU",
+       "KARŞILIK"
       ],
       "ofs": 0.1
      }
