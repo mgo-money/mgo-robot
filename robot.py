@@ -36,7 +36,7 @@ KANALLAR = {
         "uyari": "Sadece eğitim amaçlıdır.",
         "ses_id": "EgF7injBZVzS0D9gdMLg",  # Mustafa 6 (kendi sesim, IVC). Eski: Fatih Yildirim 7VqWGAWwo2HMrylfKrcm
         "model": "eleven_v4",              # v4: klonu daha dogru yakalar (Mustafa secimi 2026-11-07); eski: eleven_v3
-        "ses_filtresi": True,              # pürüzsüz + biraz kalın (SES_FILTRESI)
+        "ses_filtresi": False,            # kapali: Mustafa filtresiz sesi sectigi (2026-11-07)
         "turkce": True,
     },
 }
@@ -1317,7 +1317,7 @@ class Cizici:
 
 # ---------------------------------------------------------------- muzik ve ses efektleri
 
-MUZIK_SESI = 0.45          # muzigin temel sesi; konusma basladiginda ayrica otomatik kisilir
+MUZIK_SESI = 0.30          # muzigin temel sesi; konusma basladiginda ayrica otomatik kisilir
 EFEKT_SESI = 0.45
 VARSAYILAN_MUZIK = {"finans": "gerilim", "money": "merak"}
 
