@@ -1,0 +1,38 @@
+name: Ses testi
+# Sadece elle calistirilir: test_gorevi.json'daki ses denemelerini uretir, efekt-test dalina yazar. Yayina dokunmaz.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: ses-test
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pillow imageio-ffmpeg numpy
+      - name: Anahtarlar
+        env:
+          ELEVENLABS_KEY: ${{ secrets.ELEVENLABS_KEY }}
+        run: printf '%s' "$ELEVENLABS_KEY" > anahtar.txt
+      - name: Ses denemeleri
+        run: python robot.py grafik
+      - name: efekt-test dalina yaz (sadece sesler, anahtarlar asla)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          rm -rf /tmp/cikti_repo && mkdir -p /tmp/cikti_repo
+          cp ses_denemeleri/*.mp3 /tmp/cikti_repo/
+          cd /tmp/cikti_repo
+          git init -q -b efekt-test
+          git config user.name "MGO Robot"
+          git config user.email "robot@users.noreply.github.com"
+          git add -A
+          git commit -q -m "ses denemeleri"
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git push -f origin efekt-test

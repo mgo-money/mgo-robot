@@ -1639,15 +1639,22 @@ def ses_testi():
         if d.get("ayarlar"):
             govde["voice_settings"] = d["ayarlar"]
         try:
+            zamanli = bool(d.get("zamanli"))      # altyazi zamanlamasi (with-timestamps) bu modelde calisiyor mu?
             yanit = requests.post(
-                f"https://api.elevenlabs.io/v1/text-to-speech/{d['ses_id']}",
+                f"https://api.elevenlabs.io/v1/text-to-speech/{d['ses_id']}" + ("/with-timestamps" if zamanli else ""),
                 params={"output_format": "mp3_44100_128"},
                 headers={"xi-api-key": anahtar_oku(), "Content-Type": "application/json"},
                 json=govde, timeout=120,
             )
             if yanit.status_code == 200:
                 with open(os.path.join(cikis, d["ad"] + ".mp3"), "wb") as f:
-                    f.write(yanit.content)
+                    if zamanli:
+                        v = yanit.json()
+                        f.write(base64.b64decode(v["audio_base64"]))
+                        hz = v.get("alignment") or v.get("normalized_alignment")
+                        mesaj(f"   zaman bilgisi: {'VAR' if hz and hz.get('characters') else 'YOK'} ({d['ad']})")
+                    else:
+                        f.write(yanit.content)
                 mesaj(f"Hazir: {d['ad']}")
             else:
                 mesaj(f"HATA {d['ad']}: {yanit.status_code} {yanit.text[:300]}")
