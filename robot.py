@@ -33,7 +33,7 @@ KANALLAR = {
         "ad": "MGO FİNANS",
         "renk": (227, 179, 65),
         "uyari": "Sadece eğitim amaçlıdır.",
-        "ses_id": "7VqWGAWwo2HMrylfKrcm",  # Fatih Yildirim (Turkce)
+        "ses_id": "EgF7injBZVzS0D9gdMLg",  # Mustafa 6 (kendi sesim, IVC). Eski: Fatih Yildirim 7VqWGAWwo2HMrylfKrcm
         "model": "eleven_v3",
         "turkce": True,
     },
