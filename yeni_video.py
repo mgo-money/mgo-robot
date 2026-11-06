@@ -394,7 +394,11 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
     if metin.get("muzik") == "trap":
         muzik = muzik_uret.trap_uret(muzik_yolu, int(toplam) + 3)
     else:
-        muzik = muzik_uret.muzik_uret(muzik_yolu, int(toplam) + 3)
+        # Once hazir (gercek, telifsiz) muzik kutuphanesi: muzik/<hava>/ klasoru; bos ise kodla uretilen muzige dus
+        muzik = R.muzik_sec(metin.get("muzik") or R.VARSAYILAN_MUZIK.get(kanal_kodu, "merak"))
+        R.mesaj(f"   muzik: {os.path.basename(muzik) if muzik else 'uretilen (kutuphane bos)'}")
+        if not muzik:
+            muzik = muzik_uret.muzik_uret(muzik_yolu, int(toplam) + 3)
     kapak = kapak_ciz(R, metin, gecici)
     kanal = R.KANALLAR[kanal_kodu]
     c = R.Cizici(kanal, kanal_kodu)
