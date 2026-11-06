@@ -8,6 +8,7 @@ import base64
 import datetime as dt
 import json
 import os
+import shutil
 import subprocess
 import sys
 import time
@@ -178,6 +179,23 @@ def sesi_olustur(metin, kanal, ses_yolu):
         govde["voice_settings"] = kanal["ayarlar"]
     basliklar = {"xi-api-key": anahtar_oku(), "Content-Type": "application/json"}
 
+    # Kalici ses onbellegi: ayni ses+model+metin tekrar istenirse kredi harcanmaz (Actions cache ile calismalar arasi kalir)
+    import hashlib
+    onbellek = os.path.join(KLASOR, "ses_onbellek")
+    os.makedirs(onbellek, exist_ok=True)
+    h = hashlib.sha1((ses_id + govde["model_id"] + json.dumps(govde.get("voice_settings", {}), sort_keys=True) + metin)
+                     .encode("utf-8")).hexdigest()[:20]
+    o_mp3, o_js = os.path.join(onbellek, h + ".mp3"), os.path.join(onbellek, h + ".json")
+    if os.path.exists(o_mp3) and os.path.exists(o_js):
+        try:
+            with open(o_js, encoding="utf-8") as f:
+                kayit = json.load(f)
+            shutil.copyfile(o_mp3, ses_yolu)
+            mesaj("   ses onbellekten alindi (kredi harcanmadi)")
+            return kayit
+        except Exception:
+            pass
+
     yanit = requests.post(
         f"https://api.elevenlabs.io/v1/text-to-speech/{ses_id}/with-timestamps",
         params={"output_format": "mp3_44100_128"}, headers=basliklar, json=govde, timeout=180,
@@ -188,11 +206,18 @@ def sesi_olustur(metin, kanal, ses_yolu):
             f.write(base64.b64decode(veri["audio_base64"]))
         hiza = veri.get("alignment") or veri.get("normalized_alignment")
         if hiza and hiza.get("characters"):
-            return {
+            kayit = {
                 "harfler": hiza["characters"],
                 "baslar": hiza["character_start_times_seconds"],
                 "bitisler": hiza["character_end_times_seconds"],
             }
+            try:
+                shutil.copyfile(ses_yolu, o_mp3)
+                with open(o_js, "w", encoding="utf-8") as f:
+                    json.dump(kayit, f)
+            except Exception:
+                pass
+            return kayit
     else:
         mesaj(f"Not: zamanli ses alinamadi ({yanit.status_code}), normal ses deneniyor.")
 

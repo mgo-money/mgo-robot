@@ -95,7 +95,9 @@ def aciklamalar(kanal, video_adi, bilgi):
         s.get("konusma", "") for s in m.get("sahneler", [])[:-1])).strip()
     etiketler = list(dict.fromkeys((m.get("etiketler") or []) + (bilgi.get("etiketler") or [])))[:6]
     hash_ = " ".join("#" + e.replace(" ", "").replace("-", "") for e in etiketler)
-    return f"{uzun}\n\n{CAGRI[kanal]}\n\n{UYARI[kanal]}\n\n{hash_} #shorts"[:4950]
+    kay = m.get("kaynaklar") or []
+    kay_yazi = ("Kaynaklar: " + "; ".join(kay) + "\n\n") if kay else ""   # kaynaklar videoda degil, sadece aciklamada
+    return f"{uzun}\n\n{kay_yazi}{CAGRI[kanal]}\n\n{UYARI[kanal]}\n\n{hash_} #shorts"[:4950]
 
 
 def yukle(video_adi, yayin=None):

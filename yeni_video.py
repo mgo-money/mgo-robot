@@ -144,6 +144,9 @@ def kapak_ciz(R, metin, gecici):
         satirlar = [" ".join(kel[i:i + adim]) for i in range(0, len(kel), adim)]
     zemin = (8, 12, 26, 255)
     k = Image.new("RGBA", (G, Y), zemin)
+    # ORTA DUZEN (varsayilan, Mustafa karari 2026-11-07): foto ustte net ve parlak, yazi ortada/alt-ortada, resmin ustunu kapatmaz
+    orta = not ayar.get("alt") and ayar.get("yazi_y") is None and ayar.get("duzen") != "eski"
+    ORTA_H = 900
     foto = ayar.get("foto")
     yol = None
     if isinstance(foto, str):
@@ -153,16 +156,26 @@ def kapak_ciz(R, metin, gecici):
     if yol and os.path.exists(yol):
         try:
             f = Image.open(yol).convert("RGB")
-            o = max(G / f.width, Y / f.height)
-            f = f.resize((int(f.width * o) + 1, int(f.height * o) + 1))
-            x, y = (f.width - G) // 2, (f.height - Y) // 2
-            f = f.crop((x, y, x + G, y + Y)).convert("RGBA")
-            k = Image.blend(f, Image.new("RGBA", (G, Y), zemin), float(ayar.get("karisim", 0.5)))
+            if orta:
+                o = max(G / f.width, ORTA_H / f.height)
+                f = f.resize((int(f.width * o) + 1, int(f.height * o) + 1))
+                x, y = (f.width - G) // 2, max(0, int((f.height - ORTA_H) * 0.35))   # konu genelde ustte/ortada: biraz yukari odakla
+                k.alpha_composite(f.crop((x, y, x + G, y + ORTA_H)).convert("RGBA"), (0, 0))
+            else:
+                o = max(G / f.width, Y / f.height)
+                f = f.resize((int(f.width * o) + 1, int(f.height * o) + 1))
+                x, y = (f.width - G) // 2, (f.height - Y) // 2
+                f = f.crop((x, y, x + G, y + Y)).convert("RGBA")
+                k = Image.blend(f, Image.new("RGBA", (G, Y), zemin), float(ayar.get("karisim", 0.5)))
         except Exception as e:
             mesaj(f"   kapak foto hatasi: {e}")
     gr = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
     gd = ImageDraw.Draw(gr)
     for i in range(Y):
+        if orta:                                 # fotodan koyu zemine yumusak gecis; yazi bu gecisin altinda
+            a = int(255 * min(1.0, max(0.0, (i - (ORTA_H - 420)) / 440)))
+            gd.line([(0, i), (G, i)], fill=(zemin[0], zemin[1], zemin[2], a))
+            continue
         if ayar.get("alt"):                     # yazi altta, ust kisimdaki yuzler acik kalsin
             a = int(190 * max(0, (i - Y * 0.60) / (Y * 0.40)))
         elif ayar.get("yazi_y") is not None:      # yazi ustte, alttaki gorsel (armalar) acik kalsin
@@ -176,7 +189,10 @@ def kapak_ciz(R, metin, gecici):
     olcu = [_satir_sigdir(d, s, 940) for s in satirlar]
     bosluk = 44
     yuk = sum(bb[3] - bb[1] for _, bb in olcu) + bosluk * (len(olcu) - 1)
-    y0 = int(ayar["yazi_y"]) if ayar.get("yazi_y") is not None else 1010 - yuk // 2 + 40
+    if orta:
+        y0 = 1290 - yuk // 2             # ekranin ortasinin biraz altinda; alt 300 px YouTube arayuzune birakilir
+    else:
+        y0 = int(ayar["yazi_y"]) if ayar.get("yazi_y") is not None else 1010 - yuk // 2 + 40
     renkler = [E.YAZI, E.ALTIN, E.YAZI, E.ALTIN]
     for i, (s, (f, bb)) in enumerate(zip(satirlar, olcu)):
         h = bb[3] - bb[1]
@@ -340,7 +356,7 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
     for b in baslar[1:]:
         sfx.append((b - 0.12, "whoosh", 0.55))
     e_abone2 = toplam - 3.7
-    sfx += [(e_abone2 + 0.3, "pop", 0.5), (e_abone2 + 1.65, "zil", 0.9), (3.9, "pop", 0.5)]
+    sfx += [(e_abone2 + 0.3, "pop", 0.5), (e_abone2 + 1.65, "zil", 0.9)]
     dizi = E.sfx_izi([x for x in sfx if x[1] in E.SFX and 0 <= x[0] < toplam], toplam)
     sfx_yolu = os.path.join(gecici, "sfx.wav")
     with wave.open(sfx_yolu, "wb") as w:
@@ -415,7 +431,7 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
             E.ciz_abone(fx, t - 0.3, sure=3.4)
         if e_abone2 <= t <= e_abone2 + 3.4:
             E.ciz_abone(fx, t - e_abone2, sure=3.4)
-        E.ciz_teaser(fx, t - 3.9, 3.2, y=int(metin.get("teaser_y", 392)))
+        # "SONUNU KACIRMA! SURPRIZ VAR" yazisi kaldirildi (Mustafa karari 2026-11-07); abone animasyonlari kalir
         for b in sarsintilar:
             if b <= t < b + 0.9:
                 p = (t - b) / 0.9

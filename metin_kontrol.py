@@ -10,8 +10,8 @@ import sys
 KLASOR = os.path.dirname(os.path.abspath(__file__))
 # Gercek videolardan olculen konusma hizi (kelime/saniye)
 HIZ = {"money": 3.25, "finans": 1.9}
-EN_KISA, EN_UZUN = 22, 34
-ILK_SINIR = {"finans": 14, "money": 18}  # ilk cumle ~3 saniyede bitmeli
+EN_KISA, EN_UZUN = 22, 58  # Mustafa karari 2026-11-07: Shorts en fazla 1 dakika, konuya gore degisir
+ILK_SINIR = {"finans": 10, "money": 18}  # ilk cumle ~3 saniyede bitmeli
 YASAK_SOZ = ("kesin", "kesinlikle", "garanti", "garantili", "guarantee", "guaranteed", "100%", "%100")
 # Gorsel sorgularinda yasak: rastgele gulen insan/telefon/cocuk (konuyla alakasiz cikiyor), karanlik, gece
 GORSEL_YASAK = ("smiling", "happy", "phone", "kid", "child", "boy", "girl", "baby", "night", "dark", "street", "traffic",

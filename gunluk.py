@@ -192,6 +192,36 @@ def kontrol_gorseli(video_yolu, hedef):
     return round(sure, 1)
 
 
+def karanlik_kontrol(video_yolu):
+    """Yuklemeden once: ilk kare (kapak) ve video boyunca siyah/cok karanlik ekran var mi? Sorun listesi dondurur."""
+    import imageio_ffmpeg
+    import re
+    ff = imageio_ffmpeg.get_ffmpeg_exe()
+    sorunlar = []
+    # 1) Ilk kare parlakligi (kapak siyah kalmasin)
+    try:
+        from PIL import Image, ImageStat
+        kare = video_yolu + ".ilk.png"
+        subprocess.run([ff, "-y", "-loglevel", "error", "-i", video_yolu, "-frames:v", "1", kare], capture_output=True)
+        if os.path.exists(kare):
+            gri = Image.open(kare).convert("L")
+            ort, sapma = ImageStat.Stat(gri).mean[0], ImageStat.Stat(gri).stddev[0]
+            os.remove(kare)
+            if ort < 22 or sapma < 8:
+                sorunlar.append(f"ilk kare (kapak) cok karanlik/duz (parlaklik {ort:.0f}, kontrast {sapma:.0f})")
+    except Exception as e:
+        mesaj(f"Not: ilk kare kontrolu yapilamadi ({e})")
+    # 2) Siyah ekran bolumleri
+    try:
+        r = subprocess.run([ff, "-hide_banner", "-i", video_yolu, "-vf", "blackdetect=d=0.35:pix_th=0.10", "-an", "-f", "null", "-"],
+                           capture_output=True, text=True)
+        for m in re.finditer(r"black_start:([\d.]+) black_end:([\d.]+)", r.stderr):
+            sorunlar.append(f"siyah ekran {float(m.group(1)):.1f}-{float(m.group(2)):.1f} sn")
+    except Exception as e:
+        mesaj(f"Not: siyah ekran kontrolu yapilamadi ({e})")
+    return sorunlar
+
+
 def hazirla(kanallar, zorla=False):
     import shutil
     tarih = bugun().isoformat()
@@ -243,6 +273,8 @@ def hazirla(kanallar, zorla=False):
             else:
                 kapak.kapak_yap(kanal, _m, kapak_yolu)
             ilk_kareye_koy(yol, kapak_yolu)
+            for _k in karanlik_kontrol(yol):
+                mesaj(f"{kanal}: SORUN karanlik/siyah ekran kontrolu: {_k}")
             shutil.copy(kapak_yolu, os.path.join(KLASOR, "kontrol", f"{tarih}_{kanal}_kapak.jpg"))
         except Exception as e:
             mesaj(f"{kanal}: SORUN kapak yapilamadi: {str(e)[:200]}")
@@ -253,8 +285,8 @@ def hazirla(kanallar, zorla=False):
             if os.path.exists(os.path.splitext(yol)[0] + uz):
                 shutil.copy(os.path.splitext(yol)[0] + uz, cikti)
         bilgi = json_oku(os.path.join("videolar", os.path.splitext(v)[0] + ".json"), {})
-        if sure and sure > 44:
-            mesaj(f"{kanal}: SORUN video uzun ({sure} sn, hedef 30-40) - metin kisaltilmali")
+        if sure and sure > 61:
+            mesaj(f"{kanal}: SORUN video uzun ({sure} sn, en fazla 60 sn) - metin kisaltilmali")
         json_yaz(f"hazir_{kanal}.json", {"tarih": tarih, "video": v, "baslik": bilgi.get("baslik"), "sure": sure,
                                           "sorun": list(SORUNLAR)})
         mesaj(f"{kanal}: hazir -> {v} ({sure} sn), kontrol/{tarih}_{kanal}.jpg")
