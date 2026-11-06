@@ -1,1594 +1,1791 @@
 [
-  {
-    "id": "bitcoin",
-    "baslik": "Bitcoin'i Yaratan Kişi Neden Ortadan Kayboldu? #shorts",
-    "aciklama": "Bitcoin'i yaratan Satoshi Nakamoto 2011'de son mesajını yazıp ortadan kayboldu. Kim olduğu hâlâ bilinmiyor.",
-    "etiketler": [
-      "bitcoin",
-      "satoshi nakamoto",
-      "kripto",
-      "bitcoin tarihi"
-    ],
-    "kapak": {
-      "satirlar": [
-        "BITCOIN'İ YARATAN",
-        "KİŞİ NEDEN",
-        "ORTADAN KAYBOLDU?"
-      ],
-      "foto": "ozel/bitcoin_01.jpg"
-    },
-    "sahneler": [
-      {
-        "konusma": "Bitcoin'i yaratan kişi neden ortadan kayboldu?",
-        "ozel": [
-          "ozel/bitcoin_01.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "BITCOIN'İ",
-              "YARATAN KİŞİ",
-              "NEREYE GİTTİ?"
-            ],
-            "ofs": 0.2
-          }
-        ]
-      },
-      {
-        "konusma": "Adı Satoshi Nakamoto. 2008'de Bitcoin'in raporunu yayınladı, 2009'da ilk Bitcoin'leri üretti.",
-        "ozel": [
-          "ozel/bitcoin_01.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "kisi",
-            "ad": "SATOSHI NAKAMOTO",
-            "rol": "Bitcoin'in kurucusu (takma ad)",
-            "buyuk": "2008",
-            "an": "adı",
-            "ofs": 0.1
-          }
-        ]
-      },
-      {
-        "konusma": "2011'de son mesajını yazdı: Başka şeylere geçtim. Bir daha ses çıkarmadı.",
-        "ozel": [
-          "ozel/bitcoin_01.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "balon",
-            "satirlar": [
-              "Başka şeylere",
-              "geçtim."
-            ],
-            "baslik": "SON MESAJ · 2011",
-            "an": "başka",
-            "ofs": -0.1
-          }
-        ]
-      },
-      {
-        "konusma": "Ona ait olduğu düşünülen yaklaşık bir milyon yüz bin Bitcoin bugüne kadar hiç kıpırdamadı.",
-        "ozel": [
-          "ozel/bitcoin_01.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "kaynak",
-            "yayin": "zincir üstü analizler",
-            "tarih": "",
-            "satir": "Satoshi'ye ait olduğu düşünülen",
-            "deger": "~1,1 milyon BTC",
-            "rozet": "İDDİA EDİLEN",
-            "an": "ona",
-            "ofs": 0.1
-          }
-        ]
-      },
-      {
-        "konusma": "Kim olduğunu hâlâ kimse bilmiyor.",
-        "ozel": [
-          "ozel/bitcoin_01.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "KİMSE",
-              "BİLMİYOR"
-            ],
-            "ofs": 0.1
-          }
-        ]
-      },
-      {
-        "konusma": "Sence neden kayboldu? Yorumlara yaz.",
-        "ozel": [
-          "ozel/bitcoin_01.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yorum",
-            "satirlar": [
-              "SENCE NEDEN",
-              "KAYBOLDU?"
-            ],
-            "an": "sence",
-            "ofs": -0.1
-          }
-        ]
-      }
-    ],
-    "kanal": "finans",
-    "format": "v2",
-    "muzik": "merak",
-    "yapildi": false
+ {
+  "id": "bitcoin",
+  "baslik": "Bitcoin'i Yaratan Kişi Neden Ortadan Kayboldu? #shorts",
+  "aciklama": "Bitcoin'i yaratan Satoshi Nakamoto 2011'de son mesajını yazıp ortadan kayboldu. Kim olduğu hâlâ bilinmiyor.",
+  "etiketler": [
+   "bitcoin",
+   "satoshi nakamoto",
+   "kripto",
+   "bitcoin tarihi"
+  ],
+  "kapak": {
+   "satirlar": [
+    "BITCOIN'İ YARATAN",
+    "KİŞİ NEDEN",
+    "ORTADAN KAYBOLDU?"
+   ],
+   "foto": "ozel/bitcoin_01.jpg"
   },
-  {
-    "id": "gumus",
-    "baslik": "İki Kardeş Dünyanın Gümüş Piyasasını Nasıl Ele Geçirmeye Çalıştı? #shorts",
-    "aciklama": "Hunt kardeşler 1979-1980'de gümüş fiyatını 50 doların üstüne çıkardı, sonra piyasa çöktü ve iflas ettiler.",
-    "etiketler": [
-      "gümüş",
-      "hunt kardeşler",
-      "borsa tarihi",
-      "silver thursday"
+  "sahneler": [
+   {
+    "konusma": "Bitcoin'i yaratan kişi neden ortadan kayboldu?",
+    "ozel": [
+     "ozel/bitcoin_01.jpg"
     ],
-    "kapak": {
+    "fx": [
+     {
+      "tip": "yazi",
       "satirlar": [
-        "İKİ KARDEŞ DÜNYANIN",
-        "GÜMÜŞ PİYASASINI",
-        "NASIL ELE GEÇİRMEYE",
-        "ÇALIŞTI?"
+       "BITCOIN'İ",
+       "YARATAN KİŞİ",
+       "NEREYE GİTTİ?"
       ],
-      "foto": "ozel/gumus_01.jpg"
-    },
-    "sahneler": [
-      {
-        "konusma": "İki kardeş dünyanın gümüş piyasasını nasıl ele geçirmeye çalıştı?",
-        "ozel": [
-          "ozel/gumus_01.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "İKİ KARDEŞ",
-              "GÜMÜŞÜ",
-              "ELE GEÇİRMEYE",
-              "ÇALIŞTI"
-            ],
-            "ofs": 0.2,
-            "boyut": 150
-          }
-        ]
-      },
-      {
-        "konusma": "Nelson Bunker ve Herbert Hunt gümüş toplamaya başladı.",
-        "ozel": [
-          "ozel/gumus_01.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "kisi",
-            "ad": "HUNT KARDEŞLER",
-            "rol": "Nelson Bunker ve Herbert Hunt",
-            "buyuk": "ABD",
-            "an": "nelson",
-            "ofs": 0.1
-          }
-        ]
-      },
-      {
-        "konusma": "Fiyat 10 doların altından 1980 başında 50 doların üstüne çıktı.",
-        "ozel": [
-          "ozel/gumus_01.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "sayac",
-            "hedef": 50,
-            "on": "$",
-            "ondalik": 0,
-            "baslik": "GÜMÜŞ FİYATI|(ons başına)",
-            "etiket": "",
-            "an": "fiyat",
-            "ofs": 0.1,
-            "y": 800
-          },
-          {
-            "tip": "ok",
-            "yukari": true,
-            "merkez": [
-              930,
-              560
-            ],
-            "an": "fiyat",
-            "ofs": 0.1
-          }
-        ]
-      },
-      {
-        "konusma": "Ellerinde yaklaşık 195 milyon ons gümüş vardı.",
-        "ozel": [
-          "ozel/gumus_01.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "kaynak",
-            "yayin": "Wikipedia (Silver Thursday)",
-            "tarih": "",
-            "satir": "Hunt'ların elindeki gümüş (1979 sonu)",
-            "deger": "195 milyon ons",
-            "rozet": "TAHMİNİ",
-            "an": "ellerinde",
-            "ofs": 0.1
-          }
-        ]
-      },
-      {
-        "konusma": "Sonra borsa kuralları sıkılaştırdı.",
-        "ozel": [
-          "ozel/gumus_01.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "KURALLAR",
-              "SIKILAŞTI"
-            ],
-            "ofs": 0.1
-          }
-        ]
-      },
-      {
-        "konusma": "27 Mart 1980'de gümüş 10 dolara indi.",
-        "ozel": [
-          "ozel/gumus_01.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "27 MART 1980",
-              "GÜMÜŞ ÇÖKTÜ"
-            ],
-            "ofs": 0.05,
-            "boyut": 140,
-            "renkler": [
-              [
-                244,
-                241,
-                232
-              ],
-              [
-                226,
-                72,
-                61
-              ],
-              [
-                244,
-                241,
-                232
-              ],
-              [
-                226,
-                72,
-                61
-              ]
-            ]
-          },
-          {
-            "tip": "cember",
-            "merkez": [
-              540,
-              720
-            ],
-            "yaricap": [
-              400,
-              120
-            ],
-            "an": "gümüş",
-            "ofs": 0.0
-          },
-          {
-            "tip": "ok",
-            "yukari": false,
-            "merkez": [
-              930,
-              560
-            ],
-            "an": "gümüş"
-          },
-          {
-            "tip": "sarsinti",
-            "an": "gümüş",
-            "ofs": 0.1
-          }
-        ]
-      },
-      {
-        "konusma": "Kardeşler 1988'de iflas etti.",
-        "ozel": [
-          "ozel/gumus_01.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "İFLAS",
-              "1988"
-            ],
-            "ofs": 0.1
-          }
-        ]
-      },
-      {
-        "konusma": "Sence bir piyasa tek kişiye bu kadar bağımlı olabilir mi? Yorumlara yaz.",
-        "ozel": [
-          "ozel/gumus_01.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yorum",
-            "satirlar": [
-              "TEK KİŞİ",
-              "PİYASAYI",
-              "SARSABİLİR Mİ?"
-            ],
-            "an": "sence",
-            "ofs": -0.1
-          }
-        ]
-      }
+      "ofs": 0.2
+     }
+    ]
+   },
+   {
+    "konusma": "Adı Satoshi Nakamoto. 2008'de Bitcoin'in raporunu yayınladı, 2009'da ilk Bitcoin'leri üretti.",
+    "ozel": [
+     "ozel/bitcoin_01.jpg"
     ],
-    "kanal": "finans",
-    "format": "v2",
-    "muzik": "merak",
-    "yapildi": false
+    "fx": [
+     {
+      "tip": "kisi",
+      "ad": "SATOSHI NAKAMOTO",
+      "rol": "Bitcoin'in kurucusu (takma ad)",
+      "buyuk": "2008",
+      "an": "adı",
+      "ofs": 0.1
+     }
+    ]
+   },
+   {
+    "konusma": "2011'de son mesajını yazdı: Başka şeylere geçtim. Bir daha ses çıkarmadı.",
+    "ozel": [
+     "ozel/bitcoin_01.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "balon",
+      "satirlar": [
+       "Başka şeylere",
+       "geçtim."
+      ],
+      "baslik": "SON MESAJ · 2011",
+      "an": "başka",
+      "ofs": -0.1
+     }
+    ]
+   },
+   {
+    "konusma": "Ona ait olduğu düşünülen yaklaşık bir milyon yüz bin Bitcoin bugüne kadar hiç kıpırdamadı.",
+    "ozel": [
+     "ozel/bitcoin_01.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "kaynak",
+      "yayin": "zincir üstü analizler",
+      "tarih": "",
+      "satir": "Satoshi'ye ait olduğu düşünülen",
+      "deger": "~1,1 milyon BTC",
+      "rozet": "İDDİA EDİLEN",
+      "an": "ona",
+      "ofs": 0.1
+     }
+    ]
+   },
+   {
+    "konusma": "Kim olduğunu hâlâ kimse bilmiyor.",
+    "ozel": [
+     "ozel/bitcoin_01.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "KİMSE",
+       "BİLMİYOR"
+      ],
+      "ofs": 0.1
+     }
+    ]
+   },
+   {
+    "konusma": "Sence neden kayboldu? Yorumlara yaz.",
+    "ozel": [
+     "ozel/bitcoin_01.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yorum",
+      "satirlar": [
+       "SENCE NEDEN",
+       "KAYBOLDU?"
+      ],
+      "an": "sence",
+      "ofs": -0.1
+     }
+    ]
+   }
+  ],
+  "kanal": "finans",
+  "format": "v2",
+  "muzik": "merak",
+  "yapildi": false
+ },
+ {
+  "id": "gumus",
+  "baslik": "İki Kardeş Dünyanın Gümüş Piyasasını Nasıl Ele Geçirmeye Çalıştı? #shorts",
+  "aciklama": "Hunt kardeşler 1979-1980'de gümüş fiyatını 50 doların üstüne çıkardı, sonra piyasa çöktü ve iflas ettiler.",
+  "etiketler": [
+   "gümüş",
+   "hunt kardeşler",
+   "borsa tarihi",
+   "silver thursday"
+  ],
+  "kapak": {
+   "satirlar": [
+    "İKİ KARDEŞ DÜNYANIN",
+    "GÜMÜŞ PİYASASINI",
+    "NASIL ELE GEÇİRMEYE",
+    "ÇALIŞTI?"
+   ],
+   "foto": "ozel/gumus_01.jpg"
   },
-  {
-    "id": "rolex",
-    "baslik": "Rolex'in Akılalmaz Para Kazanma Sırrı #shorts",
-    "aciklama": "Rolex neden istediğin saati çoğu zaman satmıyor? Her bayi kendi listesini tutuyor ve saati kime satacağına kendisi karar veriyor. Sence Rolex bu parayı hak ediyor mu?",
-    "etiketler": [
-      "rolex",
-      "lüks",
-      "saat",
-      "bekleme listesi",
-      "finans"
+  "sahneler": [
+   {
+    "konusma": "İki kardeş dünyanın gümüş piyasasını nasıl ele geçirmeye çalıştı?",
+    "ozel": [
+     "ozel/gumus_01.jpg"
     ],
-    "kapak": {
+    "fx": [
+     {
+      "tip": "yazi",
       "satirlar": [
-        "PARAYI VERSEN",
-        "BİLE SATMIYOR"
+       "İKİ KARDEŞ",
+       "GÜMÜŞÜ",
+       "ELE GEÇİRMEYE",
+       "ÇALIŞTI"
       ],
-      "foto": "ozel/rolex_01.jpg",
-      "karisim": 0.0,
-      "yazi_y": 150
-    },
-    "sahneler": [
-      {
-        "konusma": "Rolex, parayı versen bile istediğin saati çoğu zaman sana satmıyor.",
-        "ozel": [
-          "ozel/rolex_01.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "PARAYI VERSEN",
-              "BİLE SATMIYOR"
-            ],
-            "ofs": 0.1,
-            "boyut": 110,
-            "y": 900
-          }
-        ]
-      },
-      {
-        "konusma": "Dünyanın en ünlü saat markası, aslında zamanı göstermekten çok daha fazlasını satıyor. Peki nasıl?",
-        "ozel": [
-          "ozel/rolex_02.jpg"
-        ],
-        "hv": [
-          "clock"
-        ]
-      },
-      {
-        "konusma": "Rolex, saatlerini seri üretim ucuz ürünler gibi pazarlamıyor. Marka algısını, işçiliğini ve prestijini yıllarca inşa etti.",
-        "ozel": [
-          "ozel/rolex_04.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "MARKA ALGISI",
-              "İŞÇİLİK · PRESTİJ"
-            ],
-            "ofs": 0.2,
-            "boyut": 90,
-            "y": 520
-          }
-        ]
-      },
-      {
-        "konusma": "Hatta popüler modellerini mağazadan almak kolay değil. Her yetkili bayi kendi listesini tutuyor ve saati kime satacağına kendisi karar veriyor.",
-        "ozel": [
-          "ozel/rolex_01.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "HER BAYİ",
-              "KENDİ LİSTESİNİ TUTUYOR"
-            ],
-            "ofs": 0.2,
-            "boyut": 90,
-            "y": 900
-          }
-        ]
-      },
-      {
-        "konusma": "İnsanlar aylarca, hatta yıllarca bekleyebiliyor.",
-        "ozel": [
-          "ozel/rolex_03.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "AYLARCA,",
-              "HATTA YILLARCA"
-            ],
-            "ofs": 0.2,
-            "boyut": 100,
-            "y": 520
-          }
-        ],
-        "hv": [
-          "clock"
-        ]
-      },
-      {
-        "konusma": "İşin ilginç tarafı şu: Bazı modeller ikinci elde sıfır fiyatından bile pahalıya satılıyor.",
-        "ozel": [
-          "ozel/rolex_05.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "İKİNCİ EL",
-              "SIFIRDAN PAHALI"
-            ],
-            "ofs": 0.2,
-            "boyut": 100,
-            "y": 520
-          }
-        ],
-        "hv": [
-          "money",
-          "coins"
-        ]
-      },
-      {
-        "konusma": "Yani Rolex sadece saat üretmedi. Bir saati statü sembolüne dönüştürdü.",
-        "ozel": [
-          "ozel/rolex_03.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "STATÜ",
-              "SEMBOLÜ"
-            ],
-            "ofs": 0.2,
-            "boyut": 120,
-            "y": 520
-          }
-        ]
-      },
-      {
-        "konusma": "Sence Rolex gerçekten bu parayı hak ediyor mu, yoksa insanlar bileklerinde bir servet taşımak mı istiyor? Yorumlara yaz.",
-        "ozel": [
-          "ozel/rolex_02.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yorum",
-            "satirlar": [
-              "ROLEX",
-              "HAK EDİYOR MU?"
-            ],
-            "an": "sence",
-            "ofs": -0.1
-          }
-        ]
-      }
+      "ofs": 0.2,
+      "boyut": 150
+     }
+    ]
+   },
+   {
+    "konusma": "Nelson Bunker ve Herbert Hunt gümüş toplamaya başladı.",
+    "ozel": [
+     "ozel/gumus_01.jpg"
     ],
-    "kanal": "finans",
-    "format": "v2",
-    "muzik": "merak",
-    "yapildi": false
+    "fx": [
+     {
+      "tip": "kisi",
+      "ad": "HUNT KARDEŞLER",
+      "rol": "Nelson Bunker ve Herbert Hunt",
+      "buyuk": "ABD",
+      "an": "nelson",
+      "ofs": 0.1
+     }
+    ]
+   },
+   {
+    "konusma": "Fiyat 10 doların altından 1980 başında 50 doların üstüne çıktı.",
+    "ozel": [
+     "ozel/gumus_01.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "sayac",
+      "hedef": 50,
+      "on": "$",
+      "ondalik": 0,
+      "baslik": "GÜMÜŞ FİYATI|(ons başına)",
+      "etiket": "",
+      "an": "fiyat",
+      "ofs": 0.1,
+      "y": 800
+     },
+     {
+      "tip": "ok",
+      "yukari": true,
+      "merkez": [
+       930,
+       560
+      ],
+      "an": "fiyat",
+      "ofs": 0.1
+     }
+    ]
+   },
+   {
+    "konusma": "Ellerinde yaklaşık 195 milyon ons gümüş vardı.",
+    "ozel": [
+     "ozel/gumus_01.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "kaynak",
+      "yayin": "Wikipedia (Silver Thursday)",
+      "tarih": "",
+      "satir": "Hunt'ların elindeki gümüş (1979 sonu)",
+      "deger": "195 milyon ons",
+      "rozet": "TAHMİNİ",
+      "an": "ellerinde",
+      "ofs": 0.1
+     }
+    ]
+   },
+   {
+    "konusma": "Sonra borsa kuralları sıkılaştırdı.",
+    "ozel": [
+     "ozel/gumus_01.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "KURALLAR",
+       "SIKILAŞTI"
+      ],
+      "ofs": 0.1
+     }
+    ]
+   },
+   {
+    "konusma": "27 Mart 1980'de gümüş 10 dolara indi.",
+    "ozel": [
+     "ozel/gumus_01.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "27 MART 1980",
+       "GÜMÜŞ ÇÖKTÜ"
+      ],
+      "ofs": 0.05,
+      "boyut": 140,
+      "renkler": [
+       [
+        244,
+        241,
+        232
+       ],
+       [
+        226,
+        72,
+        61
+       ],
+       [
+        244,
+        241,
+        232
+       ],
+       [
+        226,
+        72,
+        61
+       ]
+      ]
+     },
+     {
+      "tip": "cember",
+      "merkez": [
+       540,
+       720
+      ],
+      "yaricap": [
+       400,
+       120
+      ],
+      "an": "gümüş",
+      "ofs": 0.0
+     },
+     {
+      "tip": "ok",
+      "yukari": false,
+      "merkez": [
+       930,
+       560
+      ],
+      "an": "gümüş"
+     },
+     {
+      "tip": "sarsinti",
+      "an": "gümüş",
+      "ofs": 0.1
+     }
+    ]
+   },
+   {
+    "konusma": "Kardeşler 1988'de iflas etti.",
+    "ozel": [
+     "ozel/gumus_01.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "İFLAS",
+       "1988"
+      ],
+      "ofs": 0.1
+     }
+    ]
+   },
+   {
+    "konusma": "Sence bir piyasa tek kişiye bu kadar bağımlı olabilir mi? Yorumlara yaz.",
+    "ozel": [
+     "ozel/gumus_01.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yorum",
+      "satirlar": [
+       "TEK KİŞİ",
+       "PİYASAYI",
+       "SARSABİLİR Mİ?"
+      ],
+      "an": "sence",
+      "ofs": -0.1
+     }
+    ]
+   }
+  ],
+  "kanal": "finans",
+  "format": "v2",
+  "muzik": "merak",
+  "yapildi": false
+ },
+ {
+  "id": "rolex",
+  "baslik": "Rolex'in Akılalmaz Para Kazanma Sırrı #shorts",
+  "aciklama": "Rolex neden istediğin saati çoğu zaman satmıyor? Her bayi kendi listesini tutuyor ve saati kime satacağına kendisi karar veriyor. Sence Rolex bu parayı hak ediyor mu?",
+  "etiketler": [
+   "rolex",
+   "lüks",
+   "saat",
+   "bekleme listesi",
+   "finans"
+  ],
+  "kapak": {
+   "satirlar": [
+    "PARAYI VERSEN",
+    "BİLE SATMIYOR"
+   ],
+   "foto": "ozel/rolex_01.jpg",
+   "karisim": 0.0,
+   "yazi_y": 150
   },
-  {
-    "id": "cocacola",
-    "baslik": "Coca-Cola'nın Gizli Tarifi Neden Bu Kadar Meşhur? #shorts",
-    "aciklama": "Coca-Cola'nın tarifi 1919'dan beri banka kasalarında saklandı, 2011'de müzedeki özel bir kasaya taşındı.",
-    "etiketler": [
-      "coca cola",
-      "gizli tarif",
-      "marka",
-      "pazarlama"
+  "sahneler": [
+   {
+    "konusma": "Rolex, parayı versen bile istediğin saati çoğu zaman sana satmıyor.",
+    "ozel": [
+     "ozel/rolex_01.jpg"
     ],
-    "kapak": {
+    "fx": [
+     {
+      "tip": "yazi",
       "satirlar": [
-        "COCA-COLA'NIN",
-        "GİZLİ TARİFİ NEDEN",
-        "BU KADAR MEŞHUR?"
+       "PARAYI VERSEN",
+       "BİLE SATMIYOR"
       ],
-      "foto": {
-        "ck": "Coca-Cola bottle"
-      }
-    },
-    "sahneler": [
-      {
-        "konusma": "Coca-Cola'nın gizli tarifi neden bu kadar meşhur?",
-        "ck": [
-          "Coca-Cola bottle",
-          "Coca-Cola can"
-        ],
-        "ara": [
-          "soda bottles"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "COCA-COLA'NIN",
-              "GİZLİ TARİFİ"
-            ],
-            "ofs": 0.2
-          }
-        ]
-      },
-      {
-        "konusma": "Çünkü yüz yıldan fazla korunuyor.",
-        "ck": [
-          "Coca-Cola vintage",
-          "Coca-Cola bottles"
-        ],
-        "ara": [
-          "vault door"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "100+ YIL",
-              "SIR"
-            ],
-            "ofs": 0.1
-          }
-        ]
-      },
-      {
-        "konusma": "1886'da Pemberton buldu. 1919'da şirketi alan Woodruff tarifi kâğıda yazdırıp banka kasasına koydu.",
-        "ck": [
-          "Coca-Cola history",
-          "old Coca-Cola advertisement"
-        ],
-        "ara": [
-          "bank vault"
-        ],
-        "fx": [
-          {
-            "tip": "takvim",
-            "yillar": [
-              1886,
-              1919
-            ],
-            "an": "1886'da",
-            "ofs": 0.0,
-            "y": 1000
-          }
-        ]
-      },
-      {
-        "konusma": "1925'ten sonra Atlanta'da bir banka kasasında tam 86 yıl durdu. 2011'de tarif, müzedeki özel bir kasaya taşındı.",
-        "ck": [
-          "Atlanta skyline",
-          "World of Coca-Cola"
-        ],
-        "ara": [
-          "bank vault",
-          "safe door"
-        ],
-        "fx": [
-          {
-            "tip": "takvim",
-            "yillar": [
-              1925,
-              2011
-            ],
-            "an": "1925'ten",
-            "ofs": 0.0,
-            "y": 1000
-          }
-        ]
-      },
-      {
-        "konusma": "Coca-Cola sadece içecek değil, bir sır.",
-        "ck": [
-          "Coca-Cola glass bottle",
-          "Coca-Cola"
-        ],
-        "ara": [
-          "soda"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "İÇECEK",
-              "DEĞİL",
-              "BİR SIR"
-            ],
-            "ofs": 0.1
-          }
-        ]
-      },
-      {
-        "konusma": "Sence tarif gerçekten sır mı, reklam mı? Yorumlara yaz.",
-        "ck": [
-          "Coca-Cola trucks",
-          "Coca-Cola logo"
-        ],
-        "ara": [
-          "soda drink"
-        ],
-        "fx": [
-          {
-            "tip": "yorum",
-            "satirlar": [
-              "SIR MI,",
-              "REKLAM MI?"
-            ],
-            "an": "sence",
-            "ofs": -0.1
-          }
-        ]
-      }
+      "ofs": 0.1,
+      "boyut": 110,
+      "y": 900
+     }
+    ]
+   },
+   {
+    "konusma": "Dünyanın en ünlü saat markası, aslında zamanı göstermekten çok daha fazlasını satıyor. Peki nasıl?",
+    "ozel": [
+     "ozel/rolex_02.jpg"
     ],
-    "kanal": "finans",
-    "format": "v2",
-    "muzik": "merak",
-    "yapildi": false
+    "hv": [
+     "clock"
+    ]
+   },
+   {
+    "konusma": "Rolex, saatlerini seri üretim ucuz ürünler gibi pazarlamıyor. Marka algısını, işçiliğini ve prestijini yıllarca inşa etti.",
+    "ozel": [
+     "ozel/rolex_04.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "MARKA ALGISI",
+       "İŞÇİLİK · PRESTİJ"
+      ],
+      "ofs": 0.2,
+      "boyut": 90,
+      "y": 520
+     }
+    ]
+   },
+   {
+    "konusma": "Hatta popüler modellerini mağazadan almak kolay değil. Her yetkili bayi kendi listesini tutuyor ve saati kime satacağına kendisi karar veriyor.",
+    "ozel": [
+     "ozel/rolex_01.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "HER BAYİ",
+       "KENDİ LİSTESİNİ TUTUYOR"
+      ],
+      "ofs": 0.2,
+      "boyut": 90,
+      "y": 900
+     }
+    ]
+   },
+   {
+    "konusma": "İnsanlar aylarca, hatta yıllarca bekleyebiliyor.",
+    "ozel": [
+     "ozel/rolex_03.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "AYLARCA,",
+       "HATTA YILLARCA"
+      ],
+      "ofs": 0.2,
+      "boyut": 100,
+      "y": 520
+     }
+    ],
+    "hv": [
+     "clock"
+    ]
+   },
+   {
+    "konusma": "İşin ilginç tarafı şu: Bazı modeller ikinci elde sıfır fiyatından bile pahalıya satılıyor.",
+    "ozel": [
+     "ozel/rolex_05.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "İKİNCİ EL",
+       "SIFIRDAN PAHALI"
+      ],
+      "ofs": 0.2,
+      "boyut": 100,
+      "y": 520
+     }
+    ],
+    "hv": [
+     "money",
+     "coins"
+    ]
+   },
+   {
+    "konusma": "Yani Rolex sadece saat üretmedi. Bir saati statü sembolüne dönüştürdü.",
+    "ozel": [
+     "ozel/rolex_03.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "STATÜ",
+       "SEMBOLÜ"
+      ],
+      "ofs": 0.2,
+      "boyut": 120,
+      "y": 520
+     }
+    ]
+   },
+   {
+    "konusma": "Sence Rolex gerçekten bu parayı hak ediyor mu, yoksa insanlar bileklerinde bir servet taşımak mı istiyor? Yorumlara yaz.",
+    "ozel": [
+     "ozel/rolex_02.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yorum",
+      "satirlar": [
+       "ROLEX",
+       "HAK EDİYOR MU?"
+      ],
+      "an": "sence",
+      "ofs": -0.1
+     }
+    ]
+   }
+  ],
+  "kanal": "finans",
+  "format": "v2",
+  "muzik": "merak",
+  "yapildi": false
+ },
+ {
+  "id": "cocacola",
+  "baslik": "Coca-Cola'nın Gizli Tarifi Neden Bu Kadar Meşhur? #shorts",
+  "aciklama": "Coca-Cola'nın tarifi 1919'dan beri banka kasalarında saklandı, 2011'de müzedeki özel bir kasaya taşındı.",
+  "etiketler": [
+   "coca cola",
+   "gizli tarif",
+   "marka",
+   "pazarlama"
+  ],
+  "kapak": {
+   "satirlar": [
+    "COCA-COLA'NIN",
+    "GİZLİ TARİFİ NEDEN",
+    "BU KADAR MEŞHUR?"
+   ],
+   "foto": {
+    "ck": "Coca-Cola bottle"
+   }
   },
-  {
-    "id": "nvidia",
-    "baslik": "NVIDIA Nasıl Dünyanın Teknoloji Devlerinden Biri Oldu? #shorts",
-    "aciklama": "NVIDIA 1993'te oyun grafikleri için kuruldu. İlk ürünü tutmadı ama yapay zekâ patlamasıyla 2025'te 4 trilyon dolara ulaştı.",
-    "etiketler": [
-      "nvidia",
-      "yapay zeka",
-      "teknoloji",
-      "borsa"
+  "sahneler": [
+   {
+    "konusma": "Coca-Cola'nın gizli tarifi neden bu kadar meşhur?",
+    "ck": [
+     "Coca-Cola bottle",
+     "Coca-Cola can"
     ],
-    "kapak": {
+    "ara": [
+     "soda bottles"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
       "satirlar": [
-        "NVIDIA NASIL",
-        "DÜNYANIN TEKNOLOJİ",
-        "DEVLERİNDEN BİRİ",
-        "OLDU?"
+       "COCA-COLA'NIN",
+       "GİZLİ TARİFİ"
       ],
-      "foto": {
-        "ck": "Nvidia graphics card"
-      }
-    },
-    "sahneler": [
-      {
-        "konusma": "NVIDIA nasıl dünyanın teknoloji devlerinden biri oldu?",
-        "ck": [
-          "Nvidia GeForce graphics card",
-          "graphics card"
-        ],
-        "ara": [
-          "computer chip",
-          "circuit board"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "NVIDIA",
-              "NASIL DEV",
-              "OLDU?"
-            ],
-            "ofs": 0.2
-          }
-        ]
-      },
-      {
-        "konusma": "1993'te üç kurucu oyun grafikleri için şirketi kurdu.",
-        "ck": [
-          "graphics card video game",
-          "gaming PC"
-        ],
-        "ara": [
-          "video game",
-          "computer circuit"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "1993",
-              "3 KURUCU"
-            ],
-            "ofs": 0.1
-          }
-        ]
-      },
-      {
-        "konusma": "İlk ürünleri tutmadı, çalışanların yarısını çıkarmak zorunda kaldılar.",
-        "ck": [
-          "Nvidia NV1",
-          "old computer card"
-        ],
-        "ara": [
-          "empty office"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "İLK ÜRÜN",
-              "TUTMADI"
-            ],
-            "ofs": 0.1
-          }
-        ]
-      },
-      {
-        "konusma": "1999'da ekran kartına GPU dedi, 2006'da bu çipleri sadece oyunlar için değil, her tür hesaplama için kullanılır hale getirdi.",
-        "ck": [
-          "GeForce 256",
-          "graphics card GPU"
-        ],
-        "ara": [
-          "computer chip",
-          "server room"
-        ],
-        "fx": [
-          {
-            "tip": "takvim",
-            "yillar": [
-              1999,
-              2006
-            ],
-            "an": "1999'da",
-            "ofs": 0.0,
-            "y": 1000
-          }
-        ]
-      },
-      {
-        "konusma": "Yapay zekâ patlayınca herkes o çiplere koştu.",
-        "ck": [
-          "data center servers",
-          "GPU server"
-        ],
-        "ara": [
-          "data center",
-          "server room"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "HERKES",
-              "ÇİPE KOŞTU"
-            ],
-            "ofs": 0.1
-          }
-        ]
-      },
-      {
-        "konusma": "2025'te 4 trilyon dolara ulaşan ilk şirket oldu.",
-        "ck": [
-          "Nvidia headquarters",
-          "Nvidia"
-        ],
-        "ara": [
-          "stock market",
-          "skyscraper"
-        ],
-        "fx": [
-          {
-            "tip": "kaynak",
-            "yayin": "borsa verileri · Temmuz 2025",
-            "tarih": "",
-            "satir": "NVIDIA piyasa değeri",
-            "deger": "4 trilyon $",
-            "rozet": "KESİN",
-            "an": "2025'te",
-            "ofs": 0.1
-          },
-          {
-            "tip": "konfeti",
-            "an": "ilk",
-            "ofs": 0.0
-          }
-        ]
-      },
-      {
-        "konusma": "Sence sıradaki dev kim? Yorumlara yaz.",
-        "ck": [
-          "Nvidia chip",
-          "graphics processor"
-        ],
-        "ara": [
-          "technology",
-          "computer chip"
-        ],
-        "fx": [
-          {
-            "tip": "yorum",
-            "satirlar": [
-              "SIRADAKİ",
-              "DEV KİM?"
-            ],
-            "an": "sence",
-            "ofs": -0.1
-          }
-        ]
-      }
+      "ofs": 0.2
+     }
+    ]
+   },
+   {
+    "konusma": "Çünkü yüz yıldan fazla korunuyor.",
+    "ck": [
+     "Coca-Cola vintage",
+     "Coca-Cola bottles"
     ],
-    "kanal": "finans",
-    "format": "v2",
-    "muzik": "merak",
-    "yapildi": false
+    "ara": [
+     "vault door"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "100+ YIL",
+       "SIR"
+      ],
+      "ofs": 0.1
+     }
+    ]
+   },
+   {
+    "konusma": "1886'da Pemberton buldu. 1919'da şirketi alan Woodruff tarifi kâğıda yazdırıp banka kasasına koydu.",
+    "ck": [
+     "Coca-Cola history",
+     "old Coca-Cola advertisement"
+    ],
+    "ara": [
+     "bank vault"
+    ],
+    "fx": [
+     {
+      "tip": "takvim",
+      "yillar": [
+       1886,
+       1919
+      ],
+      "an": "1886'da",
+      "ofs": 0.0,
+      "y": 1000
+     }
+    ]
+   },
+   {
+    "konusma": "1925'ten sonra Atlanta'da bir banka kasasında tam 86 yıl durdu. 2011'de tarif, müzedeki özel bir kasaya taşındı.",
+    "ck": [
+     "Atlanta skyline",
+     "World of Coca-Cola"
+    ],
+    "ara": [
+     "bank vault",
+     "safe door"
+    ],
+    "fx": [
+     {
+      "tip": "takvim",
+      "yillar": [
+       1925,
+       2011
+      ],
+      "an": "1925'ten",
+      "ofs": 0.0,
+      "y": 1000
+     }
+    ]
+   },
+   {
+    "konusma": "Coca-Cola sadece içecek değil, bir sır.",
+    "ck": [
+     "Coca-Cola glass bottle",
+     "Coca-Cola"
+    ],
+    "ara": [
+     "soda"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "İÇECEK",
+       "DEĞİL",
+       "BİR SIR"
+      ],
+      "ofs": 0.1
+     }
+    ]
+   },
+   {
+    "konusma": "Sence tarif gerçekten sır mı, reklam mı? Yorumlara yaz.",
+    "ck": [
+     "Coca-Cola trucks",
+     "Coca-Cola logo"
+    ],
+    "ara": [
+     "soda drink"
+    ],
+    "fx": [
+     {
+      "tip": "yorum",
+      "satirlar": [
+       "SIR MI,",
+       "REKLAM MI?"
+      ],
+      "an": "sence",
+      "ofs": -0.1
+     }
+    ]
+   }
+  ],
+  "kanal": "finans",
+  "format": "v2",
+  "muzik": "merak",
+  "yapildi": false
+ },
+ {
+  "id": "nvidia",
+  "baslik": "NVIDIA Nasıl Dünyanın Teknoloji Devlerinden Biri Oldu? #shorts",
+  "aciklama": "NVIDIA 1993'te oyun grafikleri için kuruldu. İlk ürünü tutmadı ama yapay zekâ patlamasıyla 2025'te 4 trilyon dolara ulaştı.",
+  "etiketler": [
+   "nvidia",
+   "yapay zeka",
+   "teknoloji",
+   "borsa"
+  ],
+  "kapak": {
+   "satirlar": [
+    "NVIDIA NASIL",
+    "DÜNYANIN TEKNOLOJİ",
+    "DEVLERİNDEN BİRİ",
+    "OLDU?"
+   ],
+   "foto": {
+    "ck": "Nvidia graphics card"
+   }
   },
-  {
-    "id": "atlasglobal",
-    "baslik": "Bir Zamanlar Türkiye'nin Havacılık Devi Olmaya Adaydı! Atlasglobal Nasıl Battı? #shorts",
-    "aciklama": "Atlasglobal 2001'de Atlasjet adıyla kuruldu; Kasım 2019'da uçuşlarını durdurdu, Şubat 2020'de tamamen durdu.",
-    "etiketler": [
-      "atlasglobal",
-      "atlasjet",
-      "havayolu",
-      "iflas"
+  "sahneler": [
+   {
+    "konusma": "NVIDIA nasıl dünyanın teknoloji devlerinden biri oldu?",
+    "ck": [
+     "Nvidia GeForce graphics card",
+     "graphics card"
     ],
-    "kapak": {
+    "ara": [
+     "computer chip",
+     "circuit board"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
       "satirlar": [
-        "TÜRKİYE'NİN HAVACILIK",
-        "DEVİ OLMAYA ADAYDI!",
-        "ATLASGLOBAL",
-        "NASIL BATTI?"
+       "NVIDIA",
+       "NASIL DEV",
+       "OLDU?"
       ],
-      "foto": {
-        "ck": "Airbus A330 airplane"
-      }
-    },
-    "sahneler": [
-      {
-        "konusma": "Türkiye'nin havacılık devi olmaya aday Atlasglobal nasıl battı?",
-        "ck": [
-          "Airbus A330 airplane",
-          "airplane runway"
-        ],
-        "ara": [
-          "airplane takeoff",
-          "airport"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "ATLASGLOBAL",
-              "NASIL BATTI?"
-            ],
-            "ofs": 0.2
-          }
-        ]
-      },
-      {
-        "konusma": "2001'de Atlasjet adıyla kuruldu, 2015'te adı Atlasglobal oldu.",
-        "ck": [
-          "Boeing 737 airplane",
-          "airplane landing"
-        ],
-        "ara": [
-          "airplane wing",
-          "airport terminal"
-        ],
-        "fx": [
-          {
-            "tip": "takvim",
-            "yillar": [
-              2001,
-              2015
-            ],
-            "an": "2001'de",
-            "ofs": 0.0,
-            "y": 1000
-          }
-        ]
-      },
-      {
-        "konusma": "Maliyetler arttı, zararlar kapanmadı.",
-        "ck": [
-          "aircraft maintenance hangar",
-          "airplane engine"
-        ],
-        "ara": [
-          "airplane engine",
-          "hangar"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "MALİYETLER",
-              "ARTTI"
-            ],
-            "ofs": 0.1
-          }
-        ]
-      },
-      {
-        "konusma": "Kasım 2019'da uçuşları durdurdu, Şubat 2020'de iflas talebiyle tamamen durdu.",
-        "ck": [
-          "empty airport terminal",
-          "airport departure board"
-        ],
-        "ara": [
-          "empty airport",
-          "airport"
-        ],
-        "fx": [
-          {
-            "tip": "takvim",
-            "yillar": [
-              2019,
-              2020
-            ],
-            "an": "kasım",
-            "ofs": 0.0,
-            "y": 1000
-          }
-        ]
-      },
-      {
-        "konusma": "İddiaya göre 50-60 milyon dolara ihtiyacı vardı.",
-        "ck": [
-          "airplane parked",
-          "aircraft apron"
-        ],
-        "ara": [
-          "money",
-          "airplane parked"
-        ],
-        "fx": [
-          {
-            "tip": "kaynak",
-            "yayin": "basın haberleri",
-            "tarih": "",
-            "satir": "İhtiyaç duyduğu para",
-            "deger": "50-60 milyon $",
-            "rozet": "İDDİA EDİLEN",
-            "an": "iddiaya",
-            "ofs": 0.0
-          }
-        ]
-      },
-      {
-        "konusma": "Mahkeme iflasına 2023'te yeniden karar verdi.",
-        "ck": [
-          "courthouse",
-          "court building"
-        ],
-        "ara": [
-          "court",
-          "gavel"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "İFLAS",
-              "2023"
-            ],
-            "ofs": 0.1
-          }
-        ]
-      },
-      {
-        "konusma": "Sence bir havayolu neden bu kadar kolay batar? Yorumlara yaz.",
-        "ck": [
-          "airplane sunset",
-          "airplane sky"
-        ],
-        "ara": [
-          "airplane flying",
-          "sky"
-        ],
-        "fx": [
-          {
-            "tip": "yorum",
-            "satirlar": [
-              "HAVAYOLU",
-              "NEDEN BATAR?"
-            ],
-            "an": "sence",
-            "ofs": -0.1
-          }
-        ]
-      }
+      "ofs": 0.2
+     }
+    ]
+   },
+   {
+    "konusma": "1993'te üç kurucu oyun grafikleri için şirketi kurdu.",
+    "ck": [
+     "graphics card video game",
+     "gaming PC"
     ],
-    "kanal": "finans",
-    "format": "v2",
-    "muzik": "merak",
-    "yapildi": false
+    "ara": [
+     "video game",
+     "computer circuit"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "1993",
+       "3 KURUCU"
+      ],
+      "ofs": 0.1
+     }
+    ]
+   },
+   {
+    "konusma": "İlk ürünleri tutmadı, çalışanların yarısını çıkarmak zorunda kaldılar.",
+    "ck": [
+     "Nvidia NV1",
+     "old computer card"
+    ],
+    "ara": [
+     "empty office"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "İLK ÜRÜN",
+       "TUTMADI"
+      ],
+      "ofs": 0.1
+     }
+    ]
+   },
+   {
+    "konusma": "1999'da ekran kartına GPU dedi, 2006'da bu çipleri sadece oyunlar için değil, her tür hesaplama için kullanılır hale getirdi.",
+    "ck": [
+     "GeForce 256",
+     "graphics card GPU"
+    ],
+    "ara": [
+     "computer chip",
+     "server room"
+    ],
+    "fx": [
+     {
+      "tip": "takvim",
+      "yillar": [
+       1999,
+       2006
+      ],
+      "an": "1999'da",
+      "ofs": 0.0,
+      "y": 1000
+     }
+    ]
+   },
+   {
+    "konusma": "Yapay zekâ patlayınca herkes o çiplere koştu.",
+    "ck": [
+     "data center servers",
+     "GPU server"
+    ],
+    "ara": [
+     "data center",
+     "server room"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "HERKES",
+       "ÇİPE KOŞTU"
+      ],
+      "ofs": 0.1
+     }
+    ]
+   },
+   {
+    "konusma": "2025'te 4 trilyon dolara ulaşan ilk şirket oldu.",
+    "ck": [
+     "Nvidia headquarters",
+     "Nvidia"
+    ],
+    "ara": [
+     "stock market",
+     "skyscraper"
+    ],
+    "fx": [
+     {
+      "tip": "kaynak",
+      "yayin": "borsa verileri · Temmuz 2025",
+      "tarih": "",
+      "satir": "NVIDIA piyasa değeri",
+      "deger": "4 trilyon $",
+      "rozet": "KESİN",
+      "an": "2025'te",
+      "ofs": 0.1
+     },
+     {
+      "tip": "konfeti",
+      "an": "ilk",
+      "ofs": 0.0
+     }
+    ]
+   },
+   {
+    "konusma": "Sence sıradaki dev kim? Yorumlara yaz.",
+    "ck": [
+     "Nvidia chip",
+     "graphics processor"
+    ],
+    "ara": [
+     "technology",
+     "computer chip"
+    ],
+    "fx": [
+     {
+      "tip": "yorum",
+      "satirlar": [
+       "SIRADAKİ",
+       "DEV KİM?"
+      ],
+      "an": "sence",
+      "ofs": -0.1
+     }
+    ]
+   }
+  ],
+  "kanal": "finans",
+  "format": "v2",
+  "muzik": "merak",
+  "yapildi": false
+ },
+ {
+  "id": "atlasglobal",
+  "baslik": "Bir Zamanlar Türkiye'nin Havacılık Devi Olmaya Adaydı! Atlasglobal Nasıl Battı? #shorts",
+  "aciklama": "Atlasglobal 2001'de Atlasjet adıyla kuruldu; Kasım 2019'da uçuşlarını durdurdu, Şubat 2020'de tamamen durdu.",
+  "etiketler": [
+   "atlasglobal",
+   "atlasjet",
+   "havayolu",
+   "iflas"
+  ],
+  "kapak": {
+   "satirlar": [
+    "TÜRKİYE'NİN HAVACILIK",
+    "DEVİ OLMAYA ADAYDI!",
+    "ATLASGLOBAL",
+    "NASIL BATTI?"
+   ],
+   "foto": {
+    "ck": "Airbus A330 airplane"
+   }
   },
-  {
-    "id": "dortbuyuk",
-    "baslik": "En Zengin Kulüp Hangisi? Dört Büyüğün Bilançosu Şaşırttı! #shorts",
-    "aciklama": "Beşiktaş, Fenerbahçe, Galatasaray ve Trabzonspor'un bilançoları: en zengin kulüp kim, kâr şampiyonu kim? Sence en iyi yönetilen kulüp hangisi?",
-    "etiketler": [
-      "galatasaray",
-      "fenerbahçe",
-      "beşiktaş",
-      "trabzonspor",
-      "salah",
-      "finans",
-      "bilanço"
+  "sahneler": [
+   {
+    "konusma": "Türkiye'nin havacılık devi olmaya aday Atlasglobal nasıl battı?",
+    "ck": [
+     "Airbus A330 airplane",
+     "airplane runway"
     ],
-    "kapak": {
+    "ara": [
+     "airplane takeoff",
+     "airport"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
       "satirlar": [
-        "EN ZENGİN KULÜP",
-        "HANGİSİ?"
+       "ATLASGLOBAL",
+       "NASIL BATTI?"
       ],
-      "foto": "ozel/dortbuyuk_kapak.jpg",
-      "karisim": 0.0,
-      "yazi_y": 150
-    },
-    "sahneler": [
-      {
-        "konusma": "Süper Lig'in dört büyüğü yaz transfer döneminde yıldız yağdırdı:",
-        "ozel": [
-          "ozel/dortbuyuk_kapak.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "YAZ TRANSFERİ",
-              "YILDIZ YAĞDIRDI"
-            ],
-            "ofs": 0.3,
-            "boyut": 110,
-            "y": 520
-          }
-        ]
-      },
-      {
-        "konusma": "Vlahovic,",
-        "ozel": [
-          "ozel/dortbuyuk_vlahovic.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "VLAHOVIC"
-            ],
-            "ofs": 0.0,
-            "boyut": 150,
-            "y": 900
-          }
-        ]
-      },
-      {
-        "konusma": "Greenwood,",
-        "ozel": [
-          "ozel/dortbuyuk_greenwood.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "GREENWOOD"
-            ],
-            "ofs": 0.0,
-            "boyut": 130,
-            "y": 900
-          }
-        ]
-      },
-      {
-        "konusma": "Leão,",
-        "ozel": [
-          "ozel/dortbuyuk_leao.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "LEÃO"
-            ],
-            "ofs": 0.0,
-            "boyut": 160,
-            "y": 900
-          }
-        ]
-      },
-      {
-        "konusma": "Osimhen,",
-        "ozel": [
-          "ozel/dortbuyuk_osimhen.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "OSIMHEN"
-            ],
-            "ofs": 0.0,
-            "boyut": 140,
-            "y": 900
-          }
-        ]
-      },
-      {
-        "konusma": "Salah. Ama bu parayı kim çıkarabilir?",
-        "ozel": [
-          "ozel/dortbuyuk_salah.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "SALAH"
-            ],
-            "ofs": 0.0,
-            "boyut": 170,
-            "y": 900
-          }
-        ]
-      },
-      {
-        "konusma": "Geçen sezon gelirde Galatasaray yirmi milyar yedi yüz milyon lirayla açık ara önde. Fenerbahçe on üç buçuk, Beşiktaş yedi, Trabzonspor dört milyar lira gelir elde etti.",
-        "ozel": [
-          "ozel/dortbuyuk_kapak.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "GS 20,7 MİLYAR ₺",
-              "FB 13,6 MİLYAR ₺",
-              "BJK 7 MİLYAR ₺",
-              "TS 4,1 MİLYAR ₺"
-            ],
-            "ofs": 0.2,
-            "an": "geçen",
-            "boyut": 84,
-            "y": 470
-          }
-        ],
-        "hv": [
-          "stadium",
-          "football"
-        ]
-      },
-      {
-        "konusma": "Ama gelir, zengin olmak demek değil. Dördü de asıl işinden, yani futboldan zarar etti.",
-        "ozel": [
-          "ozel/dortbuyuk_puan.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "DÖRDÜ DE",
-              "FUTBOLDAN",
-              "ZARARDA"
-            ],
-            "ofs": 0.0,
-            "an": "dördü"
-          }
-        ],
-        "hv": [
-          "soccer",
-          "stadium"
-        ]
-      },
-      {
-        "konusma": "Son üç ayda kâr şampiyonu Fenerbahçe oldu: bir milyar dört yüz otuz milyon lira!",
-        "ozel": [
-          "ozel/dortbuyuk_fb_kar.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "kaynak",
-            "yayin": "KAP bildirimleri (Haz-Ağu 2026)",
-            "tarih": "",
-            "satir": "Fenerbahçe net dönem kârı",
-            "deger": "1,43 milyar ₺",
-            "rozet": "KESİN",
-            "an": "kâr",
-            "ofs": 0.1,
-            "y": 760
-          }
-        ],
-        "hv": [
-          "stadium",
-          "football"
-        ]
-      },
-      {
-        "konusma": "Beşiktaş bir milyar lirayı aşkın zarar yazdı. Galatasaray yüz on altı milyon, Trabzonspor sekiz yüz yetmiş milyon lira kâr etti.",
-        "ozel": [
-          "ozel/dortbuyuk_vlahovic.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "BEŞİKTAŞ -1 MİLYAR",
-              "GS +116 MİLYON",
-              "TS +871 MİLYON"
-            ],
-            "ofs": 0.0,
-            "an": "beşiktaş",
-            "boyut": 88,
-            "y": 460
-          }
-        ],
-        "hv": [
-          "soccer",
-          "football"
-        ]
-      },
-      {
-        "konusma": "Salah'ı bedelsiz alan Trabzonspor'un ise, basına yansıyan rakama göre, ona yıllık yaklaşık on yedi buçuk milyon euro ödeyeceği konuşuluyor.",
-        "ozel": [
-          "ozel/dortbuyuk_salah.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "kaynak",
-            "yayin": "basın haberleri",
-            "tarih": "",
-            "satir": "Salah'ın yıllık ücreti",
-            "deger": "~17,5 milyon €",
-            "rozet": "İDDİA EDİLEN",
-            "an": "basına",
-            "ofs": 0.1,
-            "y": 760
-          }
-        ],
-        "hv": [
-          "money",
-          "coins"
-        ]
-      },
-      {
-        "konusma": "Bütün verilere bakınca en zengin kulüp Galatasaray: gelirde de, kulübün sermayesinde de birinci. Ama basına yansıyan rakama göre dört büyüğün toplam yükümlülüğü yüz sekiz milyar lirayı aşıyor.",
-        "ozel": [
-          "ozel/dortbuyuk_gs_zincir.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "kaynak",
-            "yayin": "KAP bildirimleri (Haz 2025 - May 2026)",
-            "tarih": "",
-            "satir": "Galatasaray özkaynağı (en yüksek)",
-            "deger": "17 milyar ₺",
-            "rozet": "KESİN",
-            "an": "galatasaray",
-            "ofs": 0.0,
-            "y": 520,
-            "sure": 3.5
-          },
-          {
-            "tip": "kaynak",
-            "yayin": "basın haberleri",
-            "tarih": "",
-            "satir": "Dört büyüğün toplam yükümlülüğü",
-            "deger": "108+ milyar ₺",
-            "rozet": "İDDİA EDİLEN",
-            "an": "basına",
-            "ofs": 0.2,
-            "y": 520
-          }
-        ],
-        "hv": [
-          "coins",
-          "money"
-        ]
-      },
-      {
-        "konusma": "Sence Galatasaray gerçekten en zengin kulüp mü, yoksa başka bir kulüp bu unvanı hak ediyor? Yorumlara yaz.",
-        "ozel": [
-          "ozel/dortbuyuk_final.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yorum",
-            "satirlar": [
-              "GALATASARAY",
-              "EN ZENGİN Mİ?"
-            ],
-            "an": "sence",
-            "ofs": -0.1
-          }
-        ]
-      }
+      "ofs": 0.2
+     }
+    ]
+   },
+   {
+    "konusma": "2001'de Atlasjet adıyla kuruldu, 2015'te adı Atlasglobal oldu.",
+    "ck": [
+     "Boeing 737 airplane",
+     "airplane landing"
     ],
-    "kanal": "finans",
-    "format": "v2",
-    "muzik": "trap",
-    "yapildi": false,
-    "uyari_kabul": true
+    "ara": [
+     "airplane wing",
+     "airport terminal"
+    ],
+    "fx": [
+     {
+      "tip": "takvim",
+      "yillar": [
+       2001,
+       2015
+      ],
+      "an": "2001'de",
+      "ofs": 0.0,
+      "y": 1000
+     }
+    ]
+   },
+   {
+    "konusma": "Maliyetler arttı, zararlar kapanmadı.",
+    "ck": [
+     "aircraft maintenance hangar",
+     "airplane engine"
+    ],
+    "ara": [
+     "airplane engine",
+     "hangar"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "MALİYETLER",
+       "ARTTI"
+      ],
+      "ofs": 0.1
+     }
+    ]
+   },
+   {
+    "konusma": "Kasım 2019'da uçuşları durdurdu, Şubat 2020'de iflas talebiyle tamamen durdu.",
+    "ck": [
+     "empty airport terminal",
+     "airport departure board"
+    ],
+    "ara": [
+     "empty airport",
+     "airport"
+    ],
+    "fx": [
+     {
+      "tip": "takvim",
+      "yillar": [
+       2019,
+       2020
+      ],
+      "an": "kasım",
+      "ofs": 0.0,
+      "y": 1000
+     }
+    ]
+   },
+   {
+    "konusma": "İddiaya göre 50-60 milyon dolara ihtiyacı vardı.",
+    "ck": [
+     "airplane parked",
+     "aircraft apron"
+    ],
+    "ara": [
+     "money",
+     "airplane parked"
+    ],
+    "fx": [
+     {
+      "tip": "kaynak",
+      "yayin": "basın haberleri",
+      "tarih": "",
+      "satir": "İhtiyaç duyduğu para",
+      "deger": "50-60 milyon $",
+      "rozet": "İDDİA EDİLEN",
+      "an": "iddiaya",
+      "ofs": 0.0
+     }
+    ]
+   },
+   {
+    "konusma": "Mahkeme iflasına 2023'te yeniden karar verdi.",
+    "ck": [
+     "courthouse",
+     "court building"
+    ],
+    "ara": [
+     "court",
+     "gavel"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "İFLAS",
+       "2023"
+      ],
+      "ofs": 0.1
+     }
+    ]
+   },
+   {
+    "konusma": "Sence bir havayolu neden bu kadar kolay batar? Yorumlara yaz.",
+    "ck": [
+     "airplane sunset",
+     "airplane sky"
+    ],
+    "ara": [
+     "airplane flying",
+     "sky"
+    ],
+    "fx": [
+     {
+      "tip": "yorum",
+      "satirlar": [
+       "HAVAYOLU",
+       "NEDEN BATAR?"
+      ],
+      "an": "sence",
+      "ofs": -0.1
+     }
+    ]
+   }
+  ],
+  "kanal": "finans",
+  "format": "v2",
+  "muzik": "merak",
+  "yapildi": false
+ },
+ {
+  "id": "dortbuyuk",
+  "baslik": "En Zengin Kulüp Hangisi? Dört Büyüğün Bilançosu Şaşırttı! #shorts",
+  "aciklama": "Beşiktaş, Fenerbahçe, Galatasaray ve Trabzonspor'un bilançoları: en zengin kulüp kim, kâr şampiyonu kim? Sence en iyi yönetilen kulüp hangisi?",
+  "etiketler": [
+   "galatasaray",
+   "fenerbahçe",
+   "beşiktaş",
+   "trabzonspor",
+   "salah",
+   "finans",
+   "bilanço"
+  ],
+  "kapak": {
+   "satirlar": [
+    "EN ZENGİN KULÜP",
+    "HANGİSİ?"
+   ],
+   "foto": "ozel/dortbuyuk_kapak.jpg",
+   "karisim": 0.0,
+   "yazi_y": 150
   },
-  {
-    "id": "youtuber",
-    "baslik": "Türkiye'nin En Çok Kazanan YouTuber'ı Kim? Enes Batur Bile Değil! #shorts",
-    "aciklama": "Enes Batur'un 6 milyon lira iddiası, Beter Böcük'ün 52 milyon abonesi ve tahmini reklam gelirleri. Sence Türkiye'nin en zengin YouTuber'ı kim?",
-    "etiketler": [
-      "youtuber",
-      "enes batur",
-      "beter böcük",
-      "ruhi çenet",
-      "czn burak",
-      "finans"
+  "sahneler": [
+   {
+    "konusma": "Süper Lig'in dört büyüğü yaz transfer döneminde yıldız yağdırdı:",
+    "ozel": [
+     "ozel/dortbuyuk_kapak.jpg"
     ],
-    "kapak": {
+    "fx": [
+     {
+      "tip": "yazi",
       "satirlar": [
-        "EN ÇOK KAZANAN",
-        "YOUTUBER KİM?"
+       "YAZ TRANSFERİ",
+       "YILDIZ YAĞDIRDI"
       ],
-      "foto": "ozel/yt_kapak.jpg",
-      "karisim": 0.0,
-      "yazi_y": 1380,
-      "alt": true
-    },
-    "sahneler": [
-      {
-        "konusma": "Enes Batur bir günde 6 milyon lira kazandı diye konuşuldu. Ama Türkiye'nin asıl YouTube kralı o bile değil!",
-        "ozel": [
-          "ozel/yt_01.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "BİR GÜNDE",
-              "6 MİLYON ₺ İDDİASI"
-            ],
-            "ofs": 0.1,
-            "boyut": 100,
-            "y": 330
-          }
-        ],
-        "hv": [
-          "money"
-        ]
-      },
-      {
-        "konusma": "Üç yıl aradan sonra yayınladığı video ilk 24 saatte tam 10 milyon izlendi.",
-        "ozel": [
-          "ozel/yt_02.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "İLK 24 SAATTE",
-              "10 MİLYON İZLENME"
-            ],
-            "ofs": 0.2,
-            "boyut": 96,
-            "y": 330
-          }
-        ]
-      },
-      {
-        "konusma": "Haberler hemen yetişti: 2 milyon lira reklamdan, 1,5 milyon lira bağıştan, 2,5 milyon lira sponsorluktan, toplam 6 milyon lira kazandığı iddia edildi.",
-        "ozel": [
-          "ozel/yt_01.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "İDDİA EDİLEN",
-              "6 MİLYON ₺"
-            ],
-            "ofs": 0.2,
-            "boyut": 110,
-            "y": 330
-          }
-        ],
-        "hv": [
-          "money",
-          "coins"
-        ]
-      },
-      {
-        "konusma": "Enes Batur ise \"Tabii ki doğru değil\" dedi ve bağıştan eline geçen paranın sadece 81 bin 193 lira olduğunu açıkladı!",
-        "ozel": [
-          "ozel/yt_02.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "\"TABİİ Kİ",
-              "DOĞRU DEĞİL\""
-            ],
-            "ofs": 0.2,
-            "boyut": 110,
-            "y": 330
-          }
-        ]
-      },
-      {
-        "konusma": "Peki o zaman Türkiye'nin gerçek YouTube kralı kim?",
-        "ozel": [
-          "ozel/yt_kapak.jpg"
-        ],
-        "hv": [
-          "money"
-        ]
-      },
-      {
-        "konusma": "Orkun Işıtmak, 12,8 milyon aboneyle büyük prodüksiyonlarda zirveyi bırakmıyor.",
-        "ozel": [
-          "ozel/yt_03.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "ORKUN IŞITMAK",
-              "12,8 MİLYON ABONE"
-            ],
-            "ofs": 0.2,
-            "boyut": 92,
-            "y": 330
-          }
-        ]
-      },
-      {
-        "konusma": "Ruhi Çenet belgeselleriyle farklı ülkelerde milyonlara ulaşıyor, kanalları toplam 25 milyon aboneyi geçiyor.",
-        "ozel": [
-          "ozel/yt_04.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "RUHİ ÇENET",
-              "25+ MİLYON ABONE"
-            ],
-            "ofs": 0.2,
-            "boyut": 92,
-            "y": 330
-          }
-        ],
-        "hv": [
-          "ocean",
-          "iceberg"
-        ]
-      },
-      {
-        "konusma": "CZN Burak ve Enes Batur ise 17 milyon abonenin üstünde, kafa kafaya gidiyor. Tahmini aylık reklam gelirleri ise bu iki isimde on binlerce dolar seviyesinde.",
-        "ozel": [
-          "ozel/yt_05.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "17+ MİLYON ABONE",
-              "KAFA KAFAYA"
-            ],
-            "ofs": 0.2,
-            "boyut": 92,
-            "y": 1000
-          }
-        ]
-      },
-      {
-        "konusma": "Ama listenin zirvesinde şaşırtıcı bir isim var: Beter Böcük! 52 milyondan fazla abone, 16,8 milyar izlenme!",
-        "ozel": [
-          "ozel/yt_06.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "BETER BÖCÜK"
-            ],
-            "ofs": 0.2,
-            "boyut": 96,
-            "y": 1000
-          }
-        ]
-      },
-      {
-        "konusma": "Tahmini aylık reklam geliri yaklaşık 638 bin dolar. Yani rakiplerinin onlarca katı!",
-        "ozel": [
-          "ozel/yt_07.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "~638 BİN $",
-              "TAHMİNİ AYLIK GELİR"
-            ],
-            "ofs": 0.2,
-            "boyut": 100,
-            "y": 700
-          }
-        ],
-        "hv": [
-          "money"
-        ]
-      },
-      {
-        "konusma": "Şu an görünen tabloya göre Türkiye'nin hem en büyük hem de en çok kazanan YouTube kanalı Beter Böcük. Ama YouTube kimsenin gerçek kazancını açıklamıyor, bu yüzden bunlar tahmini rakamlar.",
-        "ozel": [
-          "ozel/yt_06.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yazi",
-            "satirlar": [
-              "EN BÜYÜK VE",
-              "EN ÇOK KAZANAN",
-              "(TAHMİNİ)"
-            ],
-            "ofs": 0.2,
-            "boyut": 84,
-            "y": 1000
-          }
-        ]
-      },
-      {
-        "konusma": "Sence Türkiye'nin gerçekten en zengin YouTuber'ı kim? Yorumlara yaz.",
-        "ozel": [
-          "ozel/yt_kapak.jpg"
-        ],
-        "fx": [
-          {
-            "tip": "yorum",
-            "satirlar": [
-              "EN ZENGİN",
-              "YOUTUBER KİM?"
-            ],
-            "an": "sence",
-            "ofs": -0.1
-          }
-        ]
-      }
+      "ofs": 0.3,
+      "boyut": 110,
+      "y": 520
+     }
+    ]
+   },
+   {
+    "konusma": "Vlahovic,",
+    "ozel": [
+     "ozel/dortbuyuk_vlahovic.jpg"
     ],
-    "kanal": "finans",
-    "format": "v2",
-    "muzik": "trap",
-    "yapildi": false,
-    "teaser_y": 1060
-  }
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "VLAHOVIC"
+      ],
+      "ofs": 0.0,
+      "boyut": 150,
+      "y": 900
+     }
+    ]
+   },
+   {
+    "konusma": "Greenwood,",
+    "ozel": [
+     "ozel/dortbuyuk_greenwood.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "GREENWOOD"
+      ],
+      "ofs": 0.0,
+      "boyut": 130,
+      "y": 900
+     }
+    ]
+   },
+   {
+    "konusma": "Leão,",
+    "ozel": [
+     "ozel/dortbuyuk_leao.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "LEÃO"
+      ],
+      "ofs": 0.0,
+      "boyut": 160,
+      "y": 900
+     }
+    ]
+   },
+   {
+    "konusma": "Osimhen,",
+    "ozel": [
+     "ozel/dortbuyuk_osimhen.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "OSIMHEN"
+      ],
+      "ofs": 0.0,
+      "boyut": 140,
+      "y": 900
+     }
+    ]
+   },
+   {
+    "konusma": "Salah. Ama bu parayı kim çıkarabilir?",
+    "ozel": [
+     "ozel/dortbuyuk_salah.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "SALAH"
+      ],
+      "ofs": 0.0,
+      "boyut": 170,
+      "y": 900
+     }
+    ]
+   },
+   {
+    "konusma": "Geçen sezon gelirde Galatasaray yirmi milyar yedi yüz milyon lirayla açık ara önde. Fenerbahçe on üç buçuk, Beşiktaş yedi, Trabzonspor dört milyar lira gelir elde etti.",
+    "ozel": [
+     "ozel/dortbuyuk_kapak.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "GS 20,7 MİLYAR ₺",
+       "FB 13,6 MİLYAR ₺",
+       "BJK 7 MİLYAR ₺",
+       "TS 4,1 MİLYAR ₺"
+      ],
+      "ofs": 0.2,
+      "an": "geçen",
+      "boyut": 84,
+      "y": 470
+     }
+    ],
+    "hv": [
+     "stadium",
+     "football"
+    ]
+   },
+   {
+    "konusma": "Ama gelir, zengin olmak demek değil. Dördü de asıl işinden, yani futboldan zarar etti.",
+    "ozel": [
+     "ozel/dortbuyuk_puan.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "DÖRDÜ DE",
+       "FUTBOLDAN",
+       "ZARARDA"
+      ],
+      "ofs": 0.0,
+      "an": "dördü"
+     }
+    ],
+    "hv": [
+     "soccer",
+     "stadium"
+    ]
+   },
+   {
+    "konusma": "Son üç ayda kâr şampiyonu Fenerbahçe oldu: bir milyar dört yüz otuz milyon lira!",
+    "ozel": [
+     "ozel/dortbuyuk_fb_kar.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "kaynak",
+      "yayin": "KAP bildirimleri (Haz-Ağu 2026)",
+      "tarih": "",
+      "satir": "Fenerbahçe net dönem kârı",
+      "deger": "1,43 milyar ₺",
+      "rozet": "KESİN",
+      "an": "kâr",
+      "ofs": 0.1,
+      "y": 760
+     }
+    ],
+    "hv": [
+     "stadium",
+     "football"
+    ]
+   },
+   {
+    "konusma": "Beşiktaş bir milyar lirayı aşkın zarar yazdı. Galatasaray yüz on altı milyon, Trabzonspor sekiz yüz yetmiş milyon lira kâr etti.",
+    "ozel": [
+     "ozel/dortbuyuk_vlahovic.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "BEŞİKTAŞ -1 MİLYAR",
+       "GS +116 MİLYON",
+       "TS +871 MİLYON"
+      ],
+      "ofs": 0.0,
+      "an": "beşiktaş",
+      "boyut": 88,
+      "y": 460
+     }
+    ],
+    "hv": [
+     "soccer",
+     "football"
+    ]
+   },
+   {
+    "konusma": "Salah'ı bedelsiz alan Trabzonspor'un ise, basına yansıyan rakama göre, ona yıllık yaklaşık on yedi buçuk milyon euro ödeyeceği konuşuluyor.",
+    "ozel": [
+     "ozel/dortbuyuk_salah.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "kaynak",
+      "yayin": "basın haberleri",
+      "tarih": "",
+      "satir": "Salah'ın yıllık ücreti",
+      "deger": "~17,5 milyon €",
+      "rozet": "İDDİA EDİLEN",
+      "an": "basına",
+      "ofs": 0.1,
+      "y": 760
+     }
+    ],
+    "hv": [
+     "money",
+     "coins"
+    ]
+   },
+   {
+    "konusma": "Bütün verilere bakınca en zengin kulüp Galatasaray: gelirde de, kulübün sermayesinde de birinci. Ama basına yansıyan rakama göre dört büyüğün toplam yükümlülüğü yüz sekiz milyar lirayı aşıyor.",
+    "ozel": [
+     "ozel/dortbuyuk_gs_zincir.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "kaynak",
+      "yayin": "KAP bildirimleri (Haz 2025 - May 2026)",
+      "tarih": "",
+      "satir": "Galatasaray özkaynağı (en yüksek)",
+      "deger": "17 milyar ₺",
+      "rozet": "KESİN",
+      "an": "galatasaray",
+      "ofs": 0.0,
+      "y": 520,
+      "sure": 3.5
+     },
+     {
+      "tip": "kaynak",
+      "yayin": "basın haberleri",
+      "tarih": "",
+      "satir": "Dört büyüğün toplam yükümlülüğü",
+      "deger": "108+ milyar ₺",
+      "rozet": "İDDİA EDİLEN",
+      "an": "basına",
+      "ofs": 0.2,
+      "y": 520
+     }
+    ],
+    "hv": [
+     "coins",
+     "money"
+    ]
+   },
+   {
+    "konusma": "Sence Galatasaray gerçekten en zengin kulüp mü, yoksa başka bir kulüp bu unvanı hak ediyor? Yorumlara yaz.",
+    "ozel": [
+     "ozel/dortbuyuk_final.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yorum",
+      "satirlar": [
+       "GALATASARAY",
+       "EN ZENGİN Mİ?"
+      ],
+      "an": "sence",
+      "ofs": -0.1
+     }
+    ]
+   }
+  ],
+  "kanal": "finans",
+  "format": "v2",
+  "muzik": "trap",
+  "yapildi": false,
+  "uyari_kabul": true
+ },
+ {
+  "id": "youtuber",
+  "baslik": "Türkiye'nin En Çok Kazanan YouTuber'ı Kim? Enes Batur Bile Değil! #shorts",
+  "aciklama": "Enes Batur'un 6 milyon lira iddiası, Beter Böcük'ün 52 milyon abonesi ve tahmini reklam gelirleri. Sence Türkiye'nin en zengin YouTuber'ı kim?",
+  "etiketler": [
+   "youtuber",
+   "enes batur",
+   "beter böcük",
+   "ruhi çenet",
+   "czn burak",
+   "finans"
+  ],
+  "kapak": {
+   "satirlar": [
+    "EN ÇOK KAZANAN",
+    "YOUTUBER KİM?"
+   ],
+   "foto": "ozel/yt_kapak.jpg",
+   "karisim": 0.0,
+   "yazi_y": 1380,
+   "alt": true
+  },
+  "sahneler": [
+   {
+    "konusma": "Enes Batur bir günde 6 milyon lira kazandı diye konuşuldu. Ama Türkiye'nin asıl YouTube kralı o bile değil!",
+    "ozel": [
+     "ozel/yt_01.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "BİR GÜNDE",
+       "6 MİLYON ₺ İDDİASI"
+      ],
+      "ofs": 0.1,
+      "boyut": 100,
+      "y": 330
+     }
+    ],
+    "hv": [
+     "money"
+    ]
+   },
+   {
+    "konusma": "Üç yıl aradan sonra yayınladığı video ilk 24 saatte tam 10 milyon izlendi.",
+    "ozel": [
+     "ozel/yt_02.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "İLK 24 SAATTE",
+       "10 MİLYON İZLENME"
+      ],
+      "ofs": 0.2,
+      "boyut": 96,
+      "y": 330
+     }
+    ]
+   },
+   {
+    "konusma": "Haberler hemen yetişti: 2 milyon lira reklamdan, 1,5 milyon lira bağıştan, 2,5 milyon lira sponsorluktan, toplam 6 milyon lira kazandığı iddia edildi.",
+    "ozel": [
+     "ozel/yt_01.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "İDDİA EDİLEN",
+       "6 MİLYON ₺"
+      ],
+      "ofs": 0.2,
+      "boyut": 110,
+      "y": 330
+     }
+    ],
+    "hv": [
+     "money",
+     "coins"
+    ]
+   },
+   {
+    "konusma": "Enes Batur ise \"Tabii ki doğru değil\" dedi ve bağıştan eline geçen paranın sadece 81 bin 193 lira olduğunu açıkladı!",
+    "ozel": [
+     "ozel/yt_02.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "\"TABİİ Kİ",
+       "DOĞRU DEĞİL\""
+      ],
+      "ofs": 0.2,
+      "boyut": 110,
+      "y": 330
+     }
+    ]
+   },
+   {
+    "konusma": "Peki o zaman Türkiye'nin gerçek YouTube kralı kim?",
+    "ozel": [
+     "ozel/yt_kapak.jpg"
+    ],
+    "hv": [
+     "money"
+    ]
+   },
+   {
+    "konusma": "Orkun Işıtmak, 12,8 milyon aboneyle büyük prodüksiyonlarda zirveyi bırakmıyor.",
+    "ozel": [
+     "ozel/yt_03.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "ORKUN IŞITMAK",
+       "12,8 MİLYON ABONE"
+      ],
+      "ofs": 0.2,
+      "boyut": 92,
+      "y": 330
+     }
+    ]
+   },
+   {
+    "konusma": "Ruhi Çenet belgeselleriyle farklı ülkelerde milyonlara ulaşıyor, kanalları toplam 25 milyon aboneyi geçiyor.",
+    "ozel": [
+     "ozel/yt_04.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "RUHİ ÇENET",
+       "25+ MİLYON ABONE"
+      ],
+      "ofs": 0.2,
+      "boyut": 92,
+      "y": 330
+     }
+    ],
+    "hv": [
+     "ocean",
+     "iceberg"
+    ]
+   },
+   {
+    "konusma": "CZN Burak ve Enes Batur ise 17 milyon abonenin üstünde, kafa kafaya gidiyor. Tahmini aylık reklam gelirleri ise bu iki isimde on binlerce dolar seviyesinde.",
+    "ozel": [
+     "ozel/yt_05.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "17+ MİLYON ABONE",
+       "KAFA KAFAYA"
+      ],
+      "ofs": 0.2,
+      "boyut": 92,
+      "y": 1000
+     }
+    ]
+   },
+   {
+    "konusma": "Ama listenin zirvesinde şaşırtıcı bir isim var: Beter Böcük! 52 milyondan fazla abone, 16,8 milyar izlenme!",
+    "ozel": [
+     "ozel/yt_06.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "BETER BÖCÜK"
+      ],
+      "ofs": 0.2,
+      "boyut": 96,
+      "y": 1000
+     }
+    ]
+   },
+   {
+    "konusma": "Tahmini aylık reklam geliri yaklaşık 638 bin dolar. Yani rakiplerinin onlarca katı!",
+    "ozel": [
+     "ozel/yt_07.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "~638 BİN $",
+       "TAHMİNİ AYLIK GELİR"
+      ],
+      "ofs": 0.2,
+      "boyut": 100,
+      "y": 700
+     }
+    ],
+    "hv": [
+     "money"
+    ]
+   },
+   {
+    "konusma": "Şu an görünen tabloya göre Türkiye'nin hem en büyük hem de en çok kazanan YouTube kanalı Beter Böcük. Ama YouTube kimsenin gerçek kazancını açıklamıyor, bu yüzden bunlar tahmini rakamlar.",
+    "ozel": [
+     "ozel/yt_06.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "EN BÜYÜK VE",
+       "EN ÇOK KAZANAN",
+       "(TAHMİNİ)"
+      ],
+      "ofs": 0.2,
+      "boyut": 84,
+      "y": 1000
+     }
+    ]
+   },
+   {
+    "konusma": "Sence Türkiye'nin gerçekten en zengin YouTuber'ı kim? Yorumlara yaz.",
+    "ozel": [
+     "ozel/yt_kapak.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yorum",
+      "satirlar": [
+       "EN ZENGİN",
+       "YOUTUBER KİM?"
+      ],
+      "an": "sence",
+      "ofs": -0.1
+     }
+    ]
+   }
+  ],
+  "kanal": "finans",
+  "format": "v2",
+  "muzik": "trap",
+  "yapildi": false,
+  "teaser_y": 1060
+ },
+ {
+  "id": "banka_ornek",
+  "kanal": "finans",
+  "format": "v2",
+  "muzik": "merak",
+  "yapildi": false,
+  "baslik": "Bankadaki Paran Aslında Bankada Değil! #shorts",
+  "aciklama": "Bankaya yatırdığın para kasada durmaz. Bankaya hücum nedir ve 2023'te Silicon Valley Bank neden bir günde battı?",
+  "etiketler": [
+   "banka",
+   "bankaya hücum",
+   "para",
+   "ekonomi"
+  ],
+  "kaynaklar": [
+   "Fortune, 11 Mart 2023 (SVB'de tek günde yaklaşık 42 milyar dolarlık çekim talebi)",
+   "CNBC, 28 Mart 2023"
+  ],
+  "kapak": {
+   "satirlar": [
+    "BANKADAKİ PARAN",
+    "ASLINDA",
+    "BANKADA DEĞİL"
+   ],
+   "foto": {
+    "ck": "bank vault"
+   }
+  },
+  "sahneler": [
+   {
+    "konusma": "Bankadaki paran aslında bankada değil.",
+    "ck": [
+     "bank vault",
+     "bank building"
+    ],
+    "ara": [
+     "bank",
+     "money cash"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "PARAN",
+       "BANKADA DEĞİL"
+      ],
+      "ofs": 0.1
+     }
+    ]
+   },
+   {
+    "konusma": "Sen parayı yatırırsın, banka onu hemen başkasına kredi olarak verir.",
+    "ck": [
+     "bank teller",
+     "bank counter"
+    ],
+    "ara": [
+     "bank",
+     "credit card"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "PARAN",
+       "KREDİ OLUR"
+      ],
+      "ofs": 0.2
+     }
+    ]
+   },
+   {
+    "konusma": "Kasada sadece küçük bir kısmı kalır. Çünkü herkes aynı gün parasını çekmeye gelmez.",
+    "ck": [
+     "bank vault door",
+     "safe deposit"
+    ],
+    "ara": [
+     "vault",
+     "money"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "KASADA",
+       "KÜÇÜK KISIM"
+      ],
+      "ofs": 0.1
+     }
+    ]
+   },
+   {
+    "konusma": "Peki gelirse? Buna bankaya hücum denir.",
+    "ck": [
+     "bank run 1931",
+     "crowd outside bank"
+    ],
+    "ara": [
+     "crowd",
+     "people waiting"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "BANKAYA",
+       "HÜCUM"
+      ],
+      "ofs": 0.3
+     }
+    ]
+   },
+   {
+    "konusma": "2023'te Silicon Valley Bank'ın müşterileri tek günde yaklaşık 42 milyar dolar çekmeye çalıştı.",
+    "ck": [
+     "Silicon Valley Bank headquarters",
+     "Silicon Valley Bank"
+    ],
+    "ara": [
+     "bank building",
+     "money"
+    ],
+    "sayac": {
+     "bas": 0,
+     "bit": 42,
+     "on": "$",
+     "son": " milyar",
+     "etiket": "tek günde çekilmek istenen"
+    }
+   },
+   {
+    "konusma": "Banka bunu karşılayamadı ve ertesi gün battı.",
+    "ck": [
+     "Silicon Valley Bank closed",
+     "bank closed sign"
+    ],
+    "ara": [
+     "closed sign",
+     "empty bank"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "ERTESİ GÜN",
+       "BATTI"
+      ],
+      "ofs": 0.1
+     }
+    ]
+   },
+   {
+    "konusma": "Bu yüzden devletler bankaları denetler ve mevduatı sigortalar.",
+    "ck": [
+     "Federal Reserve building",
+     "government building"
+    ],
+    "ara": [
+     "government",
+     "documents"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "DENETİM",
+       "SİGORTA"
+      ],
+      "ofs": 0.1
+     }
+    ]
+   },
+   {
+    "konusma": "Sence bankalar gerçekten güvenli mi? Yorumlara yaz.",
+    "ck": [
+     "bank building",
+     "bank"
+    ],
+    "ara": [
+     "bank",
+     "city skyscrapers"
+    ],
+    "fx": [
+     {
+      "tip": "yorum",
+      "satirlar": [
+       "BANKALAR",
+       "GÜVENLİ Mİ?"
+      ],
+      "an": "sence",
+      "ofs": -0.1
+     }
+    ]
+   }
+  ]
+ }
 ]
