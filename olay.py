@@ -138,7 +138,8 @@ def main():
         mesaj(f"  {ad}: {f['degisim_yuzde']:+.2f}% ({f['kaynak']})")
     for hh in hatalar:
         mesaj("  uyari: " + hh)
-    if any(cikti["alarm"].values()):
+    # Mustafa karari (2026-11-06): sert piyasa haberi yapmiyoruz, Telegram'a "bugunun videosu buna gore yapilacak" mesaji gonderilmez.
+    if False and any(cikti["alarm"].values()):
         try:
             import telegram
             satirlar = ["⚡ Sert piyasa hareketi var, bugünün videosu buna göre yapılacak:"]

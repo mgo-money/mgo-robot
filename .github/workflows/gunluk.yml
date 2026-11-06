@@ -3,7 +3,7 @@ on:
   schedule:
     - cron: "7 6 * * *"     # 09:07 TR: istatistik + Telegram sabah raporu
     - cron: "0 10 * * *"    # 13:00 TR: videolari hazirla (yayinlama yok)
-    - cron: "0 11 * * *"    # 14:00 TR: sert piyasa soku taramasi (sadece fiyat), olay.json; 14:30 Claude kontrolu okur
+    # 14:00 TR sert piyasa soku taramasi KALDIRILDI (Mustafa karari 2026-11-06: sert piyasa haberi yapmiyoruz)
     # GitHub zamanli calismalari bazen hic baslatmiyor (26 Ekim: 17:15 ve 18:17 atlandi, video 25 dk gec cikti).
     # Bu yuzden her 10 dk bir deneme var: yayin saatine >50 dk varsa hemen cikar, <=50 dk ise yayin saatine kadar bekler, gecse hemen yukler.
     - cron: "*/10 15 * * *"   # 18:00-18:50 TR: MGO Finans yayin denemeleri (19:00 yayin)
