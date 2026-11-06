@@ -23,6 +23,7 @@ def bir(metin):
     R.mesaj(f"=== {ad} ===")
     hiza = R.sesi_olustur(tam, R.KANALLAR["finans"], ses)
     hiza = R.sesi_sikilastir(ses, hiza)
+    R.ses_isle(ses, R.KANALLAR['finans'])
     video = os.path.join(CIKTI, f"finans_{ad}.mp4")
     yeni_video.video_yap(R, "finans", metin, ses, hiza, video)
     R.youtube_bilgisi_yaz("finans", metin, video)

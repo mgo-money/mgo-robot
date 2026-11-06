@@ -35,7 +35,8 @@ KANALLAR = {
         "renk": (227, 179, 65),
         "uyari": "Sadece eğitim amaçlıdır.",
         "ses_id": "EgF7injBZVzS0D9gdMLg",  # Mustafa 6 (kendi sesim, IVC). Eski: Fatih Yildirim 7VqWGAWwo2HMrylfKrcm
-        "model": "eleven_v3",
+        "model": "eleven_v4",              # v4: klonu daha dogru yakalar (Mustafa secimi 2026-11-07); eski: eleven_v3
+        "ses_filtresi": True,              # pürüzsüz + biraz kalın (SES_FILTRESI)
         "turkce": True,
     },
 }
@@ -170,6 +171,35 @@ def metinleri_kaydet(metinler):
 
 
 # ---------------------------------------------------------------- ses
+
+# Mustafa'nin onayladigi "6_puruzsuz_ve_kalin" filtresi: gurultu temizle, tizi yumusat, ses hafif kalin ve dolgun.
+# asetrate*atempo = 1 oldugundan sure ve harf zamanlari degismez.
+SES_FILTRESI = ("asetrate=44100*0.965,aresample=44100,atempo=1.0362,"
+                "highpass=f=70,afftdn=nr=22:nf=-45:tn=1,afftdn=nr=10:nf=-40,"
+                "deesser=i=0.4:m=0.5:f=0.5,"
+                "equalizer=f=105:t=q:w=1:g=3.5,equalizer=f=220:t=q:w=1:g=2.5,equalizer=f=400:t=q:w=1:g=0.8,"
+                "equalizer=f=1600:t=q:w=1:g=2.5,equalizer=f=2500:t=q:w=1:g=2,equalizer=f=6300:t=q:w=1:g=-3.5,"
+                "equalizer=f=9000:t=h:w=0.7:g=-3,lowpass=f=9500,"
+                "acompressor=threshold=-22dB:ratio=2.8:attack=12:release=120:makeup=4,alimiter=limit=0.95,"
+                "loudnorm=I=-14:TP=-1.5:LRA=8")
+
+
+def ses_isle(ses_yolu, kanal):
+    """Kanalda ses_filtresi aciksa uretilen sesi filtreden gecirir (yerinde). Hata olursa ham ses kalir."""
+    if not kanal.get("ses_filtresi"):
+        return
+    gecici = ses_yolu + ".f.mp3"
+    sure0 = ses_suresi(ses_yolu)
+    r = subprocess.run([ffmpeg_yolu(), "-y", "-loglevel", "error", "-i", ses_yolu, "-af", SES_FILTRESI,
+                        "-c:a", "libmp3lame", "-b:a", "192k", gecici], capture_output=True, text=True)
+    if r.returncode == 0 and os.path.exists(gecici) and abs(ses_suresi(gecici) - sure0) < 0.4:
+        os.replace(gecici, ses_yolu)
+        mesaj("   ses filtresi uygulandi (puruzsuz + kalin)")
+    else:
+        mesaj("Not: ses filtresi uygulanamadi, ham ses kullaniliyor: " + (r.stderr or "")[-150:])
+        if os.path.exists(gecici):
+            os.remove(gecici)
+
 
 def sesi_olustur(metin, kanal, ses_yolu):
     """ElevenLabs: ses + her harfin zamani (altyazi icin)."""
@@ -1729,6 +1759,7 @@ def main():
     mesaj("1/2 Ses olusturuluyor (ElevenLabs)...")
     hiza = sesi_olustur(tam_metin, KANALLAR[kanal_kodu], ses_yolu)
     hiza = sesi_sikilastir(ses_yolu, hiza)
+    ses_isle(ses_yolu, KANALLAR[kanal_kodu])
 
     video_adi = f"{kanal_kodu}_{metin['id']}.mp4"
     video_yolu = os.path.join(VIDEO_KLASORU, video_adi)
