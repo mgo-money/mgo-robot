@@ -201,7 +201,73 @@ def ses_isle(ses_yolu, kanal):
             os.remove(gecici)
 
 
+TELAFFUZ_DOSYA = os.path.join(KLASOR, "telaffuz.json")
+
+
+def telaffuz_uygula(metin):
+    """Sozlukteki kelimeleri SADECE ses icin degistirir. Doner: (yeni_metin, [(orj_bas, orj_bit, yeni_bas, yeni_bit)])."""
+    import re
+    try:
+        with open(TELAFFUZ_DOSYA, encoding="utf-8") as f:
+            soz = {k: v for k, v in json.load(f).items() if not k.startswith("_")}
+    except Exception:
+        return metin, []
+    if not soz:
+        return metin, []
+    kalip = re.compile(r"(?<![\wçğıöşüÇĞİÖŞÜ])(" + "|".join(re.escape(k) for k in sorted(soz, key=len, reverse=True))
+                       + r")(?![\wçğıöşüÇĞİÖŞÜ])", re.IGNORECASE)
+    kucuk = {k.lower(): v for k, v in soz.items()}
+    parcalar, harita, son, yeni_uz = [], [], 0, 0
+    for m in kalip.finditer(metin):
+        parcalar.append(metin[son:m.start()])
+        yeni_uz += m.start() - son
+        yeni = kucuk[m.group(1).lower()]
+        harita.append((m.start(), m.end(), yeni_uz, yeni_uz + len(yeni)))
+        parcalar.append(yeni)
+        yeni_uz += len(yeni)
+        son = m.end()
+    parcalar.append(metin[son:])
+    return "".join(parcalar), harita
+
+
+def telaffuz_geri(hiza, metin, yeni_metin, harita):
+    """Zamanlari yeni_metin'den ORIJINAL metne cevirir (altyazi orijinal yaziyla kalir)."""
+    if not harita:
+        return hiza
+    try:
+        n = len(yeni_metin)
+        if len(hiza["baslar"]) != n:
+            return hiza
+        baslar, bitisler, yp, op = [], [], 0, 0
+        for ob, oe, nb, ne in harita:
+            for i in range(ob - op):               # degismeyen kisim
+                baslar.append(hiza["baslar"][yp + i]); bitisler.append(hiza["bitisler"][yp + i])
+            b0, b1 = hiza["baslar"][nb], hiza["bitisler"][ne - 1]
+            k = oe - ob
+            for i in range(k):                      # degisen kelime: sure esit bolunur
+                baslar.append(b0 + (b1 - b0) * i / k); bitisler.append(b0 + (b1 - b0) * (i + 1) / k)
+            yp, op = ne, oe
+        for i in range(len(metin) - op):
+            baslar.append(hiza["baslar"][yp + i]); bitisler.append(hiza["bitisler"][yp + i])
+        if len(baslar) != len(metin):
+            return hiza
+        return {"harfler": list(metin), "baslar": baslar, "bitisler": bitisler}
+    except Exception:
+        return hiza
+
+
 def sesi_olustur(metin, kanal, ses_yolu):
+    """Telaffuz sozlugu uygulanir (sadece sese), zamanlar orijinal metne geri cevrilir."""
+    if kanal.get("turkce"):
+        yeni, harita = telaffuz_uygula(metin)
+        if harita:
+            mesaj(f"   telaffuz sozlugu: {len(harita)} kelime sese ozel yazildi")
+            hiza = _sesi_olustur_ham(yeni, kanal, ses_yolu)
+            return telaffuz_geri(hiza, metin, yeni, harita)
+    return _sesi_olustur_ham(metin, kanal, ses_yolu)
+
+
+def _sesi_olustur_ham(metin, kanal, ses_yolu):
     """ElevenLabs: ses + her harfin zamani (altyazi icin)."""
     ses_id = kanal["ses_id"]
     govde = {"text": metin, "model_id": kanal.get("model", SES_MODELI)}

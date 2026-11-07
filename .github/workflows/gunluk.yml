@@ -113,6 +113,10 @@ jobs:
           for f in metinler.json yuklenenler.json kullanilan_videolar.json son_durum.json istatistik.json istatistik_gecmis.json hazir_money.json hazir_finans.json telegram_chat.txt kapak_ayar.json olay.json liste_sonuc.txt kullanilan_kapaklar.json; do if [ -e "$f" ]; then git add "$f"; fi; done
           git add -A kontrol fontlar 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "$MOD $TARIH" && git pull --rebase -X theirs && git push)
+      - name: Hata uyarisi (Telegram)
+        if: failure() && env.DENEME != '1' && (env.MOD == 'hazirla' || env.MOD == 'yayinla')
+        continue-on-error: true
+        run: python -c "import telegram; telegram.gonder('⚠️ Robot (${{ env.MOD }}) hata verdi. Bir sonraki otomatik deneme olabilir; yayin saatinde kontrol et.')"
       - name: Deneme kontrol gorselleri
         if: always() && env.DENEME == '1' && env.MOD == 'hazirla'
         run: |
