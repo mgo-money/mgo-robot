@@ -34,9 +34,9 @@ KANALLAR = {
         "ad": "MGO FİNANS",
         "renk": (227, 179, 65),
         "uyari": "Sadece eğitim amaçlıdır.",
-        "ses_id": "EgF7injBZVzS0D9gdMLg",  # Mustafa 6 (kendi sesim, IVC). Eski: Fatih Yildirim 7VqWGAWwo2HMrylfKrcm
+        "ses_id": "G6k0b3h89FXUrNHpj4Jz",  # Mustafa 10 (enerjik kayit, 2026-11-08). Eski: Mustafa 6 EgF7injBZVzS0D9gdMLg, Fatih 7VqWGAWwo2HMrylfKrcm
         "model": "eleven_v4",              # v4: klonu daha dogru yakalar (Mustafa secimi 2026-11-07); eski: eleven_v3
-        "ses_filtresi": False,            # kapali: Mustafa filtresiz sesi sectigi (2026-11-07)
+        "ses_filtresi": True,             # SES_FILTRESI (Mustafa 10 icin temizleme)
         "turkce": True,
     },
 }
@@ -174,14 +174,11 @@ def metinleri_kaydet(metinler):
 
 # Mustafa'nin onayladigi "6_puruzsuz_ve_kalin" filtresi: gurultu temizle, tizi yumusat, ses hafif kalin ve dolgun.
 # asetrate*atempo = 1 oldugundan sure ve harf zamanlari degismez.
-SES_FILTRESI = ("asetrate=44100*0.965,aresample=44100,atempo=1.0362,"
-                "highpass=f=70,afftdn=nr=22:nf=-45:tn=1,afftdn=nr=10:nf=-40,"
-                "deesser=i=0.4:m=0.5:f=0.5,"
-                "equalizer=f=105:t=q:w=1:g=3.5,equalizer=f=220:t=q:w=1:g=2.5,equalizer=f=400:t=q:w=1:g=0.8,"
-                "equalizer=f=1600:t=q:w=1:g=2.5,equalizer=f=2500:t=q:w=1:g=2,equalizer=f=6300:t=q:w=1:g=-3.5,"
-                "equalizer=f=9000:t=h:w=0.7:g=-3,lowpass=f=9500,"
-                "acompressor=threshold=-22dB:ratio=2.8:attack=12:release=120:makeup=4,alimiter=limit=0.95,"
-                "loudnorm=I=-14:TP=-1.5:LRA=8")
+SES_FILTRESI = ("highpass=f=90,adeclick=w=55:o=75:a=2:t=2:b=2,afftdn=nr=16:nf=-38:tn=1,"
+                "equalizer=f=160:t=q:w=1:g=-2,equalizer=f=2800:t=q:w=1:g=1.5,highshelf=f=7500:g=-3,"
+                "deesser=i=0.6:m=0.5:f=0.5,"
+                "acompressor=threshold=-20dB:ratio=1.8:attack=25:release=250,"
+                "loudnorm=I=-14:TP=-1.5:LRA=9")   # Mustafa 10 icin (Mustafa onayi 2026-11-08): hisirti/dudak sesi azaltilmis, sert kesme yok
 
 
 def ses_isle(ses_yolu, kanal):
@@ -194,7 +191,7 @@ def ses_isle(ses_yolu, kanal):
                         "-c:a", "libmp3lame", "-b:a", "192k", gecici], capture_output=True, text=True)
     if r.returncode == 0 and os.path.exists(gecici) and abs(ses_suresi(gecici) - sure0) < 0.4:
         os.replace(gecici, ses_yolu)
-        mesaj("   ses filtresi uygulandi (puruzsuz + kalin)")
+        mesaj("   ses filtresi uygulandi (temizleme)")
     else:
         mesaj("Not: ses filtresi uygulanamadi, ham ses kullaniliyor: " + (r.stderr or "")[-150:])
         if os.path.exists(gecici):
