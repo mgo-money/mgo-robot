@@ -2,18 +2,18 @@
  "metin": "Marketteki dokuzla biten fiyat, beynini kandırıyor. İki doksan dokuz lirayı, üç liradan çok daha ucuz sanıyorsun.",
  "denemeler": [
   {
-   "ad": "1_robot_varsayilan",
-   "ses_id": "EgF7injBZVzS0D9gdMLg",
+   "ad": "m10_varsayilan",
+   "ses_id": "G6k0b3h89FXUrNHpj4Jz",
    "model": "eleven_v4",
    "zamanli": true
   },
   {
-   "ad": "2_benzerlik_yuksek",
-   "ses_id": "EgF7injBZVzS0D9gdMLg",
+   "ad": "m10_stabil",
+   "ses_id": "G6k0b3h89FXUrNHpj4Jz",
    "model": "eleven_v4",
    "ayarlar": {
-    "stability": 0.5,
-    "similarity_boost": 0.95
+    "stability": 0.75,
+    "similarity_boost": 0.8
    },
    "zamanli": true
   }
