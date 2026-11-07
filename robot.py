@@ -1752,6 +1752,19 @@ def ses_testi():
                     else:
                         f.write(yanit.content)
                 mesaj(f"Hazir: {d['ad']}")
+                if d.get("izole"):   # ElevenLabs ses temizleme (gurultu + yanki)
+                    try:
+                        with open(os.path.join(cikis, d["ad"] + ".mp3"), "rb") as g:
+                            iz = requests.post("https://api.elevenlabs.io/v1/audio-isolation",
+                                               headers={"xi-api-key": anahtar_oku()}, files={"audio": (d["ad"] + ".mp3", g, "audio/mpeg")}, timeout=300)
+                        if iz.status_code == 200:
+                            with open(os.path.join(cikis, d["ad"] + "_izole.mp3"), "wb") as g:
+                                g.write(iz.content)
+                            mesaj(f"Hazir: {d['ad']}_izole")
+                        else:
+                            mesaj(f"HATA izole {d['ad']}: {iz.status_code} {iz.text[:300]}")
+                    except Exception as e:
+                        mesaj(f"HATA izole {d['ad']}: {e}")
             else:
                 mesaj(f"HATA {d['ad']}: {yanit.status_code} {yanit.text[:300]}")
         except Exception as e:
