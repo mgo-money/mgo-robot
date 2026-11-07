@@ -5,6 +5,8 @@ H = {"xi-api-key": anahtar}
 os.makedirs("ses_kayit_cikti", exist_ok=True)
 vs = requests.get("https://api.elevenlabs.io/v1/voices", headers=H, timeout=60).json().get("voices", [])
 print("Sesler:", [(v["name"], v.get("category")) for v in vs])
+for v in vs:
+    if v["name"].lower().startswith("mustafa"): print("SESKIMLIK", v["name"], v["voice_id"])
 dosyalar = []
 for v in sorted(vs, key=lambda x: x["name"]):
     if v["name"].strip().lower() in ("mustafa 6", "mustafa 7", "mustafa 8", "mustafa 9", "mustafa 10"):
