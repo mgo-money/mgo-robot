@@ -19,7 +19,12 @@ from PIL import Image, ImageDraw
 
 KLASOR = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, KLASOR)
-import efektler as E          # noqa: E402
+import efektler as E
+try:
+    import cizim_lib as CL
+except Exception as _ex:      # cizim kutuphanesi yuklenemezse video yine stok goruntuyle uretilir
+    CL = None
+    print(f'UYARI: cizim kutuphanesi yuklenemedi: {_ex}')          # noqa: E402
 import muzik_uret             # noqa: E402
 
 UA = {"User-Agent": "MGOFinans/1.0 (https://github.com/mgo-money/mgo-robot)"}
@@ -371,6 +376,10 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
     parca_yollari, parca_sureleri = [], []
     for i, s in enumerate(sahneler):
         sure = sureler[i]
+        if CL and s.get("cizim"):                      # cizim sahnesi: stok goruntu aranmaz
+            parca_yollari.append(None)
+            parca_sureleri.append(sure)
+            continue
         n = 2 if (sure > 7.0 or (s.get("hv") and sure > 4.5)) else 1
         adaylar = []
         for o in s.get("ozel", []):
@@ -420,9 +429,36 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
     c = R.Cizici(kanal, kanal_kodu)
     fk = {"G": G, "Y": Y}
 
+    cizimler = []
+    if CL:
+        for i, s in enumerate(sahneler):
+            if s.get("cizim"):
+                eksik = CL.dogrula(s["cizim"])
+                if eksik:
+                    R.mesaj(f"   UYARI: cizimde bilinmeyen nesne: {eksik}")
+                cizimler.append((baslar[i], bitisler[i], s["cizim"]))
+        if cizimler:
+            R.mesaj(f"   cizim sahneleri: {len(cizimler)}")
+
     def kare(t):
-        img = c.golge.copy()
-        img.alpha_composite(c.ust, (0, 0))
+        cz = None
+        for b0, b1, spec in cizimler:
+            if b0 <= t < b1:
+                try:
+                    cz = CL.cizim_kare(spec, t - b0, b1 - b0)
+                except Exception as ex:
+                    R.mesaj(f"   UYARI: cizim sahnesi cizilemedi: {str(ex)[:100]}")
+                if cz is not None and t - b0 < 0.12:           # sahne basinda kisa yumusak gecis
+                    a = (t - b0) / 0.12
+                    cz.putalpha(cz.getchannel("A").point(lambda v: int(v * a)))
+                break
+        if cz is not None:
+            img = cz
+            img.alpha_composite(c.golge)
+            img.alpha_composite(c.ust, (0, 0))
+        else:
+            img = c.golge.copy()
+            img.alpha_composite(c.ust, (0, 0))
         fx = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
         for e in efektler:
             if e["bas"] <= t < (e["bas"] + e["sure"] if e.get("sure") else e["sahne_son"]):

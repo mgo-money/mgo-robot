@@ -336,7 +336,7 @@ def sahne_bankaya_hucum(t, baslik="BANKAYA HÜCUM"):
     d = ImageDraw.Draw(kare)
     # baslik
     b = geri(sinir((t - 0.5) / 0.5))
-    if b > 0.01:
+    if baslik and b > 0.01:
         f = E.anton(int(112 * (0.6 + 0.4 * b)))
         E.yazi(d, (G // 2, 190), baslik, f, ALTIN, kontur=0)
         d.rounded_rectangle([G // 2 - int(210 * b), 262, G // 2 + int(210 * b), 270], radius=4, fill=ALTIN)
