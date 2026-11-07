@@ -21,5 +21,5 @@ if dosyalar:
     liste = "ses_kayit_cikti/liste.txt"
     open(liste, "w").write("".join(f"file '{os.path.abspath(f)}'\n" for f in dosyalar))
     import imageio_ffmpeg
-    subprocess.run([imageio_ffmpeg.get_exe(), "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", liste,
+    subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", liste,
                     "-ar", "44100", "-ac", "1", "-c:a", "libmp3lame", "-b:a", "192k", "ses_kayit_cikti/birlesik.mp3"], check=True)
