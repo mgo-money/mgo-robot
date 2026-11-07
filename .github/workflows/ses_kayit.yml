@@ -1,0 +1,34 @@
+name: Ses kayitlari birlestir
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: ses-kayit
+jobs:
+  kayit:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install -q requests
+      - name: Anahtar
+        env:
+          ELEVENLABS_KEY: ${{ secrets.ELEVENLABS_KEY }}
+        run: printf '%s' "$ELEVENLABS_KEY" > anahtar.txt
+      - name: Kayitlari indir ve birlestir
+        run: python ses_kayitlari.py
+      - name: efekt-test dalina yaz
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          rm -rf /tmp/cikti_repo && mkdir -p /tmp/cikti_repo
+          cp ses_kayit_cikti/*.mp3 /tmp/cikti_repo/ 2>/dev/null || true
+          cd /tmp/cikti_repo
+          git init -q -b efekt-test
+          git config user.name "MGO Robot"
+          git config user.email "robot@users.noreply.github.com"
+          git add -A
+          git commit -q --allow-empty -m "ses kayitlari"
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git push -f origin efekt-test
