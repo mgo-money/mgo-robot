@@ -4983,5 +4983,365 @@
     ]
    }
   ]
+ },
+ {
+  "id": "harcama3",
+  "kanal": "finans",
+  "format": "v2",
+  "muzik": "merak",
+  "yapildi": false,
+  "baslik": "Fark Etmeden Yılda 203 Bin Lira Kaybediyorsun! #shorts",
+  "aciklama": "Plansız market, dışarıdan yemek-kahve ve gereksiz internet alışverişi: 3 küçük harcama yılda 203 bin TL'ye mal olabilir.",
+  "etiketler": [
+   "tasarruf",
+   "gereksiz harcama",
+   "bütçe",
+   "para biriktirme",
+   "asgari ücret"
+  ],
+  "kaynaklar": [
+   "Örnek hesaplama: 1.000 TL x 52 hafta = 52.000; 250 TL x 365 gün = 91.250; 5.000 TL x 12 ay = 60.000",
+   "Alomaliye: 2026 net asgari ücret 28.075,50 TL"
+  ],
+  "kapak": {
+   "satirlar": [
+    "3 KÜÇÜK HARCAMA",
+    "YILDA 203 BİN TL",
+    "FARK ETMEDEN"
+   ],
+   "foto": {
+    "ck": "person shopping online credit card"
+   }
+  },
+  "sahneler": [
+   {
+    "konusma": "Fark etmeden yılda 203 bin lira kaybediyor olabilirsin.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "sayi",
+       "bas_deger": 0,
+       "bit": 203,
+       "son_ek": " BİN TL",
+       "x": 540,
+       "y": 330,
+       "boyut": 190,
+       "sayma": 1.6,
+       "bas": 0.2,
+       "giris": "fade"
+      },
+      {
+       "n": "para_yigini",
+       "x": 540,
+       "y": 650,
+       "b": 1.0,
+       "bas": 0.6,
+       "dongu": "bob"
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "Hepsi küçük harcamalar. Ama yıl sonunda toplanınca büyük bir rakam çıkıyor.",
+    "cizim": {
+     "sablon": "akis",
+     "adimlar": [
+      {
+       "n": "etiket",
+       "metin": "KÜÇÜK",
+       "renk": [
+        64,
+        150,
+        88
+       ]
+      },
+      {
+       "n": "etiket",
+       "metin": "BÜYÜK",
+       "renk": [
+        226,
+        72,
+        61
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "Birincisi: Plansız market alışverişi. Haftada sadece bin liralık ihtiyacın olmayan ürün alsan, yılda 52 bin lira eder.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "sepet",
+       "x": 300,
+       "y": 380,
+       "b": 1.0,
+       "bas": 0.2,
+       "dongu": "bob"
+      },
+      {
+       "n": "sayi",
+       "bas_deger": 0,
+       "bit": 52000,
+       "son_ek": " TL",
+       "x": 740,
+       "y": 380,
+       "boyut": 100,
+       "sayma": 1.8,
+       "bas": 2.0,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "HAFTADA 1.000 TL",
+       "x": 540,
+       "y": 700,
+       "boyut": 70,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 0.8,
+       "giris": "fade"
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "İkincisi: Dışarıdan yemek ve kahve. Günde 250 lira fazladan harcasan, yılda 91 bin 250 lira eder.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "telefon",
+       "x": 300,
+       "y": 380,
+       "b": 1.0,
+       "bas": 0.2,
+       "dongu": "bob"
+      },
+      {
+       "n": "sayi",
+       "bas_deger": 0,
+       "bit": 91250,
+       "son_ek": " TL",
+       "x": 740,
+       "y": 380,
+       "boyut": 100,
+       "sayma": 1.8,
+       "bas": 2.2,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "GÜNDE 250 TL",
+       "x": 540,
+       "y": 700,
+       "boyut": 70,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 0.8,
+       "giris": "fade"
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "Üçüncüsü: Gereksiz internet alışverişi. Ayda 5 bin lira harcasan, yılda 60 bin lira eder.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "laptop",
+       "x": 300,
+       "y": 380,
+       "b": 1.0,
+       "bas": 0.2,
+       "dongu": "bob"
+      },
+      {
+       "n": "sayi",
+       "bas_deger": 0,
+       "bit": 60000,
+       "son_ek": " TL",
+       "x": 740,
+       "y": 380,
+       "boyut": 100,
+       "sayma": 1.6,
+       "bas": 1.8,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "AYDA 5.000 TL",
+       "x": 540,
+       "y": 700,
+       "boyut": 70,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 0.8,
+       "giris": "fade"
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "Hepsini topla: 203 bin 250 lira. Yani bir asgari ücretli çalışanın yaklaşık 7 aylık maaşı.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "sayi",
+       "bas_deger": 0,
+       "bit": 203250,
+       "son_ek": " TL",
+       "x": 540,
+       "y": 300,
+       "boyut": 150,
+       "sayma": 1.5,
+       "bas": 0.2,
+       "giris": "fade"
+      },
+      {
+       "n": "takvim",
+       "x": 540,
+       "y": 640,
+       "b": 1.0,
+       "bas": 2.2,
+       "dongu": "pulse"
+      },
+      {
+       "n": "yazi",
+       "metin": "≈ 7 AY MAAŞ",
+       "x": 540,
+       "y": 900,
+       "boyut": 80,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 2.6,
+       "giris": "fade"
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "Üstelik bu liste bitmedi. Kullanmadığın abonelikler, kargo ücretleri, indirimde diye alınanlar ve kredi kartı faizi de var.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "etiket",
+       "metin": "ABONELİK",
+       "x": 300,
+       "y": 250,
+       "renk": [
+        226,
+        72,
+        61
+       ],
+       "bas": 0.4,
+       "giris": "sol"
+      },
+      {
+       "n": "etiket",
+       "metin": "KARGO",
+       "x": 780,
+       "y": 250,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 1.4,
+       "giris": "sag"
+      },
+      {
+       "n": "etiket",
+       "metin": "İNDİRİM",
+       "x": 300,
+       "y": 520,
+       "renk": [
+        64,
+        150,
+        88
+       ],
+       "bas": 2.6,
+       "giris": "sol"
+      },
+      {
+       "n": "kart",
+       "x": 780,
+       "y": 520,
+       "b": 0.9,
+       "bas": 3.8,
+       "dongu": "bob"
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "Belki sorun para kazanmak değil. Parayı fark etmeden kaybetmek.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "para",
+       "x": 540,
+       "y": 420,
+       "b": 1.1,
+       "bas": 0.2,
+       "dongu": "salinim"
+      },
+      {
+       "n": "unlem",
+       "x": 540,
+       "y": 760,
+       "b": 0.8,
+       "bas": 1.8,
+       "dongu": "pulse"
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "Sence en çok hangisinde kaçırıyorsun? Yorumlara yaz.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "soru",
+       "x": 300,
+       "y": 170,
+       "b": 0.7,
+       "bas": 0.2,
+       "dongu": "pulse"
+      },
+      {
+       "n": "kisi",
+       "duygu": "dusunceli",
+       "x": 790,
+       "y": 210,
+       "b": 0.7,
+       "bas": 0.5
+      }
+     ]
+    },
+    "fx": [
+     {
+      "tip": "yorum",
+      "satirlar": [
+       "EN ÇOK HANGİSİ?",
+       "YORUMA YAZ"
+      ],
+      "an": "sence",
+      "ofs": -0.1
+     }
+    ]
+   }
+  ]
  }
 ]
