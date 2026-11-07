@@ -7,7 +7,7 @@ vs = requests.get("https://api.elevenlabs.io/v1/voices", headers=H, timeout=60).
 print("Sesler:", [(v["name"], v.get("category")) for v in vs])
 dosyalar = []
 for v in sorted(vs, key=lambda x: x["name"]):
-    if v["name"].strip().lower() in ("mustafa 7", "mustafa 8", "mustafa 9", "mustafa 10"):
+    if v["name"].strip().lower() in ("mustafa 6", "mustafa 7", "mustafa 8", "mustafa 9", "mustafa 10"):
         d = requests.get(f"https://api.elevenlabs.io/v1/voices/{v['voice_id']}", headers=H, timeout=60).json()
         for s in d.get("samples") or []:
             r = requests.get(f"https://api.elevenlabs.io/v1/voices/{v['voice_id']}/samples/{s['sample_id']}/audio", headers=H, timeout=120)
