@@ -278,9 +278,12 @@ def n_kart(c, t, p):
 
 @nesne("etiket")
 def n_etiket(c, t, p):
-    c.poly([(-120, 0), (-70, -66), (110, -66), (110, 66), (-70, 66)], p.get("renk") or KIRMIZI)
+    m = str(p.get("metin", "99"))
+    ex = min(110, 15 * max(0, len(m) - 5))        # uzun yazida etiket genisler
+    c.poly([(-120, 0), (-70, -66), (110 + ex, -66), (110 + ex, 66), (-70, 66)], p.get("renk") or KIRMIZI)
     c.elips(-78, 0, 12, 12, (30, 22, 20))
-    c.yazi(18, 2, str(p.get("metin", "99")), 64, BEYAZ, anton=True)
+    boyut = 64 if len(m) <= 5 else max(40, 64 * 5.6 / len(m) + 10)
+    c.yazi(18 + ex / 2, 2, m, boyut, BEYAZ, anton=True)
 
 
 @nesne("sepet")

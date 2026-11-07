@@ -2088,5 +2088,313 @@
     ]
    }
   ]
+ },
+ {
+  "id": "sifir_at",
+  "kanal": "finans",
+  "format": "v2",
+  "muzik": "merak",
+  "yapildi": false,
+  "baslik": "Türkiye Paradan 6 Sıfırı Nasıl Sildi? #shorts",
+  "aciklama": "1 Ocak 2005'te bir milyon eski lira, 1 yeni liraya eşitlendi. Türkiye'nin paradan 6 sıfır atma hikâyesi ve ilginç bilgiler.",
+  "etiketler": [
+   "6 sıfır",
+   "yeni türk lirası",
+   "ytl",
+   "enflasyon",
+   "para tarihi"
+  ],
+  "kaynaklar": [
+   "Wikipedia: Revaluation of the Turkish lira (1 YTL = 1.000.000 TL; 1 Ocak 2005; 2001 sonunda ~1.650.000 TL/dolar; 2009'da 'Yeni' kalktı)",
+   "Milliyet UzmanPara: Türk lirasından 6 sıfır atılmasının üzerinden 15 yıl geçti (1991'e kadar en büyük banknot 50 bin lira, sonra 20 milyon lira; Brezilya'nın 18 sıfırı)"
+  ],
+  "kapak": {
+   "satirlar": [
+    "TÜRKİYE PARADAN",
+    "6 SIFIR SİLDİ"
+   ],
+   "foto": {
+    "ck": "turkish lira banknotes"
+   }
+  },
+  "sahneler": [
+   {
+    "konusma": "Türkiye paradan tam altı sıfır sildi.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "sayi",
+       "bas_deger": 0,
+       "bit": 1000000,
+       "x": 540,
+       "y": 300,
+       "boyut": 210,
+       "sayma": 1.6,
+       "bas": 0.15,
+       "giris": "fade"
+      },
+      {
+       "n": "para_yigini",
+       "x": 540,
+       "y": 640,
+       "b": 1.0,
+       "bas": 0.5,
+       "dongu": "bob"
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "1 Ocak 2005'te bir milyon eski lira, bir yeni liraya eşitlendi.",
+    "cizim": {
+     "sablon": "karsilastir",
+     "sol": {
+      "n": "etiket",
+      "metin": "1.000.000",
+      "renk": [
+       226,
+       72,
+       61
+      ]
+     },
+     "sag": {
+      "n": "etiket",
+      "metin": "1 YTL",
+      "renk": [
+       64,
+       150,
+       88
+      ]
+     },
+     "orta": "="
+    }
+   },
+   {
+    "konusma": "Çünkü rakamlar o kadar büyümüştü ki, hesap yapmak bile zordu.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "kisi",
+       "duygu": "sasirmis",
+       "x": 300,
+       "y": 580,
+       "b": 1.3,
+       "bas": 0.2
+      },
+      {
+       "n": "laptop",
+       "x": 790,
+       "y": 500,
+       "b": 1.1,
+       "bas": 0.5,
+       "dongu": "bob"
+      },
+      {
+       "n": "unlem",
+       "x": 790,
+       "y": 250,
+       "b": 0.6,
+       "bas": 1.0,
+       "dongu": "pulse"
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "1991'e kadar en büyük banknot elli bin liraydı. Sonraki on yılda bu, yirmi milyona çıktı.",
+    "cizim": {
+     "sablon": "akis",
+     "adimlar": [
+      {
+       "n": "etiket",
+       "metin": "50 BİN",
+       "renk": [
+        227,
+        179,
+        65
+       ]
+      },
+      {
+       "n": "etiket",
+       "metin": "20 MİLYON",
+       "renk": [
+        226,
+        72,
+        61
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "2001'in sonunda bir dolar, yaklaşık bir milyon altı yüz elli bin liraydı.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "para",
+       "x": 300,
+       "y": 480,
+       "b": 0.85,
+       "bas": 0.2,
+       "dongu": "bob"
+      },
+      {
+       "n": "ok",
+       "x": 440,
+       "y": 480,
+       "x2": 560,
+       "y2": 480,
+       "bas": 0.6
+      },
+      {
+       "n": "sayi",
+       "bas_deger": 0,
+       "bit": 1650000,
+       "son_ek": " TL",
+       "x": 810,
+       "y": 480,
+       "boyut": 96,
+       "sayma": 1.4,
+       "bas": 0.9,
+       "giris": "fade"
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "Yani sıfır atmak parayı değerli yapmaz. Sadece yazılışını kısaltır.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "tik",
+       "x": 300,
+       "y": 480,
+       "b": 0.95,
+       "bas": 0.2
+      },
+      {
+       "n": "yazi",
+       "metin": "DEĞER AYNI",
+       "x": 770,
+       "y": 480,
+       "boyut": 120,
+       "bas": 0.5,
+       "renk": [
+        244,
+        241,
+        232
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "Dünyada elliden fazla ülke parasından sıfır attı. Brezilya 1930'dan beri toplam on sekiz sıfır attı.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "dunya",
+       "x": 290,
+       "y": 470,
+       "b": 0.9,
+       "bas": 0.2,
+       "dongu": "bob"
+      },
+      {
+       "n": "sayi",
+       "bas_deger": 0,
+       "bit": 18,
+       "son_ek": " SIFIR",
+       "x": 780,
+       "y": 470,
+       "boyut": 120,
+       "sayma": 1.2,
+       "bas": 0.8,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "giris": "fade"
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "2009'da Yeni kelimesi de kalktı ve sadece Türk lirası kaldı.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "etiket",
+       "metin": "YTL",
+       "x": 290,
+       "y": 480,
+       "b": 0.95,
+       "bas": 0.2,
+       "renk": [
+        226,
+        72,
+        61
+       ]
+      },
+      {
+       "n": "carpi",
+       "x": 290,
+       "y": 480,
+       "b": 0.55,
+       "bas": 1.0
+      },
+      {
+       "n": "etiket",
+       "metin": "TL",
+       "x": 790,
+       "y": 480,
+       "b": 0.95,
+       "bas": 1.5,
+       "renk": [
+        64,
+        150,
+        88
+       ],
+       "dongu": "bob"
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "Sence sıfır atmak işe yaradı mı? Yorumlara yaz.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "soru",
+       "x": 300,
+       "y": 170,
+       "b": 0.7,
+       "bas": 0.2,
+       "dongu": "pulse"
+      },
+      {
+       "n": "kisi",
+       "duygu": "dusunceli",
+       "x": 790,
+       "y": 210,
+       "b": 0.7,
+       "bas": 0.5
+      }
+     ]
+    },
+    "fx": [
+     {
+      "tip": "yorum",
+      "satirlar": [
+       "SIFIR ATMAK",
+       "İŞE YARADI MI?"
+      ],
+      "an": "sence",
+      "ofs": -0.1
+     }
+    ]
+   }
+  ]
  }
 ]
