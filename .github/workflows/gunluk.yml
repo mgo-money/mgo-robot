@@ -6,7 +6,7 @@ on:
     # 14:00 TR sert piyasa soku taramasi KALDIRILDI (Mustafa karari 2026-11-06: sert piyasa haberi yapmiyoruz)
     # GitHub zamanli calismalari bazen hic baslatmiyor (26 Ekim: 17:15 ve 18:17 atlandi, video 25 dk gec cikti).
     # Bu yuzden her 10 dk bir deneme var: yayin saatine >50 dk varsa hemen cikar, <=50 dk ise yayin saatine kadar bekler, gecse hemen yukler.
-    - cron: "*/10 15 * * *"   # 18:00-18:50 TR: MGO Finans yayin denemeleri (19:00 yayin)
+    - cron: "*/10 15 * * *"   # 18:00-18:50 TR: MGO Finans yayin denemeleri (18:30 yayin)
     - cron: "0,10,20 16 * * *"   # 19:00-19:20 TR: MGO Finans yedek denemeleri (kacirildiysa hemen yukler)
     - cron: "17 17 * * *"   # 20:17 TR: MGO Finans son yedek
   workflow_dispatch:
