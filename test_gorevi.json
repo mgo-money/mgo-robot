@@ -1,10 +1,21 @@
 {
- "metin": "Bankadaki paran... aslında bankada DEĞİL! Sen parayı yatırırsın, banka onu hemen başkasına kredi olarak verir.",
+ "metin": "Marketteki dokuzla biten fiyat, beynini kandırıyor. İki doksan dokuz lirayı, üç liradan çok daha ucuz sanıyorsun.",
  "denemeler": [
   {
-   "ad": "FATIH_referans",
-   "ses_id": "7VqWGAWwo2HMrylfKrcm",
-   "model": "eleven_v3"
+   "ad": "1_robot_varsayilan",
+   "ses_id": "EgF7injBZVzS0D9gdMLg",
+   "model": "eleven_v4",
+   "zamanli": true
+  },
+  {
+   "ad": "2_benzerlik_yuksek",
+   "ses_id": "EgF7injBZVzS0D9gdMLg",
+   "model": "eleven_v4",
+   "ayarlar": {
+    "stability": 0.5,
+    "similarity_boost": 0.95
+   },
+   "zamanli": true
   }
  ]
 }
