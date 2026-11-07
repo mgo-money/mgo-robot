@@ -11,7 +11,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - run: pip install -q requests
+      - run: pip install -q requests imageio-ffmpeg
       - name: Anahtar
         env:
           ELEVENLABS_KEY: ${{ secrets.ELEVENLABS_KEY }}
