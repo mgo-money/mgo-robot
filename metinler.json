@@ -4663,5 +4663,325 @@
   ],
   "uzun_aciklama": "Hypothetical example: investing $200 a month at a 7% annual return, compounded monthly, until age 65.\n\nStart at 25: about $525,000 (you contribute $96,000).\nStart at 35: about $244,000 (you contribute $72,000).\n\nStarting ten years earlier means only $24,000 more contributed, but more than double the result. Real returns vary and are never guaranteed.\n\nLesson: time in the market can matter more than the amount.",
   "yapildi": true
+ },
+ {
+  "id": "sifir3",
+  "kanal": "finans",
+  "format": "v2",
+  "muzik": "merak",
+  "yapildi": false,
+  "baslik": "Paradan 3 Sıfır Atılırsa Asgari Ücret 28 TL Olur! #shorts",
+  "aciklama": "Paradan 3 sıfır atılırsa asgari ücret 28 TL mi olur? Türkiye'nin 2005'te 6 sıfır atma hikâyesi ve şaşırtıcı bilgiler.",
+  "etiketler": [
+   "sıfır atmak",
+   "asgari ücret",
+   "yeni türk lirası",
+   "enflasyon",
+   "para"
+  ],
+  "kaynaklar": [
+   "Alomaliye: 2026 asgari ücret, net 28.075,50 TL",
+   "Wikipedia: Revaluation of the Turkish lira (1 Ocak 2005, 1 YTL = 1.000.000 TL; 2001 sonunda ~1.650.000 TL/dolar)",
+   "Milliyet UzmanPara: Türk lirasından 6 sıfır atılmasının üzerinden 15 yıl geçti (en büyük banknot 20 milyon lira)"
+  ],
+  "kapak": {
+   "satirlar": [
+    "3 SIFIR ATILIRSA",
+    "ASGARİ ÜCRET",
+    "28 TL OLUR"
+   ],
+   "foto": {
+    "ck": "turkish lira banknotes"
+   }
+  },
+  "sahneler": [
+   {
+    "konusma": "Paradan 3 sıfır atılırsa asgari ücret 28 TL olur.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "sayi",
+       "bas_deger": 28000,
+       "bit": 28,
+       "son_ek": " TL",
+       "x": 540,
+       "y": 330,
+       "boyut": 230,
+       "sayma": 1.7,
+       "bas": 0.2,
+       "giris": "fade"
+      },
+      {
+       "n": "para_yigini",
+       "x": 540,
+       "y": 650,
+       "b": 1.0,
+       "bas": 0.6,
+       "dongu": "bob"
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "Bugün asgari ücret yaklaşık 28 bin lira. Yarın 28 lira. Paran yok olmuş gibi hissedebilirsin.",
+    "cizim": {
+     "sablon": "akis",
+     "adimlar": [
+      {
+       "n": "etiket",
+       "metin": "28 BİN",
+       "renk": [
+        227,
+        179,
+        65
+       ]
+      },
+      {
+       "n": "etiket",
+       "metin": "28 TL",
+       "renk": [
+        226,
+        72,
+        61
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "Ama marketteki 1.000 liralık ürün de 1 lira olur. Değer aynı kalır, sadece rakamlar küçülür.",
+    "cizim": {
+     "sablon": "akis",
+     "adimlar": [
+      {
+       "n": "sepet"
+      },
+      {
+       "n": "etiket",
+       "metin": "1000",
+       "renk": [
+        226,
+        72,
+        61
+       ]
+      },
+      {
+       "n": "etiket",
+       "metin": "1",
+       "renk": [
+        64,
+        150,
+        88
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "Türkiye bunu zaten yaptı! 2005'te tam altı sıfır attı. Bir milyon eski lira, bir yeni lira oldu.",
+    "cizim": {
+     "sablon": "karsilastir",
+     "sol": {
+      "n": "etiket",
+      "metin": "1.000.000",
+      "renk": [
+       226,
+       72,
+       61
+      ]
+     },
+     "sag": {
+      "n": "etiket",
+      "metin": "1 YTL",
+      "renk": [
+       64,
+       150,
+       88
+      ]
+     },
+     "orta": "="
+    }
+   },
+   {
+    "konusma": "Bugünkü asgari ücreti eski parayla yazsak, yaklaşık yirmi sekiz milyar lira olurdu!",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "yazi",
+       "metin": "ESKİ PARAYLA",
+       "x": 540,
+       "y": 220,
+       "boyut": 90,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 0.2,
+       "giris": "fade"
+      },
+      {
+       "n": "sayi",
+       "bas_deger": 0,
+       "bit": 28,
+       "son_ek": " MİLYAR",
+       "x": 540,
+       "y": 420,
+       "boyut": 190,
+       "sayma": 1.5,
+       "bas": 0.5,
+       "giris": "fade"
+      },
+      {
+       "n": "unlem",
+       "x": 540,
+       "y": 720,
+       "b": 0.8,
+       "bas": 1.8,
+       "dongu": "pulse"
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "2001'in sonunda bir dolar bile yaklaşık bir milyon altı yüz elli bin liraydı. Cüzdanlarda yirmi milyonluk banknotlar dolaşıyordu.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "para",
+       "x": 290,
+       "y": 340,
+       "b": 0.75,
+       "bas": 0.2,
+       "dongu": "bob"
+      },
+      {
+       "n": "ok",
+       "x": 420,
+       "y": 340,
+       "x2": 520,
+       "y2": 340,
+       "bas": 0.6
+      },
+      {
+       "n": "sayi",
+       "bas_deger": 0,
+       "bit": 1650000,
+       "son_ek": " TL",
+       "x": 790,
+       "y": 340,
+       "boyut": 84,
+       "sayma": 1.4,
+       "bas": 0.9,
+       "giris": "fade"
+      },
+      {
+       "n": "etiket",
+       "metin": "20.000.000",
+       "x": 540,
+       "y": 700,
+       "b": 0.9,
+       "bas": 2.4,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "dongu": "pulse"
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "Ama önemli bir ayrıntı var: Sıfır atmak enflasyonu düşürmez. Fiyatlar artmaya devam ederse rakamlar yeniden büyür.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "grafik",
+       "x": 300,
+       "y": 480,
+       "b": 1.0,
+       "bas": 0.2
+      },
+      {
+       "n": "unlem",
+       "x": 790,
+       "y": 480,
+       "b": 0.9,
+       "bas": 1.2,
+       "dongu": "pulse"
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "Sıfırları silebilirsin, ama sorunları silemezsin.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "yazi",
+       "metin": "000",
+       "x": 290,
+       "y": 480,
+       "bas": 0.2,
+       "renk": [
+        226,
+        72,
+        61
+       ],
+       "boyut": 120
+      },
+      {
+       "n": "carpi",
+       "x": 290,
+       "y": 480,
+       "b": 0.55,
+       "bas": 0.9
+      },
+      {
+       "n": "tuzak",
+       "x": 790,
+       "y": 480,
+       "b": 0.9,
+       "bas": 1.3
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "Sence sıfır atmak işe yarar mı? Yorumlara yaz.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "soru",
+       "x": 300,
+       "y": 170,
+       "b": 0.7,
+       "bas": 0.2,
+       "dongu": "pulse"
+      },
+      {
+       "n": "kisi",
+       "duygu": "dusunceli",
+       "x": 790,
+       "y": 210,
+       "b": 0.7,
+       "bas": 0.5
+      }
+     ]
+    },
+    "fx": [
+     {
+      "tip": "yorum",
+      "satirlar": [
+       "SIFIR ATMAK",
+       "İŞE YARAR MI?"
+      ],
+      "an": "sence",
+      "ofs": -0.1
+     }
+    ]
+   }
+  ]
  }
 ]

@@ -2090,28 +2090,30 @@
   ]
  },
  {
-  "id": "sifir_at",
+  "id": "sifir3",
   "kanal": "finans",
   "format": "v2",
   "muzik": "merak",
   "yapildi": false,
-  "baslik": "Türkiye Paradan 6 Sıfırı Nasıl Sildi? #shorts",
-  "aciklama": "1 Ocak 2005'te bir milyon eski lira, 1 yeni liraya eşitlendi. Türkiye'nin paradan 6 sıfır atma hikâyesi ve ilginç bilgiler.",
+  "baslik": "Paradan 3 Sıfır Atılırsa Asgari Ücret 28 TL Olur! #shorts",
+  "aciklama": "Paradan 3 sıfır atılırsa asgari ücret 28 TL mi olur? Türkiye'nin 2005'te 6 sıfır atma hikâyesi ve şaşırtıcı bilgiler.",
   "etiketler": [
-   "6 sıfır",
+   "sıfır atmak",
+   "asgari ücret",
    "yeni türk lirası",
-   "ytl",
    "enflasyon",
-   "para tarihi"
+   "para"
   ],
   "kaynaklar": [
-   "Wikipedia: Revaluation of the Turkish lira (1 YTL = 1.000.000 TL; 1 Ocak 2005; 2001 sonunda ~1.650.000 TL/dolar; 2009'da 'Yeni' kalktı)",
-   "Milliyet UzmanPara: Türk lirasından 6 sıfır atılmasının üzerinden 15 yıl geçti (1991'e kadar en büyük banknot 50 bin lira, sonra 20 milyon lira; Brezilya'nın 18 sıfırı)"
+   "Alomaliye: 2026 asgari ücret, net 28.075,50 TL",
+   "Wikipedia: Revaluation of the Turkish lira (1 Ocak 2005, 1 YTL = 1.000.000 TL; 2001 sonunda ~1.650.000 TL/dolar)",
+   "Milliyet UzmanPara: Türk lirasından 6 sıfır atılmasının üzerinden 15 yıl geçti (en büyük banknot 20 milyon lira)"
   ],
   "kapak": {
    "satirlar": [
-    "TÜRKİYE PARADAN",
-    "6 SIFIR SİLDİ"
+    "3 SIFIR ATILIRSA",
+    "ASGARİ ÜCRET",
+    "28 TL OLUR"
    ],
    "foto": {
     "ck": "turkish lira banknotes"
@@ -2119,33 +2121,89 @@
   },
   "sahneler": [
    {
-    "konusma": "Türkiye paradan tam altı sıfır sildi.",
+    "konusma": "Paradan 3 sıfır atılırsa asgari ücret 28 TL olur.",
     "cizim": {
      "ogeler": [
       {
        "n": "sayi",
-       "bas_deger": 0,
-       "bit": 1000000,
+       "bas_deger": 28000,
+       "bit": 28,
+       "son_ek": " TL",
        "x": 540,
-       "y": 300,
-       "boyut": 210,
-       "sayma": 1.6,
-       "bas": 0.15,
+       "y": 330,
+       "boyut": 230,
+       "sayma": 1.7,
+       "bas": 0.2,
        "giris": "fade"
       },
       {
        "n": "para_yigini",
        "x": 540,
-       "y": 640,
+       "y": 650,
        "b": 1.0,
-       "bas": 0.5,
+       "bas": 0.6,
        "dongu": "bob"
       }
      ]
     }
    },
    {
-    "konusma": "1 Ocak 2005'te bir milyon eski lira, bir yeni liraya eşitlendi.",
+    "konusma": "Bugün asgari ücret yaklaşık 28 bin lira. Yarın 28 lira. Paran yok olmuş gibi hissedebilirsin.",
+    "cizim": {
+     "sablon": "akis",
+     "adimlar": [
+      {
+       "n": "etiket",
+       "metin": "28 BİN",
+       "renk": [
+        227,
+        179,
+        65
+       ]
+      },
+      {
+       "n": "etiket",
+       "metin": "28 TL",
+       "renk": [
+        226,
+        72,
+        61
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "Ama marketteki 1.000 liralık ürün de 1 lira olur. Değer aynı kalır, sadece rakamlar küçülür.",
+    "cizim": {
+     "sablon": "akis",
+     "adimlar": [
+      {
+       "n": "sepet"
+      },
+      {
+       "n": "etiket",
+       "metin": "1000",
+       "renk": [
+        226,
+        72,
+        61
+       ]
+      },
+      {
+       "n": "etiket",
+       "metin": "1",
+       "renk": [
+        64,
+        150,
+        88
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "Türkiye bunu zaten yaptı! 2005'te tam altı sıfır attı. Bir milyon eski lira, bir yeni lira oldu.",
     "cizim": {
      "sablon": "karsilastir",
      "sol": {
@@ -2170,80 +2228,64 @@
     }
    },
    {
-    "konusma": "Çünkü rakamlar o kadar büyümüştü ki, hesap yapmak bile zordu.",
+    "konusma": "Bugünkü asgari ücreti eski parayla yazsak, yaklaşık yirmi sekiz milyar lira olurdu!",
     "cizim": {
      "ogeler": [
       {
-       "n": "kisi",
-       "duygu": "sasirmis",
-       "x": 300,
-       "y": 580,
-       "b": 1.3,
-       "bas": 0.2
+       "n": "yazi",
+       "metin": "ESKİ PARAYLA",
+       "x": 540,
+       "y": 220,
+       "boyut": 90,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 0.2,
+       "giris": "fade"
       },
       {
-       "n": "laptop",
-       "x": 790,
-       "y": 500,
-       "b": 1.1,
+       "n": "sayi",
+       "bas_deger": 0,
+       "bit": 28,
+       "son_ek": " MİLYAR",
+       "x": 540,
+       "y": 420,
+       "boyut": 190,
+       "sayma": 1.5,
        "bas": 0.5,
-       "dongu": "bob"
+       "giris": "fade"
       },
       {
        "n": "unlem",
-       "x": 790,
-       "y": 250,
-       "b": 0.6,
-       "bas": 1.0,
+       "x": 540,
+       "y": 720,
+       "b": 0.8,
+       "bas": 1.8,
        "dongu": "pulse"
       }
      ]
     }
    },
    {
-    "konusma": "1991'e kadar en büyük banknot elli bin liraydı. Sonraki on yılda bu, yirmi milyona çıktı.",
-    "cizim": {
-     "sablon": "akis",
-     "adimlar": [
-      {
-       "n": "etiket",
-       "metin": "50 BİN",
-       "renk": [
-        227,
-        179,
-        65
-       ]
-      },
-      {
-       "n": "etiket",
-       "metin": "20 MİLYON",
-       "renk": [
-        226,
-        72,
-        61
-       ]
-      }
-     ]
-    }
-   },
-   {
-    "konusma": "2001'in sonunda bir dolar, yaklaşık bir milyon altı yüz elli bin liraydı.",
+    "konusma": "2001'in sonunda bir dolar bile yaklaşık bir milyon altı yüz elli bin liraydı. Cüzdanlarda yirmi milyonluk banknotlar dolaşıyordu.",
     "cizim": {
      "ogeler": [
       {
        "n": "para",
-       "x": 300,
-       "y": 480,
-       "b": 0.85,
+       "x": 290,
+       "y": 340,
+       "b": 0.75,
        "bas": 0.2,
        "dongu": "bob"
       },
       {
        "n": "ok",
-       "x": 440,
-       "y": 480,
-       "x2": 560,
-       "y2": 480,
+       "x": 420,
+       "y": 340,
+       "x2": 520,
+       "y2": 340,
        "bas": 0.6
       },
       {
@@ -2251,118 +2293,88 @@
        "bas_deger": 0,
        "bit": 1650000,
        "son_ek": " TL",
-       "x": 810,
-       "y": 480,
-       "boyut": 96,
+       "x": 790,
+       "y": 340,
+       "boyut": 84,
        "sayma": 1.4,
        "bas": 0.9,
        "giris": "fade"
-      }
-     ]
-    }
-   },
-   {
-    "konusma": "Yani sıfır atmak parayı değerli yapmaz. Sadece yazılışını kısaltır.",
-    "cizim": {
-     "ogeler": [
-      {
-       "n": "tik",
-       "x": 300,
-       "y": 480,
-       "b": 0.95,
-       "bas": 0.2
       },
       {
-       "n": "yazi",
-       "metin": "DEĞER AYNI",
-       "x": 770,
-       "y": 480,
-       "boyut": 120,
-       "bas": 0.5,
-       "renk": [
-        244,
-        241,
-        232
-       ]
-      }
-     ]
-    }
-   },
-   {
-    "konusma": "Dünyada elliden fazla ülke parasından sıfır attı. Brezilya 1930'dan beri toplam on sekiz sıfır attı.",
-    "cizim": {
-     "ogeler": [
-      {
-       "n": "dunya",
-       "x": 290,
-       "y": 470,
+       "n": "etiket",
+       "metin": "20.000.000",
+       "x": 540,
+       "y": 700,
        "b": 0.9,
-       "bas": 0.2,
-       "dongu": "bob"
-      },
-      {
-       "n": "sayi",
-       "bas_deger": 0,
-       "bit": 18,
-       "son_ek": " SIFIR",
-       "x": 780,
-       "y": 470,
-       "boyut": 120,
-       "sayma": 1.2,
-       "bas": 0.8,
+       "bas": 2.4,
        "renk": [
         227,
         179,
         65
        ],
-       "giris": "fade"
+       "dongu": "pulse"
       }
      ]
     }
    },
    {
-    "konusma": "2009'da Yeni kelimesi de kalktı ve sadece Türk lirası kaldı.",
+    "konusma": "Ama önemli bir ayrıntı var: Sıfır atmak enflasyonu düşürmez. Fiyatlar artmaya devam ederse rakamlar yeniden büyür.",
     "cizim": {
      "ogeler": [
       {
-       "n": "etiket",
-       "metin": "YTL",
+       "n": "grafik",
+       "x": 300,
+       "y": 480,
+       "b": 1.0,
+       "bas": 0.2
+      },
+      {
+       "n": "unlem",
+       "x": 790,
+       "y": 480,
+       "b": 0.9,
+       "bas": 1.2,
+       "dongu": "pulse"
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "Sıfırları silebilirsin, ama sorunları silemezsin.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "yazi",
+       "metin": "000",
        "x": 290,
        "y": 480,
-       "b": 0.95,
        "bas": 0.2,
        "renk": [
         226,
         72,
         61
-       ]
+       ],
+       "boyut": 120
       },
       {
        "n": "carpi",
        "x": 290,
        "y": 480,
        "b": 0.55,
-       "bas": 1.0
+       "bas": 0.9
       },
       {
-       "n": "etiket",
-       "metin": "TL",
+       "n": "tuzak",
        "x": 790,
        "y": 480,
-       "b": 0.95,
-       "bas": 1.5,
-       "renk": [
-        64,
-        150,
-        88
-       ],
-       "dongu": "bob"
+       "b": 0.9,
+       "bas": 1.3
       }
      ]
     }
    },
    {
-    "konusma": "Sence sıfır atmak işe yaradı mı? Yorumlara yaz.",
+    "konusma": "Sence sıfır atmak işe yarar mı? Yorumlara yaz.",
     "cizim": {
      "ogeler": [
       {
@@ -2388,7 +2400,7 @@
       "tip": "yorum",
       "satirlar": [
        "SIFIR ATMAK",
-       "İŞE YARADI MI?"
+       "İŞE YARAR MI?"
       ],
       "an": "sence",
       "ofs": -0.1
