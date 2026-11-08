@@ -1,0 +1,31 @@
+name: Uzun ses denemesi
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: uzun-test
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ses onbellegi
+        uses: actions/cache@v4
+        with:
+          path: ses_onbellek
+          key: ses-deneme-${{ github.run_id }}
+          restore-keys: ses-
+      - run: pip install -q requests pillow imageio-ffmpeg numpy
+      - name: Anahtarlar
+        env:
+          ELEVENLABS_KEY: ${{ secrets.ELEVENLABS_KEY }}
+        run: printf '%s' "$ELEVENLABS_KEY" > anahtar.txt
+      - name: Denemeler
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: python uzun_ses_deneme.py
