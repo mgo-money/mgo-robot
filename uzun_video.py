@@ -110,7 +110,9 @@ def tts_parca(metin, kanal):
     if os.path.exists(mp3) and os.path.exists(js):
         with open(js, encoding="utf-8") as f:
             return mp3, json.load(f)
-    govde = {"text": metin, "model_id": kanal.get("model", "eleven_multilingual_v2")}
+    import robot as _R
+    okunacak, _harita = (_R.telaffuz_uygula(metin) if kanal.get("turkce") else (metin, []))
+    govde = {"text": okunacak, "model_id": kanal.get("model", "eleven_multilingual_v2")}
     if kanal.get("ayarlar"):
         govde["voice_settings"] = kanal["ayarlar"]
     bas = {"xi-api-key": anahtar_oku(), "Content-Type": "application/json"}
@@ -127,6 +129,11 @@ def tts_parca(metin, kanal):
                 f.write(base64.b64decode(v["audio_base64"]))
             kayit = {"harfler": hz["characters"], "baslar": hz["character_start_times_seconds"],
                      "bitisler": hz["character_end_times_seconds"]}
+            if _harita:
+                try:
+                    kayit = _R.telaffuz_geri(kayit, metin, okunacak, _harita)
+                except Exception as ex:
+                    mesaj(f"   Not: telaffuz zamanlari geri cevrilemedi ({ex})")
             with open(js, "w", encoding="utf-8") as f:
                 json.dump(kayit, f)
             return mp3, kayit
@@ -692,10 +699,13 @@ def planla_gorseller(plan, cizelge, sahte, hv_kayit):
             else:
                 mesaj(f"   klip bulunamadi {sh['hv']}, yedek gorsel kullaniliyor")
         ad = sh.get("g") or sh.get("yedek")
+        if sh.get("cizim"):
+            c["foto"] = None
+            continue
         if c["klip"] is None:
             if not ad:
                 ad = "kapak"
-            c["foto"] = os.path.join(KLASOR, "ozel", f"ron_{ad}.jpg")
+            c["foto"] = os.path.join(KLASOR, "ozel", f"{plan.get('foto_on', 'ron_')}{ad}.jpg")
             if not os.path.exists(c["foto"]):
                 raise SystemExit(f"gorsel yok: {c['foto']}")
 
@@ -720,6 +730,21 @@ def render(plan, kelimeler, cizelge, ses, toplam, sahne_baslari, cikis_mp4, bas_
         w.setsampwidth(2)
         w.setframerate(SR)
         w.writeframes((np.clip(ses, -1, 1) * 32767).astype("<i2").tobytes())
+    if plan.get("_ses_filtresi"):
+        import robot as _R
+        suzulen = ses_yolu + ".f.wav"
+        r = subprocess.run([ffmpeg(), "-y", "-loglevel", "error", "-i", ses_yolu, "-af", _R.SES_FILTRESI, "-ar", str(SR), suzulen],
+                           capture_output=True, text=True)
+        try:
+            with wave.open(suzulen) as w2, wave.open(ses_yolu) as w1:
+                fark = abs(w2.getnframes() / w2.getframerate() - w1.getnframes() / w1.getframerate())
+            if r.returncode == 0 and fark < 1.0:
+                os.replace(suzulen, ses_yolu)
+                mesaj("   ses filtresi uygulandi (temizleme)")
+            else:
+                mesaj("Not: ses filtresi uygulanamadi, ham ses kullaniliyor")
+        except Exception as ex:
+            mesaj(f"Not: ses filtresi kontrolu basarisiz ({ex}), ham ses kullaniliyor")
     sfx = [(0.2, "vurus", 0.9)]
     for si in range(1, len(plan["sahneler"])):
         sfx.append((sahne_baslari[si] - 0.1, "whoosh", 0.6))
@@ -744,7 +769,17 @@ def render(plan, kelimeler, cizelge, ses, toplam, sahne_baslari, cikis_mp4, bas_
         w.setframerate(SR)
         w.writeframes((dizi * 32767).astype("<i2").tobytes())
     muzik_yolu = os.path.join(GECICI, "muzik.wav")
-    muzik_uret.muzik_uret(muzik_yolu, 100)
+    try:
+        import robot as _R
+        gercek = _R.muzik_sec(plan.get("muzik", "merak"))
+    except Exception:
+        gercek = None
+    if gercek:
+        mesaj(f"   muzik: {os.path.basename(gercek)}")
+        muzik_yolu = gercek
+    else:
+        mesaj("   muzik: uretilen (kutuphane bos)")
+        muzik_uret.muzik_uret(muzik_yolu, 100)
 
     kopya = [dict(c) for c in cizelge]
     okuyucular = {}
@@ -766,6 +801,10 @@ def render(plan, kelimeler, cizelge, ses, toplam, sahne_baslari, cikis_mp4, bas_
                 okuyucular[i] = KlipOkuyucu(c["klip"], c["bit"] - c["bas"] + CROSS + 1)
             fr = okuyucular[i].sonraki()
             return fr if fr is not None else Image.new("RGB", (W, H), (8, 12, 26))
+        if sh.get("cizim"):
+            import cizim_lib as _CL
+            tl = max(0.0, t - c["bas"])
+            return _CL.cizim_kare_yatay(sh["cizim"], tl, c["bit"] + CROSS - c["bas"])
         if i not in acik:
             acik[i] = Gorsel(c["foto"])
         return acik[i].kare(p, sh.get("h", "zi"), tuple(sh.get("odak", (0.5, 0.5))))
@@ -911,6 +950,7 @@ def ana():
     import robot as R
     kanal = R.KANALLAR[plan.get("kanal", "finans")]
     plan["kanal_ad"] = kanal["ad"]
+    plan["_ses_filtresi"] = bool(kanal.get("ses_filtresi"))
     os.makedirs(CIKTI, exist_ok=True)
     os.makedirs(GECICI, exist_ok=True)
     ses, kelimeler, sahne_baslari, ses_bitis = ses_hazirla(plan, kanal, a.sahte)

@@ -1,0 +1,4487 @@
+{
+ "id": "zengin",
+ "kanal": "finans",
+ "foto_on": "zengin_",
+ "baslik": "Zengin Olmak Zor mu? Bu 3 Kuralı Bildiğinde Fikrin Değişecek",
+ "aciklama": "Zengin olmak zor mu? Kazandığından az harca, biriken parayı çalıştır, gelirini artır: zenginliğin üç basit kuralı ve bugün atabileceğin üç küçük adım.\n\nBölümler:\n0:00 Açılış\n\nBu videodaki rakamlar örnek hesaplardır, garanti değildir.\nKaynaklar: örnek hesaplamalar (aylık 5.000 TL, yıllık %10 varsayımı; 1.000 TL x 52 hafta = 52.000; 250 TL x 365 gün = 91.250; 5.000 TL x 12 ay = 60.000).",
+ "etiketler": [
+  "zengin olmak",
+  "para biriktirme",
+  "bileşik getiri",
+  "finansal özgürlük",
+  "tasarruf",
+  "gelir artırma"
+ ],
+ "muzik": "merak",
+ "outro_sn": 8,
+ "abone_ifadesi": "MGO Finans’a abone",
+ "sahneler": [
+  {
+   "etiket": "01 · AÇILIŞ",
+   "satirlar": [
+    "Zengin olmak, sandığından çok daha basit bir oyun. Ama kolay bir oyun değil. Bu ikisi arasında büyük bir fark var.",
+    "Bugün sana üç kural göstereceğim. Hiçbiri sır değil. Hiçbiri şans işi değil. Ama çoğumuz hayatımız boyunca bunlardan en az ikisini yanlış oynuyoruz.",
+    "Üç kuralı da öğrendiğinde iki şey olabilir. Ya şaşıracaksın, çünkü bunları hiç böyle duymadın. Ya da zengin olmanın aslında düşündüğün kadar zor olmadığını fark edeceksin.",
+    "Ve en önemlisi: videonun sonunda, bugün atabileceğin ilk adımı birlikte seçeceğiz."
+   ],
+   "plan": [
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "ZENGİN OLMAK",
+        "x": 960,
+        "y": 250,
+        "boyut": 150,
+        "bas": 0.1,
+        "giris": "pop",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "ZOR MU?",
+        "x": 960,
+        "y": 420,
+        "boyut": 170,
+        "bas": 0.5,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "para_yigini",
+        "x": 960,
+        "y": 653.75,
+        "b": 0.3986842105263158,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob",
+        "b2": 0.6644736842105263,
+        "buyu": 3.0
+       }
+      ]
+     }
+    },
+    {
+     "an": "Ama kolay bir oyun değil",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "BASİT",
+        "x": 560,
+        "y": 330,
+        "b": 1.7,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 0.1,
+        "giris": "sol"
+       },
+       {
+        "n": "tik",
+        "x": 560,
+        "y": 616.4,
+        "b": 0.8610526315789473,
+        "bas": 0.5,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "KOLAY DEĞİL",
+        "x": 1360,
+        "y": 330,
+        "b": 1.7,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 0.9,
+        "giris": "sag"
+       },
+       {
+        "n": "carpi",
+        "x": 1360,
+        "y": 616.4,
+        "b": 0.8610526315789473,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Bugün sana üç kural",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "KURAL 1",
+        "x": 420,
+        "y": 420,
+        "b": 1.5,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 0.1,
+        "giris": "sol"
+       },
+       {
+        "n": "etiket",
+        "metin": "KURAL 2",
+        "x": 960,
+        "y": 420,
+        "b": 1.5,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.7,
+        "giris": "yukari"
+       },
+       {
+        "n": "etiket",
+        "metin": "KURAL 3",
+        "x": 1500,
+        "y": 420,
+        "b": 1.5,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 1.3,
+        "giris": "sag"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Hiçbiri sır değil",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kilit",
+        "x": 560,
+        "y": 420,
+        "b": 1.2,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "carpi",
+        "x": 560,
+        "y": 420,
+        "b": 0.7,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "SIR DEĞİL",
+        "x": 560,
+        "y": 706.0,
+        "boyut": 80,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yildiz",
+        "x": 1360,
+        "y": 420,
+        "b": 1.2,
+        "bas": 1.4,
+        "giris": "pop",
+        "dongu": "don"
+       },
+       {
+        "n": "carpi",
+        "x": 1360,
+        "y": 420,
+        "b": 0.7,
+        "bas": 1.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ŞANS İŞİ DEĞİL",
+        "x": 1360,
+        "y": 706.0,
+        "boyut": 80,
+        "bas": 1.8,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Ya şaşıracaksın",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 440,
+        "b": 1.4,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "sasirmis"
+       },
+       {
+        "n": "unlem",
+        "x": 800,
+        "y": 260,
+        "b": 0.9,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "ŞAŞIRACAKSIN",
+        "x": 1300,
+        "y": 420,
+        "boyut": 120,
+        "bas": 1.1,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Ya da zengin olmanın",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 440,
+        "b": 1.4,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "mutlu"
+       },
+       {
+        "n": "tik",
+        "x": 1300,
+        "y": 420,
+        "b": 1.2157894736842105,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ZOR DEĞİL",
+        "x": 1300,
+        "y": 720,
+        "boyut": 100,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Ve en önemlisi",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "hedef",
+        "x": 960,
+        "y": 400,
+        "b": 1.2921052631578946,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "İLK ADIM",
+        "x": 960,
+        "y": 720,
+        "boyut": 110,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "etiket": "02 · NEDEN ZOR SANIYORUZ?",
+   "satirlar": [
+    "Önce şu soruyu soralım: Zengin olmak neden bu kadar zor geliyor?",
+    "Çünkü hepimiz aynı filmi izledik. Birisi bir fikir buluyor, bir gecede milyoner oluyor. Ya da zengin bir ailede doğuyor ve hayatı hazır başlıyor.",
+    "Bu hikâyeler gerçek, ama istisna. Çoğu insanın zenginliği hiç filmlik değil. Sıkıcı bir sistemin, yıllarca çalışmasıyla başlıyor.",
+    "Bir de şunu karıştırıyoruz: zengin görünmekle zengin olmak aynı şey değil. Lüks araba, pahalı saat, büyük ev... Bunların çoğu paranın biriktiği yer değil, paranın gittiği yer.",
+    "Dışarıdan zengin görünen birçok insan, aslında maaşı yattığı gün borcunu kapatıyor.",
+    "Gerçek zenginlik şu: Çalışmasan bile hayatını bir süre döndürebilecek kadar paran olması. Yani para, senin için çalışıyor.",
+    "Bunu sağlayan üç şey var. Sırayla bakalım. Ve dikkat et: bunlardan en şaşırtıcı olanı üçüncüsü."
+   ],
+   "plan": [
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "soru",
+        "x": 960,
+        "y": 330,
+        "b": 1.6894736842105262,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "NEDEN ZOR GELİYOR?",
+        "x": 960,
+        "y": 720,
+        "boyut": 100,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Çünkü hepimiz aynı filmi",
+     "hv": [
+      "movie theater",
+      "cinema screen"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 540,
+        "y": 380,
+        "b": 1.2,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "BİR GECEDE",
+        "x": 1320,
+        "y": 330,
+        "boyut": 90,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "MİLYONER",
+        "x": 1320,
+        "y": 470,
+        "boyut": 120,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yildiz",
+        "x": 1320,
+        "y": 665.0,
+        "b": 0.6052631578947368,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "don"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Ya da zengin bir ailede",
+     "hv": [
+      "luxury mansion",
+      "villa"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "ev",
+        "x": 700,
+        "y": 420,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "elmas",
+        "x": 1250,
+        "y": 420,
+        "b": 1.2,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Bu hikâyeler gerçek",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "İSTİSNA",
+        "x": 960,
+        "y": 380,
+        "b": 2.0,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "carpi",
+        "x": 960,
+        "y": 651.0,
+        "b": 0.6789473684210526,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Sıkıcı bir sistemin",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "saat",
+        "x": 560,
+        "y": 420,
+        "b": 1.3,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 720,
+        "y": 420,
+        "x2": 1000,
+        "y2": 420,
+        "bas": 0.6,
+        "kalinlik": 18
+       },
+       {
+        "n": "takvim",
+        "x": 1260,
+        "y": 420,
+        "b": 1.273684210526316,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "YILLAR",
+        "x": 1260,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.3,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "zengin görünmekle zengin olmak",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "GÖRÜNMEK",
+        "x": 560,
+        "y": 300,
+        "boyut": 100,
+        "bas": 0.1,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "elmas",
+        "x": 560,
+        "y": 574.5,
+        "b": 1.081578947368421,
+        "bas": 0.4,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "OLMAK",
+        "x": 1360,
+        "y": 300,
+        "boyut": 100,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "kasa",
+        "x": 1360,
+        "y": 574.5,
+        "b": 1.081578947368421,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "≠",
+        "x": 960,
+        "y": 410,
+        "boyut": 170,
+        "bas": 1.6,
+        "giris": "pop",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Lüks araba",
+     "hv": [
+      "luxury car",
+      "sports car driving"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "elmas",
+        "x": 960,
+        "y": 400,
+        "b": 1.3210526315789475,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "LÜKS",
+        "x": 960,
+        "y": 720,
+        "boyut": 100,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "paranın gittiği yer",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "para",
+        "x": 500,
+        "y": 420,
+        "b": 1.2447368421052631,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 700,
+        "y": 420,
+        "x2": 1180,
+        "y2": 420,
+        "bas": 0.6,
+        "kalinlik": 20,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "elmas",
+        "x": 1380,
+        "y": 420,
+        "b": 1.2,
+        "bas": 1.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "PARA GİDİYOR",
+        "x": 960,
+        "y": 720,
+        "boyut": 90,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Dışarıdan zengin görünen",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 440,
+        "b": 1.4,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "mutlu"
+       },
+       {
+        "n": "kart",
+        "x": 1180,
+        "y": 400,
+        "b": 1.3,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "MAAŞ GÜNÜ → BORÇ",
+        "x": 1180,
+        "y": 699.5,
+        "boyut": 70,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Gerçek zenginlik şu",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "bitki",
+        "x": 620,
+        "y": 450,
+        "b": 1.1157894736842104,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "para_yigini",
+        "x": 1280,
+        "y": 450,
+        "b": 0.8058479532163743,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob",
+        "b2": 1.1157894736842104,
+        "buyu": 4.0
+       },
+       {
+        "n": "yazi",
+        "metin": "PARA SENİN İÇİN ÇALIŞIYOR",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 2.5,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Bunu sağlayan üç şey",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "1",
+        "x": 560,
+        "y": 400,
+        "b": 1.6,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "etiket",
+        "metin": "2",
+        "x": 960,
+        "y": 400,
+        "b": 1.6,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.7,
+        "giris": "pop"
+       },
+       {
+        "n": "etiket",
+        "metin": "3",
+        "x": 1360,
+        "y": 400,
+        "b": 1.6,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 1.3,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "EN ŞAŞIRTICISI",
+        "x": 1360,
+        "y": 620,
+        "boyut": 60,
+        "bas": 3.0,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "etiket": "03 · KURAL 1: KAZANDIĞINDAN AZ HARCA",
+   "satirlar": [
+    "Birinci kural çok basit görünüyor, ama en çok bozulan kural bu: Kazandığından az harca.",
+    "İki kişi düşün. Aynı işte çalışıyorlar, aynı maaşı alıyorlar. Diyelim ki ikisi de ayda 40 bin lira kazanıyor.",
+    "Birincisi 40 bin lirayla yaşıyor. Hatta ay sonunu zor getiriyor. İkincisi ise 36 bin lirayla yaşıyor ve her ay 4 bin lirayı kenara atıyor.",
+    "Bir süre sonra aralarında o kadar büyük bir fark oluşuyor ki, maaşlarının aynı olduğunu kimse hatırlamıyor.",
+    "Peki neden herkes bunu yapamıyor? Çünkü sorun büyük harcamalar değil. Sorun fark etmediğimiz küçük harcamalar.",
+    "Örnek verelim. Haftada sadece bin liralık ihtiyacın olmayan market alışverişi yaptığını düşün. Yılda 52 bin lira.",
+    "Günde 250 liralık fazladan yemek ve kahve. Yılda 91 bin 250 lira.",
+    "Ayda 5 bin liralık gereksiz internet alışverişi. Yılda 60 bin lira.",
+    "Hepsini topla: 203 bin 250 lira. Hiç birini fark etmeden.",
+    "Bir de şu var: maaşın arttıkça harcaman da otomatik artıyor. Buna yaşam tarzı şişmesi diyorlar. Zam geliyor, daha iyi bir telefon, daha pahalı restoran, daha büyük bir ev... ve ay sonunda yine aynı boş cüzdan.",
+    "Çözümü çok basit: Parayı harcadıktan sonra kalanı biriktirmeye çalışma. Maaşın yattığı gün, önce kendine öde. Diyelim ki maaşının yüzde 10'unu hemen ayrı bir yere at. Geri kalanıyla yaşamayı öğren. Kalan para değil, önce ayrılan para birikir.",
+    "Kural 1: Para önce ayrılır, sonra harcanır."
+   ],
+   "plan": [
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "KURAL 1",
+        "x": 960,
+        "y": 260,
+        "boyut": 170,
+        "bas": 0.1,
+        "giris": "pop",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "KAZANDIĞINDAN",
+        "x": 960,
+        "y": 470,
+        "boyut": 110,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "AZ HARCA",
+        "x": 960,
+        "y": 630,
+        "boyut": 150,
+        "bas": 0.9,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "İki kişi düşün",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 620,
+        "y": 430,
+        "b": 1.1317073170731706,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "normal"
+       },
+       {
+        "n": "kisi",
+        "x": 1300,
+        "y": 430,
+        "b": 1.1317073170731706,
+        "bas": 0.5,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "normal",
+        "ters": true
+       },
+       {
+        "n": "yazi",
+        "metin": "AYNI İŞ · AYNI MAAŞ",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Diyelim ki ikisi de",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 440,
+        "b": 0.8604878048780488,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "normal"
+       },
+       {
+        "n": "kisi",
+        "x": 1360,
+        "y": 440,
+        "b": 0.8604878048780488,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "normal",
+        "ters": true
+       },
+       {
+        "n": "etiket",
+        "metin": "40.000 TL",
+        "x": 560,
+        "y": 720,
+        "b": 1.4,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 0.4,
+        "giris": "yukari"
+       },
+       {
+        "n": "etiket",
+        "metin": "40.000 TL",
+        "x": 1360,
+        "y": 720,
+        "b": 1.4,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 0.8,
+        "giris": "yukari"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Birincisi 40 bin lirayla",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 960,
+        "y": 430,
+        "b": 0.9092682926829267,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "uzgun"
+       },
+       {
+        "n": "etiket",
+        "metin": "HARCADI: 40.000",
+        "x": 960,
+        "y": 720,
+        "b": 1.4,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 0.5,
+        "giris": "pop"
+       },
+       {
+        "n": "kart",
+        "x": 460,
+        "y": 380,
+        "b": 1.0,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "kart",
+        "x": 1460,
+        "y": 380,
+        "b": 1.0,
+        "bas": 1.1,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     }
+    },
+    {
+     "an": "İkincisi ise 36 bin",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 620,
+        "y": 430,
+        "b": 0.9717073170731709,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "mutlu"
+       },
+       {
+        "n": "etiket",
+        "metin": "HARCADI: 36.000",
+        "x": 620,
+        "y": 720,
+        "b": 1.2,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.5,
+        "giris": "pop"
+       },
+       {
+        "n": "kasa",
+        "x": 1300,
+        "y": 430,
+        "b": 1.0484210526315791,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "KENARA: 4.000",
+        "x": 1300,
+        "y": 720,
+        "b": 1.2,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 1.3,
+        "giris": "pop"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Bir süre sonra",
+     "hv": [
+      "savings",
+      "piggy bank"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kasa",
+        "x": 960,
+        "y": 430,
+        "b": 0.7560526315789474,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "b2": 1.1631578947368422,
+        "buyu": 4.0
+       },
+       {
+        "n": "yazi",
+        "metin": "FARK BÜYÜYOR",
+        "x": 960,
+        "y": 720,
+        "boyut": 100,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Peki neden herkes",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "soru",
+        "x": 960,
+        "y": 420,
+        "b": 1.8,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "pulse"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Sorun fark etmediğimiz",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "buyutec",
+        "x": 760,
+        "y": 420,
+        "b": 1.2447368421052634,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "KÜÇÜK HARCAMALAR",
+        "x": 1260,
+        "y": 720,
+        "boyut": 90,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Örnek verelim",
+     "hv": [
+      "supermarket shopping",
+      "grocery cart"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sepet",
+        "x": 600,
+        "y": 430,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "HAFTADA 1.000 TL",
+        "x": 1300,
+        "y": 430,
+        "b": 1.4,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.7,
+        "giris": "sag"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Yılda 52 bin lira",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sepet",
+        "x": 560,
+        "y": 430,
+        "b": 1.3,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 52000,
+        "son_ek": " TL",
+        "x": 1320,
+        "y": 430,
+        "boyut": 130,
+        "sayma": 1.4,
+        "bas": 0.2,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "YILDA",
+        "x": 1320,
+        "y": 290,
+        "boyut": 60,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Günde 250 liralık",
+     "hv": [
+      "coffee shop",
+      "food delivery"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kart",
+        "x": 560,
+        "y": 430,
+        "b": 1.4,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "GÜNDE 250 TL",
+        "x": 1300,
+        "y": 330,
+        "b": 1.3,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.4,
+        "giris": "sag"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Yılda 91 bin 250",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kart",
+        "x": 560,
+        "y": 430,
+        "b": 1.2,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 91250,
+        "son_ek": " TL",
+        "x": 1320,
+        "y": 430,
+        "boyut": 130,
+        "sayma": 1.4,
+        "bas": 0.2,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "YILDA",
+        "x": 1320,
+        "y": 290,
+        "boyut": 60,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Ayda 5 bin liralık",
+     "hv": [
+      "online shopping",
+      "laptop shopping"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "laptop",
+        "x": 560,
+        "y": 430,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "AYDA 5.000 TL",
+        "x": 1300,
+        "y": 330,
+        "b": 1.3,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.4,
+        "giris": "sag"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Yılda 60 bin lira",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "laptop",
+        "x": 560,
+        "y": 430,
+        "b": 1.3,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 60000,
+        "son_ek": " TL",
+        "x": 1320,
+        "y": 430,
+        "boyut": 130,
+        "sayma": 1.4,
+        "bas": 0.2,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "YILDA",
+        "x": 1320,
+        "y": 290,
+        "boyut": 60,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Hepsini topla",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "52.000 + 91.250 + 60.000",
+        "x": 960,
+        "y": 230,
+        "boyut": 80,
+        "bas": 0.1,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 203250,
+        "son_ek": " TL",
+        "x": 960,
+        "y": 470,
+        "boyut": 230,
+        "sayma": 1.8,
+        "bas": 0.9,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "unlem",
+        "x": 1560,
+        "y": 360,
+        "b": 1.0,
+        "bas": 1.9,
+        "giris": "pop",
+        "dongu": "pulse"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Hiç birini fark etmeden",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "buyutec",
+        "x": 960,
+        "y": 420,
+        "b": 1.2157894736842105,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "FARK ETMEDEN",
+        "x": 960,
+        "y": 720,
+        "boyut": 100,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Bir de şu var",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "MAAŞ",
+        "x": 620,
+        "y": 400,
+        "boyut": 120,
+        "bas": 0.1,
+        "giris": "sol",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "ok",
+        "x": 780,
+        "y": 400,
+        "x2": 1140,
+        "y2": 400,
+        "bas": 0.6,
+        "kalinlik": 18
+       },
+       {
+        "n": "yazi",
+        "metin": "HARCAMA",
+        "x": 1380,
+        "y": 400,
+        "boyut": 120,
+        "bas": 0.9,
+        "giris": "sag",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Buna yaşam tarzı şişmesi",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "YAŞAM TARZI",
+        "x": 960,
+        "y": 300,
+        "boyut": 120,
+        "bas": 0.1,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "ŞİŞMESİ",
+        "x": 960,
+        "y": 470,
+        "boyut": 150,
+        "bas": 0.6,
+        "giris": "pop",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 960,
+        "y": 673.25,
+        "b": 0.5618421052631579,
+        "bas": 1.0,
+        "giris": "pop"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Zam geliyor",
+     "hv": [
+      "luxury restaurant",
+      "new phone"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "telefon",
+        "x": 460,
+        "y": 420,
+        "b": 1.2,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ev",
+        "x": 960,
+        "y": 420,
+        "b": 1.2,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "kart",
+        "x": 1460,
+        "y": 420,
+        "b": 1.1,
+        "bas": 1.7,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     }
+    },
+    {
+     "an": "ve ay sonunda",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 960,
+        "y": 430,
+        "b": 1.078048780487805,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "uzgun"
+       },
+       {
+        "n": "yazi",
+        "metin": "BOŞ CÜZDAN",
+        "x": 960,
+        "y": 720,
+        "boyut": 100,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Çözümü çok basit",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "ampul",
+        "x": 960,
+        "y": 400,
+        "b": 1.3210526315789473,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ÇÖZÜM",
+        "x": 960,
+        "y": 720,
+        "boyut": 100,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Maaşın yattığı gün",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 560,
+        "y": 420,
+        "b": 1.2447368421052631,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 740,
+        "y": 420,
+        "x2": 1050,
+        "y2": 420,
+        "bas": 0.6,
+        "kalinlik": 18
+       },
+       {
+        "n": "kasa",
+        "x": 1300,
+        "y": 420,
+        "b": 1.2447368421052631,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ÖNCE KENDİNE ÖDE",
+        "x": 960,
+        "y": 720,
+        "boyut": 90,
+        "bas": 1.3,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Diyelim ki maaşının",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "pasta",
+        "x": 560,
+        "y": 420,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "%10",
+        "x": 1330,
+        "y": 420,
+        "boyut": 230,
+        "bas": 0.7,
+        "giris": "pop",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "AYIR",
+        "x": 1330,
+        "y": 640,
+        "boyut": 90,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Kalan para değil",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "KALAN PARA",
+        "x": 560,
+        "y": 300,
+        "boyut": 90,
+        "bas": 0.1,
+        "giris": "sol",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "carpi",
+        "x": 560,
+        "y": 534.5,
+        "b": 0.9,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "AYRILAN PARA",
+        "x": 1360,
+        "y": 300,
+        "boyut": 90,
+        "bas": 1.0,
+        "giris": "sag",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "tik",
+        "x": 1360,
+        "y": 553.5,
+        "b": 1.0,
+        "bas": 1.5,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Kural 1: Para önce",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "KURAL 1",
+        "x": 960,
+        "y": 280,
+        "boyut": 130,
+        "bas": 0.1,
+        "giris": "pop",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "PARA ÖNCE AYRILIR,",
+        "x": 960,
+        "y": 480,
+        "boyut": 90,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "SONRA HARCANIR",
+        "x": 960,
+        "y": 620,
+        "boyut": 110,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "etiket": "04 · KURAL 2: PARAYI ÇALIŞTIR",
+   "satirlar": [
+    "İkinci kural: Biriken parayı çalıştır.",
+    "Çünkü yastık altında duran para yerinde saymıyor. Fiyatlar yükseldikçe, aynı para her yıl biraz daha az şey alıyor. Yani parayı sadece biriktirmek yetmez. Onu bir şekilde büyüten bir yere koymak gerekir.",
+    "Burada büyülü bir kelime var: zaman.",
+    "Kar topunu bilirsin. Tepeden aşağı yuvarlanırken küçük başlıyor, ama yuvarlandıkça her turda daha çok kar topluyor. Paranın büyümesi de böyle: Önce para kazanıyor, sonra kazandığı para da kazanmaya başlıyor. Buna bileşik getiri deniyor.",
+    "Örneğe bakalım. Bu sadece bir örnek, garanti bir rakam değil. Diyelim ki her ay 5 bin lira ayırıyorsun ve bu parayı yılda ortalama yüzde 10 büyüten bir yerde değerlendiriyorsun.",
+    "10 yıl sonra: Cebinden 600 bin lira koydun, önünde yaklaşık 1 milyon 24 bin lira var.",
+    "20 yıl sonra: Cebinden 1 milyon 200 bin lira koydun, önünde yaklaşık 3 milyon 797 bin lira var.",
+    "30 yıl sonra: Cebinden 1 milyon 800 bin lira koydun, önünde yaklaşık 11 milyon 302 bin lira var.",
+    "Şaşırtıcı kısmı şu: İlk 20 yılda 3,8 milyon biriktin. Son 10 yılda ise tam 7,5 milyon eklendi. Yani paranın en büyük kısmı, en sona bıraktığın kısımda oluşuyor.",
+    "Bu yüzden en değerli şey daha çok para değil, daha erken başlamak. Aynı aylık 5 bin lirayla 10 yıl geç başlarsan, 11 milyon yerine 3,8 milyon alırsın. Fark 7 milyondan fazla. Sadece 10 yıl geciktirdiğin için.",
+    "Bir de bu kuralın dikkat edilmesi gereken kısmı var. Gerçek hayatta getiri her yıl aynı gelmez. Bazen kazanırsın, bazen kaybedersin. Enflasyon ve vergiler de var. O yüzden parayı tek bir yere koymak yerine, farklı yerlere dağıtmak ve acele etmemek önemli. Burada kimseye şunu al diye bir şey söylemiyorum. Sadece mantığını anlatıyorum.",
+    "Kural 2: Zaman, paranın en büyük ortaklarından biridir. Erken başla."
+   ],
+   "plan": [
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "KURAL 2",
+        "x": 960,
+        "y": 260,
+        "boyut": 170,
+        "bas": 0.1,
+        "giris": "pop",
+        "renk": [
+         96,
+         140,
+         230
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "PARAYI ÇALIŞTIR",
+        "x": 960,
+        "y": 470,
+        "boyut": 130,
+        "bas": 0.6,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "bitki",
+        "x": 960,
+        "y": 667.75,
+        "b": 0.5907894736842105,
+        "bas": 1.1,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Çünkü yastık altında",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kasa",
+        "x": 620,
+        "y": 420,
+        "b": 1.4,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "YERİNDE SAYMIYOR",
+        "x": 1300,
+        "y": 330,
+        "boyut": 70,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 1300,
+        "y": 572.5,
+        "b": 1.0,
+        "bas": 1.1,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Fiyatlar yükseldikçe",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "x": 560,
+        "y": 420,
+        "b": 1.3,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "FİYAT",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 1300,
+        "y": 420,
+        "b": 1.2,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "AYNI PARA = DAHA AZ ŞEY",
+        "x": 960,
+        "y": 700.5,
+        "boyut": 70,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Onu bir şekilde büyüten",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "para",
+        "x": 560,
+        "y": 420,
+        "b": 1.3,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 720,
+        "y": 420,
+        "x2": 1100,
+        "y2": 420,
+        "bas": 0.5,
+        "kalinlik": 20,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "bitki",
+        "x": 1350,
+        "y": 420,
+        "b": 1.6,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Burada büyülü bir kelime",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "saat",
+        "x": 960,
+        "y": 380,
+        "b": 1.3394736842105264,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "don"
+       },
+       {
+        "n": "yazi",
+        "metin": "ZAMAN",
+        "x": 960,
+        "y": 720,
+        "boyut": 130,
+        "bas": 0.7,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Kar topunu bilirsin",
+     "hv": [
+      "snowball rolling",
+      "snow hill"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kartopu",
+        "x": 420,
+        "y": 250,
+        "b": 0.45,
+        "bas": 0.1,
+        "giris": "pop",
+        "x2": 1500,
+        "y2": 560,
+        "hsure": 6.0,
+        "b2": 1.5,
+        "buyu": 6.0
+       },
+       {
+        "n": "yazi",
+        "metin": "KAR TOPU",
+        "x": 960,
+        "y": 140,
+        "boyut": 70,
+        "bas": 0.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Paranın büyümesi de böyle",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "para",
+        "x": 460,
+        "y": 420,
+        "b": 0.8,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "b2": 1.8,
+        "buyu": 4.5
+       },
+       {
+        "n": "para",
+        "x": 960,
+        "y": 420,
+        "b": 0.5,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob",
+        "b2": 1.2,
+        "buyu": 4.0
+       },
+       {
+        "n": "para",
+        "x": 1460,
+        "y": 420,
+        "b": 0.3,
+        "bas": 1.6,
+        "giris": "pop",
+        "dongu": "bob",
+        "b2": 0.9,
+        "buyu": 3.5
+       }
+      ]
+     }
+    },
+    {
+     "an": "Buna bileşik getiri",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "BİLEŞİK GETİRİ",
+        "x": 960,
+        "y": 330,
+        "boyut": 140,
+        "bas": 0.1,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "kartopu",
+        "x": 960,
+        "y": 600.5,
+        "b": 0.6073308270676692,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob",
+        "b2": 0.9447368421052631,
+        "buyu": 3.0
+       }
+      ]
+     }
+    },
+    {
+     "an": "Örneğe bakalım",
+     "hv": [
+      "calculator",
+      "finance graph"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 560,
+        "y": 420,
+        "b": 1.4,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "AYDA 5.000 TL",
+        "x": 1330,
+        "y": 330,
+        "b": 1.4,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 0.5,
+        "giris": "pop"
+       },
+       {
+        "n": "etiket",
+        "metin": "YILLIK %10",
+        "x": 1330,
+        "y": 540,
+        "b": 1.4,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 1.0,
+        "giris": "pop"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Cebinden 600 bin",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "KOYDUĞUN",
+        "x": 560,
+        "y": 230,
+        "b": 1.2,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 600000,
+        "son_ek": " TL",
+        "x": 560,
+        "y": 430,
+        "boyut": 110,
+        "sayma": 1.5,
+        "bas": 0.4,
+        "giris": "fade",
+        "ondalik": 0
+       },
+       {
+        "n": "etiket",
+        "metin": "OLAN",
+        "x": 1360,
+        "y": 230,
+        "b": 1.2,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 0.9,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 1024000,
+        "son_ek": " TL",
+        "x": 1360,
+        "y": 430,
+        "boyut": 110,
+        "sayma": 1.6,
+        "bas": 1.2,
+        "giris": "fade",
+        "ondalik": 0
+       },
+       {
+        "n": "yazi",
+        "metin": "10 YIL",
+        "x": 960,
+        "y": 690,
+        "boyut": 120,
+        "bas": 0.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Cebinden 1 milyon 200 bin",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "KOYDUĞUN",
+        "x": 560,
+        "y": 230,
+        "b": 1.2,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 1200000,
+        "son_ek": " TL",
+        "x": 560,
+        "y": 430,
+        "boyut": 110,
+        "sayma": 1.5,
+        "bas": 0.4,
+        "giris": "fade",
+        "ondalik": 0
+       },
+       {
+        "n": "etiket",
+        "metin": "OLAN",
+        "x": 1360,
+        "y": 230,
+        "b": 1.2,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 0.9,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 3797000,
+        "son_ek": " TL",
+        "x": 1360,
+        "y": 430,
+        "boyut": 110,
+        "sayma": 1.8,
+        "bas": 1.2,
+        "giris": "fade",
+        "ondalik": 0
+       },
+       {
+        "n": "yazi",
+        "metin": "20 YIL",
+        "x": 960,
+        "y": 690,
+        "boyut": 120,
+        "bas": 0.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Cebinden 1 milyon 800 bin",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "KOYDUĞUN",
+        "x": 560,
+        "y": 230,
+        "b": 1.2,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 1800000,
+        "son_ek": " TL",
+        "x": 560,
+        "y": 430,
+        "boyut": 110,
+        "sayma": 1.5,
+        "bas": 0.4,
+        "giris": "fade",
+        "ondalik": 0
+       },
+       {
+        "n": "etiket",
+        "metin": "OLAN",
+        "x": 1360,
+        "y": 230,
+        "b": 1.2,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 0.9,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 11302000,
+        "son_ek": " TL",
+        "x": 1360,
+        "y": 430,
+        "boyut": 110,
+        "sayma": 2.0,
+        "bas": 1.2,
+        "giris": "fade",
+        "ondalik": 0
+       },
+       {
+        "n": "yazi",
+        "metin": "30 YIL",
+        "x": 960,
+        "y": 690,
+        "boyut": 120,
+        "bas": 0.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Şaşırtıcı kısmı şu",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "unlem",
+        "x": 960,
+        "y": 360,
+        "b": 1.9,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "pulse"
+       }
+      ]
+     }
+    },
+    {
+     "an": "İlk 20 yılda 3,8 milyon",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "İLK 20 YIL",
+        "x": 600,
+        "y": 300,
+        "boyut": 90,
+        "bas": 0.1,
+        "giris": "fade",
+        "renk": [
+         96,
+         140,
+         230
+        ]
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 3.8,
+        "son_ek": " MİLYON",
+        "x": 600,
+        "y": 470,
+        "boyut": 150,
+        "sayma": 1.4,
+        "bas": 0.4,
+        "giris": "fade",
+        "ondalik": 1
+       },
+       {
+        "n": "yazi",
+        "metin": "SON 10 YIL",
+        "x": 1320,
+        "y": 300,
+        "boyut": 90,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 7.5,
+        "son_ek": " MİLYON",
+        "x": 1320,
+        "y": 470,
+        "boyut": 150,
+        "sayma": 1.6,
+        "bas": 1.5,
+        "giris": "fade",
+        "ondalik": 1,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Yani paranın en büyük",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "para_yigini",
+        "x": 960,
+        "y": 470,
+        "b": 0.5052631578947369,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "b2": 1.0105263157894737,
+        "buyu": 3.0
+       },
+       {
+        "n": "yazi",
+        "metin": "EN BÜYÜK KISIM EN SONDA",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Bu yüzden en değerli",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "DAHA ÇOK PARA",
+        "x": 560,
+        "y": 330,
+        "boyut": 90,
+        "bas": 0.1,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "carpi",
+        "x": 560,
+        "y": 545.5,
+        "b": 0.8,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "DAHA ERKEN BAŞLA",
+        "x": 1360,
+        "y": 330,
+        "boyut": 90,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "tik",
+        "x": 1360,
+        "y": 564.5,
+        "b": 0.9,
+        "bas": 1.5,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Aynı aylık 5 bin lirayla",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "ERKEN: 11,3 MİLYON",
+        "x": 560,
+        "y": 420,
+        "b": 1.3,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 0.2,
+        "giris": "sol"
+       },
+       {
+        "n": "etiket",
+        "metin": "GEÇ: 3,8 MİLYON",
+        "x": 1360,
+        "y": 420,
+        "b": 1.3,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 1.0,
+        "giris": "sag"
+       },
+       {
+        "n": "yazi",
+        "metin": "10 YIL FARKI",
+        "x": 960,
+        "y": 690,
+        "boyut": 100,
+        "bas": 1.8,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Fark 7 milyondan",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 7,
+        "son_ek": " MİLYON+",
+        "x": 960,
+        "y": 380,
+        "boyut": 230,
+        "sayma": 1.4,
+        "bas": 0.1,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "SADECE 10 YIL GECİKTİĞİN İÇİN",
+        "x": 960,
+        "y": 650,
+        "boyut": 70,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Bir de bu kuralın",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "uyari",
+        "x": 960,
+        "y": 400,
+        "b": 1.3210526315789475,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "DİKKAT",
+        "x": 960,
+        "y": 720,
+        "boyut": 100,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Gerçek hayatta getiri",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "grafik",
+        "x": 960,
+        "y": 430,
+        "b": 1.25,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "GETİRİ HER YIL AYNI DEĞİL",
+        "x": 960,
+        "y": 720,
+        "boyut": 70,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "farklı yerlere dağıtmak",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "pasta",
+        "x": 560,
+        "y": 430,
+        "b": 1.2210526315789474,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "saat",
+        "x": 1360,
+        "y": 430,
+        "b": 1.2210526315789474,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "DAĞIT · ACELE ETME",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Kural 2: Zaman",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "KURAL 2",
+        "x": 960,
+        "y": 280,
+        "boyut": 130,
+        "bas": 0.1,
+        "giris": "pop",
+        "renk": [
+         96,
+         140,
+         230
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "ZAMAN, PARANIN ORTAĞI",
+        "x": 960,
+        "y": 480,
+        "boyut": 90,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "ERKEN BAŞLA",
+        "x": 960,
+        "y": 640,
+        "boyut": 120,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "etiket": "05 · KURAL 3: GELİRİNİ ARTIR",
+   "satirlar": [
+    "İlk iki kural savunma gibiydi. Harcamayı kontrol et, birikeni çalıştır. Üçüncüsü hücum: Gelirini artır.",
+    "Neden? Çünkü harcamanın bir tabanı var. Kira ödemek zorundasın, yemek yemek zorundasın, faturaları kapatmak zorundasın. Ne kadar akıllı olursan ol, bir yerden sonra daha fazla kesemezsin.",
+    "Ama gelirinin bir tavanı yok. Bir yerden sonra zenginliği en çok hızlandıran şey, daha az harcamak değil daha çok kazanmak oluyor.",
+    "Peki nasıl? Üç yol var.",
+    "Birincisi: Beceri. Bir yabancı dil, satış, yazılım, tasarım, Excel, eğitmenlik... Beceri, gelirinin çarpanıdır. Aynı saati daha değerli hale getirir. Bugün öğrendiğin bir şey, 5 yıl sonra maaşını değiştirebilir.",
+    "İkincisi: Ek gelir. Maaş tek yol değil. Hafta sonları yapabileceğin küçük bir iş, bir hizmet, serbest çalışma. Diyelim ki ayda sadece 5 bin lira ek gelir. Bunu Kural 2'ye bağlarsan, az önceki hesabın aynısı başlar: 30 yılda 11 milyon liralık bir birikim.",
+    "Üçüncüsü: Kendi işin. Burada her şey büyük bir ofis, büyük sermaye demek değil. Çoğu iş küçük başlıyor: evde, telefonla, günde bir iki saatle. İşinin büyüdükçe değer kazanan bir şey olması var. Maaşının bir tavanı var, kendi işinin yok.",
+    "Doğru söyleyeyim: Bu kural en zor olanı. İlk aylarda kazanç az olabilir, sabır ister, bazen hiç olmayabilir. Ama şunu unutma: İlk iki kuralı bir kere kurduktan sonra, bu kuralın her adımı sisteme çarpan olarak giriyor.",
+    "Kural 3: Harcamanın tabanı var, gelirinin tavanı yok."
+   ],
+   "plan": [
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "KURAL 3",
+        "x": 960,
+        "y": 260,
+        "boyut": 170,
+        "bas": 0.1,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "GELİRİNİ ARTIR",
+        "x": 960,
+        "y": 470,
+        "boyut": 140,
+        "bas": 0.6,
+        "giris": "pop",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "roket",
+        "x": 960,
+        "y": 670.5,
+        "b": 0.5763157894736842,
+        "bas": 1.1,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Üçüncüsü hücum",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kalkan",
+        "x": 560,
+        "y": 420,
+        "b": 1.2736842105263158,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "SAVUNMA",
+        "x": 560,
+        "y": 720,
+        "boyut": 80,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         96,
+         140,
+         230
+        ]
+       },
+       {
+        "n": "roket",
+        "x": 1360,
+        "y": 420,
+        "b": 1.2736842105263158,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "HÜCUM",
+        "x": 1360,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Neden? Çünkü harcamanın",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "HARCAMA",
+        "x": 960,
+        "y": 240,
+        "boyut": 100,
+        "bas": 0.1,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "ok",
+        "x": 300,
+        "y": 560,
+        "x2": 1620,
+        "y2": 560,
+        "bas": 0.4,
+        "kalinlik": 10,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "TABAN",
+        "x": 960,
+        "y": 640,
+        "boyut": 90,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Kira ödemek zorundasın",
+     "hv": [
+      "rent bills",
+      "paying bills"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "ev",
+        "x": 560,
+        "y": 430,
+        "b": 1.3,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "market",
+        "x": 960,
+        "y": 430,
+        "b": 1.3,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "belge",
+        "x": 1360,
+        "y": 430,
+        "b": 1.3,
+        "bas": 1.1,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     }
+    },
+    {
+     "an": "bir yerden sonra daha fazla",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "carpi",
+        "x": 960,
+        "y": 400,
+        "b": 1.3789473684210527,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "DAHA FAZLA KESEMEZSİN",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Ama gelirinin bir tavanı",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "GELİR",
+        "x": 960,
+        "y": 240,
+        "boyut": 100,
+        "bas": 0.1,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "ok",
+        "x": 500,
+        "y": 680,
+        "x2": 1420,
+        "y2": 180,
+        "bas": 0.4,
+        "kalinlik": 18,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "TAVAN YOK",
+        "x": 1300,
+        "y": 560,
+        "boyut": 100,
+        "bas": 1.2,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "daha çok kazanmak oluyor",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "grafik_yukari",
+        "x": 960,
+        "y": 430,
+        "b": 1.1631578947368422,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "DAHA ÇOK KAZAN",
+        "x": 960,
+        "y": 720,
+        "boyut": 100,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Peki nasıl",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "1",
+        "x": 560,
+        "y": 400,
+        "b": 1.6,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "etiket",
+        "metin": "2",
+        "x": 960,
+        "y": 400,
+        "b": 1.6,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.7,
+        "giris": "pop"
+       },
+       {
+        "n": "etiket",
+        "metin": "3",
+        "x": 1360,
+        "y": 400,
+        "b": 1.6,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 1.3,
+        "giris": "pop"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Birincisi: Beceri",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "beyin",
+        "x": 560,
+        "y": 420,
+        "b": 1.6,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "BECERİ",
+        "x": 1300,
+        "y": 420,
+        "boyut": 150,
+        "bas": 0.7,
+        "giris": "pop",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Bir yabancı dil",
+     "hv": [
+      "learning online",
+      "studying"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "YABANCI DİL",
+        "x": 560,
+        "y": 260,
+        "boyut": 80,
+        "bas": 0.1,
+        "giris": "sol",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "SATIŞ",
+        "x": 1360,
+        "y": 260,
+        "boyut": 80,
+        "bas": 0.7,
+        "giris": "sag",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "YAZILIM",
+        "x": 560,
+        "y": 470,
+        "boyut": 80,
+        "bas": 1.3,
+        "giris": "sol",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "TASARIM",
+        "x": 1360,
+        "y": 470,
+        "boyut": 80,
+        "bas": 1.9,
+        "giris": "sag",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "EXCEL",
+        "x": 960,
+        "y": 650,
+        "boyut": 80,
+        "bas": 2.5,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Beceri, gelirinin çarpanıdır",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "GELİR",
+        "x": 560,
+        "y": 430,
+        "boyut": 110,
+        "bas": 0.1,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "×",
+        "x": 960,
+        "y": 430,
+        "boyut": 200,
+        "bas": 0.6,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "BECERİ",
+        "x": 1360,
+        "y": 430,
+        "boyut": 110,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Bugün öğrendiğin bir şey",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "ampul",
+        "x": 600,
+        "y": 420,
+        "b": 1.2736842105263158,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 800,
+        "y": 420,
+        "x2": 1100,
+        "y2": 420,
+        "bas": 0.6,
+        "kalinlik": 18
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 1350,
+        "y": 420,
+        "b": 1.273684210526316,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "5 YIL SONRA",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "İkincisi: Ek gelir",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "telefon",
+        "x": 560,
+        "y": 420,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "EK GELİR",
+        "x": 1300,
+        "y": 420,
+        "boyut": 150,
+        "bas": 0.7,
+        "giris": "pop",
+        "renk": [
+         96,
+         140,
+         230
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Hafta sonları yapabileceğin",
+     "hv": [
+      "freelance work",
+      "working from home"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 560,
+        "y": 420,
+        "b": 1.4,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "HAFTA SONU",
+        "x": 1300,
+        "y": 330,
+        "boyut": 80,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "KÜÇÜK İŞ",
+        "x": 1300,
+        "y": 480,
+        "boyut": 110,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Diyelim ki ayda sadece",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 5000,
+        "son_ek": " TL / AY",
+        "x": 960,
+        "y": 360,
+        "boyut": 200,
+        "sayma": 1.4,
+        "bas": 0.2,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "EK GELİR",
+        "x": 960,
+        "y": 570,
+        "boyut": 80,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Bunu Kural 2'ye",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kasa",
+        "x": 560,
+        "y": 430,
+        "b": 1.3,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 740,
+        "y": 430,
+        "x2": 1050,
+        "y2": 430,
+        "bas": 0.5,
+        "kalinlik": 18
+       },
+       {
+        "n": "bitki",
+        "x": 1360,
+        "y": 430,
+        "b": 1.5,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     }
+    },
+    {
+     "an": "30 yılda 11 milyon",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 11,
+        "son_ek": " MİLYON TL",
+        "x": 960,
+        "y": 400,
+        "boyut": 260,
+        "sayma": 1.6,
+        "bas": 0.1,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "30 YIL",
+        "x": 960,
+        "y": 680,
+        "boyut": 100,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Üçüncüsü: Kendi işin",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "dukkan",
+        "x": 560,
+        "y": 420,
+        "b": 1.6,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "KENDİ İŞİN",
+        "x": 1300,
+        "y": 420,
+        "boyut": 130,
+        "bas": 0.7,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Çoğu iş küçük",
+     "hv": [
+      "small business",
+      "startup at home"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "laptop",
+        "x": 560,
+        "y": 430,
+        "b": 1.2210526315789474,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "telefon",
+        "x": 960,
+        "y": 430,
+        "b": 1.2,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ev",
+        "x": 1360,
+        "y": 430,
+        "b": 1.2,
+        "bas": 1.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "EVDE · TELEFONLA",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.8,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Maaşının bir tavanı var",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "MAAŞ: TAVAN VAR",
+        "x": 560,
+        "y": 330,
+        "boyut": 70,
+        "bas": 0.1,
+        "giris": "sol",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "carpi",
+        "x": 560,
+        "y": 534.5,
+        "b": 0.8,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "KENDİ İŞ: TAVAN YOK",
+        "x": 1360,
+        "y": 330,
+        "boyut": 70,
+        "bas": 1.2,
+        "giris": "sag",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "tik",
+        "x": 1360,
+        "y": 553.5,
+        "b": 0.9,
+        "bas": 1.7,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Doğru söyleyeyim",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 960,
+        "y": 430,
+        "b": 1.104878048780488,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "yazi",
+        "metin": "EN ZOR OLAN",
+        "x": 960,
+        "y": 720,
+        "boyut": 90,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "İlk aylarda kazanç",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "saat",
+        "x": 560,
+        "y": 430,
+        "b": 1.4,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "SABIR",
+        "x": 1300,
+        "y": 430,
+        "boyut": 150,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Kural 3: Harcamanın",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "KURAL 3",
+        "x": 960,
+        "y": 280,
+        "boyut": 130,
+        "bas": 0.1,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "HARCAMANIN TABANI VAR,",
+        "x": 960,
+        "y": 480,
+        "boyut": 90,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "GELİRİN TAVANI YOK",
+        "x": 960,
+        "y": 620,
+        "boyut": 110,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "etiket": "06 · ÜÇÜNÜ BİRLEŞTİR",
+   "satirlar": [
+    "Şimdi üçünü birleştirelim.",
+    "Bir sistem düşün: Önce kazanırsın. Sonra kazandığının bir kısmını hemen ayırırsın. Sonra ayırdığını zamana bırakıp çalıştırırsın. Gelirin artınca ayırdığın da artar, ayırdığın arttıkça çalışan paran büyür.",
+    "Bu sistemde biri eksikse hepsi yavaşlar. Ayırmıyorsan çalıştıracak paran olmaz. Çalıştırmıyorsan para eriyip gider. Gelirini artırmıyorsan her şey çok yavaş ilerler.",
+    "Peki bugün ne yapacaksın? Büyük bir değişim gerekmiyor. Üç küçük adım yeter:",
+    "Bir: Bu ay maaşın yattığı gün, gelirinin yüzde 10'unu ayır. Hemen. Harcamadan önce.",
+    "İki: Seni en çok eritenin ne olduğunu bul. Plansız market mi, dışarıdan yemek mi, internet alışverişi mi? Sadece birini seç ve yarıya indir.",
+    "Üç: Öğrenmek istediğin tek bir beceri seç ve haftada 3 saat ayır.",
+    "Bu kadar. Bir yıl sonra bakıp kendine teşekkür edeceksin."
+   ],
+   "plan": [
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kasa",
+        "x": 420,
+        "y": 330,
+        "b": 1.2,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "bitki",
+        "x": 960,
+        "y": 330,
+        "b": 1.2,
+        "bas": 0.5,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "roket",
+        "x": 1500,
+        "y": 330,
+        "b": 1.2,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ÜÇÜ BİR ARADA",
+        "x": 960,
+        "y": 650,
+        "boyut": 110,
+        "bas": 1.3,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Önce kazanırsın",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "KAZAN",
+        "x": 420,
+        "y": 400,
+        "b": 1.5,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "ok",
+        "x": 600,
+        "y": 400,
+        "x2": 780,
+        "y2": 400,
+        "bas": 0.5,
+        "kalinlik": 18
+       },
+       {
+        "n": "etiket",
+        "metin": "AYIR",
+        "x": 960,
+        "y": 400,
+        "b": 1.5,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.9,
+        "giris": "pop"
+       },
+       {
+        "n": "ok",
+        "x": 1140,
+        "y": 400,
+        "x2": 1320,
+        "y2": 400,
+        "bas": 1.3,
+        "kalinlik": 18
+       },
+       {
+        "n": "etiket",
+        "metin": "ÇALIŞTIR",
+        "x": 1500,
+        "y": 400,
+        "b": 1.5,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 1.7,
+        "giris": "pop"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Gelirin artınca",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "grafik_yukari",
+        "x": 560,
+        "y": 420,
+        "b": 1.3026315789473686,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "kasa",
+        "x": 960,
+        "y": 420,
+        "b": 1.3,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "para_yigini",
+        "x": 1360,
+        "y": 420,
+        "b": 0.8227146814404432,
+        "bas": 1.3,
+        "giris": "pop",
+        "dongu": "bob",
+        "b2": 1.3026315789473684,
+        "buyu": 3.0
+       },
+       {
+        "n": "yazi",
+        "metin": "HER ŞEY BİRBİRİNİ BÜYÜTÜR",
+        "x": 960,
+        "y": 720,
+        "boyut": 70,
+        "bas": 2.0,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Bu sistemde biri eksikse",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "uyari",
+        "x": 960,
+        "y": 400,
+        "b": 1.3789473684210527,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "BİRİ EKSİKSE HEPSİ YAVAŞLAR",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Ayırmıyorsan çalıştıracak",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "AYIRMIYORSAN: PARA YOK",
+        "x": 960,
+        "y": 250,
+        "b": 1.2,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "etiket",
+        "metin": "ÇALIŞTIRMIYORSAN: PARA ERİR",
+        "x": 960,
+        "y": 450,
+        "b": 1.2,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 1.2,
+        "giris": "pop"
+       },
+       {
+        "n": "etiket",
+        "metin": "KAZANMIYORSAN: YAVAŞ",
+        "x": 960,
+        "y": 650,
+        "b": 1.2,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 2.4,
+        "giris": "pop"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Peki bugün ne yapacaksın",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "hedef",
+        "x": 960,
+        "y": 400,
+        "b": 1.2921052631578946,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "3 KÜÇÜK ADIM",
+        "x": 960,
+        "y": 720,
+        "boyut": 110,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Bir: Bu ay",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "1",
+        "x": 420,
+        "y": 400,
+        "b": 1.5,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "MAAŞ GELİNCE %10 AYIR",
+        "x": 1080,
+        "y": 400,
+        "boyut": 80,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "tik",
+        "x": 1620,
+        "y": 400,
+        "b": 0.8,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     }
+    },
+    {
+     "an": "İki: Seni en çok",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "2",
+        "x": 420,
+        "y": 400,
+        "b": 1.5,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "EN ÇOK ERİTENİ BUL, YARIYA İNDİR",
+        "x": 1130,
+        "y": 604.5,
+        "boyut": 70,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "tik",
+        "x": 1620,
+        "y": 400,
+        "b": 0.8,
+        "bas": 1.4,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Üç: Öğrenmek istediğin",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "3",
+        "x": 420,
+        "y": 400,
+        "b": 1.5,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "BİR BECERİ SEÇ, HAFTADA 3 SAAT",
+        "x": 1130,
+        "y": 604.5,
+        "boyut": 70,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "tik",
+        "x": 1620,
+        "y": 400,
+        "b": 0.8,
+        "bas": 1.4,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Bu kadar",
+     "hv": [
+      "sunrise",
+      "sunset city"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yildiz",
+        "x": 960,
+        "y": 380,
+        "b": 1.513157894736842,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "don"
+       },
+       {
+        "n": "yazi",
+        "metin": "BİR YIL SONRA TEŞEKKÜR EDECEKSİN",
+        "x": 960,
+        "y": 720,
+        "boyut": 70,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "etiket": "07 · SON",
+   "satirlar": [
+    "Zengin olmak zor mu? Çoğu zaman zor olan kuralı bilmek değil, onu sıkıcı ve sabırlı bir şekilde yıllarca sürdürmek. Ama bunu başaranlar şansa değil, sisteme güvendi.",
+    "Bugün ilk adımı attığında, zaman senin için çalışmaya başlar.",
+    "Peki seni durduran şey para mı, yoksa başlamamak mı?"
+   ],
+   "plan": [
+    {
+     "hv": [
+      "city sunset",
+      "calm city sunset"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kasa",
+        "x": 760,
+        "y": 400,
+        "b": 1.3,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "bitki",
+        "x": 1160,
+        "y": 400,
+        "b": 1.3789473684210527,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "SIKICI AMA ÇALIŞIYOR",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Bugün ilk adımı",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "saat",
+        "x": 960,
+        "y": 400,
+        "b": 1.3789473684210525,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "don"
+       },
+       {
+        "n": "yazi",
+        "metin": "ZAMAN SENİN İÇİN ÇALIŞIR",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Peki seni durduran",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 620,
+        "y": 440,
+        "b": 1.0829268292682928,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "soru",
+        "x": 1300,
+        "y": 420,
+        "b": 1.2736842105263158,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "PARA MI, BAŞLAMAMAK MI?",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

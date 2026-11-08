@@ -601,6 +601,16 @@ def n_bayrak(c, t, p):
 
 # ================================================================ INSAN
 
+@nesne("kartopu")
+def n_kartopu(c, t, p):
+    c.elips(0, 8, 150, 142, (205, 222, 240))
+    c.elips(-20, -10, 118, 112, (236, 244, 252))
+    c.elips(-40, -34, 52, 44, (255, 255, 255))
+    c.halka(0, 8, 150, 5, (150, 175, 205))
+    for ax, ay in ((-70, 60), (60, 30), (30, 90), (-30, 100)):
+        c.elips(ax, ay, 10, 8, (176, 196, 222))
+
+
 @nesne("kisi")
 def n_kisi(c, t, p):
     duygu = p.get("duygu", "normal")
@@ -661,13 +671,15 @@ def n_kisi(c, t, p):
 # ================================================================ SAHNE (kamera + birlestirici)
 
 class Sahne:
-    def __init__(s, zoom=1.0):
-        s.im = Image.new("RGBA", (SW * S, SH * S), (0, 0, 0, 0))
+    def __init__(s, zoom=1.0, w=SW, h=SH, k=S, cx=540, cy=520):
+        s.im = Image.new("RGBA", (int(w * k), int(h * k)), (0, 0, 0, 0))
         s.d = ImageDraw.Draw(s.im)
         s.z = zoom
+        s.k = k
+        s.cx, s.cy = cx, cy
 
     def P(s, x, y):
-        return ((x - 540) * s.z + 540) * S, ((y - 520) * s.z + 520) * S
+        return ((x - s.cx) * s.z + s.cx) * s.k, ((y - s.cy) * s.z + s.cy) * s.k
 
 
 _cache = {}
@@ -714,6 +726,13 @@ def eleman_ciz(s, e, t):
             return
     x, y = float(e.get("x", 540)), float(e.get("y", 500))
     b = float(e.get("b", 1.0))
+    if e.get("n") not in ("ok", "cizgi"):
+        if e.get("x2") is not None:                       # duz hareket: (x,y) -> (x2,y2)
+            u_h = yumusak(tl / float(e.get("hsure", 2.0)))
+            x += (float(e["x2"]) - x) * u_h
+            y += (float(e.get("y2", y)) - y) * u_h
+        if e.get("b2") is not None:                       # boyut degisimi: b -> b2
+            b += (float(e["b2"]) - b) * yumusak(tl / float(e.get("buyu", 2.0)))
     sc, dx, dy, rot = 1.0, 0.0, 0.0, 0.0
     g = e.get("giris", "pop")
     u = tl / 0.5
@@ -765,7 +784,7 @@ def eleman_ciz(s, e, t):
             _cache[key] = lay
     if e.get("ters"):
         lay = lay.transpose(Image.FLIP_LEFT_RIGHT)
-    f = b * BOY * sc * s.z
+    f = b * BOY * sc * s.z * (s.k / S)
     w = max(2, int(lay.width * f))
     img = lay.resize((w, w), Image.LANCZOS) if abs(f - 1) > 0.01 else lay
     if rot:
@@ -787,8 +806,8 @@ def _ok_ciz(s, e, tl, alfa):
     ex, ey = x0 + (x1 - x0) * u, y0 + (y1 - y0) * u
     w = float(e.get("kalinlik", 16))
     a, b = s.P(x0, y0), s.P(ex, ey)
-    s.d.line([a, b], fill=renk, width=int(w * S * s.z))
-    r = w * S * s.z / 2
+    s.d.line([a, b], fill=renk, width=int(w * s.k * s.z))
+    r = w * s.k * s.z / 2
     s.d.ellipse([a[0] - r, a[1] - r, a[0] + r, a[1] + r], fill=renk)
     if e["n"] == "ok" and u > 0.05:
         ang = math.atan2(y1 - y0, x1 - x0)
@@ -806,10 +825,10 @@ def _yazi_ciz(s, e, tl, alfa, sc, dx, dy):
         v = bas + (bit - bas) * cikis(sinir(tl / float(e.get("sayma", 1.4))))
         metin = f"{e.get('on', '')}{v:,.{int(e.get('ondalik', 0))}f}{e.get('son_ek', '')}".replace(",", ".")
     boyut = float(e.get("boyut", 90)) * sc * s.z
-    f = E.anton(max(10, int(boyut * S)))
+    f = E.anton(max(10, int(boyut * s.k)))
     renk = _r(tuple(e.get("renk") or BEYAZ), int(255 * alfa))
     x, y = s.P(float(e.get("x", 540)) + dx, float(e.get("y", 300)) + dy)
-    s.d.text((x, y), metin, font=f, fill=renk, anchor="mm", stroke_width=int(4 * S), stroke_fill=(3, 7, 18, int(255 * alfa)))
+    s.d.text((x, y), metin, font=f, fill=renk, anchor="mm", stroke_width=max(1, int(4 * s.k)), stroke_fill=(3, 7, 18, int(255 * alfa)))
 
 
 # ================================================================ SABLONLAR
@@ -895,3 +914,40 @@ def cizim_kare(spec, t, sure):
     kare = _arka_plan().copy()
     kare.alpha_composite(kucuk, (0, ST))
     return kare
+
+
+# ================================================================ YATAY (16:9) KARE - uzun videolar icin
+YW, YH, YK = 1920, 1080, 1.5
+_arka_y = None
+
+
+def _arka_yatay():
+    global _arka_y
+    if _arka_y is None:
+        im = Image.new("RGBA", (YW, YH), ZEMIN + (255,))
+        d = ImageDraw.Draw(im)
+        for x in range(0, YW, 90):
+            d.line([(x, 0), (x, YH)], fill=IZGARA, width=1)
+        for yy in range(0, YH, 90):
+            d.line([(0, yy), (YW, yy)], fill=IZGARA, width=1)
+        _arka_y = im
+    return _arka_y
+
+
+def cizim_kare_yatay(spec, t, sure):
+    """1920x1080 RGB kare. Koordinatlar 1920x1080 uzerinde; altyazi alti (y>780) bos birakilmali."""
+    ogeler = list(spec.get("ogeler", []))
+    k = spec.get("kamera", [1.0, 1.06])
+    zoom = k[0] + (k[1] - k[0]) * yumusak(t / max(sure, 0.5))
+    s = Sahne(zoom, YW, YH, YK, YW / 2, 430)
+    for e in ogeler:
+        try:
+            eleman_ciz(s, e, t)
+        except Exception as ex:
+            if not getattr(cizim_kare_yatay, "_uyar", False):
+                print(f"   UYARI: cizim ogesi cizilemedi ({e.get('n')}): {str(ex)[:80]}", flush=True)
+                cizim_kare_yatay._uyar = True
+    kucuk = s.im.resize((YW, YH), Image.LANCZOS)
+    kare = _arka_yatay().copy()
+    kare.alpha_composite(kucuk)
+    return kare.convert("RGB")
