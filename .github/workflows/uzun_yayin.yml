@@ -1,5 +1,5 @@
 name: Uzun video yayin
-# Release'teki hazir uzun videoyu YouTube'a yukler; yayin saati planlidir (varsayilan: 15 Kasim 2026 20:00 TR).
+# Release'teki hazir uzun videoyu YouTube'a yukler; yayin saati planlidir (varsayilan: 15 Kasim 2026 18:30 TR).
 on:
   schedule:
     - cron: "0 11 15 11 *"   # 15 Kasim 14:00 TR
@@ -9,7 +9,7 @@ on:
         description: "video id"
         default: "zengin"
       yayin:
-        description: "planli yayin (ISO), bos = 2026-11-15T20:00:00+03:00"
+        description: "planli yayin (ISO), bos = 2026-11-15T18:30:00+03:00"
         default: ""
 permissions:
   contents: write
@@ -40,7 +40,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           ID="${{ github.event.inputs.id || 'zengin' }}"
-          YAYIN="${{ github.event.inputs.yayin || '2026-11-15T20:00:00+03:00' }}"
+          YAYIN="${{ github.event.inputs.yayin || '2026-11-15T18:30:00+03:00' }}"
           mkdir -p uzun_indir
           gh release download uzun-$ID -D uzun_indir
           python youtube_yukle.py uzun uzun_indir/uzun_$ID.mp4 uzun_indir/uzun_${ID}_youtube.json uzun_indir/uzun_${ID}_kapak.jpg "$YAYIN"
@@ -55,4 +55,4 @@ jobs:
         if: always()
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
-        run: python -c "import telegram; telegram.gonder('Uzun video YouTube a yuklendi (planli yayin 20:00). Studio da kontrol et, yapay icerik kutusunu isaretle, yorumu sabitle.' if '${{ job.status }}'=='success' else 'Uzun video yukleme HATA verdi, bana yaz.')"
+        run: python -c "import telegram; telegram.gonder('Uzun video YouTube a yuklendi (planli yayin 18:30). Studio da kontrol et, yapay icerik kutusunu isaretle, yorumu sabitle.' if '${{ job.status }}'=='success' else 'Uzun video yukleme HATA verdi, bana yaz.')"
