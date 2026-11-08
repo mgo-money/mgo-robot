@@ -812,9 +812,9 @@ def render(plan, kelimeler, cizelge, ses, toplam, sahne_baslari, cikis_mp4, bas_
     kanal_hex = "0x091126"
     ses_f = ("[1:a]aformat=sample_rates=44100:channel_layouts=stereo,loudnorm=I=-16.5:TP=-2:LRA=7,aresample=44100,"
              "aformat=sample_rates=44100:channel_layouts=stereo,apad,asplit=2[ses][yan];"
-             "[2:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=0.38,afade=t=in:d=1.5,"
+             "[2:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=0.27,afade=t=in:d=1.5,"
              f"afade=t=out:st={max(0, toplam - 3.0):.2f}:d=3.0[m0];"
-             "[m0][yan]sidechaincompress=threshold=0.025:ratio=5:attack=15:release=600[muzik];"
+             "[m0][yan]sidechaincompress=threshold=0.02:ratio=6:attack=10:release=1500[muzik];"
              "[3:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=0.7[sfx];"
              "[ses][muzik][sfx]amix=inputs=3:duration=first:normalize=0,loudnorm=I=-15:TP=-1.5:LRA=9,"
              "aresample=44100,alimiter=limit=0.95[a]")
