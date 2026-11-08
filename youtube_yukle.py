@@ -7,6 +7,7 @@
 import json
 import os
 import time
+import sys
 
 KLASOR = os.path.dirname(os.path.abspath(__file__))
 SIR_DOSYASI = os.path.join(KLASOR, "client_secret.json")
@@ -464,3 +465,57 @@ def listeleri_sil(kanal):
             mesaj(f"liste dokunulmadi ({kanal}): {ad}")
     with open(os.path.join(KLASOR, "liste_sonuc.txt"), "a", encoding="utf-8") as f:
         f.write(f"{kanal}: bulunan listeler = {satirlar or 'HIC YOK'}\n")
+
+
+def yukle_uzun(mp4, bilgi_json, kapak, kanal="finans", yayin=None):
+    """Uzun (yatay) video: baslik/aciklama/etiket bilgi_json'dan. yayin = '2026-11-15T20:00:00+03:00' -> planli yayin."""
+    from googleapiclient.http import MediaFileUpload
+    with open(bilgi_json, encoding="utf-8") as f:
+        b = json.load(f)
+    try:
+        with open(os.path.join(KLASOR, "yuklenenler.json"), encoding="utf-8") as f:
+            liste = json.load(f)
+    except Exception:
+        liste = []
+    ad = os.path.basename(mp4)
+    if any(x.get("video") == ad for x in liste):
+        mesaj(f"{ad} zaten yuklenmis, tekrar yuklenmiyor")
+        return
+    yt = servis(kanal)
+    aciklama = (b["aciklama"] + "\n\n" + CAGRI[kanal] + "\n\n" + UYARI[kanal] + "\n\n"
+                + " ".join("#" + e.replace(" ", "") for e in b["etiketler"][:3]))[:4900]
+    govde = {"snippet": {"title": b["baslik"][:100], "description": aciklama, "tags": b["etiketler"][:15],
+                         "categoryId": "27", "defaultLanguage": "tr", "defaultAudioLanguage": "tr"},
+             "status": {"privacyStatus": "private" if yayin else "public", "selfDeclaredMadeForKids": False}}
+    if yayin:
+        govde["status"]["publishAt"] = yayin
+    medya = MediaFileUpload(mp4, mimetype="video/mp4", chunksize=8 * 1024 * 1024, resumable=True)
+    istek = yt.videos().insert(part="snippet,status", body=govde, media_body=medya)
+    cevap = None
+    while cevap is None:
+        durum, cevap = istek.next_chunk()
+        if durum:
+            mesaj(f"   yukleniyor %{int(durum.progress() * 100)}")
+    vid = cevap["id"]
+    if kapak and os.path.exists(kapak):
+        try:
+            yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(kapak, mimetype="image/jpeg")).execute()
+            mesaj("   KAPAK yuklendi")
+        except Exception as e:
+            mesaj(f"KAPAK: yuklenemedi: {str(e)[:250]}")
+    if b.get("yorum"):
+        try:
+            yt.commentThreads().insert(part="snippet", body={"snippet": {"videoId": vid, "topLevelComment": {
+                "snippet": {"textOriginal": b["yorum"]}}}}).execute()
+            mesaj("   YORUM yazildi (sabitleme Mustafa'da)")
+        except Exception as e:
+            mesaj(f"YORUM: yazilamadi: {str(e)[:250]}")
+    liste.append({"video": ad, "youtube_id": vid, "kanal": kanal, "zaman": time.strftime("%Y-%m-%d %H:%M"),
+                  "durum": "planli" if yayin else "acik"})
+    with open(os.path.join(KLASOR, "yuklenenler.json"), "w", encoding="utf-8") as f:
+        json.dump(liste, f, ensure_ascii=False, indent=2)
+    mesaj(f"YUKLENDI: https://youtu.be/{vid} | planli yayin: {yayin or 'yok'}")
+
+
+if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "uzun":
+    yukle_uzun(sys.argv[2], sys.argv[3], sys.argv[4], yayin=(sys.argv[5] if len(sys.argv) > 5 else None))

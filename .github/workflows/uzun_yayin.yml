@@ -1,0 +1,58 @@
+name: Uzun video yayin
+# Release'teki hazir uzun videoyu YouTube'a yukler; yayin saati planlidir (varsayilan: 15 Kasim 2026 20:00 TR).
+on:
+  schedule:
+    - cron: "0 11 15 11 *"   # 15 Kasim 14:00 TR
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "video id"
+        default: "zengin"
+      yayin:
+        description: "planli yayin (ISO), bos = 2026-11-15T20:00:00+03:00"
+        default: ""
+permissions:
+  contents: write
+concurrency: gunluk
+jobs:
+  yayin:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kurulum
+        run: pip install -q requests google-api-python-client google-auth-oauthlib cryptography
+      - name: Anahtarlar
+        env:
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_IZIN_FINANS: ${{ secrets.YT_IZIN_FINANS }}
+        run: |
+          printf '%s' "$YT_CLIENT_SECRET" > client_secret.json
+          printf '%s' "$YT_IZIN_FINANS" > youtube_izin_finans.json
+          python yt_kasa.py coz || true
+      - name: Dosyalari indir ve yukle
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ID="${{ github.event.inputs.id || 'zengin' }}"
+          YAYIN="${{ github.event.inputs.yayin || '2026-11-15T20:00:00+03:00' }}"
+          mkdir -p uzun_indir
+          gh release download uzun-$ID -D uzun_indir
+          python youtube_yukle.py uzun uzun_indir/uzun_$ID.mp4 uzun_indir/uzun_${ID}_youtube.json uzun_indir/uzun_${ID}_kapak.jpg "$YAYIN"
+      - name: Kayit
+        if: always()
+        run: |
+          git config user.name "MGO Robot"
+          git config user.email "robot@users.noreply.github.com"
+          git add yuklenenler.json
+          git diff --cached --quiet || (git commit -m "uzun video yuklendi" && git pull --rebase -X theirs && git push)
+      - name: Telegram
+        if: always()
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: python -c "import telegram; telegram.gonder('Uzun video YouTube a yuklendi (planli yayin 20:00). Studio da kontrol et, yapay icerik kutusunu isaretle, yorumu sabitle.' if '${{ job.status }}'=='success' else 'Uzun video yukleme HATA verdi, bana yaz.')"

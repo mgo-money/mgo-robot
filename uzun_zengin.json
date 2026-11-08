@@ -352,7 +352,8 @@
       ]
      }
     }
-   ]
+   ],
+   "bolum": "Açılış"
   },
   {
    "etiket": "02 · NEDEN ZOR SANIYORUZ?",
@@ -856,7 +857,8 @@
       ]
      }
     }
-   ]
+   ],
+   "bolum": "Neden zor sanıyoruz?"
   },
   {
    "etiket": "03 · KURAL 1: KAZANDIĞINDAN AZ HARCA",
@@ -1907,7 +1909,8 @@
       ]
      }
     }
-   ]
+   ],
+   "bolum": "Kural 1: Kazandığından az harca"
   },
   {
    "etiket": "04 · KURAL 2: PARAYI ÇALIŞTIR",
@@ -2907,7 +2910,8 @@
       ]
      }
     }
-   ]
+   ],
+   "bolum": "Kural 2: Parayı çalıştır"
   },
   {
    "etiket": "05 · KURAL 3: GELİRİNİ ARTIR",
@@ -3906,7 +3910,8 @@
       ]
      }
     }
-   ]
+   ],
+   "bolum": "Kural 3: Gelirini artır"
   },
   {
    "etiket": "06 · ÜÇÜNÜ BİRLEŞTİR",
@@ -4359,7 +4364,8 @@
       ]
      }
     }
-   ]
+   ],
+   "bolum": "Üçünü birleştir"
   },
   {
    "etiket": "07 · SON",
@@ -4481,7 +4487,9 @@
       ]
      }
     }
-   ]
+   ],
+   "bolum": "Son"
   }
- ]
+ ],
+ "yorum": "Seni zenginlik yolunda durduran şey para mı, yoksa başlamamak mı? Yaz, birlikte bakalım."
 }

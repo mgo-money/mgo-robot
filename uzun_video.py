@@ -988,7 +988,19 @@ def ana():
         mesaj(f"anlatim hizi: {kel / ses_bitis * 60:.0f} kelime/dk")
         # basliga/aciklamaya yardimci dosya
         with open(os.path.join(CIKTI, f"uzun_{ids}_youtube.json"), "w", encoding="utf-8") as f:
-            json.dump({"baslik": plan.get("baslik"), "aciklama": plan.get("aciklama"), "etiketler": plan.get("etiketler")},
+            aciklama = plan.get("aciklama") or ""
+            bolumler = []
+            for si, sh in enumerate(plan["sahneler"]):
+                b = sahne_baslari[si] if si < len(sahne_baslari) else None
+                if b is None or not (sh.get("bolum") or sh.get("etiket")):
+                    continue
+                ad = sh.get("bolum") or sh["etiket"]
+                dk, sn = divmod(int(0 if si == 0 else b), 60)
+                bolumler.append(f"{dk}:{sn:02d} {ad}")
+            if len(bolumler) >= 3:
+                aciklama = re.sub(r"Bölümler:\n0:00 Açılış", "Bölümler:\n" + "\n".join(bolumler), aciklama)
+            json.dump({"baslik": plan.get("baslik"), "aciklama": aciklama, "etiketler": plan.get("etiketler"),
+                       "yorum": plan.get("yorum"), "sure": round(toplam, 1)},
                       f, ensure_ascii=False, indent=1)
     mesaj("BITTI: " + cikis)
 

@@ -264,5 +264,8 @@ plan={"id":"zengin","kanal":"finans","foto_on":"zengin_",
  "aciklama":"Zengin olmak zor mu? Kazandığından az harca, biriken parayı çalıştır, gelirini artır: zenginliğin üç basit kuralı ve bugün atabileceğin üç küçük adım.\n\nBölümler:\n0:00 Açılış\n\nBu videodaki rakamlar örnek hesaplardır, garanti değildir.\nKaynaklar: örnek hesaplamalar (aylık 5.000 TL, yıllık %10 varsayımı; 1.000 TL x 52 hafta = 52.000; 250 TL x 365 gün = 91.250; 5.000 TL x 12 ay = 60.000).",
  "etiketler":["zengin olmak","para biriktirme","bileşik getiri","finansal özgürlük","tasarruf","gelir artırma"],
  "muzik":"merak","outro_sn":8,"abone_ifadesi":"MGO Finans’a abone","sahneler":sahneler}
+_AD=["Açılış","Neden zor sanıyoruz?","Kural 1: Kazandığından az harca","Kural 2: Parayı çalıştır","Kural 3: Gelirini artır","Üçünü birleştir","Son"]
+for _s,_a in zip(sahneler,_AD): _s["bolum"]=_a
+plan["yorum"]="Seni zenginlik yolunda durduran şey para mı, yoksa başlamamak mı? Yaz, birlikte bakalım."
 json.dump(plan,open("/home/claude/mgo-robot/uzun_zengin.json","w",encoding="utf-8"),ensure_ascii=False,indent=1)
 print(len(sahneler),sum(len(s["plan"]) for s in sahneler),sum(len(" ".join(s["satirlar"]).split()) for s in sahneler))

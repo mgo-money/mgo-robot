@@ -63,7 +63,7 @@ def gonder(yazi, foto=None):
         return False
 
 
-def gonder_video(yazi, video):
+def gonder_video(yazi, video, genislik=1080, yukseklik=1920):
     """Hazir videoyu (sesli) Telegram'a yollar. Hata verirse robotu durdurmaz."""
     t, c = _token(), _chat()
     if not t or not c or not video or not os.path.exists(video):
@@ -75,7 +75,7 @@ def gonder_video(yazi, video):
         with open(video, "rb") as f:
             r = requests.post(f"https://api.telegram.org/bot{t}/sendVideo",
                               data={"chat_id": c, "caption": yazi[:1000], "supports_streaming": "true",
-                                    "width": 1080, "height": 1920},
+                                    "width": genislik, "height": yukseklik},
                               files={"video": f}, timeout=180)
         return r.ok
     except Exception as e:

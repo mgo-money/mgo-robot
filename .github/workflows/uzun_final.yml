@@ -1,0 +1,78 @@
+name: Uzun video final
+# Elle calisir. Tam kalite uretir, kapak yapar, Telegram'a kucuk kopyayi yollar, dosyalari Release'e koyar. YouTube'a dokunmaz.
+on:
+  workflow_dispatch:
+    inputs:
+      plan:
+        description: "plan dosyasi"
+        required: true
+        default: "uzun_zengin.json"
+permissions:
+  contents: write
+concurrency: uzun-test
+jobs:
+  final:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ses onbellegi (kredi tasarrufu)
+        uses: actions/cache@v4
+        with:
+          path: ses_onbellek
+          key: ses-${{ github.run_id }}
+          restore-keys: ses-
+      - name: Kurulum
+        run: |
+          pip install -q requests pillow imageio-ffmpeg numpy
+          sudo apt-get install -y -q fonts-dejavu-core >/dev/null
+      - name: Anahtarlar
+        env:
+          ELEVENLABS_KEY: ${{ secrets.ELEVENLABS_KEY }}
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+        run: |
+          printf '%s' "$ELEVENLABS_KEY" > anahtar.txt
+          printf '%s' "$PIXABAY_KEY" > pixabay.txt
+      - name: Tam kalite uret
+        run: python uzun_video.py ${{ github.event.inputs.plan }}
+      - name: Kapak, Telegram kopyasi, Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: |
+          set -e
+          ID=$(python -c "import json;print(json.load(open('${{ github.event.inputs.plan }}'))['id'])")
+          C=efekt_testi/cikti
+          python uzun_kapak.py $C/uzun_${ID}_kapak.jpg
+          FF=$(python -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())")
+          $FF -y -loglevel error -i $C/uzun_${ID}.mp4 -vf scale=1280:720 -c:v libx264 -preset veryfast -crf 29 -c:a aac -b:a 96k -movflags +faststart $C/uzun_${ID}_tg.mp4
+          ls -la $C
+          python - <<PY
+          import telegram, json, os
+          b = json.load(open("$C/uzun_${ID}_youtube.json", encoding="utf-8"))
+          ok = telegram.gonder_video("UZUN VIDEO HAZIR: " + b["baslik"] + "\nSure: %d dk %d sn. (Telegram icin kucultulmus kopya; yayinda tam kalite.)" % divmod(int(b["sure"]), 60), "$C/uzun_${ID}_tg.mp4", 1280, 720)
+          telegram.gonder("Uzun video kapagi:", "$C/uzun_${ID}_kapak.jpg")
+          print("telegram:", ok)
+          PY
+          gh release delete uzun-$ID --yes --cleanup-tag 2>/dev/null || true
+          gh release create uzun-$ID --title "uzun $ID" --notes "otomatik" $C/uzun_${ID}.mp4 $C/uzun_${ID}_kapak.jpg $C/uzun_${ID}_youtube.json
+      - name: Kontrol kareleri (efekt-test)
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          rm -rf /tmp/cikti_repo && mkdir -p /tmp/cikti_repo
+          cp efekt_testi/cikti/uzun_*.jpg efekt_testi/cikti/uzun_*.json /tmp/cikti_repo/
+          cd /tmp/cikti_repo
+          git init -q -b efekt-test
+          git config user.name "MGO Robot"
+          git config user.email "robot@users.noreply.github.com"
+          git add -A
+          git commit -q -m "uzun final kontrol"
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git push -f origin efekt-test
