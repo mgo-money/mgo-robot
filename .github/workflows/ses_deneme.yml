@@ -1,6 +1,9 @@
 name: Uzun ses denemesi
 on:
   workflow_dispatch:
+    inputs:
+      betik:
+        default: "uzun_ses_deneme.py"
 permissions:
   contents: read
 concurrency: uzun-test
@@ -28,4 +31,4 @@ jobs:
       - name: Denemeler
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
-        run: python uzun_ses_deneme.py
+        run: python ${{ github.event.inputs.betik || 'uzun_ses_deneme.py' }}
