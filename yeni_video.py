@@ -170,6 +170,8 @@ def kapak_ciz(R, metin, gecici):
                 o = max(G / f.width, Y / f.height)
                 f = f.resize((int(f.width * o) + 1, int(f.height * o) + 1))
                 x, y = (f.width - G) // 2, (f.height - Y) // 2
+                if ayar.get("odak") is not None:   # konu (yuz) yatayda bu oranda: 0 = sol, 1 = sag
+                    x = int(min(max(f.width * float(ayar["odak"]) - G / 2, 0), f.width - G))
                 f = f.crop((x, y, x + G, y + Y)).convert("RGBA")
                 k = Image.blend(f, Image.new("RGBA", (G, Y), zemin), float(ayar.get("karisim", 0.5)))
         except Exception as e:
