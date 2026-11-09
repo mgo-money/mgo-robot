@@ -521,7 +521,7 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
             pass
         islem.stdin.close()
         donus = islem.wait()
-    video_yap.grafik_araliklari = []
+    video_yap.grafik_araliklari = [(a, b) for a, b, _c in cizimler]   # cizim sahneleri bilerek koyu zeminli
     video_yap.lisanslar = list(LISANSLAR)
     if donus != 0:
         R.mesaj("HATA: v2 video birlestirilemedi:")

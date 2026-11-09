@@ -1843,7 +1843,7 @@ def main():
     if v2:
         import yeni_video
         yeni_video.video_yap(sys.modules[__name__], kanal_kodu, metin, ses_yolu, hiza, video_yolu)
-        video_yap.grafik_araliklari = []
+        video_yap.grafik_araliklari = list(getattr(yeni_video.video_yap, "grafik_araliklari", []))
     else:
         video_yap(kanal_kodu, metin, ses_yolu, hiza, video_yolu)
 
