@@ -4974,6 +4974,434 @@
   ]
  },
  {
+  "id": "ronaldo",
+  "kanal": "finans",
+  "format": "v2",
+  "muzik": "merak",
+  "yapildi": false,
+  "baslik": "Ronaldo'nun İmparatorluğu: Adını Taşıyan Havalimanı Bile Var! #shorts",
+  "aciklama": "Ronaldo'nun adını taşıyan havalimanı, servetinin kaynakları, otelleri, kendi markası CR7 ve yatırımları.",
+  "etiketler": [
+   "ronaldo",
+   "cristiano ronaldo",
+   "milyarder",
+   "yatırım",
+   "cr7"
+  ],
+  "kaynaklar": [
+   "Bloomberg Billionaires Index (Ekim 2025, Al Jazeera aktarımı)",
+   "Forbes Portekiz: Ronaldo'nun iş portföyü (2023)",
+   "WorldSoccerTalk/AFP: Madeira havalimanı Ronaldo adını aldı (2017)",
+   "beIN Sports/Marca: Al Nassr maaşı",
+   "Olympics.com: Al Nassr gol sayısı"
+  ],
+  "kapak": {
+   "satirlar": [
+    "RONALDO'NUN",
+    "İMPARATORLUĞU",
+    "ADINI TAŞIYAN HAVALİMANI VAR"
+   ],
+   "foto": "ozel/ron_garaj.jpg",
+   "karisim": 0.0,
+   "yazi_y": 1380,
+   "alt": true
+  },
+  "sahneler": [
+   {
+    "konusma": "Ronaldo'nun adını taşıyan bir havalimanı bile var.",
+    "ozel": [
+     "ozel/ron_kapak.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "ADINI TAŞIYAN",
+       "HAVALİMANI VAR"
+      ],
+      "ofs": 0.1,
+      "boyut": 100,
+      "y": 330
+     }
+    ]
+   },
+   {
+    "konusma": "Memleketi Madeira'daki havalimanı 2017'de onun adıyla yeniden adlandırıldı. Girişte bir de büstü duruyor.",
+    "ozel": [
+     "ozel/ron_madeira.jpg",
+     "ozel/ron_cocuk.jpg"
+    ]
+   },
+   {
+    "konusma": "Bloomberg'e göre servetinin yaklaşık 1,4 milyar dolar olduğu tahmin ediliyor. Futbolun ilk milyarderi.",
+    "ozel": [
+     "ozel/ron_ofis.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "1,4 MİLYAR $",
+       "FUTBOLUN İLK MİLYARDERİ"
+      ],
+      "ofs": 0.1,
+      "boyut": 100,
+      "y": 330
+     }
+    ]
+   },
+   {
+    "konusma": "Nike ile yıllık yaklaşık 18 milyon dolarlık anlaşması, Lizbon'dan Paris'e uzanan otelleri var.",
+    "ozel": [
+     "ozel/ron_nike.jpg",
+     "ozel/ron_otel_ai.jpg"
+    ]
+   },
+   {
+    "konusma": "Kendi markası CR7: iç çamaşırı, parfüm, spor salonu, hatta saç ekimi kliniği.",
+    "ozel": [
+     "ozel/ron_urunler.jpg",
+     "ozel/ron_parfum.jpg"
+    ]
+   },
+   {
+    "konusma": "Tek bir Bugatti'ye yaklaşık 11 milyon euro verdi. Yaklaşık 75 milyon dolarlık özel jet aldığı iddia edildi.",
+    "ozel": [
+     "ozel/ron_garaj.jpg",
+     "ozel/ron_jet.jpg"
+    ]
+   },
+   {
+    "konusma": "Futbol dünyasındaki başarısının yanı sıra yatırımcı dünyasında da başarılara imza atan biri: Cristiano Ronaldo.",
+    "ozel": [
+     "ozel/ron_kapak2.jpg"
+    ]
+   },
+   {
+    "konusma": "Yıllık maaşına göre, kaleye attığı tek bir golün değeri yaklaşık 5 milyon dolar. Bunca şeyin sahibi olması hiç de anormal değil.",
+    "ozel": [
+     "ozel/ron_alnassr_gercek.jpg",
+     "ozel/ron_servet.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "1 GOL",
+       "≈ 5 MİLYON $"
+      ],
+      "ofs": 0.1,
+      "boyut": 100,
+      "y": 330
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "getir",
+  "kanal": "finans",
+  "format": "v2",
+  "muzik": "merak",
+  "yapildi": false,
+  "baslik": "12 Milyar Dolarlık Türk Şirketi Getir Nasıl Çöktü! #shorts",
+  "aciklama": "12 milyar dolarlık değerden 2,5 milyar dolara: Getir'in hızlı büyümesi, ülkelerden çekilmesi, Uber'e satış ve kurucuların davası.",
+  "etiketler": [
+   "getir",
+   "girişim",
+   "şirket hikayesi",
+   "uber",
+   "mubadala"
+  ],
+  "kaynaklar": [
+   "Grocery Gazette: Getir's speedy UK exit, what went wrong?",
+   "Whalesbook / AGBI / Yahoo Finance: Mubadala, Uber'in Getir Türkiye'yi 335 milyon dolara satın alması, kurucuların davası (Şubat 2026)"
+  ],
+  "kapak": {
+   "satirlar": [
+    "12 MİLYAR DOLARLIK",
+    "TÜRK ŞİRKETİ",
+    "SESSİZCE ÇÖKTÜ"
+   ],
+   "foto": "ozel/getir_03.jpg",
+   "karisim": 0.0,
+   "yazi_y": 1380,
+   "alt": true
+  },
+  "sahneler": [
+   {
+    "konusma": "12 milyar dolarlık Türk yıldızı Getir sessizce çöktü.",
+    "ozel": [
+     "ozel/getir_03.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "12 MİLYAR $",
+       "SESSİZCE ÇÖKTÜ"
+      ],
+      "ofs": 0.1,
+      "boyut": 104,
+      "y": 330
+     }
+    ],
+    "hv": [
+     "money"
+    ]
+   },
+   {
+    "konusma": "2015'te İstanbul'da bir fikirle başladı: marketi 10 dakikada kapına getir. Kısa sürede mor-sarı kuryeler sokakları doldurdu.",
+    "ozel": [
+     "ozel/kurye_14.jpg",
+     "ozel/getir_02.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "MARKET",
+       "10 DAKİKADA KAPINDA"
+      ],
+      "ofs": 0.1,
+      "boyut": 100,
+      "y": 330
+     }
+    ]
+   },
+   {
+    "konusma": "Yatırımcı parası yağdı. 2022'nin başında değeri yaklaşık 12 milyar dolara çıktı.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "sayi",
+       "bas_deger": 0,
+       "bit": 12,
+       "son_ek": " MİLYAR $",
+       "x": 540,
+       "y": 330,
+       "boyut": 170,
+       "sayma": 1.6,
+       "bas": 0.2,
+       "giris": "fade"
+      },
+      {
+       "n": "para_yigini",
+       "x": 540,
+       "y": 650,
+       "b": 1.0,
+       "bas": 0.6,
+       "dongu": "bob"
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "Getir durmadı. Kısa sürede sekiz yeni ülkeye girdi, rakibi Gorillas'ı da satın aldı.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "dunya",
+       "x": 540,
+       "y": 480,
+       "b": 1.3,
+       "bas": 0.2,
+       "dongu": "don"
+      },
+      {
+       "n": "etiket",
+       "metin": "8 YENİ ÜLKE",
+       "x": 540,
+       "y": 820,
+       "renk": [
+        110,
+        50,
+        190
+       ],
+       "bas": 1.0,
+       "giris": "yukari"
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "Sonra pandemi bitti. İnsanlar yeniden marketlere döndü, yatırımcı parayı kesti.",
+    "cizim": {
+     "sablon": "akis",
+     "adimlar": [
+      {
+       "n": "kisi",
+       "duygu": "mutlu"
+      },
+      {
+       "n": "market"
+      },
+      {
+       "n": "etiket",
+       "metin": "PARA YOK",
+       "renk": [
+        226,
+        72,
+        61
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "Depolar birer birer kapandı, binlerce kişi işten çıkarıldı. Fransa, İspanya, Portekiz, sonra İngiltere ve Almanya... Getir geri çekildi.",
+    "ozel": [
+     "ozel/getir_01.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "DEPOLAR KAPANDI",
+       "GERİ ÇEKİLDİ"
+      ],
+      "ofs": 0.1,
+      "boyut": 96,
+      "y": 330
+     }
+    ]
+   },
+   {
+    "konusma": "Değeri yaklaşık 2,5 milyar dolara düştü.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "grafik_asagi",
+       "x": 540,
+       "y": 430,
+       "b": 1.4,
+       "bas": 0.2
+      },
+      {
+       "n": "yazi",
+       "metin": "2,5 MİLYAR $",
+       "x": 540,
+       "y": 820,
+       "boyut": 120,
+       "renk": [
+        226,
+        72,
+        61
+       ],
+       "bas": 0.8,
+       "giris": "fade"
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "Üstelik gelirinin yaklaşık yüzde 93'ü zaten Türkiye'den geliyordu. Dünyayı fethetmeye çıkan şirket, evine sıkıştı.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "sayi",
+       "bas_deger": 0,
+       "bit": 93,
+       "son_ek": "%",
+       "x": 540,
+       "y": 330,
+       "boyut": 230,
+       "sayma": 1.4,
+       "bas": 0.2,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "GELİR TÜRKİYE'DEN",
+       "x": 540,
+       "y": 640,
+       "boyut": 80,
+       "renk": [
+        250,
+        200,
+        40
+       ],
+       "bas": 1.0,
+       "giris": "fade"
+      },
+      {
+       "n": "bayrak",
+       "x": 540,
+       "y": 900,
+       "b": 1.0,
+       "bas": 1.4,
+       "dongu": "salinim"
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "Haberlere göre Türkiye'deki işi sonunda Uber'e satıldı. Kurucular ise yatırımcı fona dava açtı.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "etiket",
+       "metin": "UBER'E SATILDI",
+       "x": 540,
+       "y": 330,
+       "renk": [
+        64,
+        150,
+        88
+       ],
+       "bas": 0.3,
+       "giris": "sol"
+      },
+      {
+       "n": "etiket",
+       "metin": "DAVA AÇILDI",
+       "x": 540,
+       "y": 620,
+       "renk": [
+        226,
+        72,
+        61
+       ],
+       "bas": 2.2,
+       "giris": "sag"
+      },
+      {
+       "n": "belge",
+       "x": 540,
+       "y": 900,
+       "b": 1.0,
+       "bas": 3.2,
+       "dongu": "bob"
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "Hızlı büyümek, sağlam büyümek demek değil. Sence Getir nerede hata yaptı?",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "soru",
+       "x": 300,
+       "y": 170,
+       "b": 0.7,
+       "bas": 0.2,
+       "dongu": "pulse"
+      },
+      {
+       "n": "kisi",
+       "duygu": "dusunceli",
+       "x": 790,
+       "y": 210,
+       "b": 0.7,
+       "bas": 0.5
+      }
+     ]
+    }
+   }
+  ]
+ },
+ {
   "id": "harcama3",
   "kanal": "finans",
   "format": "v2",
@@ -5299,309 +5727,6 @@
    },
    {
     "konusma": "Sence en çok hangisinde kaçırıyorsun?",
-    "cizim": {
-     "ogeler": [
-      {
-       "n": "soru",
-       "x": 300,
-       "y": 170,
-       "b": 0.7,
-       "bas": 0.2,
-       "dongu": "pulse"
-      },
-      {
-       "n": "kisi",
-       "duygu": "dusunceli",
-       "x": 790,
-       "y": 210,
-       "b": 0.7,
-       "bas": 0.5
-      }
-     ]
-    }
-   }
-  ]
- },
- {
-  "id": "getir",
-  "kanal": "finans",
-  "format": "v2",
-  "muzik": "merak",
-  "yapildi": false,
-  "baslik": "12 Milyar Dolarlık Türk Şirketi Getir Nasıl Çöktü! #shorts",
-  "aciklama": "12 milyar dolarlık değerden 2,5 milyar dolara: Getir'in hızlı büyümesi, ülkelerden çekilmesi, Uber'e satış ve kurucuların davası.",
-  "etiketler": [
-   "getir",
-   "girişim",
-   "şirket hikayesi",
-   "uber",
-   "mubadala"
-  ],
-  "kaynaklar": [
-   "Grocery Gazette: Getir's speedy UK exit, what went wrong?",
-   "Whalesbook / AGBI / Yahoo Finance: Mubadala, Uber'in Getir Türkiye'yi 335 milyon dolara satın alması, kurucuların davası (Şubat 2026)"
-  ],
-  "kapak": {
-   "satirlar": [
-    "12 MİLYAR DOLARLIK",
-    "TÜRK ŞİRKETİ",
-    "SESSİZCE ÇÖKTÜ"
-   ],
-   "foto": "ozel/getir_03.jpg",
-   "karisim": 0.0,
-   "yazi_y": 1380,
-   "alt": true
-  },
-  "sahneler": [
-   {
-    "konusma": "12 milyar dolarlık Türk yıldızı Getir sessizce çöktü.",
-    "ozel": [
-     "ozel/getir_03.jpg"
-    ],
-    "fx": [
-     {
-      "tip": "yazi",
-      "satirlar": [
-       "12 MİLYAR $",
-       "SESSİZCE ÇÖKTÜ"
-      ],
-      "ofs": 0.1,
-      "boyut": 104,
-      "y": 330
-     }
-    ],
-    "hv": [
-     "money"
-    ]
-   },
-   {
-    "konusma": "2015'te İstanbul'da bir fikirle başladı: marketi 10 dakikada kapına getir. Kısa sürede mor-sarı kuryeler sokakları doldurdu.",
-    "ozel": [
-     "ozel/kurye_14.jpg",
-     "ozel/getir_02.jpg"
-    ],
-    "fx": [
-     {
-      "tip": "yazi",
-      "satirlar": [
-       "MARKET",
-       "10 DAKİKADA KAPINDA"
-      ],
-      "ofs": 0.1,
-      "boyut": 100,
-      "y": 330
-     }
-    ]
-   },
-   {
-    "konusma": "Yatırımcı parası yağdı. 2022'nin başında değeri yaklaşık 12 milyar dolara çıktı.",
-    "cizim": {
-     "ogeler": [
-      {
-       "n": "sayi",
-       "bas_deger": 0,
-       "bit": 12,
-       "son_ek": " MİLYAR $",
-       "x": 540,
-       "y": 330,
-       "boyut": 170,
-       "sayma": 1.6,
-       "bas": 0.2,
-       "giris": "fade"
-      },
-      {
-       "n": "para_yigini",
-       "x": 540,
-       "y": 650,
-       "b": 1.0,
-       "bas": 0.6,
-       "dongu": "bob"
-      }
-     ]
-    }
-   },
-   {
-    "konusma": "Getir durmadı. Kısa sürede sekiz yeni ülkeye girdi, rakibi Gorillas'ı da satın aldı.",
-    "cizim": {
-     "ogeler": [
-      {
-       "n": "dunya",
-       "x": 540,
-       "y": 480,
-       "b": 1.3,
-       "bas": 0.2,
-       "dongu": "don"
-      },
-      {
-       "n": "etiket",
-       "metin": "8 YENİ ÜLKE",
-       "x": 540,
-       "y": 820,
-       "renk": [
-        110,
-        50,
-        190
-       ],
-       "bas": 1.0,
-       "giris": "yukari"
-      }
-     ]
-    }
-   },
-   {
-    "konusma": "Sonra pandemi bitti. İnsanlar yeniden marketlere döndü, yatırımcı parayı kesti.",
-    "cizim": {
-     "sablon": "akis",
-     "adimlar": [
-      {
-       "n": "kisi",
-       "duygu": "mutlu"
-      },
-      {
-       "n": "market"
-      },
-      {
-       "n": "etiket",
-       "metin": "PARA YOK",
-       "renk": [
-        226,
-        72,
-        61
-       ]
-      }
-     ]
-    }
-   },
-   {
-    "konusma": "Depolar birer birer kapandı, binlerce kişi işten çıkarıldı. Fransa, İspanya, Portekiz, sonra İngiltere ve Almanya... Getir geri çekildi.",
-    "ozel": [
-     "ozel/getir_01.jpg"
-    ],
-    "fx": [
-     {
-      "tip": "yazi",
-      "satirlar": [
-       "DEPOLAR KAPANDI",
-       "GERİ ÇEKİLDİ"
-      ],
-      "ofs": 0.1,
-      "boyut": 96,
-      "y": 330
-     }
-    ]
-   },
-   {
-    "konusma": "Değeri yaklaşık 2,5 milyar dolara düştü.",
-    "cizim": {
-     "ogeler": [
-      {
-       "n": "grafik_asagi",
-       "x": 540,
-       "y": 430,
-       "b": 1.4,
-       "bas": 0.2
-      },
-      {
-       "n": "yazi",
-       "metin": "2,5 MİLYAR $",
-       "x": 540,
-       "y": 820,
-       "boyut": 120,
-       "renk": [
-        226,
-        72,
-        61
-       ],
-       "bas": 0.8,
-       "giris": "fade"
-      }
-     ]
-    }
-   },
-   {
-    "konusma": "Üstelik gelirinin yaklaşık yüzde 93'ü zaten Türkiye'den geliyordu. Dünyayı fethetmeye çıkan şirket, evine sıkıştı.",
-    "cizim": {
-     "ogeler": [
-      {
-       "n": "sayi",
-       "bas_deger": 0,
-       "bit": 93,
-       "son_ek": "%",
-       "x": 540,
-       "y": 330,
-       "boyut": 230,
-       "sayma": 1.4,
-       "bas": 0.2,
-       "giris": "fade"
-      },
-      {
-       "n": "yazi",
-       "metin": "GELİR TÜRKİYE'DEN",
-       "x": 540,
-       "y": 640,
-       "boyut": 80,
-       "renk": [
-        250,
-        200,
-        40
-       ],
-       "bas": 1.0,
-       "giris": "fade"
-      },
-      {
-       "n": "bayrak",
-       "x": 540,
-       "y": 900,
-       "b": 1.0,
-       "bas": 1.4,
-       "dongu": "salinim"
-      }
-     ]
-    }
-   },
-   {
-    "konusma": "Haberlere göre Türkiye'deki işi sonunda Uber'e satıldı. Kurucular ise yatırımcı fona dava açtı.",
-    "cizim": {
-     "ogeler": [
-      {
-       "n": "etiket",
-       "metin": "UBER'E SATILDI",
-       "x": 540,
-       "y": 330,
-       "renk": [
-        64,
-        150,
-        88
-       ],
-       "bas": 0.3,
-       "giris": "sol"
-      },
-      {
-       "n": "etiket",
-       "metin": "DAVA AÇILDI",
-       "x": 540,
-       "y": 620,
-       "renk": [
-        226,
-        72,
-        61
-       ],
-       "bas": 2.2,
-       "giris": "sag"
-      },
-      {
-       "n": "belge",
-       "x": 540,
-       "y": 900,
-       "b": 1.0,
-       "bas": 3.2,
-       "dongu": "bob"
-      }
-     ]
-    }
-   },
-   {
-    "konusma": "Hızlı büyümek, sağlam büyümek demek değil. Sence Getir nerede hata yaptı?",
     "cizim": {
      "ogeler": [
       {
