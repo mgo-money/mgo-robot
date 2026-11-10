@@ -5436,5 +5436,357 @@
     ]
    }
   ]
+ },
+ {
+  "id": "alborcol",
+  "kanal": "finans",
+  "format": "v2",
+  "muzik": "merak",
+  "yapildi": false,
+  "baslik": "Al, Borçlan, Öl: Milyarderlerin Gizli Sırrı! #shorts",
+  "aciklama": "Al, borçlan, öl: milyarderlerin vergi sırrı olarak anlatılan yöntem. Hisseyi satmadan borç almak, borcun gelir sayılmaması ve ABD'de ölümle vergiyi silme tartışması. Bazı milyarderlerin bunu yaptığı iddia ediliyor, birçoğu reddediyor.",
+  "etiketler": [
+   "al borçlan öl",
+   "milyarderler",
+   "zenginlerin sırrı",
+   "vergi",
+   "hisse"
+  ],
+  "kaynaklar": [
+   "Tax Policy Center: The Rich's Real Tax Trick Isn't 'Buy, Borrow, Die'",
+   "Yahoo Finance: What is this 'buy, borrow, die' strategy that everyone keeps talking about",
+   "247WallSt: Buy, Borrow, Die. How Larry Ellison Can Borrow Against Oracle Stock Instead of Selling It"
+  ],
+  "kapak": {
+   "satirlar": [
+    "AL, BORÇLAN, ÖL",
+    "MİLYARDERLERİN",
+    "GİZLİ SIRRI"
+   ],
+   "foto": {
+    "ck": "Wall Street New York Stock Exchange"
+   }
+  },
+  "sahneler": [
+   {
+    "konusma": "Al, borçlan, öl. İşte milyarderlerin gizli sırrı.",
+    "hv": [
+     "luxury yacht",
+     "skyscraper",
+     "wall street"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "AL · BORÇLAN · ÖL",
+       "MİLYARDERLERİN SIRRI"
+      ],
+      "ofs": 0.1,
+      "boyut": 96,
+      "y": 330
+     }
+    ]
+   },
+   {
+    "konusma": "Al. Hisse alırlar ve ömürleri boyunca satmazlar. Çünkü satarsan vergi ödersin.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "grafik_yukari",
+       "x": 540,
+       "y": 470,
+       "b": 1.3,
+       "bas": 0.2
+      },
+      {
+       "n": "etiket",
+       "metin": "SATARSAN VERGİ",
+       "x": 540,
+       "y": 850,
+       "renk": [
+        226,
+        72,
+        61
+       ],
+       "bas": 1.6,
+       "giris": "yukari"
+      }
+     ]
+    },
+    "zemin_ara": [
+     "stock market",
+     "trading",
+     "graph"
+    ]
+   },
+   {
+    "konusma": "Borçlan. Aldıkları hisseyi bankaya gösterip milyonlarca dolar borç alıyorlar.",
+    "cizim": {
+     "sablon": "akis",
+     "adimlar": [
+      {
+       "n": "grafik_yukari"
+      },
+      {
+       "n": "banka"
+      },
+      {
+       "n": "para_yigini"
+      }
+     ]
+    },
+    "zemin_ara": [
+     "bank",
+     "finance",
+     "money"
+    ]
+   },
+   {
+    "konusma": "Borç gelir sayılmaz, vergi yok! Hisse büyümeye devam ediyor.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "yazi",
+       "metin": "VERGİ YOK!",
+       "x": 540,
+       "y": 360,
+       "boyut": 150,
+       "renk": [
+        64,
+        150,
+        88
+       ],
+       "bas": 0.2,
+       "giris": "fade"
+      },
+      {
+       "n": "kalkan",
+       "x": 300,
+       "y": 700,
+       "b": 0.9,
+       "bas": 0.8
+      },
+      {
+       "n": "grafik_yukari",
+       "x": 790,
+       "y": 700,
+       "b": 1.0,
+       "bas": 1.2
+      }
+     ]
+    },
+    "zemin_ara": [
+     "stock market",
+     "skyscraper",
+     "city"
+    ]
+   },
+   {
+    "konusma": "Yani harcıyorlar ama hiç kazanmış sayılmıyorlar. İşte bu şekilde kendilerine harcayabilecekleri milyar dolarlık kaynaklar yaratıyorlar.",
+    "hv": [
+     "luxury yacht",
+     "private jet",
+     "mansion"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "MİLYAR DOLARLIK",
+       "KAYNAK"
+      ],
+      "ofs": 3.5,
+      "boyut": 100,
+      "y": 330
+     }
+    ]
+   },
+   {
+    "konusma": "Öl. Asıl çılgınlık şimdi. ABD'de ölünce, yıllarca birikmiş kazancın vergisi bile silinebiliyor.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "yazi",
+       "metin": "ÖLÜNCE",
+       "x": 540,
+       "y": 360,
+       "boyut": 150,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 0.2,
+       "giris": "fade"
+      },
+      {
+       "n": "belge",
+       "x": 540,
+       "y": 700,
+       "b": 1.1,
+       "bas": 0.9
+      },
+      {
+       "n": "carpi",
+       "x": 540,
+       "y": 700,
+       "b": 0.8,
+       "bas": 2.2
+      }
+     ]
+    },
+    "zemin_ara": [
+     "usa flag",
+     "washington",
+     "capitol"
+    ]
+   },
+   {
+    "konusma": "Ödenmeyen vergi, ölümle birlikte yok oluyor.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "saat",
+       "x": 540,
+       "y": 520,
+       "b": 1.2,
+       "bas": 0.2,
+       "dongu": "don"
+      },
+      {
+       "n": "etiket",
+       "metin": "VERGİ YOK OLUYOR",
+       "x": 540,
+       "y": 900,
+       "renk": [
+        226,
+        72,
+        61
+       ],
+       "bas": 1.0,
+       "giris": "yukari"
+      }
+     ]
+    },
+    "zemin_ara": [
+     "hourglass",
+     "clock",
+     "tax"
+    ]
+   },
+   {
+    "konusma": "Sen maaşını aldığın an vergi ödersin. Onlar ise hiç satmadığı için hiç kazanmamış sayılıyor.",
+    "cizim": {
+     "sablon": "karsilastir",
+     "sol": {
+      "n": "etiket",
+      "metin": "MAAŞ",
+      "renk": [
+       226,
+       72,
+       61
+      ]
+     },
+     "sag": {
+      "n": "etiket",
+      "metin": "HİSSE",
+      "renk": [
+       64,
+       150,
+       88
+      ]
+     },
+     "orta": "VS"
+    },
+    "zemin_ara": [
+     "salary",
+     "office",
+     "money"
+    ]
+   },
+   {
+    "konusma": "Özellikle bazı milyarderlerin bunu yaptığı iddia ediliyor. Birçoğu reddetmeye çalışsa da bu, Amerika'da konuşulan bir konu.",
+    "hv": [
+     "usa flag",
+     "new york city",
+     "capitol"
+    ]
+   },
+   {
+    "konusma": "Ve yasal olması da ayrıca ilginç bir durum.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "tik",
+       "x": 540,
+       "y": 480,
+       "b": 1.4,
+       "bas": 0.2
+      },
+      {
+       "n": "yazi",
+       "metin": "YASAL",
+       "x": 540,
+       "y": 850,
+       "boyut": 130,
+       "renk": [
+        64,
+        150,
+        88
+       ],
+       "bas": 0.8,
+       "giris": "fade"
+      }
+     ]
+    },
+    "zemin_ara": [
+     "court",
+     "justice",
+     "law"
+    ]
+   },
+   {
+    "konusma": "Peki sence al, borçlan, öl sistemiyle milyarder olmak gerçekten mümkün mü?",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "soru",
+       "x": 300,
+       "y": 300,
+       "b": 0.8,
+       "bas": 0.2,
+       "dongu": "pulse"
+      },
+      {
+       "n": "kisi",
+       "duygu": "dusunceli",
+       "x": 790,
+       "y": 340,
+       "b": 0.8,
+       "bas": 0.5
+      },
+      {
+       "n": "yazi",
+       "metin": "MÜMKÜN MÜ?",
+       "x": 540,
+       "y": 760,
+       "boyut": 130,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 1.2,
+       "giris": "fade"
+      }
+     ]
+    },
+    "zemin_ara": [
+     "skyscraper",
+     "city skyline"
+    ]
+   }
+  ]
  }
 ]
