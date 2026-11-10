@@ -382,7 +382,7 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
         if CL and s.get("cizim"):                      # cizim sahnesi: arkada hareketli para klibi (zemin="duz" ise koyu zemin)
             kp = None
             if s["cizim"].get("zemin", "para") != "duz" and s["cizim"].get("sablon") != "hucum":
-                kp = serbest_video(R, s["cizim"].get("zemin_ara") or ["money", "cash", "banknotes", "coins"], bu_videoda)
+                kp = serbest_video(R, s["cizim"].get("zemin_ara") or s.get("zemin_ara") or metin.get("zemin_ara") or ["money", "cash", "banknotes", "coins"], bu_videoda)   # konuya gore secilir
             if kp:
                 seffaf_sahneler.add(i)
             parca_yollari.append(kp)
