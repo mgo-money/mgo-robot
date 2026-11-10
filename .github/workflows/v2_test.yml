@@ -3,6 +3,9 @@ name: V2 test
 on:
   workflow_dispatch:
     inputs:
+      telegram:
+        description: "1 = sonucu Telegram'a da yolla"
+        default: ""
       idler:
         description: "yeni_metinler.json id'leri (bosluklu)"
         required: true
@@ -39,6 +42,9 @@ jobs:
           printf '%s' "$ELEVENLABS_KEY" > anahtar.txt
           printf '%s' "$PIXABAY_KEY" > pixabay.txt
       - name: Test videosunu hazirla
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TG_GONDER: ${{ github.event.inputs.telegram }}
         run: python v2_test.py ${{ github.event.inputs.idler }}
       - name: Yukle (artifact)
         if: always()

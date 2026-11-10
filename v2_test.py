@@ -35,6 +35,12 @@ def bir(metin):
     for i, oran in enumerate((0.1, 0.25, 0.4, 0.55, 0.7, 0.85, 0.97)):
         subprocess.run([R.ffmpeg_yolu(), "-y", "-loglevel", "error", "-ss", f"{sure * oran:.2f}", "-i", video,
                         "-frames:v", "1", "-vf", "scale=360:-1", os.path.join(CIKTI, f"finans_{ad}_k{i}.jpg")])
+    if os.environ.get("TG_GONDER"):
+        try:
+            import telegram
+            telegram.gonder_video(f"TEST (yeni tarz: arkada para klibi): {ad}. Yayinlanmayacak.", video)
+        except Exception as e:
+            R.mesaj(f"Telegram: {e}")
     for uz in (".json", "_youtube.txt"):
         yol = os.path.join(CIKTI, f"finans_{ad}{uz}")
         if os.path.exists(os.path.splitext(video)[0] + uz):
@@ -44,6 +50,10 @@ def bir(metin):
 def main():
     with open(os.path.join(KLASOR, "yeni_metinler.json"), encoding="utf-8") as f:
         tum = {m["id"]: m for m in json.load(f)}
+    with open(os.path.join(KLASOR, "metinler.json"), encoding="utf-8") as f:   # canli kuyruktaki metinler de denenebilsin (kuyruga dokunmadan)
+        for m in json.load(f):
+            if m.get("kanal") == "finans":
+                tum.setdefault(m["id"], m)
     for ad in sys.argv[1:]:
         try:
             bir(tum[ad])

@@ -376,10 +376,16 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
     R.mesaj("   arka plan gorselleri araniyor...")
     bu_videoda, kullanilan_ad = set(), set()
     parca_yollari, parca_sureleri = [], []
+    seffaf_sahneler = set()
     for i, s in enumerate(sahneler):
         sure = sureler[i]
-        if CL and s.get("cizim"):                      # cizim sahnesi: stok goruntu aranmaz
-            parca_yollari.append(None)
+        if CL and s.get("cizim"):                      # cizim sahnesi: arkada hareketli para klibi (zemin="duz" ise koyu zemin)
+            kp = None
+            if s["cizim"].get("zemin", "para") != "duz" and s["cizim"].get("sablon") != "hucum":
+                kp = serbest_video(R, s["cizim"].get("zemin_ara") or ["money", "cash", "banknotes", "coins"], bu_videoda)
+            if kp:
+                seffaf_sahneler.add(i)
+            parca_yollari.append(kp)
             parca_sureleri.append(sure)
             continue
         n = 2 if (sure > 7.0 or (s.get("hv") and sure > 4.5)) else 1
@@ -438,16 +444,16 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
                 eksik = CL.dogrula(s["cizim"])
                 if eksik:
                     R.mesaj(f"   UYARI: cizimde bilinmeyen nesne: {eksik}")
-                cizimler.append((baslar[i], bitisler[i], s["cizim"]))
+                cizimler.append((baslar[i], bitisler[i], s["cizim"], i in seffaf_sahneler))
         if cizimler:
             R.mesaj(f"   cizim sahneleri: {len(cizimler)}")
 
     def kare(t):
         cz = None
-        for b0, b1, spec in cizimler:
+        for b0, b1, spec, sef in cizimler:
             if b0 <= t < b1:
                 try:
-                    cz = CL.cizim_kare(spec, t - b0, b1 - b0)
+                    cz = CL.cizim_kare(spec, t - b0, b1 - b0, sef)
                 except Exception as ex:
                     R.mesaj(f"   UYARI: cizim sahnesi cizilemedi: {str(ex)[:100]}")
                 if cz is not None and t - b0 < 0.12:           # sahne basinda kisa yumusak gecis
@@ -521,7 +527,7 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
             pass
         islem.stdin.close()
         donus = islem.wait()
-    video_yap.grafik_araliklari = [(a, b) for a, b, _c in cizimler]   # cizim sahneleri bilerek koyu zeminli
+    video_yap.grafik_araliklari = [(a, b) for a, b, _c, sef in cizimler]   # cizim sahneleri bilerek koyu zeminli
     video_yap.lisanslar = list(LISANSLAR)
     if donus != 0:
         R.mesaj("HATA: v2 video birlestirilemedi:")

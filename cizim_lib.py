@@ -12,6 +12,7 @@ import json
 import math
 import random
 
+from PIL import ImageFilter
 from PIL import Image, ImageDraw
 
 import efektler as E
@@ -894,8 +895,8 @@ def dogrula(spec):
     return eksik
 
 
-def cizim_kare(spec, t, sure):
-    """Tam kare (1080x1920 RGBA, opak): koyu zemin + sahne."""
+def cizim_kare(spec, t, sure, seffaf=False):
+    """Tam kare (1080x1920 RGBA). seffaf=False: opak koyu zemin + sahne. seffaf=True: zemin yok, arkada hareketli klip gorunur (hafif karartma + sahne)."""
     if spec.get("sablon") == "hucum":                       # hazir 10 sn'lik "bankaya hucum" sahnesi, sahne suresine gerilir
         import cizim as C
         return C.sahne_bankaya_hucum(min(9.99, t / max(sure, 0.5) * 10.0), baslik=None)
@@ -911,6 +912,13 @@ def cizim_kare(spec, t, sure):
                 print(f"   UYARI: cizim ogesi cizilemedi ({e.get('n')}): {str(ex)[:80]}", flush=True)
                 cizim_kare._uyar = True
     kucuk = s.im.resize((SW, SH), Image.LANCZOS)
+    if seffaf:
+        kare = Image.new("RGBA", (1080, 1920), (6, 10, 24, 105))   # klibi tamamen karartmaz: para gorunur kalir
+        golge = Image.new("RGBA", kucuk.size, (0, 0, 0, 0))
+        golge.putalpha(kucuk.getchannel("A").point(lambda v: int(v * 0.55)))
+        kare.alpha_composite(golge.filter(ImageFilter.GaussianBlur(14)), (0, ST + 6))   # cizimin altina yumusak golge: okunurluk
+        kare.alpha_composite(kucuk, (0, ST))
+        return kare
     kare = _arka_plan().copy()
     kare.alpha_composite(kucuk, (0, ST))
     return kare
