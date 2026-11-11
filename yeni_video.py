@@ -150,7 +150,8 @@ def kapak_ciz(R, metin, gecici):
     zemin = (8, 12, 26, 255)
     k = Image.new("RGBA", (G, Y), zemin)
     # ORTA DUZEN (varsayilan, Mustafa karari 2026-11-07): foto ustte net ve parlak, yazi ortada/alt-ortada, resmin ustunu kapatmaz
-    orta = not ayar.get("alt") and ayar.get("yazi_y") is None and ayar.get("duzen") != "eski"
+    merkez = ayar.get("yazi_merkez")   # yazi blogunun orta noktasi (px): tam boy foto, hafif koyu bant, yazi fotonun ustunde
+    orta = not ayar.get("alt") and ayar.get("yazi_y") is None and ayar.get("duzen") != "eski" and merkez is None
     ORTA_H = 900
     foto = ayar.get("foto")
     yol = None
@@ -179,6 +180,10 @@ def kapak_ciz(R, metin, gecici):
     gr = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
     gd = ImageDraw.Draw(gr)
     for i in range(Y):
+        if merkez is not None:                   # foto net kalir; yalniz yazinin arkasinda hafif, yumusak koyu bant
+            a = int(float(ayar.get("karartma", 70)) * max(0.0, 1 - abs(i - merkez) / 360))
+            gd.line([(0, i), (G, i)], fill=(5, 8, 20, min(255, a)))
+            continue
         if orta:                                 # fotodan koyu zemine yumusak gecis; yazi bu gecisin altinda
             a = int(255 * min(1.0, max(0.0, (i - (ORTA_H - 420)) / 440)))
             gd.line([(0, i), (G, i)], fill=(zemin[0], zemin[1], zemin[2], a))
@@ -196,7 +201,9 @@ def kapak_ciz(R, metin, gecici):
     olcu = [_satir_sigdir(d, s, 940) for s in satirlar]
     bosluk = 44
     yuk = sum(bb[3] - bb[1] for _, bb in olcu) + bosluk * (len(olcu) - 1)
-    if orta:
+    if merkez is not None:
+        y0 = int(merkez) - yuk // 2
+    elif orta:
         y0 = 1290 - yuk // 2             # ekranin ortasinin biraz altinda; alt 300 px YouTube arayuzune birakilir
     else:
         y0 = int(ayar["yazi_y"]) if ayar.get("yazi_y") is not None else 1010 - yuk // 2 + 40

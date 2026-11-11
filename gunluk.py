@@ -406,6 +406,18 @@ def yayinla(kanallar=KANALLAR):
                 durum["youtube"][kanal] = "HATA (video yapilamadi)"
                 continue
         v = h["video"]
+        _km = metin_bul(v)
+        if _km.get("kapak_yenile") and _km.get("format") == "v2" and not hazir_simdi:
+            # Kapak sonradan duzeltildi (Mustafa istegi): video yeniden uretilmez, yalniz kapak yenilenir
+            try:
+                import yeni_video
+                _vy = os.path.join(KLASOR, "videolar", v)
+                _ky = os.path.splitext(_vy)[0] + "_kapak.jpg"
+                yeni_video.kapak_yap(_km, _ky)
+                ilk_kareye_koy(_vy, _ky)
+                tg("🖼️ Kapak düzeltildi, video bu kapakla yayınlanacak:", _ky)
+            except Exception as e:
+                mesaj(f"{kanal}: SORUN kapak yenilenemedi (eski kapak kalir): {str(e)[:200]}")
         onceden |= {(kanal, a) for a in ("youtube_id",) if kayitta(a, v)}
         if os.environ.get("DENEME") == "1":
             mesaj(f"DENEME: {kanal} indirildi, yukleme yapilmadi: " + str(os.path.exists(os.path.join(KLASOR, "videolar", v))))

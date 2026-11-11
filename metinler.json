@@ -5126,8 +5126,8 @@
       ],
       "foto": "ozel/getir_03.jpg",
       "karisim": 0.0,
-      "yazi_y": 1380,
-      "alt": true
+      "yazi_merkez": 1010,
+      "karartma": 70
     },
     "sahneler": [
       {
@@ -5435,7 +5435,8 @@
           "traffic"
         ]
       }
-    ]
+    ],
+    "kapak_yenile": true
   },
   {
     "id": "alborcol",
