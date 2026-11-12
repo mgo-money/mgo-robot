@@ -5789,5 +5789,409 @@
         ]
       }
     ]
+  },
+  {
+    "id": "kredi",
+    "kanal": "finans",
+    "format": "v2",
+    "muzik": "merak",
+    "yapildi": false,
+    "baslik": "Kredi Çekmek İçin Doğru Zaman Yoktur! #shorts",
+    "aciklama": "Kredi çekmek için doğru zaman var mı? Sabit faizli kredide taksit değişmez, gelir artar. Asıl belirleyici, krediyle ne yaptığın: kazandıran bir yatırım kendini öder, tüketim için çekilen kredi sadece borç bırakır. Örnek hesaplar varsayımdır.",
+    "etiketler": [
+      "kredi",
+      "kredi çekmek",
+      "faiz",
+      "yatırım",
+      "ihtiyaç kredisi"
+    ],
+    "kaynaklar": [
+      "CNBC-e: Kredi faizleri düşecek mi, kredi çekmek kolaylaşacak mı? 5 soruda MB'nin yeni düzenlemesi",
+      "Borsagündem: Ekim ayında TÜFE yıllık %29,77 arttı (TÜİK, Ekim 2026)"
+    ],
+    "kapak": {
+      "satirlar": [
+        "KREDİ ÇEKMEK İÇİN",
+        "DOĞRU ZAMAN",
+        "YOKTUR!"
+      ],
+      "foto": {
+        "ck": "house keys and money"
+      }
+    },
+    "sahneler": [
+      {
+        "konusma": "Bir şeylerin sahibi olmak istiyorsun ama faiz çok yüksek.",
+        "hv": [
+          "house keys",
+          "apartment",
+          "new car"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "FAİZ",
+              "ÇOK YÜKSEK"
+            ],
+            "ofs": 0.1,
+            "boyut": 110,
+            "y": 330
+          }
+        ]
+      },
+      {
+        "konusma": "Sürekli bunu duyduğun için kredi çekmek için doğru zaman mı, bilemiyorsun.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "soru",
+              "x": 300,
+              "y": 320,
+              "b": 0.8,
+              "bas": 0.2,
+              "dongu": "pulse"
+            },
+            {
+              "n": "kisi",
+              "duygu": "dusunceli",
+              "x": 790,
+              "y": 360,
+              "b": 0.8,
+              "bas": 0.5
+            },
+            {
+              "n": "yazi",
+              "metin": "DOĞRU ZAMAN MI?",
+              "x": 540,
+              "y": 780,
+              "boyut": 110,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 1.2,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "bank",
+          "finance",
+          "calendar"
+        ]
+      },
+      {
+        "konusma": "Oysa kredinin doğru zamanı yok, doğru yatırımı var.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "DOĞRU YATIRIM",
+              "x": 540,
+              "y": 420,
+              "boyut": 130,
+              "renk": [
+                64,
+                150,
+                88
+              ],
+              "bas": 0.3,
+              "giris": "fade"
+            },
+            {
+              "n": "grafik_yukari",
+              "x": 540,
+              "y": 900,
+              "b": 1.3,
+              "bas": 0.9
+            }
+          ]
+        },
+        "zemin_ara": [
+          "stock market",
+          "graph",
+          "growth"
+        ]
+      },
+      {
+        "konusma": "Bir. Sabit faizli kredide taksit hiç değişmez. Ama maaşın ve gelirin zamanla artar.",
+        "cizim": {
+          "sablon": "karsilastir",
+          "sol": {
+            "n": "etiket",
+            "metin": "TAKSİT",
+            "renk": [
+              227,
+              179,
+              65
+            ]
+          },
+          "sag": {
+            "n": "etiket",
+            "metin": "GELİR",
+            "renk": [
+              64,
+              150,
+              88
+            ]
+          },
+          "orta": "VS"
+        },
+        "zemin_ara": [
+          "salary",
+          "office",
+          "money"
+        ]
+      },
+      {
+        "konusma": "Bugün sana ağır gelen taksit, iki yıl sonra çok daha hafif olur.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "saat",
+              "x": 540,
+              "y": 520,
+              "b": 1.2,
+              "bas": 0.2
+            },
+            {
+              "n": "yazi",
+              "metin": "DAHA HAFİF",
+              "x": 540,
+              "y": 900,
+              "boyut": 130,
+              "renk": [
+                64,
+                150,
+                88
+              ],
+              "bas": 0.9,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "clock",
+          "calendar",
+          "time"
+        ]
+      },
+      {
+        "konusma": "İki. Asıl soru, o parayla ne aldığın. Tatil için çektiysen, tatil biter, taksit kalır.",
+        "hv": [
+          "beach resort",
+          "vacation",
+          "hotel pool"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "TATİL BİTER",
+              "TAKSİT KALIR"
+            ],
+            "ofs": 2.0,
+            "boyut": 100,
+            "y": 330
+          }
+        ]
+      },
+      {
+        "konusma": "Kazandıran bir şey için çektiysen, taksidi o öder.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "para_yigini",
+              "x": 330,
+              "y": 560,
+              "b": 1.0,
+              "bas": 0.2
+            },
+            {
+              "n": "grafik_yukari",
+              "x": 770,
+              "y": 560,
+              "b": 1.0,
+              "bas": 0.8
+            },
+            {
+              "n": "tik",
+              "x": 540,
+              "y": 1000,
+              "b": 0.9,
+              "bas": 1.5
+            }
+          ]
+        },
+        "zemin_ara": [
+          "factory",
+          "workshop",
+          "machinery"
+        ]
+      },
+      {
+        "konusma": "Diyelim ki aylık yüzde 4 faizle 100 bin lira çektin, 36 ayda bankaya yaklaşık 190 bin lira ödedin.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "banka",
+              "x": 540,
+              "y": 430,
+              "b": 1.0,
+              "bas": 0.2
+            },
+            {
+              "n": "yazi",
+              "metin": "100 BİN → 190 BİN",
+              "x": 540,
+              "y": 850,
+              "boyut": 105,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 1.0,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "bank",
+          "calculator",
+          "money"
+        ]
+      },
+      {
+        "konusma": "Aldığın ekipman ayda 10 bin lira getiriyorsa, 36 ayda 360 bin lira kazandın.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "360 BİN KAZANDIN",
+              "x": 540,
+              "y": 400,
+              "boyut": 110,
+              "renk": [
+                64,
+                150,
+                88
+              ],
+              "bas": 0.3,
+              "giris": "fade"
+            },
+            {
+              "n": "grafik_yukari",
+              "x": 540,
+              "y": 900,
+              "b": 1.3,
+              "bas": 0.9
+            }
+          ]
+        },
+        "zemin_ara": [
+          "factory",
+          "business",
+          "cash"
+        ]
+      },
+      {
+        "konusma": "Üç. Doğru yatırımla parayı 2 kat, 3 kat, hatta 5 kat değerlendirmek mümkün.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "2x  3x  5x",
+              "x": 540,
+              "y": 420,
+              "boyut": 170,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.3,
+              "giris": "fade"
+            },
+            {
+              "n": "grafik_yukari",
+              "x": 540,
+              "y": 900,
+              "b": 1.3,
+              "bas": 1.0
+            }
+          ]
+        },
+        "zemin_ara": [
+          "stock market",
+          "trading",
+          "growth"
+        ]
+      },
+      {
+        "konusma": "Faiz ise hep aynı kalıyor. Tek şart: yatırım kazandırmazsa taksit yine ödenir. O yüzden kredi, kazandıracağından emin olduğun şeye çekilir.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "kalkan",
+              "x": 540,
+              "y": 480,
+              "b": 1.2,
+              "bas": 0.2
+            },
+            {
+              "n": "etiket",
+              "metin": "EMİN OL",
+              "x": 540,
+              "y": 900,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 1.2,
+              "giris": "yukari"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "businessman",
+          "office",
+          "handshake"
+        ]
+      },
+      {
+        "konusma": "Aynı kredi, birini zengin eder, diğerini borçlu bırakır. Fark zamanda değil, parayı nereye koyduğunda.",
+        "cizim": {
+          "sablon": "karsilastir",
+          "sol": {
+            "n": "etiket",
+            "metin": "ZENGİN",
+            "renk": [
+              64,
+              150,
+              88
+            ]
+          },
+          "sag": {
+            "n": "etiket",
+            "metin": "BORÇLU",
+            "renk": [
+              226,
+              72,
+              61
+            ]
+          },
+          "orta": "VS"
+        },
+        "zemin_ara": [
+          "skyscraper",
+          "city",
+          "money"
+        ]
+      }
+    ]
   }
 ]
