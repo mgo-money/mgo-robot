@@ -6193,5 +6193,383 @@
         ]
       }
     ]
+  },
+  {
+    "id": "kira",
+    "kanal": "finans",
+    "format": "v2",
+    "muzik": "merak",
+    "yapildi": false,
+    "baslik": "Kira Ödemek mi? Ev Almak mı? Hangi Bahsi Oynamalı? #shorts",
+    "aciklama": "Kira ödemek mi, krediyle ev almak mı? 1 milyon liralık 120 aylık konut kredisinde taksit yaklaşık 30 bin lira ve toplam geri ödeme yaklaşık 3,6 milyon lira. Krediyle ev almak, enflasyonun yüksek kalacağına yapılan bir bahis. Rakamlar Eylül 2026 banka oranlarına dayanan örneklerdir.",
+    "etiketler": [
+      "kira mı ev mi",
+      "konut kredisi",
+      "ev almak",
+      "kira",
+      "enflasyon"
+    ],
+    "kaynaklar": [
+      "Politikam: 1 milyon TL konut kredisi 120 ay vadeli taksit hesaplama tablosu (25.09.2026)"
+    ],
+    "kapak": {
+      "satirlar": [
+        "KİRA ÖDEMEK Mİ?",
+        "EV ALMAK MI?",
+        "HANGİ BAHİS?"
+      ],
+      "foto": {
+        "ck": "apartment buildings"
+      }
+    },
+    "sahneler": [
+      {
+        "konusma": "1 milyon liralık konut kredisi, sana yaklaşık 3,6 milyona mal oluyor.",
+        "hv": [
+          "apartment building",
+          "house keys",
+          "real estate"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "1 MİLYON KREDİ",
+              "3,6 MİLYON ÖDEME"
+            ],
+            "ofs": 0.1,
+            "boyut": 92,
+            "y": 330
+          }
+        ]
+      },
+      {
+        "konusma": "Bir. 10 yıl vadeli 1 milyon liralık konut kredisinde taksit, bankaya göre ayda 30 bin lira civarında.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "banka",
+              "x": 540,
+              "y": 430,
+              "b": 1.0,
+              "bas": 0.2
+            },
+            {
+              "n": "yazi",
+              "metin": "AYDA ~30 BİN",
+              "x": 540,
+              "y": 850,
+              "boyut": 120,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 1.0,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "bank",
+          "calculator",
+          "money"
+        ]
+      },
+      {
+        "konusma": "120 ay sonunda bankaya yaklaşık 3,6 milyon lira ödüyorsun. Çektiğin paranın 3,6 katı.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "3,6 KAT",
+              "x": 540,
+              "y": 400,
+              "boyut": 190,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 0.3,
+              "giris": "fade"
+            },
+            {
+              "n": "para_yigini",
+              "x": 540,
+              "y": 900,
+              "b": 1.2,
+              "bas": 0.9
+            }
+          ]
+        },
+        "zemin_ara": [
+          "money",
+          "cash",
+          "bank"
+        ]
+      },
+      {
+        "konusma": "İki. Aynı evin kirası ise çoğu zaman bu taksitin çok altında kalıyor.",
+        "cizim": {
+          "sablon": "karsilastir",
+          "sol": {
+            "n": "etiket",
+            "metin": "TAKSİT",
+            "renk": [
+              226,
+              72,
+              61
+            ]
+          },
+          "sag": {
+            "n": "etiket",
+            "metin": "KİRA",
+            "renk": [
+              64,
+              150,
+              88
+            ]
+          },
+          "orta": "VS"
+        },
+        "zemin_ara": [
+          "apartment",
+          "house",
+          "real estate"
+        ]
+      },
+      {
+        "konusma": "Aradaki farkı her ay kenara koyabilirsin, yani kira ödemek para kaybı değil, kullanım bedeli.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "tik",
+              "x": 540,
+              "y": 480,
+              "b": 1.3,
+              "bas": 0.2
+            },
+            {
+              "n": "yazi",
+              "metin": "KULLANIM BEDELİ",
+              "x": 540,
+              "y": 850,
+              "boyut": 100,
+              "renk": [
+                64,
+                150,
+                88
+              ],
+              "bas": 0.9,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "apartment",
+          "city",
+          "street"
+        ]
+      },
+      {
+        "konusma": "Üç. Peki ev almanın kazandığı yer neresi? Enflasyon.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "soru",
+              "x": 300,
+              "y": 320,
+              "b": 0.8,
+              "bas": 0.2,
+              "dongu": "pulse"
+            },
+            {
+              "n": "yazi",
+              "metin": "ENFLASYON",
+              "x": 540,
+              "y": 850,
+              "boyut": 150,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 1.0,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "supermarket",
+          "shopping",
+          "prices"
+        ]
+      },
+      {
+        "konusma": "Enflasyon yüksek kalırsa evin değeri taksitten hızlı artar, kredi seni kurtarır.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "grafik_yukari",
+              "x": 540,
+              "y": 560,
+              "b": 1.3,
+              "bas": 0.2
+            },
+            {
+              "n": "tik",
+              "x": 540,
+              "y": 1050,
+              "b": 0.9,
+              "bas": 1.4
+            }
+          ]
+        },
+        "zemin_ara": [
+          "skyscraper",
+          "construction",
+          "city"
+        ]
+      },
+      {
+        "konusma": "Enflasyon düşerse, taksit sana ağır gelir.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "TAKSİT AĞIR",
+              "x": 540,
+              "y": 500,
+              "boyut": 140,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 0.3,
+              "giris": "fade"
+            },
+            {
+              "n": "carpi",
+              "x": 540,
+              "y": 900,
+              "b": 0.9,
+              "bas": 1.0
+            }
+          ]
+        },
+        "zemin_ara": [
+          "office",
+          "calculator",
+          "bills"
+        ]
+      },
+      {
+        "konusma": "Yani krediyle ev almak, enflasyonun yüksek kalacağına yapılan bir bahis. Kira ödemek ise bahis yapmamak.",
+        "cizim": {
+          "sablon": "karsilastir",
+          "sol": {
+            "n": "etiket",
+            "metin": "BAHİS",
+            "renk": [
+              226,
+              72,
+              61
+            ]
+          },
+          "sag": {
+            "n": "etiket",
+            "metin": "BAHİS YOK",
+            "renk": [
+              64,
+              150,
+              88
+            ]
+          },
+          "orta": "VS"
+        },
+        "zemin_ara": [
+          "chess",
+          "strategy",
+          "decision"
+        ]
+      },
+      {
+        "konusma": "Ama konut fiyatları her yıl arttığı için, beklemek ev almayı giderek zorlaştırıyor.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "FİYATLAR ARTIYOR",
+              "x": 540,
+              "y": 420,
+              "boyut": 105,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 0.3,
+              "giris": "fade"
+            },
+            {
+              "n": "grafik_yukari",
+              "x": 540,
+              "y": 900,
+              "b": 1.3,
+              "bas": 0.9
+            }
+          ]
+        },
+        "zemin_ara": [
+          "apartment building",
+          "construction",
+          "city"
+        ]
+      },
+      {
+        "konusma": "Peki sence kira ödemek mi mantıklı, yoksa kredi ile ev almak mı?",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "soru",
+              "x": 300,
+              "y": 300,
+              "b": 0.8,
+              "bas": 0.2,
+              "dongu": "pulse"
+            },
+            {
+              "n": "kisi",
+              "duygu": "dusunceli",
+              "x": 790,
+              "y": 340,
+              "b": 0.8,
+              "bas": 0.5
+            },
+            {
+              "n": "yazi",
+              "metin": "KİRA MI? EV Mİ?",
+              "x": 540,
+              "y": 780,
+              "boyut": 115,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 1.2,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "apartment",
+          "house",
+          "city"
+        ]
+      }
+    ]
   }
 ]
