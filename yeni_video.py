@@ -39,6 +39,34 @@ def mesaj(x):
 
 # ---------------------------------------------------------------- Wikimedia Commons
 
+def pixabay_kapak_foto(sorgu, cikis):
+    """Kapak icin Pixabay fotografi: aramadaki tum kelimeler etikette olmali (konu disi foto cikmasin)."""
+    import robot as R
+    anahtar = R.pixabay_anahtari() or os.environ.get("PIXABAY_API_KEY")
+    if not anahtar:
+        return None
+    yasak = {"child", "children", "kid", "kids", "baby", "boy", "girl", "casino", "gambling", "poker", "lottery"}
+    adaylar = []
+    for h in R._pixabay_ara("foto", sorgu, anahtar):
+        et = h.get("tags", "")
+        kel = {t.strip() for t in et.lower().replace(",", " ").split()}
+        if kel & yasak or not R.etiket_uyar(sorgu, et):
+            continue
+        adaylar.append(h)
+    adaylar.sort(key=lambda h: -(h.get("downloads", 0) + 20 * h.get("likes", 0)))
+    for h in adaylar[:5]:
+        u = h.get("largeImageURL") or h.get("webformatURL")
+        try:
+            r = requests.get(u, timeout=60)
+            if r.status_code == 200 and len(r.content) > 20000:
+                with open(cikis, "wb") as f:
+                    f.write(r.content)
+                return cikis
+        except Exception:
+            continue
+    return None
+
+
 def commons_foto(sorgu, cikis, kullanilan):
     """Acik lisansli, icinde kisi gecmeyen ilk fotografi indirir. Yol ya da None."""
     try:
@@ -157,6 +185,8 @@ def kapak_ciz(R, metin, gecici):
     yol = None
     if isinstance(foto, str):
         yol = os.path.join(KLASOR, foto)
+    elif isinstance(foto, dict) and foto.get("pb"):
+        yol = pixabay_kapak_foto(foto["pb"], os.path.join(gecici, "kapak_foto.jpg"))
     elif isinstance(foto, dict) and foto.get("ck"):
         yol = commons_foto(foto["ck"], os.path.join(gecici, "kapak_foto.jpg"), set())
     if yol and os.path.exists(yol):
