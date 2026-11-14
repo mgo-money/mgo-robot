@@ -6199,7 +6199,7 @@
     "kanal": "finans",
     "format": "v2",
     "muzik": "merak",
-    "yapildi": true,
+    "yapildi": false,
     "baslik": "Kira Ödemek mi? Ev Almak mı? Hangi Bahsi Oynamalı? #shorts",
     "aciklama": "Kira ödemek mi, krediyle ev almak mı? 1 milyon liralık 120 aylık konut kredisinde taksit yaklaşık 30 bin lira ve toplam geri ödeme yaklaşık 3,6 milyon lira. Krediyle ev almak, enflasyonun yüksek kalacağına yapılan bir bahis. Rakamlar Eylül 2026 banka oranlarına dayanan örneklerdir.",
     "etiketler": [
@@ -6223,6 +6223,26 @@
       }
     },
     "sahneler": [
+      {
+        "konusma": "Kira ödemek mi, ev almak mı? Cevabı duyunca şaşıracaksın.",
+        "hv": [
+          "apartment building",
+          "house keys",
+          "real estate"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "KİRA Mİ?",
+              "EV Mİ?"
+            ],
+            "ofs": 0.1,
+            "boyut": 120,
+            "y": 330
+          }
+        ]
+      },
       {
         "konusma": "1 milyon liralık konut kredisi, sana yaklaşık 3,6 milyona mal oluyor.",
         "hv": [
