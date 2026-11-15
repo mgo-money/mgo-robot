@@ -1,0 +1,49 @@
+name: Uzun kapak
+on:
+  workflow_dispatch:
+    inputs:
+      islem:
+        description: "uret veya uygula"
+        default: "uret"
+      secim:
+        description: "uygula icin aday no (1 veya 2)"
+        default: "1"
+permissions:
+  contents: write
+concurrency: uzun-kapak
+jobs:
+  kapak:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kurulum
+        run: pip install -q requests pillow google-api-python-client google-auth-oauthlib cryptography numpy imageio-ffmpeg
+      - name: Anahtarlar
+        env:
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+          ELEVENLABS_KEY: ${{ secrets.ELEVENLABS_KEY }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_IZIN_FINANS: ${{ secrets.YT_IZIN_FINANS }}
+        run: |
+          printf '%s' "$ELEVENLABS_KEY" > anahtar.txt
+          printf '%s' "$PIXABAY_KEY" > pixabay.txt
+          printf '%s' "$YT_CLIENT_SECRET" > client_secret.json
+          printf '%s' "$YT_IZIN_FINANS" > youtube_izin_finans.json
+          python yt_kasa.py coz || true
+      - name: Calistir
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: python uzun_kapak.py ${{ github.event.inputs.islem }} ${{ github.event.inputs.secim }}
+      - name: Kaydet
+        if: always()
+        run: |
+          git config user.name "MGO Robot"
+          git config user.email "robot@users.noreply.github.com"
+          git add kapak_aday || true
+          git diff --cached --quiet || (git commit -m "uzun kapak adaylari" && git pull --rebase -X theirs && git push)
