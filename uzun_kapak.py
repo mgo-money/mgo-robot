@@ -10,7 +10,7 @@ ADAY = os.path.join(KLASOR, "kapak_aday")
 W, H = 1280, 720
 ADAYLAR = {
     1: {"arama": "money", "satirlar": [("ZENGİNLER", "w"), ("BUNU SAKLIYOR", "y")], "rozet": "3 KURAL"},
-    2: {"arama": "gold", "satirlar": [("ZENGİN OLMAK", "w"), ("ZOR DEĞİL!", "y")], "rozet": "3 KURAL"},
+    2: {"arama": "dollar", "satirlar": [("ZENGİN OLMAK", "w"), ("ZOR DEĞİL!", "y")], "rozet": "3 KURAL"},
 }
 YASAK = {"child", "children", "kid", "kids", "baby", "boy", "girl", "woman", "man", "people", "person", "casino", "gambling"}
 
@@ -65,7 +65,7 @@ def yap(no):
         ys += 175
     # rozet: sari daire icinde "3 KURAL"
     d.rounded_rectangle((55, 520, 470, 640), radius=30, fill=(255, 205, 40), outline=(10, 10, 10), width=6)
-    d.text((85, 535), a["rozet"], font=K.font(85), fill=(10, 10, 10))
+    d.text((262, 578), a["rozet"], font=K.font(80), fill=(10, 10, 10), anchor="mm")
     cikis = os.path.join(ADAY, f"uzun_kapak_{no}.jpg")
     k.convert("RGB").save(cikis, quality=93)
     return cikis
