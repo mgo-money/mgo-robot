@@ -6591,5 +6591,445 @@
         ]
       }
     ]
+  },
+  {
+    "id": "asgari2027",
+    "kanal": "finans",
+    "format": "v2",
+    "muzik": "merak",
+    "yapildi": false,
+    "baslik": "2027 Asgari Ücret Ne Olacak? Zamlı Maaş Bile Yetmeyecek mi? #shorts",
+    "aciklama": "2027 asgari ücreti için yüzde 25, 30 ve 35 zam senaryoları konuşuluyor; bunlar açıklanmış oranlar değil, senaryo. 2026 net asgari ücret 28.075,50 TL. Yüzde 30 zamla yaklaşık 36.500 TL olur. Türk-İş Ekim 2026: dört kişilik ailenin gıda harcaması 38.024 TL, bekâr çalışanın aylık yaşama maliyeti 49.124 TL. Zam oranı varsayımsal hesaptır.",
+    "etiketler": [
+      "asgari ücret",
+      "2027 asgari ücret",
+      "asgari ücret zammı",
+      "açlık sınırı",
+      "enflasyon"
+    ],
+    "kaynaklar": [
+      "Türk-İş: Ekim 2026 açlık ve yoksulluk sınırı",
+      "Dünya: 2027 asgari ücret zam senaryoları",
+      "TCMB Piyasa Katılımcıları Anketi"
+    ],
+    "kapak": {
+      "satirlar": [
+        "2027 ASGARİ ÜCRET",
+        "ZAMLI MAAŞ BİLE",
+        "YETMEYECEK Mİ?"
+      ],
+      "foto": {
+        "pb": "money"
+      }
+    },
+    "sahneler": [
+      {
+        "konusma": "2027'de asgari ücret ne olacak? Yüzde 25, 30 ve 35 zam senaryoları konuşuluyor.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "takvim",
+              "x": 330,
+              "y": 420,
+              "b": 1.0,
+              "bas": 0.1,
+              "giris": "sol",
+              "dongu": "bob"
+            },
+            {
+              "n": "soru",
+              "x": 760,
+              "y": 420,
+              "b": 0.9,
+              "bas": 0.5,
+              "giris": "pop",
+              "dongu": "pulse"
+            },
+            {
+              "n": "etiket",
+              "metin": "%25",
+              "x": 220,
+              "y": 860,
+              "b": 0.8,
+              "bas": 1.6,
+              "giris": "yukari",
+              "renk": [
+                64,
+                201,
+                120
+              ]
+            },
+            {
+              "n": "etiket",
+              "metin": "%30",
+              "x": 540,
+              "y": 860,
+              "b": 0.8,
+              "bas": 2.2,
+              "giris": "yukari",
+              "renk": [
+                227,
+                179,
+                65
+              ]
+            },
+            {
+              "n": "etiket",
+              "metin": "%35",
+              "x": 860,
+              "y": 860,
+              "b": 0.8,
+              "bas": 2.8,
+              "giris": "yukari",
+              "renk": [
+                226,
+                72,
+                61
+              ]
+            }
+          ]
+        },
+        "zemin_ara": [
+          "calendar",
+          "salary",
+          "money"
+        ]
+      },
+      {
+        "konusma": "Bugünkü 28 bin 75 liralık maaş, yüzde 30 zamla yaklaşık 36 bin 500 lira olur. Yani bugünkünden 8 bin 423 lira fazla.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "sutun",
+              "x": 540,
+              "y": 430,
+              "b": 1.3,
+              "bas": 0.2,
+              "veri": [
+                0.55,
+                0.72
+              ],
+              "giris": "fade"
+            },
+            {
+              "n": "sayi",
+              "bas_deger": 28075,
+              "bit": 36500,
+              "sayma": 2.2,
+              "son_ek": " TL",
+              "x": 540,
+              "y": 820,
+              "boyut": 130,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 1.0,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "+8.423 TL",
+              "x": 540,
+              "y": 960,
+              "boyut": 100,
+              "renk": [
+                64,
+                201,
+                120
+              ],
+              "bas": 3.4,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "money",
+          "salary",
+          "cash"
+        ]
+      },
+      {
+        "konusma": "Peki yüzde 30 nereden çıkıyor? Merkez Bankası anketinde enflasyon beklentisi yükselmeye devam ediyor. Ama bu, açıklanmış bir zam oranı değil.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "buyutec",
+              "x": 330,
+              "y": 430,
+              "b": 1.0,
+              "bas": 0.2,
+              "giris": "sol",
+              "dongu": "salinim"
+            },
+            {
+              "n": "grafik",
+              "x": 760,
+              "y": 430,
+              "b": 1.1,
+              "bas": 1.2,
+              "giris": "sag"
+            },
+            {
+              "n": "uyari",
+              "x": 540,
+              "y": 830,
+              "b": 0.8,
+              "bas": 4.0,
+              "giris": "pop",
+              "dongu": "pulse"
+            },
+            {
+              "n": "yazi",
+              "metin": "AÇIKLANMIŞ ORAN DEĞİL",
+              "x": 540,
+              "y": 1000,
+              "boyut": 78,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 4.3,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "inflation",
+          "bank",
+          "economy"
+        ]
+      },
+      {
+        "konusma": "Türk-İş'e göre dört kişilik bir ailenin sadece yemek masrafı 38 bin 24 lira. Yani 36 bin 500 lira, tek başına bir ailenin yemeğine bile yetmiyor.",
+        "cizim": {
+          "sablon": "kalabalik",
+          "adet": 4,
+          "duygu": "uzgun",
+          "tohum": 5,
+          "merkez": {
+            "n": "sepet",
+            "b": 1.2
+          },
+          "ogeler": [
+            {
+              "n": "sayi",
+              "bas_deger": 0,
+              "bit": 38024,
+              "sayma": 2.0,
+              "son_ek": " TL",
+              "x": 540,
+              "y": 900,
+              "boyut": 120,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 1.0,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "4 KİŞİLİK AİLE · SADECE YEMEK",
+              "x": 540,
+              "y": 985,
+              "boyut": 46,
+              "bas": 1.2,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "grocery",
+          "food",
+          "family"
+        ]
+      },
+      {
+        "konusma": "Bekâr bir çalışanın aylık yaşama maliyeti ise 49 bin 124 lira. Zamlı maaş bunun yaklaşık 12 bin 600 lira altında kalıyor.",
+        "cizim": {
+          "sablon": "karsilastir",
+          "sol": {
+            "n": "kisi",
+            "duygu": "uzgun",
+            "b": 1.0
+          },
+          "sag": {
+            "n": "etiket",
+            "metin": "49.124 TL",
+            "renk": [
+              226,
+              72,
+              61
+            ],
+            "b": 1.1
+          },
+          "orta": "VS",
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "MAAŞ 36.500 TL",
+              "x": 270,
+              "y": 700,
+              "boyut": 60,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 1.0,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "12.600 TL EKSİK",
+              "x": 540,
+              "y": 900,
+              "boyut": 110,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 3.2,
+              "giris": "fade",
+              "dongu": "pulse"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "salary",
+          "budget",
+          "bills"
+        ]
+      },
+      {
+        "konusma": "Üstelik bunlar 2027'nin değil, ekim 2026'nın rakamları.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "takvim",
+              "x": 540,
+              "y": 430,
+              "b": 1.2,
+              "bas": 0.2,
+              "giris": "dus"
+            },
+            {
+              "n": "yazi",
+              "metin": "EKİM 2026",
+              "x": 540,
+              "y": 820,
+              "boyut": 130,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 1.0,
+              "giris": "fade"
+            },
+            {
+              "n": "uyari",
+              "x": 540,
+              "y": 980,
+              "b": 0.55,
+              "bas": 1.6,
+              "giris": "pop",
+              "dongu": "pulse"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "calendar",
+          "date",
+          "time"
+        ]
+      },
+      {
+        "konusma": "Asıl korkutucu olan maaşın 36 bin lira olması değil. 2027'de o 36 binin bile yetmemesi.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "para_yigini",
+              "x": 540,
+              "y": 430,
+              "b": 1.3,
+              "b2": 0.45,
+              "buyu": 3.5,
+              "bas": 0.2,
+              "giris": "pop"
+            },
+            {
+              "n": "kisi",
+              "duygu": "uzgun",
+              "x": 820,
+              "y": 560,
+              "b": 0.9,
+              "bas": 1.5,
+              "giris": "sag"
+            },
+            {
+              "n": "yazi",
+              "metin": "YETMEYECEK",
+              "x": 540,
+              "y": 900,
+              "boyut": 130,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 2.6,
+              "giris": "fade",
+              "dongu": "sarsinti"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "empty wallet",
+          "money",
+          "expensive"
+        ]
+      },
+      {
+        "konusma": "Sence 2027 asgari ücreti kaç lira olmalı?",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "soru",
+              "x": 540,
+              "y": 430,
+              "b": 1.5,
+              "bas": 0.1,
+              "giris": "pop",
+              "dongu": "pulse"
+            },
+            {
+              "n": "yazi",
+              "metin": "KAÇ LİRA OLMALI?",
+              "x": 540,
+              "y": 850,
+              "boyut": 120,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.8,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "money",
+          "think",
+          "salary"
+        ]
+      }
+    ]
   }
 ]
