@@ -7030,5 +7030,408 @@
         ]
       }
     ]
+  },
+  {
+    "id": "musk",
+    "kanal": "finans",
+    "format": "v2",
+    "muzik": "merak",
+    "yapildi": false,
+    "baslik": "Musk'a 760 Milyar Dolarlık Ödül! Şartı: Mars'ta 1 Milyon İnsan #shorts",
+    "aciklama": "SpaceX'in Elon Musk için hazırladığı ödül planı: yaklaşık 1,3 milyar hisse (iki paketin toplamı), değerinin yaklaşık 760 milyar dolar olduğu hesaplanıyor (hisse fiyatına göre değişir). Şartlar: Mars'ta en az 1 milyon kişilik kalıcı koloni, uzayda veri merkezleri ve 7,5 trilyon dolarlık şirket değeri.",
+    "etiketler": [
+      "elon musk",
+      "spacex",
+      "mars",
+      "musk ödül",
+      "milyarder"
+    ],
+    "kaynaklar": [
+      "SpaceX S-1 başvurusu (SEC, Mayıs 2026)",
+      "Fortune, 22.06.2026: Elon Musk to get a billion shares of SpaceX if he can settle a million humans on Mars",
+      "TipRanks: Elon Musk Could Get a $760B SpaceX Pay Package"
+    ],
+    "kapak": {
+      "satirlar": [
+        "MUSK'A 760 MİLYAR $",
+        "ŞARTI: MARS'TA",
+        "1 MİLYON İNSAN!"
+      ],
+      "foto": {
+        "pb": "rocket"
+      }
+    },
+    "sahneler": [
+      {
+        "konusma": "Musk'ın 760 milyar dolarlık ödülünün şartı: Mars'ta 1 milyon insan! Evet, yanlış duymadın.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "roket",
+              "x": 540,
+              "y": 420,
+              "b": 1.3,
+              "bas": 0.1,
+              "giris": "asagi",
+              "dongu": "bob"
+            },
+            {
+              "n": "sayi",
+              "bas_deger": 0,
+              "bit": 760,
+              "sayma": 1.8,
+              "son_ek": " MİLYAR $",
+              "x": 540,
+              "y": 820,
+              "boyut": 120,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.6,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "MARS'TA 1 MİLYON İNSAN",
+              "x": 540,
+              "y": 960,
+              "boyut": 82,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 2.6,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "rocket",
+          "space",
+          "mars"
+        ]
+      },
+      {
+        "konusma": "SpaceX, Musk için yaklaşık 1,3 milyar hisselik dev bir ödül planı hazırladı. Değerinin yaklaşık 760 milyar dolar olduğu hesaplanıyor.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "para_yigini",
+              "x": 540,
+              "y": 430,
+              "b": 1.2,
+              "bas": 0.2,
+              "giris": "pop",
+              "dongu": "pulse"
+            },
+            {
+              "n": "sayi",
+              "bas_deger": 0,
+              "bit": 1.3,
+              "ondalik": 1,
+              "sayma": 1.8,
+              "son_ek": " MİLYAR HİSSE",
+              "x": 540,
+              "y": 820,
+              "boyut": 105,
+              "renk": [
+                64,
+                201,
+                120
+              ],
+              "bas": 1.0,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "≈ 760 MİLYAR $",
+              "x": 540,
+              "y": 960,
+              "boyut": 100,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 4.0,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "money",
+          "rocket launch",
+          "stock market"
+        ]
+      },
+      {
+        "konusma": "Ama bu parayı hemen alamıyor. Önce Mars'ta en az 1 milyon insanın yaşadığı kalıcı bir şehir kurması gerekiyor.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "kilit",
+              "x": 330,
+              "y": 430,
+              "b": 1.0,
+              "bas": 0.2,
+              "giris": "sol",
+              "dongu": "sarsinti"
+            },
+            {
+              "n": "dunya",
+              "x": 760,
+              "y": 430,
+              "b": 1.0,
+              "bas": 1.0,
+              "giris": "sag",
+              "dongu": "don"
+            },
+            {
+              "n": "yazi",
+              "metin": "ÖNCE MARS'TA ŞEHİR",
+              "x": 540,
+              "y": 850,
+              "boyut": 90,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 2.2,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "EN AZ 1 MİLYON KİŞİ",
+              "x": 540,
+              "y": 980,
+              "boyut": 80,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 3.6,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "mars",
+          "planet",
+          "space"
+        ]
+      },
+      {
+        "konusma": "Ve asıl şart bu değil.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "uyari",
+              "x": 540,
+              "y": 450,
+              "b": 1.5,
+              "bas": 0.1,
+              "giris": "pop",
+              "dongu": "pulse"
+            },
+            {
+              "n": "yazi",
+              "metin": "ASIL ŞART BU DEĞİL",
+              "x": 540,
+              "y": 880,
+              "boyut": 105,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 0.5,
+              "giris": "fade",
+              "dongu": "sarsinti"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "space",
+          "stars",
+          "galaxy"
+        ]
+      },
+      {
+        "konusma": "Diğer pakette, uzayda dev veri merkezleri kurması isteniyor.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "laptop",
+              "x": 330,
+              "y": 450,
+              "b": 1.0,
+              "bas": 0.2,
+              "giris": "sol",
+              "dongu": "bob"
+            },
+            {
+              "n": "roket",
+              "x": 760,
+              "y": 400,
+              "b": 1.0,
+              "x2": 760,
+              "y2": 330,
+              "hsure": 2.5,
+              "bas": 0.5,
+              "giris": "asagi"
+            },
+            {
+              "n": "yazi",
+              "metin": "UZAYDA VERİ MERKEZİ",
+              "x": 540,
+              "y": 880,
+              "boyut": 90,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 1.5,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "data center",
+          "server",
+          "space"
+        ]
+      },
+      {
+        "konusma": "Üstelik hepsi bununla bitmiyor. Şirketin değeri de 7,5 trilyon dolara ulaşmak zorunda.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "grafik",
+              "x": 540,
+              "y": 430,
+              "b": 1.4,
+              "bas": 0.2,
+              "giris": "fade"
+            },
+            {
+              "n": "sayi",
+              "bas_deger": 0,
+              "bit": 7.5,
+              "ondalik": 1,
+              "sayma": 2.2,
+              "son_ek": " TRİLYON $",
+              "x": 540,
+              "y": 850,
+              "boyut": 120,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 1.0,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "ŞİRKET DEĞERİ",
+              "x": 540,
+              "y": 980,
+              "boyut": 70,
+              "bas": 1.0,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "stock market",
+          "rocket",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "Yani bu bir maaş ya da prim değil. Araba satmaya ya da roket fırlatmaya değil, insanlığı başka bir gezegene taşımaya bağlanmış bir ödül.",
+        "cizim": {
+          "sablon": "karsilastir",
+          "sol": {
+            "n": "etiket",
+            "metin": "MAAŞ / PRİM",
+            "renk": [
+              150,
+              160,
+              175
+            ],
+            "b": 1.1
+          },
+          "sag": {
+            "n": "dunya",
+            "b": 1.0,
+            "dongu": "don"
+          },
+          "orta": "DEĞİL",
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "BAŞKA BİR GEZEGEN",
+              "x": 540,
+              "y": 800,
+              "boyut": 90,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 2.5,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "rocket",
+          "planet",
+          "space"
+        ]
+      },
+      {
+        "konusma": "Peki sence Musk bunu başarabilir mi?",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "soru",
+              "x": 540,
+              "y": 430,
+              "b": 1.5,
+              "bas": 0.1,
+              "giris": "pop",
+              "dongu": "pulse"
+            },
+            {
+              "n": "yazi",
+              "metin": "BAŞARABİLİR Mİ?",
+              "x": 540,
+              "y": 850,
+              "boyut": 120,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.8,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "rocket launch",
+          "space",
+          "mars"
+        ]
+      }
+    ]
   }
 ]
