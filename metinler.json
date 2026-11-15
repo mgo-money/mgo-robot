@@ -7433,5 +7433,469 @@
         ]
       }
     ]
+  },
+  {
+    "id": "klyushin",
+    "kanal": "finans",
+    "format": "v2",
+    "muzik": "merak",
+    "yapildi": false,
+    "baslik": "Borsayı Hackleyip 93 Milyon Dolar Kazandı! Sonra Takasla Serbest Kaldı #shorts",
+    "aciklama": "Rus iş insanı Vladislav Klyushin'in hikâyesi: savcılara göre, şirketlerin SEC'e kâr raporlarını yüklediği iki servis firmasının çalışanlarının şifrelerini çalıp raporları açıklanmadan önce okudu ve borsada üç yıldan kısa sürede 93 milyon doların üstünde kazandı. 2021'de İsviçre'de yakalandı, 2023'te dokuz yıl hapis cezası aldı, 2024'te ABD-Rusya mahkûm takasıyla serbest bırakıldı. Videodaki görseller yapay zekâ ile üretilmiş illüstrasyonlardır.",
+    "etiketler": [
+      "borsa hacker",
+      "insider trading",
+      "vladislav klyushin",
+      "93 milyon dolar",
+      "borsa dolandırıcılığı"
+    ],
+    "kaynaklar": [
+      "SecurityWeek: Russian businessman guilty in hacking, insider trade scheme",
+      "The Nightly / CNBC: Inside the Wall Street heist that stemmed from Russia (16.08.2024)"
+    ],
+    "kapak": {
+      "satirlar": [
+        "BORSAYI HACKLEDİ",
+        "93 MİLYON DOLAR",
+        "KAZANDI!"
+      ],
+      "foto": "ozel/kly_isvicre.jpg",
+      "karisim": 0.0,
+      "yazi_merkez": 1250,
+      "karartma": 50
+    },
+    "sahneler": [
+      {
+        "konusma": "Bir Rus iş insanı borsayı hackleyip 93 milyon dolar kazandı. Hikâyesi film gibi.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "sayi",
+              "bas_deger": 0,
+              "bit": 93,
+              "sayma": 1.8,
+              "son_ek": " MİLYON $",
+              "x": 540,
+              "y": 880,
+              "boyut": 125,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.5,
+              "giris": "fade"
+            },
+            {
+              "n": "etiket",
+              "metin": "BORSAYI HACKLEDİ",
+              "x": 540,
+              "y": 390,
+              "b": 1.0,
+              "bas": 1.0,
+              "giris": "yukari",
+              "dongu": "salinim",
+              "renk": [
+                226,
+                72,
+                61
+              ]
+            }
+          ]
+        },
+        "zemin_ara": [
+          "hacker",
+          "stock market",
+          "money"
+        ],
+        "ozel": [
+          "ozel/kly_hacker.jpg"
+        ]
+      },
+      {
+        "konusma": "Adı Vladislav Klyushin. Şirketi, dışarıdan bir siber güvenlik firması gibi görünüyordu.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "VLADISLAV KLYUSHIN",
+              "x": 540,
+              "y": 900,
+              "boyut": 86,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.3,
+              "giris": "fade"
+            },
+            {
+              "n": "kalkan",
+              "x": 330,
+              "y": 430,
+              "b": 0.85,
+              "bas": 1.4,
+              "giris": "sol",
+              "dongu": "bob"
+            },
+            {
+              "n": "soru",
+              "x": 780,
+              "y": 430,
+              "b": 0.8,
+              "bas": 2.6,
+              "giris": "pop",
+              "dongu": "pulse"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "cyber security",
+          "hacker",
+          "computer"
+        ],
+        "ozel": [
+          "ozel/kly_mahkeme.jpg"
+        ]
+      },
+      {
+        "konusma": "Savcılara göre yöntemi şuydu: Şirketlerin SEC'e kâr raporlarını yüklediği iki Amerikan servis firmasının çalışanlarının kullanıcı adlarını ve şifrelerini çaldı.",
+        "cizim": {
+          "sablon": "akis",
+          "adimlar": [
+            {
+              "n": "kisi",
+              "duygu": "normal"
+            },
+            {
+              "n": "kilit"
+            },
+            {
+              "n": "belge"
+            }
+          ],
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "ŞİFRELERİ ÇALDI",
+              "x": 540,
+              "y": 860,
+              "boyut": 100,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 2.8,
+              "giris": "fade",
+              "dongu": "sarsinti"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "password",
+          "hacker",
+          "computer code"
+        ]
+      },
+      {
+        "konusma": "Böylece Microsoft, Tesla gibi yüzlerce şirketin kâr raporunu, halka açıklanmadan önce okuyordu.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "belge",
+              "x": 330,
+              "y": 430,
+              "b": 1.0,
+              "bas": 0.3,
+              "giris": "sol",
+              "dongu": "bob"
+            },
+            {
+              "n": "buyutec",
+              "x": 760,
+              "y": 430,
+              "b": 0.9,
+              "bas": 1.0,
+              "giris": "sag",
+              "dongu": "salinim"
+            },
+            {
+              "n": "yazi",
+              "metin": "YÜZLERCE ŞİRKET",
+              "x": 540,
+              "y": 860,
+              "boyut": 100,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 1.6,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "stock exchange",
+          "trading",
+          "stock market"
+        ],
+        "ozel": [
+          "ozel/kly_borsa.jpg"
+        ]
+      },
+      {
+        "konusma": "Rapor iyiyse hisse alıyor, kötüyse satıyordu. Ortakları da bu işe dahildi.",
+        "cizim": {
+          "sablon": "karsilastir",
+          "sol": {
+            "n": "grafik",
+            "b": 1.1
+          },
+          "sag": {
+            "n": "grafik",
+            "yon": "asagi",
+            "b": 1.1
+          },
+          "orta": "AL / SAT",
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "HERKESTEN ÖNCE BİLİYORDU",
+              "x": 540,
+              "y": 820,
+              "boyut": 78,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 1.6,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "stock market",
+          "trading",
+          "charts"
+        ]
+      },
+      {
+        "konusma": "Üç yıldan kısa sürede 93 milyon doların üstünde kazandığı belirtiliyor.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "takvim",
+              "x": 300,
+              "y": 420,
+              "b": 0.9,
+              "bas": 0.2,
+              "giris": "sol"
+            },
+            {
+              "n": "para_yigini",
+              "x": 780,
+              "y": 430,
+              "b": 1.2,
+              "b2": 1.6,
+              "buyu": 3.0,
+              "bas": 0.8,
+              "giris": "pop"
+            },
+            {
+              "n": "sayi",
+              "bas_deger": 0,
+              "bit": 93,
+              "sayma": 2.0,
+              "son_ek": " MİLYON $+",
+              "x": 540,
+              "y": 860,
+              "boyut": 115,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 1.0,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "money",
+          "cash",
+          "banknotes"
+        ]
+      },
+      {
+        "konusma": "Sonra 2021'de İsviçre'de özel jetle indi. Kayak tatiline helikopterle gidecekken yakalandı.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "İSVİÇRE · 2021",
+              "x": 540,
+              "y": 760,
+              "boyut": 95,
+              "renk": [
+                244,
+                241,
+                232
+              ],
+              "bas": 0.3,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "YAKALANDI",
+              "x": 540,
+              "y": 900,
+              "boyut": 115,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 2.8,
+              "giris": "fade",
+              "dongu": "sarsinti"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "airplane",
+          "helicopter",
+          "snow mountains"
+        ],
+        "ozel": [
+          "ozel/kly_isvicre.jpg"
+        ]
+      },
+      {
+        "konusma": "Mahkeme dokuz yıl hapis verdi.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "sayi",
+              "bas_deger": 0,
+              "bit": 9,
+              "sayma": 1.2,
+              "son_ek": " YIL HAPİS",
+              "x": 540,
+              "y": 860,
+              "boyut": 125,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 0.4,
+              "giris": "fade"
+            },
+            {
+              "n": "takvim",
+              "x": 540,
+              "y": 440,
+              "b": 0.8,
+              "bas": 0.2,
+              "giris": "dus"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "court",
+          "judge",
+          "law"
+        ],
+        "ozel": [
+          "ozel/kly_mahkeme.jpg"
+        ]
+      },
+      {
+        "konusma": "Ama 2024'te, ABD ile Rusya arasındaki mahkûm takasında serbest kaldı.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "2024: TAKAS",
+              "x": 540,
+              "y": 800,
+              "boyut": 115,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.3,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "SERBEST KALDI",
+              "x": 540,
+              "y": 940,
+              "boyut": 105,
+              "renk": [
+                64,
+                201,
+                120
+              ],
+              "bas": 1.8,
+              "giris": "fade",
+              "dongu": "pulse"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "airplane",
+          "airport",
+          "flags"
+        ],
+        "ozel": [
+          "ozel/kly_takas.jpg"
+        ]
+      },
+      {
+        "konusma": "Sence bu adalet miydi?",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "soru",
+              "x": 540,
+              "y": 430,
+              "b": 1.4,
+              "bas": 0.1,
+              "giris": "pop",
+              "dongu": "pulse"
+            },
+            {
+              "n": "yazi",
+              "metin": "BU ADALET MİYDİ?",
+              "x": 540,
+              "y": 850,
+              "boyut": 110,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.8,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "court",
+          "law",
+          "scales of justice"
+        ],
+        "ozel": [
+          "ozel/kly_mahkeme.jpg"
+        ]
+      }
+    ]
   }
 ]
