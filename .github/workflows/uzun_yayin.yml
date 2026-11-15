@@ -2,7 +2,7 @@ name: Uzun video yayin
 # Release'teki hazir uzun videoyu YouTube'a yukler; yayin saati planlidir (varsayilan: 15 Kasim 2026 18:30 TR).
 on:
   schedule:
-    - cron: "0 11 15 11 *"   # 15 Kasim 14:00 TR
+    # cron kapatildi: 15 Kasim video elle erken yuklendi (cift yukleme olmasin)
   workflow_dispatch:
     inputs:
       id:
