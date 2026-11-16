@@ -186,7 +186,11 @@ def kapak_ciz(R, metin, gecici):
     if isinstance(foto, str):
         yol = os.path.join(KLASOR, foto)
     elif isinstance(foto, dict) and foto.get("pb"):
-        yol = pixabay_kapak_foto(foto["pb"], os.path.join(gecici, "kapak_foto.jpg"))
+        yol = None
+        for _q in (foto["pb"] if isinstance(foto["pb"], list) else [foto["pb"]]):
+            yol = pixabay_kapak_foto(_q, os.path.join(gecici, "kapak_foto.jpg"))
+            if yol:
+                break
     elif isinstance(foto, dict) and foto.get("ck"):
         yol = commons_foto(foto["ck"], os.path.join(gecici, "kapak_foto.jpg"), set())
     if yol and os.path.exists(yol):

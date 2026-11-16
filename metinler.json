@@ -6618,7 +6618,11 @@
         "NE OLACAK?"
       ],
       "foto": {
-        "pb": "money"
+        "pb": [
+          "turkish lira",
+          "lira",
+          "turkey money"
+        ]
       }
     },
     "sahneler": [
