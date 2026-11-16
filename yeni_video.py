@@ -261,6 +261,19 @@ def kapak_ciz(R, metin, gecici):
                 k.alpha_composite(beyaz, ((G - beyaz.width) // 2, ust))
             except Exception as e:
                 mesaj(f"   kapak logo hatasi: {e}")
+    try:                                           # seri kimligi rozeti (sol ust)
+        from kapak import font as _kf
+        f = _kf(46)
+        yz = "MGO PARA HİKÂYELERİ"
+        bb = ImageDraw.Draw(Image.new("RGBA", (10, 10))).textbbox((0, 0), yz, font=f)
+        w, h = bb[2] - bb[0] + 56, bb[3] - bb[1] + 38
+        r = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        rd = ImageDraw.Draw(r)
+        rd.rounded_rectangle((0, 0, w - 1, h - 1), radius=h // 2, fill=(15, 20, 35, 200), outline=(227, 179, 65, 255), width=4)
+        rd.text((28 - bb[0], 19 - bb[1]), yz, font=f, fill=(244, 241, 232, 255))
+        k.alpha_composite(r, (40, 110))
+    except Exception as e:
+        mesaj(f"   kapak rozet hatasi: {e}")
     return k
 
 
@@ -495,6 +508,24 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
         if cizimler:
             R.mesaj(f"   cizim sahneleri: {len(cizimler)}")
 
+    # seri kimligi rozeti (Mustafa karari 2026-11-16): sol ustte sabit "MGO Para Hikayeleri"
+    def _rozet_yap():
+        from kapak import font as _kf
+        f = _kf(36)
+        yz = "MGO PARA HİKÂYELERİ"
+        bb = ImageDraw.Draw(Image.new("RGBA", (10, 10))).textbbox((0, 0), yz, font=f)
+        w, h = bb[2] - bb[0] + 44, bb[3] - bb[1] + 30
+        r = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        d = ImageDraw.Draw(r)
+        d.rounded_rectangle((0, 0, w - 1, h - 1), radius=h // 2, fill=(15, 20, 35, 175), outline=(227, 179, 65, 255), width=3)
+        d.text((22 - bb[0], 15 - bb[1]), yz, font=f, fill=(244, 241, 232, 255))
+        return r
+    try:
+        rozet = _rozet_yap()
+    except Exception as ex:
+        rozet = None
+        R.mesaj(f"   UYARI: rozet yapilamadi: {str(ex)[:80]}")
+
     def kare(t):
         cz = None
         for b0, b1, spec, sef in cizimler:
@@ -534,6 +565,8 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
                 fx = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
                 fx.alpha_composite(z.crop(((w2 - G) // 2 + dx, (h2 - Y) // 2 + dy, (w2 - G) // 2 + dx + G, (h2 - Y) // 2 + dy + Y)), (0, 0))
         img.alpha_composite(fx)
+        if rozet is not None and t >= 0.9:
+            img.alpha_composite(rozet, (36, 150))
         parca = None
         for p in parcalar:
             if p["bas"] <= t:
