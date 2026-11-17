@@ -104,6 +104,7 @@ class Cz:
 
 
 NESNELER = {}
+EK_ELEMAN = {}          # cizim_ek.py: harita, zaman gibi dogrudan sahneye cizilen ogeler
 
 
 def nesne(*adlar):
@@ -771,6 +772,9 @@ def eleman_ciz(s, e, t):
     if n == "yazi" or n == "sayi":
         _yazi_ciz(s, e, tl, alfa, sc, dx, dy)
         return
+    if n in EK_ELEMAN:
+        EK_ELEMAN[n](s, e, tl, alfa)
+        return
     if n not in NESNELER:
         return
     if n in _STATIK_DEGIL:
@@ -878,7 +882,8 @@ def sablon_uret(spec, sure):
     return ogeler
 
 
-NESNE_ADLARI = sorted(set(NESNELER) | {"ok", "cizgi", "yazi", "sayi"})
+import cizim_ek  # noqa: E402,F401  (harita, zaman ve yeni nesneler)
+NESNE_ADLARI = sorted(set(NESNELER) | set(EK_ELEMAN) | {"ok", "cizgi", "yazi", "sayi"})
 SABLONLAR = {"akis", "karsilastir", "kalabalik", "hucum"}
 
 
