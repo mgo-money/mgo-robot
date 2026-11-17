@@ -1,6 +1,13 @@
 name: Uzun video final
 # Elle calisir. Tam kalite uretir, kapak yapar, Telegram'a kucuk kopyayi yollar, dosyalari Release'e koyar. YouTube'a dokunmaz.
 on:
+  schedule:
+    # Pazar 22 Kasim 2026: vurgun videosu otomatik. GitHub atlayabilir diye birkac deneme; release varsa atlanir.
+    - cron: "17 6 22 11 *"
+    - cron: "41 6 22 11 *"
+    - cron: "13 7 22 11 *"
+    - cron: "37 7 22 11 *"
+    - cron: "11 8 22 11 *"
   workflow_dispatch:
     inputs:
       plan:
@@ -19,24 +26,35 @@ jobs:
   final:
     runs-on: ubuntu-24.04
     timeout-minutes: 180
+    env:
+      PLAN: ${{ github.event.inputs.plan || 'uzun_vurgun.json' }}
+      YAYIN: ${{ github.event.inputs.yayin || (github.event_name == 'schedule' && '2026-11-22T18:30:00+03:00') || '' }}
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - name: Zaten uretildiyse atla
+        if: github.event_name == 'schedule'
+        run: |
+          if gh release view uzun-vurgun >/dev/null 2>&1; then echo "SKIP=1" >> $GITHUB_ENV; fi
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Ses onbellegi (kredi tasarrufu)
+        if: env.SKIP != '1'
         uses: actions/cache@v4
         with:
           path: ses_onbellek
           key: ses-${{ github.run_id }}
           restore-keys: ses-
       - name: Kurulum
+        if: env.SKIP != '1'
         run: |
           pip install -q requests pillow imageio-ffmpeg numpy
           sudo apt-get install -y -q fonts-dejavu-core >/dev/null
       - name: Anahtarlar
+        if: env.SKIP != '1'
         env:
           ELEVENLABS_KEY: ${{ secrets.ELEVENLABS_KEY }}
           PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
@@ -44,16 +62,18 @@ jobs:
           printf '%s' "$ELEVENLABS_KEY" > anahtar.txt
           printf '%s' "$PIXABAY_KEY" > pixabay.txt
       - name: Tam kalite uret
-        run: python uzun_video.py ${{ github.event.inputs.plan }}
+        if: env.SKIP != '1'
+        run: python uzun_video.py ${{ env.PLAN }}
       - name: Kapak, Telegram kopyasi, Release
+        if: env.SKIP != '1'
         env:
           GH_TOKEN: ${{ github.token }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
         run: |
           set -e
-          ID=$(python -c "import json;print(json.load(open('${{ github.event.inputs.plan }}'))['id'])")
+          ID=$(python -c "import json;print(json.load(open('${{ env.PLAN }}'))['id'])")
           C=efekt_testi/cikti
-          KP=$(python -c "import json;print(json.load(open('${{ github.event.inputs.plan }}')).get('kapak',''))")
+          KP=$(python -c "import json;print(json.load(open('${{ env.PLAN }}')).get('kapak',''))")
           if [ -n "$KP" ] && [ -f "$KP" ]; then cp "$KP" $C/uzun_${ID}_kapak.jpg; else python uzun_kapak.py $C/uzun_${ID}_kapak.jpg; fi
           FF=$(python -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())")
           $FF -y -loglevel error -i $C/uzun_${ID}.mp4 -vf scale=1280:720 -c:v libx264 -preset veryfast -crf 29 -c:a aac -b:a 96k -movflags +faststart $C/uzun_${ID}_tg.mp4
@@ -67,7 +87,7 @@ jobs:
           PY
           gh release delete uzun-$ID --yes --cleanup-tag 2>/dev/null || true
           gh release create uzun-$ID --title "uzun $ID" --notes "otomatik" $C/uzun_${ID}.mp4 $C/uzun_${ID}_kapak.jpg $C/uzun_${ID}_youtube.json
-          Y="${{ github.event.inputs.yayin }}"
+          Y="${{ env.YAYIN }}"
           if [ -n "$Y" ]; then gh api -X POST repos/${GITHUB_REPOSITORY}/actions/workflows/uzun_yayin.yml/dispatches -f ref=main -f "inputs[id]=$ID" -f "inputs[yayin]=$Y"; fi
       - name: Kontrol kareleri (efekt-test)
         if: success()
