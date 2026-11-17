@@ -1,0 +1,4767 @@
+{
+ "id": "vurgun",
+ "kanal": "finans",
+ "foto_on": "vurgun_",
+ "baslik": "Türkiye'nin En Büyük 3 Dolandırıcısı ve Milyarlarca Dolarlık Vurgun",
+ "aciklama": "Banker Kastelli, Çiftlik Bank ve Thodex: üç farklı yıl, üç farklı yöntem, aynı sonuç. Yüz binlerce kişinin parasıyla ülkeden kaçan üç adamın gerçek hikâyesi ve üçünün ortak şifresi.\n\nBölümler:\n0:00 Açılış\n\nBu videodaki bazı görseller yapay zekâ ile üretilmiş ya da temsilîdir. Anlatılan bilgiler basında yer alan haberlere ve mahkeme kararlarına dayanır; Thodex için geçen yaklaşık 2 milyar dolar rakamı mahkemece kesinleşmiş bir rakam değil, basında geçen bir tahmindir. Video yatırım tavsiyesi içermez.\n\nKaynaklar:\nÇiftlik Bank kararı: https://bianet.org/haber/ciftlik-bank-kurucusu-mehmet-aydina-45-bin-376-yil-hapis-cezasi-304219\nÇiftlik Bank bilirkişi raporu: https://www.bloomberght.com/ciftlik-bank-magdurlarinin-zarari-70-5-milyon-lira-2338428\nCevher Özden (Banker Kastelli): https://en.wikipedia.org/wiki/Cevher_%C3%96zden\nThodex davası: dönemin basın haberleri ve 7 Eylül 2023 tarihli mahkeme kararına ilişkin haberler.",
+ "etiketler": [
+  "thodex",
+  "çiftlik bank",
+  "banker kastelli",
+  "dolandırıcılık",
+  "vurgun",
+  "kripto",
+  "faruk fatih özer",
+  "tosuncuk",
+  "cevher özden",
+  "finans hikayeleri"
+ ],
+ "muzik": "merak",
+ "outro_sn": 8,
+ "abone": false,
+ "sahneler": [
+  {
+   "bolum": "Açılış",
+   "etiket": "01 · AÇILIŞ",
+   "satirlar": [
+    "Bir sabah uyanıyorsun. Hesabına giriyorsun. Ekranda tek bir cümle: Geçici olarak kapatıldı.",
+    "Birikimin içeride. Borsanın sahibi ise çoktan başka bir ülkede. Seni aramıyor. Telefonunu açmıyor. Gitti.",
+    "Bu sahne Türkiye'de üç kez yaşandı. Üç adam. Yüz binlerce insan. Milyarlarca dolar. Mahkemeler ikisine toplam 56 bin yıldan fazla hapis verdi. Ama mağdurların büyük bölümü parasını geri alamadı.",
+    "Ve en kötüsü şu: Bu üç felaketin hepsinde kurbanlar, aynı hatayı yaptı. Hâlâ yapan çok kişi var.",
+    "Videonun sonunda o hatayı göstereceğim. Önce en yeni olandan başlayalım."
+   ],
+   "plan": [
+    {
+     "hv": [
+      "laptop screen",
+      "computer screen"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "ekran_kapali",
+        "x": 960,
+        "y": 400,
+        "b": 1.9,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Birikimin içeride",
+     "hv": [
+      "bank vault",
+      "safe"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "bos_kasa",
+        "x": 960,
+        "y": 400,
+        "b": 1.6,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Seni aramıyor",
+     "hv": [
+      "phone call",
+      "smartphone"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "telefon",
+        "x": 700,
+        "y": 400,
+        "b": 1.5,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "carpi",
+        "x": 1250,
+        "y": 400,
+        "b": 1.1,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Gitti",
+     "hv": [
+      "airplane takeoff",
+      "airport runway"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "ucak",
+        "x": 300,
+        "y": 420,
+        "b": 1.5,
+        "bas": 0.2,
+        "giris": "fade",
+        "x2": 1620,
+        "y2": 300,
+        "hsure": 3.5
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Bu sahne",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 400,
+        "b": 1.1,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "kisi",
+        "x": 960,
+        "y": 400,
+        "b": 1.1,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "kisi",
+        "x": 1360,
+        "y": 400,
+        "b": 1.1,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "yazi",
+        "metin": "3 ADAM",
+        "x": 960,
+        "y": 690,
+        "boyut": 130,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "silhouette man",
+      "man walking city"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "Yüz binlerce",
+     "hv": [
+      "crowd people",
+      "people walking"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kullanici_kalabalik",
+        "x": 620,
+        "y": 420,
+        "b": 1.6,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "YÜZ BİNLERCE",
+        "x": 1330,
+        "y": 360,
+        "boyut": 96,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "İNSAN",
+        "x": 1330,
+        "y": 480,
+        "boyut": 96,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Milyarlarca dolar",
+     "hv": [
+      "money",
+      "banknotes"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "para_yigini",
+        "x": 560,
+        "y": 400,
+        "b": 1.1,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "para_yigini",
+        "x": 960,
+        "y": 400,
+        "b": 1.1,
+        "bas": 0.5,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "para_yigini",
+        "x": 1360,
+        "y": 400,
+        "b": 1.1,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "MİLYARLARCA DOLAR",
+        "x": 960,
+        "y": 690,
+        "boyut": 100,
+        "bas": 1.3,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Mahkemeler ikisine",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 56000,
+        "son_ek": " YIL",
+        "on": "",
+        "x": 960,
+        "y": 230,
+        "boyut": 210,
+        "sayma": 1.8,
+        "bas": 0.3,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "terazi",
+        "x": 560,
+        "y": 580,
+        "b": 0.9,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "tokmak",
+        "x": 1360,
+        "y": 580,
+        "b": 0.9,
+        "bas": 1.6,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "justice scales",
+      "gavel"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "Ama mağdurların",
+     "hv": [
+      "empty wallet",
+      "worried man"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "bos_kasa",
+        "x": 560,
+        "y": 420,
+        "b": 1.3,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "BÜYÜK BÖLÜMÜ",
+        "x": 1340,
+        "y": 360,
+        "boyut": 84,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "GERİ ALAMADI",
+        "x": 1340,
+        "y": 480,
+        "boyut": 84,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Ve en kötüsü",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "uyari",
+        "x": 960,
+        "y": 380,
+        "b": 1.5,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "AYNI HATA",
+        "x": 960,
+        "y": 680,
+        "boyut": 130,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "warning alert",
+      "red alert"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "Videonun sonunda",
+     "hv": [
+      "question mark",
+      "mystery"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "soru",
+        "x": 960,
+        "y": 390,
+        "b": 1.7,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "HANGİ HATA?",
+        "x": 960,
+        "y": 690,
+        "boyut": 120,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Önce en yeni",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "EN YENİSİNDEN",
+        "x": 960,
+        "y": 330,
+        "boyut": 120,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "BAŞLIYORUZ",
+        "x": 960,
+        "y": 500,
+        "boyut": 140,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "bitcoin",
+      "cryptocurrency"
+     ],
+     "yedek": "genel"
+    }
+   ]
+  },
+  {
+   "bolum": "Thodex",
+   "etiket": "02 · THODEX",
+   "satirlar": [
+    "İlk hikâye, hepimizin hatırladığı.",
+    "20 Eylül 2017. Sadece 400 bin liralık sermayeyle Koineks adında bir şirket kuruluyor. Türkiye'nin ilk kripto para borsalarından biri. Kurucusu: Faruk Fatih Özer. Genç, kendinden emin, kamera karşısında rahat biri.",
+    "2020'de şirketin adı değişiyor: Thodex.",
+    "Ve büyüyor. Hem de çok hızlı.",
+    "Kasım 2020'de toplam işlem hacmi yaklaşık 3 milyar dolara çıkıyor. Kullanıcı sayısı 391 bini buluyor. Neredeyse 400 bin kişi, parasını bu borsada tutuyor."
+   ],
+   "plan": [
+    {
+     "g": "ofis_sag",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "İLK HİKÂYE",
+        "x": 500,
+        "y": 330,
+        "b": 1.5,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "buyutec",
+        "x": 500,
+        "y": 590,
+        "b": 1.0,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "20 Eylül",
+     "g": "thodex_ozer_sol",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 1420,
+        "y": 330,
+        "b": 1.2,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "20",
+        "ay": "EYLÜL 2017"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 400000,
+        "son_ek": " LİRA",
+        "on": "",
+        "x": 1420,
+        "y": 590,
+        "boyut": 96,
+        "sayma": 1.8,
+        "bas": 0.8,
+        "giris": "fade",
+        "ondalik": 0
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Kurucusu Faruk",
+     "g": "ofis_sag",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "KURUCU",
+        "x": 500,
+        "y": 330,
+        "b": 1.5,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "GENÇ • KENDİNDEN EMİN",
+        "x": 500,
+        "y": 560,
+        "boyut": 46,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "h": "sol"
+    },
+    {
+     "an": "2020'de",
+     "g": "thodex_logo_sol",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "KOİNEKS",
+        "x": 1420,
+        "y": 250,
+        "b": 1.3,
+        "renk": [
+         160,
+         170,
+         185
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "ok",
+        "x": 1420,
+        "y": 340,
+        "x2": 1420,
+        "y2": 460,
+        "bas": 0.6,
+        "kalinlik": 20,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "etiket",
+        "metin": "THODEX",
+        "x": 1420,
+        "y": 590,
+        "b": 1.5,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 1.0,
+        "giris": "pop"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Ve büyüyor",
+     "hv": [
+      "stock market chart",
+      "trading graph"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "grafik_yukari",
+        "x": 960,
+        "y": 400,
+        "b": 1.7,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Kasım 2020'de",
+     "hv": [
+      "finance dollar",
+      "money counting"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 3,
+        "son_ek": " MİLYAR $",
+        "on": "",
+        "x": 960,
+        "y": 260,
+        "boyut": 210,
+        "sayma": 1.8,
+        "bas": 0.3,
+        "giris": "fade",
+        "ondalik": 0
+       },
+       {
+        "n": "etiket",
+        "metin": "İŞLEM HACMİ",
+        "x": 960,
+        "y": 520,
+        "b": 1.3,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.9,
+        "giris": "pop"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Kullanıcı sayısı",
+     "hv": [
+      "people crowd",
+      "crowd walking"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 391000,
+        "son_ek": " KULLANICI",
+        "on": "",
+        "x": 960,
+        "y": 240,
+        "boyut": 180,
+        "sayma": 1.8,
+        "bas": 0.3,
+        "giris": "fade",
+        "ondalik": 0
+       },
+       {
+        "n": "kullanici_kalabalik",
+        "x": 960,
+        "y": 570,
+        "b": 1.0,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "satirlar": [
+    "2021'in başında kripto dünyasında büyük bir heyecan var. Espri olarak çıkan Dogecoin birden herkesin konuştuğu bir yatırım oluyor.",
+    "Thodex bu heyecanı kullanıyor. Bir kampanya duyuruyor: yeni üye olan herkese bedava Dogecoin verilecek.",
+    "Toplam 4 milyon Dogecoin dağıtılacak. Kampanya 15 Mart ile 15 Nisan 2021 arasında sürüyor. Binlerce kişi akın ediyor. Üye oluyor, para yatırıyor. Borsa her gün daha da kalabalıklaşıyor.",
+    "Burada küçük bir detay var. Bedava dağıtılan şey para değil, bir davet. Yeni gelen herkes, parasını borsanın kasasına yatırıyor. Kasa büyüdükçe, borsa daha da güvenilir görünüyor."
+   ],
+   "plan": [
+    {
+     "hv": [
+      "bitcoin",
+      "cryptocurrency coin"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "altin",
+        "x": 960,
+        "y": 400,
+        "b": 1.5,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "adet": 4
+       },
+       {
+        "n": "etiket",
+        "metin": "DOGECOIN",
+        "x": 960,
+        "y": 640,
+        "b": 1.5,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.7,
+        "giris": "pop"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Thodex bu heyecanı",
+     "g": "thodex_logo_sag",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "BEDAVA",
+        "x": 500,
+        "y": 330,
+        "b": 1.6,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "altin",
+        "x": 500,
+        "y": 590,
+        "b": 1.0,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob",
+        "adet": 2
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Toplam 4 milyon",
+     "hv": [
+      "coins falling",
+      "gold coins"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 4000000,
+        "son_ek": " DOGE",
+        "on": "",
+        "x": 960,
+        "y": 220,
+        "boyut": 160,
+        "sayma": 1.8,
+        "bas": 0.3,
+        "giris": "fade",
+        "ondalik": 0
+       },
+       {
+        "n": "takvim",
+        "x": 600,
+        "y": 520,
+        "b": 0.95,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "15",
+        "ay": "MART 2021"
+       },
+       {
+        "n": "ok",
+        "x": 760,
+        "y": 520,
+        "x2": 1160,
+        "y2": 520,
+        "bas": 1.4,
+        "kalinlik": 18
+       },
+       {
+        "n": "takvim",
+        "x": 1320,
+        "y": 520,
+        "b": 0.95,
+        "bas": 1.6,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "15",
+        "ay": "NİSAN 2021"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Binlerce kişi",
+     "hv": [
+      "crowd people",
+      "queue people"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kullanici_kalabalik",
+        "x": 960,
+        "y": 430,
+        "b": 1.7,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "AKIN ETTİ",
+        "x": 960,
+        "y": 710,
+        "boyut": 100,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Burada küçük",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kullanici_kalabalik",
+        "x": 420,
+        "y": 420,
+        "b": 1.1,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 600,
+        "y": 420,
+        "x2": 820,
+        "y2": 420,
+        "bas": 0.8,
+        "kalinlik": 18
+       },
+       {
+        "n": "kasa",
+        "x": 1000,
+        "y": 420,
+        "b": 1.1,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "BEDAVA DEĞİL, BİR DAVET",
+        "x": 960,
+        "y": 690,
+        "boyut": 76,
+        "bas": 1.8,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "bank vault",
+      "money safe"
+     ],
+     "yedek": "genel"
+    }
+   ]
+  },
+  {
+   "satirlar": [
+    "Sonra 20 Nisan 2021 geliyor. Kripto dünyasında bu gün Doge Günü olarak biliniyor. Dogecoin o gün yaklaşık yüzde 20 yükseliyor. Herkes kâr etmek istiyor. Alıyor, satıyor, parasını çekmeye çalışıyor.",
+    "Kripto için en hareketli günlerden biri. Herkes aynı anda parasını çekmek istiyor. Tam o anda sistem duruyor.",
+    "Ama Thodex'te işlemler donuyor.",
+    "Şirket bir açıklama yapıyor. Sisteme siber saldırı olduğunu söylüyor ve işlemleri durduruyor.",
+    "Ertesi gün, 21 Nisan'da, sitede şu yazıyor: Geçici olarak kapatıldı.",
+    "İnsanlar hesaplarına giremiyor. Müşteri hizmetlerine ulaşamıyor. Para çekemiyor.",
+    "Bir saat geçiyor. Bir gün. Bir hafta."
+   ],
+   "plan": [
+    {
+     "hv": [
+      "stock market screen",
+      "trading chart"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 960,
+        "y": 340,
+        "b": 1.4,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "20",
+        "ay": "NİSAN 2021"
+       },
+       {
+        "n": "etiket",
+        "metin": "DOGE GÜNÜ",
+        "x": 960,
+        "y": 620,
+        "b": 1.5,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.7,
+        "giris": "pop"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Dogecoin o gün",
+     "hv": [
+      "bitcoin chart",
+      "crypto chart"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "grafik_yukari",
+        "x": 960,
+        "y": 360,
+        "b": 1.5,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 20,
+        "son_ek": "",
+        "on": "%",
+        "x": 960,
+        "y": 650,
+        "boyut": 120,
+        "sayma": 1.8,
+        "bas": 0.8,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Kripto için en",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "HERKES AYNI ANDA",
+        "x": 960,
+        "y": 320,
+        "boyut": 100,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "PARA ÇEKMEK İSTİYOR",
+        "x": 960,
+        "y": 480,
+        "boyut": 100,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "crowd rush",
+      "people running"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "Ama Thodex'te",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "uyari",
+        "x": 960,
+        "y": 380,
+        "b": 1.5,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "İŞLEMLER DONDU",
+        "x": 960,
+        "y": 680,
+        "boyut": 120,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "red alert",
+      "warning light"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "siber saldırı",
+     "hv": [
+      "hacker",
+      "cyber attack"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kilit",
+        "x": 960,
+        "y": 390,
+        "b": 1.4,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "\"SİBER SALDIRI\"",
+        "x": 960,
+        "y": 670,
+        "boyut": 96,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Ertesi gün",
+     "hv": [
+      "laptop",
+      "computer screen"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "ekran_kapali",
+        "x": 960,
+        "y": 400,
+        "b": 1.9,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "İnsanlar hesaplarına",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "telefon_hata",
+        "x": 560,
+        "y": 410,
+        "b": 1.5,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "soru",
+        "x": 1360,
+        "y": 410,
+        "b": 1.0,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "PARA ÇEKİLEMİYOR",
+        "x": 1340,
+        "y": 640,
+        "boyut": 60,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "smartphone",
+      "phone screen"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "Bir saat",
+     "hv": [
+      "clock time lapse",
+      "clock"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "zaman",
+        "x": 960,
+        "y": 420,
+        "gen": 1300,
+        "olaylar": [
+         {
+          "t": "1 SAAT",
+          "m": "",
+          "bas": 0.3
+         },
+         {
+          "t": "1 GÜN",
+          "m": "",
+          "bas": 1.3,
+          "renk": [
+           255,
+           196,
+           46
+          ]
+         },
+         {
+          "t": "1 HAFTA",
+          "m": "",
+          "bas": 2.3,
+          "renk": [
+           226,
+           72,
+           61
+          ]
+         }
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "satirlar": [
+    "O sırada Faruk Fatih Özer, Türkiye'den ayrılıp Arnavutluk'un başkenti Tiran'a gitmiş durumda.",
+    "Yanında yaklaşık 2 milyar dolar değerinde kripto para olduğu tahmin ediliyor. Bu, mahkemece kesinleşmiş bir rakam değil, basında geçen bir tahmin. Ama iddia öyle büyük ki, olay bir anda Türkiye'nin gündemi oluyor.",
+    "22 Nisan'da soruşturma başlıyor. 23 Nisan'da Interpol, Özer için kırmızı bülten çıkarıyor. Kırmızı bülten, dünyadaki polislere şu çağrı demek: Bu kişiyi görürseniz yakalayın.",
+    "Ama yakalanmıyor. Bir yıl boyunca."
+   ],
+   "plan": [
+    {
+     "g": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "harita",
+        "kutu": [
+         130,
+         110,
+         1660,
+         640
+        ],
+        "bolge": [
+         8,
+         33,
+         48,
+         49
+        ],
+        "vurgu": [
+         {
+          "ulke": "792",
+          "renk": [
+           255,
+           196,
+           46
+          ],
+          "bas": 0.1,
+          "etiket": "TÜRKİYE",
+          "yer": [
+           34,
+           39.3
+          ],
+          "boyut": 24
+         },
+         {
+          "ulke": "008",
+          "renk": [
+           226,
+           72,
+           61
+          ],
+          "bas": 2.6
+         }
+        ],
+        "rotalar": [
+         {
+          "a": [
+           28.97,
+           41.0
+          ],
+          "b": [
+           19.82,
+           41.33
+          ],
+          "bas": 2.6,
+          "sure": 2.0,
+          "etiket": "TİRAN",
+          "kavis": 0.22
+         }
+        ],
+        "bas": 0.0
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Yanında yaklaşık",
+     "g": "thodex_ozer_sag",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 2,
+        "son_ek": " MİLYAR $",
+        "on": "",
+        "x": 500,
+        "y": 190,
+        "boyut": 180,
+        "sayma": 1.8,
+        "bas": 0.3,
+        "giris": "fade",
+        "ondalik": 0
+       },
+       {
+        "n": "etiket",
+        "metin": "TAHMİN",
+        "x": 500,
+        "y": 390,
+        "b": 1.1,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.9,
+        "giris": "pop"
+       },
+       {
+        "n": "valiz",
+        "x": 500,
+        "y": 620,
+        "b": 0.75,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "22 Nisan'da",
+     "hv": [
+      "police",
+      "police lights"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 700,
+        "y": 400,
+        "b": 1.0,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "22",
+        "ay": "NİSAN"
+       },
+       {
+        "n": "ok",
+        "x": 850,
+        "y": 400,
+        "x2": 1030,
+        "y2": 400,
+        "bas": 1.0,
+        "kalinlik": 18
+       },
+       {
+        "n": "takvim",
+        "x": 1180,
+        "y": 400,
+        "b": 1.0,
+        "bas": 1.3,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "23",
+        "ay": "NİSAN"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Interpol",
+     "g": "thodex_ozer_sol",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kirmizi_bulten",
+        "x": 1420,
+        "y": 410,
+        "b": 1.3,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "dünyadaki polislere",
+     "hv": [
+      "world map",
+      "globe"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "dunya",
+        "x": 960,
+        "y": 380,
+        "b": 1.6,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "BU KİŞİYİ GÖRÜRSENİZ YAKALAYIN",
+        "x": 960,
+        "y": 690,
+        "boyut": 60,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Bir yıl boyunca",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "saat",
+        "x": 960,
+        "y": 380,
+        "b": 1.5,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "BİR YIL BOYUNCA",
+        "x": 960,
+        "y": 680,
+        "boyut": 110,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "clock",
+      "time passing"
+     ],
+     "yedek": "genel"
+    }
+   ]
+  },
+  {
+   "satirlar": [
+    "Eylül 2021'de Özer ve onunla birlikte çok sayıda kişi için gözaltı kararı veriliyor. Özer hariç hepsi yakalanıyor. Özer'in ise Arnavutluk'ta lüks bir tatil beldesinde kaldığı belirtiliyor.",
+    "Bu sırada binlerce kişi parasının ne olduğunu öğrenemeden bekliyor.",
+    "30 Ağustos 2022'de İçişleri Bakanlığı duyuruyor: Faruk Fatih Özer, Arnavutluk'un Vlorë şehrinde yakalandı. Bir yıl süren kaçış bitiyor. Özer Türkiye'ye getiriliyor ve dava başlıyor."
+   ],
+   "plan": [
+    {
+     "hv": [
+      "police arrest",
+      "handcuffs"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 960,
+        "y": 340,
+        "b": 1.3,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "2021",
+        "ay": "EYLÜL"
+       },
+       {
+        "n": "yazi",
+        "metin": "GÖZALTI KARARI",
+        "x": 960,
+        "y": 640,
+        "boyut": 100,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Özer hariç",
+     "g": "thodex_ozer_sag",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "ÖZER HARİÇ",
+        "x": 500,
+        "y": 340,
+        "b": 1.4,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "HEPSİ YAKALANDI",
+        "x": 500,
+        "y": 560,
+        "boyut": 64,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Arnavutluk'ta lüks",
+     "hv": [
+      "resort beach",
+      "luxury hotel"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "ARNAVUTLUK",
+        "x": 960,
+        "y": 360,
+        "b": 1.5,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "LÜKS BİR TATİL BELDESİ",
+        "x": 960,
+        "y": 600,
+        "boyut": 80,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Bu sırada",
+     "hv": [
+      "waiting people",
+      "waiting room"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kullanici_kalabalik",
+        "x": 620,
+        "y": 430,
+        "b": 1.5,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "soru",
+        "x": 1360,
+        "y": 430,
+        "b": 1.2,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "PARAM NEREDE?",
+        "x": 1340,
+        "y": 650,
+        "boyut": 64,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "30 Ağustos",
+     "g": "mahkeme_sag",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 500,
+        "y": 330,
+        "b": 1.3,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "30",
+        "ay": "AĞUSTOS 2022"
+       },
+       {
+        "n": "etiket",
+        "metin": "YAKALANDI",
+        "x": 500,
+        "y": 590,
+        "b": 1.4,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 0.8,
+        "giris": "pop"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Bir yıl süren",
+     "g": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "harita",
+        "kutu": [
+         130,
+         110,
+         1660,
+         640
+        ],
+        "bolge": [
+         16.5,
+         37.5,
+         24,
+         44
+        ],
+        "vurgu": [
+         {
+          "ulke": "008",
+          "renk": [
+           226,
+           72,
+           61
+          ],
+          "bas": 0.3,
+          "etiket": "VLORË",
+          "yer": [
+           19.45,
+           40.45
+          ],
+          "boyut": 28
+         }
+        ],
+        "rotalar": [],
+        "bas": 0.0
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "satirlar": [
+    "7 Eylül 2023'te karar geliyor. Özer ile kardeşleri Güven ve Serap Özer'in her birine 11 bin 196 yıl 10 ay 15 gün hapis cezası. Bu, bir insanın ömrünün yaklaşık 140 katı. Her biri için ayrıca 8 milyar 871 milyon lira para cezası. Üç kardeşin toplamı: 26 milyar 615 milyon lira. Mahkeme, pişmanlık göstermedikleri gerekçesiyle ceza indirimi de uygulamıyor.",
+    "Dosyadaki 16 sanık ise delil yetersizliği nedeniyle nitelikli dolandırıcılık suçundan beraat ediyor.",
+    "Kasım 2025'te Özer, Tekirdağ'daki cezaevinde ölü bulunuyor. Haberler olayı bu şekilde aktarıyor.",
+    "Peki Thodex, bu türden ilk olay mıydı? Hayır. Üç yıl önce, başka bir adam aynı kaçışı yapmıştı."
+   ],
+   "plan": [
+    {
+     "hv": [
+      "courtroom",
+      "judge gavel"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "tokmak",
+        "x": 960,
+        "y": 380,
+        "b": 1.6,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "7 EYLÜL 2023",
+        "x": 960,
+        "y": 650,
+        "b": 1.5,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.6,
+        "giris": "pop"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "11 bin",
+     "g": "mahkeme_sol",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 11196,
+        "son_ek": " YIL",
+        "on": "",
+        "x": 1420,
+        "y": 210,
+        "boyut": 160,
+        "sayma": 1.8,
+        "bas": 0.3,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "terazi",
+        "x": 1420,
+        "y": 560,
+        "b": 1.0,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Bu, bir insanın",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 600,
+        "y": 430,
+        "b": 1.2,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "sasirmis"
+       },
+       {
+        "n": "yazi",
+        "metin": "× 140",
+        "x": 1330,
+        "y": 400,
+        "boyut": 190,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "İNSAN ÖMRÜ",
+        "x": 1330,
+        "y": 580,
+        "boyut": 60,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "hourglass",
+      "clock"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "8 milyar",
+     "hv": [
+      "money",
+      "cash"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "para_yigini",
+        "x": 960,
+        "y": 380,
+        "b": 1.3,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "26,6 MİLYAR LİRA",
+        "x": 960,
+        "y": 660,
+        "boyut": 110,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Mahkeme, pişmanlık",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "CEZA İNDİRİMİ YOK",
+        "x": 960,
+        "y": 360,
+        "boyut": 130,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "carpi",
+        "x": 960,
+        "y": 600,
+        "b": 0.9,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "prison bars",
+      "handcuffs"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "Dosyadaki 16",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 16,
+        "son_ek": " SANIK",
+        "on": "",
+        "x": 960,
+        "y": 250,
+        "boyut": 190,
+        "sayma": 1.8,
+        "bas": 0.3,
+        "giris": "fade",
+        "ondalik": 0
+       },
+       {
+        "n": "tik",
+        "x": 960,
+        "y": 520,
+        "b": 0.9,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "DELİL YETERSİZLİĞİ",
+        "x": 960,
+        "y": 730,
+        "boyut": 52,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "courtroom",
+      "judge"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "Kasım 2025'te",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "KASIM 2025",
+        "x": 960,
+        "y": 360,
+        "boyut": 130,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "TEKİRDAĞ CEZAEVİ",
+        "x": 960,
+        "y": 540,
+        "boyut": 64,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         160,
+         170,
+         185
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "prison",
+      "fence"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "Peki Thodex",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "soru",
+        "x": 960,
+        "y": 390,
+        "b": 1.5,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "İLK MİYDİ?",
+        "x": 960,
+        "y": 680,
+        "boyut": 120,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "question mark",
+      "puzzle"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "Üç yıl önce",
+     "hv": [
+      "calendar pages",
+      "time passing"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 960,
+        "y": 400,
+        "b": 1.6,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "2018",
+        "ay": ""
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "Çiftlik Bank",
+   "etiket": "03 · ÇİFTLİK BANK",
+   "satirlar": [
+    "Yıl 2018. Çiftlik Bank adında bir sistem, binlerce kişiden para topluyor.",
+    "Başında Mehmet Aydın var. Herkes ona Tosuncuk diyor. Samimi, esprili, sıradan biri gibi görünüyor. Bu da insanlara güven veriyor.",
+    "Sistem, para yatıran insanlara gelir vaat ediyor. Para yatırıyorsun, getiri geliyor. Basit, anlaşılır, hızlı.",
+    "Sonra 2018'de ses kesiliyor.",
+    "Mehmet Aydın ülkeden çıkıyor. Haberlere göre yanında 511 milyon lira var. O günün kuruyla yaklaşık 134 milyon dolar. Gittiği yer: Güney Amerika.",
+    "İnsanlar soruyor: Paramı nasıl geri alacağım? Cevap yok.",
+    "Üç yıl geçiyor. Mehmet Aydın yurt dışında. Kardeşi Fatih Aydın da öyle. Birçok kişi artık umudu kesiyor.",
+    "Sonra, 2021 Temmuz'unda bir haber düşüyor: Brezilya, Mehmet Aydın'ı Türkiye'ye gönderiyor.",
+    "3 Temmuz 2021. İstanbul Havalimanı. Uçak iniyor. Ve polis, onu uçağın içinde gözaltına alıyor. Kardeşi Fatih ise aynı ay Uruguay'da yakalanıyor.",
+    "Dava yıllarca sürüyor. Yirmi sanık, beş ayrı dava. İddianamede 4 bin 582 mağdurun adı geçiyor.",
+    "Mahkemenin görevlendirdiği bilirkişi raporu ise 4 bin 414 şikâyetçinin toplam zararını yaklaşık 70,5 milyon lira olarak hesapladı. Rakamlar, kaynağa göre değişiyor.",
+    "Ve 3 Şubat 2025'te karar çıkıyor. Mehmet Aydın ve kardeşi Fatih Aydın'a, ayrı ayrı, 45 bin 376 yıl 6 ay hapis cezası. Kırk beş bin yıl. Bu, bir insan ömrünün yaklaşık 570 katı. Ceza verilmesi, kaybolan paranın otomatik olarak geri geldiği anlamına gelmiyor.",
+    "Ama asıl şaşırtıcı olan şu: Bu film aslında yeni değil. Bu oyunun ilk bölümü, 40 yıldan fazla önce oynanmış."
+   ],
+   "plan": [
+    {
+     "hv": [
+      "farm",
+      "cow field"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 960,
+        "y": 340,
+        "b": 1.4,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "2018",
+        "ay": ""
+       },
+       {
+        "n": "etiket",
+        "metin": "ÇİFTLİK BANK",
+        "x": 960,
+        "y": 630,
+        "b": 1.6,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.7,
+        "giris": "pop"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Başında Mehmet",
+     "g": "tarla_sag",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "TOSUNCUK",
+        "x": 500,
+        "y": 330,
+        "b": 1.5,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "SAMİMİ • ESPRİLİ • SIRADAN",
+        "x": 500,
+        "y": 540,
+        "boyut": 44,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Para yatırıyorsun",
+     "hv": [
+      "money",
+      "investment"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "para",
+        "x": 420,
+        "y": 400,
+        "b": 1.0,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 590,
+        "y": 400,
+        "x2": 780,
+        "y2": 400,
+        "bas": 0.6,
+        "kalinlik": 18
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 960,
+        "y": 400,
+        "b": 1.0,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 1140,
+        "y": 400,
+        "x2": 1320,
+        "y2": 400,
+        "bas": 1.3,
+        "kalinlik": 18
+       },
+       {
+        "n": "etiket",
+        "metin": "GETİRİ",
+        "x": 1560,
+        "y": 400,
+        "b": 1.1,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 1.6,
+        "giris": "pop"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Sonra 2018'de",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "telefon_hata",
+        "x": 960,
+        "y": 340,
+        "b": 1.2,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "SES KESİLİYOR",
+        "x": 960,
+        "y": 650,
+        "boyut": 100,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "smartphone",
+      "phone"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "Mehmet Aydın ülkeden",
+     "hv": [
+      "airport",
+      "airplane"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "ucak",
+        "x": 300,
+        "y": 400,
+        "b": 1.5,
+        "bas": 0.2,
+        "giris": "fade",
+        "x2": 1620,
+        "y2": 330,
+        "hsure": 3.0
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Haberlere göre",
+     "hv": [
+      "suitcase money",
+      "cash"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 511,
+        "son_ek": " MİLYON LİRA",
+        "on": "",
+        "x": 700,
+        "y": 260,
+        "boyut": 170,
+        "sayma": 1.8,
+        "bas": 0.3,
+        "giris": "fade",
+        "ondalik": 0
+       },
+       {
+        "n": "valiz",
+        "x": 1380,
+        "y": 450,
+        "b": 1.0,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "≈ 134 MİLYON $",
+        "x": 700,
+        "y": 520,
+        "b": 1.1,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 1.4,
+        "giris": "pop"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Gittiği yer",
+     "g": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "harita",
+        "kutu": [
+         130,
+         110,
+         1660,
+         640
+        ],
+        "bolge": [
+         -82,
+         -38,
+         48,
+         60
+        ],
+        "vurgu": [
+         {
+          "ulke": "792",
+          "renk": [
+           255,
+           196,
+           46
+          ],
+          "bas": 0.1,
+          "etiket": "TÜRKİYE",
+          "yer": [
+           34,
+           39.3
+          ],
+          "boyut": 24
+         },
+         {
+          "ulke": "076",
+          "renk": [
+           226,
+           72,
+           61
+          ],
+          "bas": 1.8
+         }
+        ],
+        "rotalar": [
+         {
+          "a": [
+           28.97,
+           41.0
+          ],
+          "b": [
+           -47.9,
+           -15.8
+          ],
+          "bas": 1.8,
+          "sure": 2.4,
+          "etiket": "BREZİLYA",
+          "kavis": 0.2,
+          "boyut": 28
+         }
+        ],
+        "bas": 0.0
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "İnsanlar soruyor",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "soru",
+        "x": 960,
+        "y": 380,
+        "b": 1.7,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "PARAM NEREDE?",
+        "x": 960,
+        "y": 690,
+        "boyut": 100,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "thinking man",
+      "question mark"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "Üç yıl geçiyor",
+     "hv": [
+      "calendar",
+      "time passing"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 600,
+        "y": 400,
+        "b": 1.2,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "2018",
+        "ay": ""
+       },
+       {
+        "n": "ok",
+        "x": 780,
+        "y": 400,
+        "x2": 1130,
+        "y2": 400,
+        "bas": 0.8,
+        "kalinlik": 18
+       },
+       {
+        "n": "takvim",
+        "x": 1320,
+        "y": 400,
+        "b": 1.2,
+        "bas": 1.3,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "2021",
+        "ay": ""
+       },
+       {
+        "n": "yazi",
+        "metin": "ÜÇ YIL",
+        "x": 960,
+        "y": 680,
+        "boyut": 100,
+        "bas": 1.8,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Brezilya, Mehmet",
+     "g": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "harita",
+        "kutu": [
+         130,
+         110,
+         1660,
+         640
+        ],
+        "bolge": [
+         -82,
+         -38,
+         48,
+         60
+        ],
+        "vurgu": [
+         {
+          "ulke": "792",
+          "renk": [
+           255,
+           196,
+           46
+          ],
+          "bas": 0.1,
+          "etiket": "TÜRKİYE",
+          "yer": [
+           34,
+           39.3
+          ],
+          "boyut": 24
+         },
+         {
+          "ulke": "076",
+          "renk": [
+           226,
+           72,
+           61
+          ],
+          "bas": 0.1
+         }
+        ],
+        "rotalar": [
+         {
+          "a": [
+           -47.9,
+           -15.8
+          ],
+          "b": [
+           28.97,
+           41.0
+          ],
+          "bas": 0.8,
+          "sure": 2.4,
+          "etiket": "SINIR DIŞI",
+          "kavis": 0.2,
+          "renk": [
+           255,
+           196,
+           46
+          ],
+          "boyut": 28
+         }
+        ],
+        "bas": 0.0
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "3 Temmuz",
+     "g": "gozalti_sag",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 500,
+        "y": 330,
+        "b": 1.3,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "3",
+        "ay": "TEMMUZ 2021"
+       },
+       {
+        "n": "etiket",
+        "metin": "İSTANBUL HAVALİMANI",
+        "x": 500,
+        "y": 590,
+        "b": 1.0,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 0.8,
+        "giris": "pop"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Fatih ise",
+     "g": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "harita",
+        "kutu": [
+         130,
+         110,
+         1660,
+         640
+        ],
+        "bolge": [
+         -76,
+         -46,
+         -28,
+         -4
+        ],
+        "vurgu": [
+         {
+          "ulke": "858",
+          "renk": [
+           226,
+           72,
+           61
+          ],
+          "bas": 0.2,
+          "etiket": "URUGUAY",
+          "yer": [
+           -56,
+           -32.8
+          ],
+          "boyut": 28
+         }
+        ],
+        "rotalar": [],
+        "bas": 0.0
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Dava yıllarca",
+     "hv": [
+      "courtroom",
+      "court"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 4582,
+        "son_ek": " MAĞDUR",
+        "on": "",
+        "x": 960,
+        "y": 240,
+        "boyut": 170,
+        "sayma": 1.8,
+        "bas": 0.3,
+        "giris": "fade",
+        "ondalik": 0
+       },
+       {
+        "n": "etiket",
+        "metin": "İDDİANAMEDE",
+        "x": 960,
+        "y": 480,
+        "b": 1.2,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.9,
+        "giris": "pop"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Mahkemenin görevlendirdiği",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 4414,
+        "son_ek": " ŞİKÂYETÇİ",
+        "on": "",
+        "x": 960,
+        "y": 230,
+        "boyut": 150,
+        "sayma": 1.8,
+        "bas": 0.3,
+        "giris": "fade",
+        "ondalik": 0
+       },
+       {
+        "n": "yazi",
+        "metin": "ZARAR: 70,5 MİLYON LİRA",
+        "x": 960,
+        "y": 440,
+        "boyut": 76,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "RAKAMLAR KAYNAĞA GÖRE DEĞİŞİYOR",
+        "x": 960,
+        "y": 590,
+        "boyut": 48,
+        "bas": 2.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "documents",
+      "paperwork"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "Ve 3 Şubat",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "tokmak",
+        "x": 960,
+        "y": 380,
+        "b": 1.6,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "3 ŞUBAT 2025",
+        "x": 960,
+        "y": 650,
+        "b": 1.5,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.6,
+        "giris": "pop"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "gavel",
+      "court"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "Mehmet Aydın ve kardeşi",
+     "hv": [
+      "prison",
+      "iron bars"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 45376,
+        "son_ek": " YIL",
+        "on": "",
+        "x": 960,
+        "y": 240,
+        "boyut": 190,
+        "sayma": 1.8,
+        "bas": 0.3,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "terazi",
+        "x": 960,
+        "y": 540,
+        "b": 0.95,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Kırk beş bin",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "İNSAN ÖMRÜNÜN",
+        "x": 960,
+        "y": 300,
+        "boyut": 70,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "× 570",
+        "x": 960,
+        "y": 500,
+        "boyut": 210,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "hourglass",
+      "time lapse"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "Ceza verilmesi",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "bos_kasa",
+        "x": 960,
+        "y": 400,
+        "b": 1.4,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "CEZA ≠ PARA İADESİ",
+        "x": 960,
+        "y": 690,
+        "boyut": 96,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "empty wallet",
+      "coins"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "Ama asıl",
+     "hv": [
+      "old film",
+      "film reel"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 960,
+        "y": 380,
+        "b": 1.5,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "1982",
+        "ay": ""
+       },
+       {
+        "n": "yazi",
+        "metin": "OYUNUN İLK BÖLÜMÜ",
+        "x": 960,
+        "y": 670,
+        "boyut": 90,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "Banker Kastelli",
+   "etiket": "04 · BANKER KASTELLİ",
+   "satirlar": [
+    "Yıl 1980. Türkiye ekonomik olarak zor bir dönemden geçiyor. İnsanlar birikimlerini nereye emanet edeceklerini arıyor.",
+    "İşte bu boşlukta bir isim ortaya çıkıyor: Cevher Özden.",
+    "Özden yeni biri değil. Otuz yıldır borsada, borç senedi alım satımı yapıyor. Piyasayı tanıyor, insanları tanıyor. 1980'de kendi şirketini kuruyor: Banker Kastelli.",
+    "Şirket, on bankanın aracısı gibi çalışıyor. İnsanlardan para topluyor, bu parayı bankalara yönlendiriyor.",
+    "İnsanlar ona koşuyor. Çünkü bankaların aracısı olan bu isim güvenilir görünüyor.",
+    "Aynı yılın sonunda, yaklaşık 550 bin kişi parasını ona emanet etmiş durumda. Toplam: yaklaşık 2,5 milyar dolar.",
+    "Bunu bir düşün. 550 bin kişi. Hepsi parasını aynı adama emanet etmiş.",
+    "Ama bu paranın bir bölümünü Özden, kendi yatırım işlerinde kullanıyor.",
+    "Sonra 1982'nin yazı geliyor. Merkez Bankası yeni denetim önlemleri getiriyor. Piyasada sular değişiyor.",
+    "Ve bir gün, Cevher Özden ortadan kayboluyor. Gittiği yer: İsviçre.",
+    "Haber yayılınca Türkiye sarsılıyor. Çünkü bu sadece bir kaçış değil.",
+    "Dönemin ekonomiden sorumlu başbakan yardımcısı Turgut Özal, olayın ardından görevden ayrılıyor.",
+    "Tek bir bankerin kaçışı, hükümete kadar uzanıyor."
+   ],
+   "plan": [
+    {
+     "hv": [
+      "old city",
+      "vintage street"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 960,
+        "y": 360,
+        "b": 1.5,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "1980",
+        "ay": ""
+       },
+       {
+        "n": "yazi",
+        "metin": "EKONOMİ ZOR DÖNEMDE",
+        "x": 960,
+        "y": 650,
+        "boyut": 70,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Cevher Özden",
+     "g": "ozden_sol",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "CEVHER ÖZDEN",
+        "x": 1420,
+        "y": 330,
+        "boyut": 90,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "buyutec",
+        "x": 1420,
+        "y": 580,
+        "b": 1.0,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Otuz yıldır",
+     "hv": [
+      "stock exchange",
+      "trading floor"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 30,
+        "son_ek": " YIL",
+        "on": "",
+        "x": 960,
+        "y": 250,
+        "boyut": 200,
+        "sayma": 1.8,
+        "bas": 0.3,
+        "giris": "fade",
+        "ondalik": 0
+       },
+       {
+        "n": "yazi",
+        "metin": "BORSADA",
+        "x": 960,
+        "y": 480,
+        "boyut": 100,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Banker Kastelli",
+     "g": "reklam_sag",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "banka",
+        "x": 500,
+        "y": 360,
+        "b": 1.3,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "BANKER KASTELLİ",
+        "x": 500,
+        "y": 620,
+        "b": 1.1,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 0.7,
+        "giris": "pop"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Şirket, on bankanın",
+     "hv": [
+      "bank building",
+      "bank"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 10,
+        "son_ek": " BANKA",
+        "on": "",
+        "x": 960,
+        "y": 230,
+        "boyut": 190,
+        "sayma": 1.8,
+        "bas": 0.3,
+        "giris": "fade",
+        "ondalik": 0
+       },
+       {
+        "n": "banka",
+        "x": 960,
+        "y": 560,
+        "b": 0.95,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "İnsanlar ona",
+     "hv": [
+      "crowd",
+      "people walking city"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kullanici_kalabalik",
+        "x": 960,
+        "y": 430,
+        "b": 1.7,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Aynı yılın",
+     "hv": [
+      "money",
+      "banknotes"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 550000,
+        "son_ek": " KİŞİ",
+        "on": "",
+        "x": 960,
+        "y": 340,
+        "boyut": 190,
+        "sayma": 1.8,
+        "bas": 0.3,
+        "giris": "fade",
+        "ondalik": 0
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Toplam",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "2,5 MİLYAR $",
+        "x": 960,
+        "y": 330,
+        "boyut": 190,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "para_yigini",
+        "x": 960,
+        "y": 590,
+        "b": 1.0,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "money",
+      "dollar bills"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "Bunu bir düşün",
+     "g": "ozden_sag",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "550 BİN KİŞİ",
+        "x": 500,
+        "y": 330,
+        "boyut": 84,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "AYNI ADAMA EMANET",
+        "x": 500,
+        "y": 490,
+        "boyut": 52,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Ama bu paranın",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "uyari",
+        "x": 960,
+        "y": 380,
+        "b": 1.4,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "BİR BÖLÜMÜ KENDİ İŞLERİNDE",
+        "x": 960,
+        "y": 670,
+        "boyut": 64,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "warning",
+      "alert"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "Sonra 1982'nin",
+     "g": "gazete_sol",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 1420,
+        "y": 330,
+        "b": 1.2,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "1982",
+        "ay": "YAZ"
+       },
+       {
+        "n": "yazi",
+        "metin": "MERKEZ BANKASI",
+        "x": 1420,
+        "y": 560,
+        "boyut": 60,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "YENİ DENETİM",
+        "x": 1420,
+        "y": 650,
+        "boyut": 60,
+        "bas": 1.1,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Ve bir gün",
+     "g": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "harita",
+        "kutu": [
+         130,
+         110,
+         1660,
+         640
+        ],
+        "bolge": [
+         -2,
+         35,
+         44,
+         52
+        ],
+        "vurgu": [
+         {
+          "ulke": "792",
+          "renk": [
+           255,
+           196,
+           46
+          ],
+          "bas": 0.1,
+          "etiket": "TÜRKİYE",
+          "yer": [
+           34,
+           39.3
+          ],
+          "boyut": 24
+         },
+         {
+          "ulke": "756",
+          "renk": [
+           226,
+           72,
+           61
+          ],
+          "bas": 1.8
+         }
+        ],
+        "rotalar": [
+         {
+          "a": [
+           28.97,
+           41.0
+          ],
+          "b": [
+           8.54,
+           47.38
+          ],
+          "bas": 1.8,
+          "sure": 2.0,
+          "etiket": "İSVİÇRE",
+          "kavis": 0.2,
+          "boyut": 28
+         }
+        ],
+        "bas": 0.0
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Haber yayılınca",
+     "g": "gazete_sag",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "23 HAZİRAN 1982",
+        "x": 500,
+        "y": 330,
+        "b": 1.1,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "KASTELLİ KAÇTI!",
+        "x": 500,
+        "y": 560,
+        "boyut": 64,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Dönemin ekonomiden",
+     "g": "ozal_sol",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "TURGUT ÖZAL",
+        "x": 1420,
+        "y": 330,
+        "boyut": 90,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "GÖREVDEN AYRILDI",
+        "x": 1420,
+        "y": 480,
+        "boyut": 56,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Tek bir bankerin",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "banka",
+        "x": 560,
+        "y": 420,
+        "b": 1.2,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 760,
+        "y": 420,
+        "x2": 1130,
+        "y2": 420,
+        "bas": 0.8,
+        "kalinlik": 18
+       },
+       {
+        "n": "bayrak",
+        "x": 1340,
+        "y": 420,
+        "b": 1.2,
+        "bas": 1.3,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "government building",
+      "parliament"
+     ],
+     "yedek": "genel"
+    }
+   ]
+  },
+  {
+   "bolum": "Ortak şifre",
+   "etiket": "05 · ORTAK ŞİFRE",
+   "satirlar": [
+    "Şimdi üç hikâyeyi yan yana koy.",
+    "Kastelli, bankaların aracısı olarak geldi. Kurumsal bir görüntüsü vardı. Çiftlik Bank, samimi bir yüzle geldi: Tosuncuk, herkesin yanındaki biri gibiydi. Thodex ise genç, modern ve teknolojik görünüyordu.",
+    "Üç farklı yüz, üç farklı çağ. Ama her seferinde insanlar aynı şeye inandı: güven.",
+    "Dikkat et: Üçünde de her şey düzgün görünüyordu: kampanya, kâr, büyüyen bir kalabalık.",
+    "1982. 2018. 2021.",
+    "Yıllar farklı. Teknoloji farklı. İnsanlar farklı. Ama bir şey hiç değişmiyor.",
+    "Her seferinde, para topluyorlar. Para, kişinin kendi elinde değil, başkasının kasasında duruyor. Her seferinde, çok sayıda insan aynı şeyi düşünüyor: Bu kadar kişi katılmışsa güvenilirdir.",
+    "Ve her seferinde, bir gün, kasanın sahibi ortadan kayboluyor.",
+    "İşte ortak şifre bu. Hata da burada: paran başkasının elindeyse, o kişi kaçtığında senin yapabileceğin hiçbir şey kalmaz.",
+    "Bu yüzden kripto dünyasında bir söz var: Anahtarlar sende değilse, paran da senin değil.",
+    "Bu yüzden tek bir soru yeter: Bu para şu an kimin kontrolünde?",
+    "1982'de 550 bin kişi bunu bilmiyordu. 2018'de binlerce kişi bilmiyordu. 2021'de yüz binlerce kişi bilmiyordu.",
+    "Peki sen biliyor muydun?",
+    "Sence bir sonraki hikâye ne zaman, hangi isimle gelecek?"
+   ],
+   "plan": [
+    {
+     "g": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "harita",
+        "kutu": [
+         130,
+         110,
+         1660,
+         640
+        ],
+        "bolge": [
+         -62,
+         -24,
+         52,
+         58
+        ],
+        "vurgu": [
+         {
+          "ulke": "792",
+          "renk": [
+           255,
+           196,
+           46
+          ],
+          "bas": 0.1,
+          "etiket": "TÜRKİYE",
+          "yer": [
+           34,
+           39.3
+          ],
+          "boyut": 24
+         },
+         {
+          "ulke": "756",
+          "renk": [
+           226,
+           72,
+           61
+          ],
+          "bas": 1.0
+         },
+         {
+          "ulke": "076",
+          "renk": [
+           226,
+           72,
+           61
+          ],
+          "bas": 2.0
+         },
+         {
+          "ulke": "008",
+          "renk": [
+           226,
+           72,
+           61
+          ],
+          "bas": 3.0
+         }
+        ],
+        "rotalar": [
+         {
+          "a": [
+           28.97,
+           41.0
+          ],
+          "b": [
+           8.2,
+           46.8
+          ],
+          "bas": 1.0,
+          "sure": 1.4,
+          "etiket": "İSVİÇRE",
+          "kavis": 0.2,
+          "boyut": 26
+         },
+         {
+          "a": [
+           28.97,
+           41.0
+          ],
+          "b": [
+           -47.9,
+           -15.8
+          ],
+          "bas": 2.0,
+          "sure": 2.0,
+          "etiket": "BREZİLYA",
+          "kavis": 0.25,
+          "boyut": 26
+         },
+         {
+          "a": [
+           28.97,
+           41.0
+          ],
+          "b": [
+           19.8,
+           41.3
+          ],
+          "bas": 3.0,
+          "sure": 1.2,
+          "etiket": "ARNAVUTLUK",
+          "kavis": 0.3,
+          "boyut": 26
+         }
+        ],
+        "bas": 0.0
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Kastelli, bankaların",
+     "g": "reklam_sag",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "banka",
+        "x": 500,
+        "y": 360,
+        "b": 1.2,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "KURUMSAL GÖRÜNÜM",
+        "x": 500,
+        "y": 600,
+        "b": 1.0,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.8,
+        "giris": "pop"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Çiftlik Bank, samimi",
+     "g": "tarla_sol",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "SAMİMİ YÜZ",
+        "x": 1420,
+        "y": 340,
+        "b": 1.4,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "\"HERKESİN YANINDAKİ BİRİ\"",
+        "x": 1420,
+        "y": 560,
+        "boyut": 44,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Thodex ise genç",
+     "g": "ofis_sag",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "GENÇ • MODERN",
+        "x": 500,
+        "y": 340,
+        "b": 1.3,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "laptop",
+        "x": 500,
+        "y": 590,
+        "b": 0.85,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Üç farklı yüz",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kalkan",
+        "x": 560,
+        "y": 400,
+        "b": 1.3,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "GÜVEN",
+        "x": 1340,
+        "y": 400,
+        "boyut": 170,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "handshake",
+      "business meeting"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "Dikkat et",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "HER ŞEY DÜZGÜN GÖRÜNÜYORDU",
+        "x": 960,
+        "y": 320,
+        "boyut": 70,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "KAMPANYA • KÂR • KALABALIK",
+        "x": 960,
+        "y": 490,
+        "boyut": 64,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "city lights",
+      "office building"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "1982. 2018.",
+     "hv": [
+      "time lapse city",
+      "city night"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "zaman",
+        "x": 960,
+        "y": 400,
+        "gen": 1300,
+        "olaylar": [
+         {
+          "t": "1982",
+          "m": "BANKER KASTELLİ",
+          "bas": 0.3
+         },
+         {
+          "t": "2018",
+          "m": "ÇİFTLİK BANK",
+          "bas": 0.9,
+          "renk": [
+           226,
+           72,
+           61
+          ]
+         },
+         {
+          "t": "2021",
+          "m": "THODEX",
+          "bas": 1.5,
+          "renk": [
+           96,
+           140,
+           230
+          ]
+         }
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Yıllar farklı",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "YILLAR FARKLI",
+        "x": 960,
+        "y": 230,
+        "boyut": 96,
+        "bas": 0.2,
+        "giris": "fade"
+       },
+       {
+        "n": "yazi",
+        "metin": "TEKNOLOJİ FARKLI",
+        "x": 960,
+        "y": 370,
+        "boyut": 96,
+        "bas": 1.0,
+        "giris": "fade"
+       },
+       {
+        "n": "yazi",
+        "metin": "İNSANLAR FARKLI",
+        "x": 960,
+        "y": 510,
+        "boyut": 96,
+        "bas": 1.8,
+        "giris": "fade"
+       },
+       {
+        "n": "yazi",
+        "metin": "AMA BİR ŞEY DEĞİŞMİYOR",
+        "x": 960,
+        "y": 660,
+        "boyut": 76,
+        "bas": 2.8,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "calendar",
+      "time lapse"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "para topluyorlar",
+     "hv": [
+      "money",
+      "cash"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "para_yigini",
+        "x": 560,
+        "y": 410,
+        "b": 1.1,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 760,
+        "y": 410,
+        "x2": 1130,
+        "y2": 410,
+        "bas": 0.6,
+        "kalinlik": 18
+       },
+       {
+        "n": "kasa",
+        "x": 1360,
+        "y": 410,
+        "b": 1.1,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "BAŞKASININ KASASINDA",
+        "x": 960,
+        "y": 690,
+        "boyut": 64,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Bu kadar kişi",
+     "hv": [
+      "crowd",
+      "people walking"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kullanici_kalabalik",
+        "x": 560,
+        "y": 420,
+        "b": 1.4,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "GÜVENİLİRDİR",
+        "x": 1370,
+        "y": 380,
+        "boyut": 84,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "tik",
+        "x": 1370,
+        "y": 560,
+        "b": 0.8,
+        "bas": 1.3,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "kasanın sahibi",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "bos_kasa",
+        "x": 960,
+        "y": 400,
+        "b": 1.5,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ORTADAN KAYBOLUYOR",
+        "x": 960,
+        "y": 700,
+        "boyut": 80,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "safe",
+      "vault"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "İşte ortak şifre",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kilit",
+        "x": 960,
+        "y": 370,
+        "b": 1.5,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ORTAK ŞİFRE",
+        "x": 960,
+        "y": 660,
+        "boyut": 130,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "padlock",
+      "lock"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "paran başkasının",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "PARAN BAŞKASININ ELİNDEYSE",
+        "x": 960,
+        "y": 300,
+        "boyut": 84,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "YAPACAĞIN BİR ŞEY KALMAZ",
+        "x": 960,
+        "y": 470,
+        "boyut": 84,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "keys",
+      "padlock"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "Anahtarlar sende",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "ANAHTARLAR SENDE DEĞİLSE",
+        "x": 960,
+        "y": 300,
+        "boyut": 84,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "PARAN DA SENİN DEĞİL",
+        "x": 960,
+        "y": 480,
+        "boyut": 100,
+        "bas": 1.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "keys",
+      "lock"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "Bu yüzden tek",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "BU PARA ŞU AN",
+        "x": 960,
+        "y": 300,
+        "boyut": 100,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "KİMİN KONTROLÜNDE?",
+        "x": 960,
+        "y": 470,
+        "boyut": 110,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "question mark",
+      "thinking"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "1982'de 550",
+     "hv": [
+      "time lapse",
+      "city"
+     ],
+     "yedek": "genel",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "zaman",
+        "x": 960,
+        "y": 400,
+        "gen": 1300,
+        "olaylar": [
+         {
+          "t": "1982",
+          "m": "550 BİN KİŞİ",
+          "bas": 0.3
+         },
+         {
+          "t": "2018",
+          "m": "BİNLERCE KİŞİ",
+          "bas": 1.4,
+          "renk": [
+           226,
+           72,
+           61
+          ]
+         },
+         {
+          "t": "2021",
+          "m": "YÜZ BİNLERCE KİŞİ",
+          "bas": 2.5,
+          "renk": [
+           96,
+           140,
+           230
+          ]
+         }
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     }
+    },
+    {
+     "an": "Peki sen",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "soru",
+        "x": 960,
+        "y": 390,
+        "b": 1.7,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "SEN BİLİYOR MUYDUN?",
+        "x": 960,
+        "y": 690,
+        "boyut": 100,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "question mark",
+      "thinking man"
+     ],
+     "yedek": "genel"
+    },
+    {
+     "an": "Sence bir sonraki",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "SIRADAKİ KİM?",
+        "x": 960,
+        "y": 420,
+        "boyut": 170,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.03
+      ]
+     },
+     "hv": [
+      "city night",
+      "mystery"
+     ],
+     "yedek": "genel"
+    }
+   ]
+  }
+ ],
+ "yorum": "Sence bu kadar insan kanabilir miydi, yoksa uyarı işaretleri baştan beri ortada mıydı?",
+ "kapak": "kapak_aday/uzun_3kacis_kapak.jpg"
+}

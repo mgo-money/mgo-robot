@@ -699,7 +699,7 @@ def planla_gorseller(plan, cizelge, sahte, hv_kayit):
             else:
                 mesaj(f"   klip bulunamadi {sh['hv']}, yedek gorsel kullaniliyor")
         ad = sh.get("g") or sh.get("yedek")
-        if sh.get("cizim"):
+        if sh.get("cizim") and not (sh.get("g") or sh.get("hv")):
             c["foto"] = None
             continue
         if c["klip"] is None:
@@ -796,18 +796,31 @@ def render(plan, kelimeler, cizelge, ses, toplam, sahne_baslari, cikis_mp4, bas_
         c = cizelge[i]
         p = E.sinir((t - c["bas"]) / max(0.5, c["bit"] + CROSS - c["bas"]))
         sh = c["spec"]
+        cz = sh.get("cizim")
         if c["klip"]:
             if i not in okuyucular:
                 okuyucular[i] = KlipOkuyucu(c["klip"], c["bit"] - c["bas"] + CROSS + 1)
             fr = okuyucular[i].sonraki()
-            return fr if fr is not None else Image.new("RGB", (W, H), (8, 12, 26))
-        if sh.get("cizim"):
+            fr = fr if fr is not None else Image.new("RGB", (W, H), (8, 12, 26))
+        elif cz and not c["foto"]:
             import cizim_lib as _CL
             tl = max(0.0, t - c["bas"])
-            return _CL.cizim_kare_yatay(sh["cizim"], tl, c["bit"] + CROSS - c["bas"])
-        if i not in acik:
-            acik[i] = Gorsel(c["foto"])
-        return acik[i].kare(p, sh.get("h", "zi"), tuple(sh.get("odak", (0.5, 0.5))))
+            return _CL.cizim_kare_yatay(cz, tl, c["bit"] + CROSS - c["bas"])
+        else:
+            if i not in acik:
+                acik[i] = Gorsel(c["foto"])
+            fr = acik[i].kare(p, sh.get("h", "zi"), tuple(sh.get("odak", (0.5, 0.5))))
+        if cz:                      # fotograf / klip ustune hareketli cizim bindir
+            import cizim_lib as _CL
+            tl = max(0.0, t - c["bas"])
+            kr = float(sh.get("karart", 0.14))
+            if kr > 0:
+                fr = Image.blend(fr, Image.new("RGB", (W, H), (0, 0, 0)), kr)
+            lay = _CL.cizim_katman_yatay(cz, tl, c["bit"] + CROSS - c["bas"])
+            fr = fr.convert("RGBA")
+            fr.alpha_composite(lay)
+            fr = fr.convert("RGB")
+        return fr
 
     kanal_hex = "0x091126"
     ses_f = ("[1:a]aformat=sample_rates=44100:channel_layouts=stereo,loudnorm=I=-16.5:TP=-2:LRA=7,aresample=44100,"
@@ -961,8 +974,8 @@ def ana():
     for u in uyarilar:
         mesaj("UYARI: " + u)
     # abone animasyonlari: ilk ~1 dk sonrasi + sondaki cumle
-    ab = [60.0]
-    son_ab = an_bul(kelimeler, plan.get("abone_ifadesi", "MGO Finans’a abone"), 0.0)
+    ab = [60.0] if plan.get("abone", True) else []
+    son_ab = an_bul(kelimeler, plan.get("abone_ifadesi", "MGO Finans’a abone"), 0.0) if plan.get("abone", True) else None
     if son_ab:
         ab.append(son_ab)
     plan["abone_zamanlari"] = ab

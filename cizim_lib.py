@@ -964,3 +964,28 @@ def cizim_kare_yatay(spec, t, sure):
     kare = _arka_yatay().copy()
     kare.alpha_composite(kucuk)
     return kare.convert("RGB")
+
+
+def cizim_katman_yatay(spec, t, sure):
+    """1920x1080 RGBA SAYDAM katman: fotograf/klip uzerine bindirilecek cizimler (arka plan yok, yumusak golge var)."""
+    ogeler = list(spec.get("ogeler", []))
+    k = spec.get("kamera", [1.0, 1.04])
+    zoom = k[0] + (k[1] - k[0]) * yumusak(t / max(sure, 0.5))
+    s = Sahne(zoom, YW, YH, YK, YW / 2, 430)
+    for e in ogeler:
+        try:
+            eleman_ciz(s, e, t)
+        except Exception as ex:
+            if not getattr(cizim_katman_yatay, "_uyar", False):
+                print(f"   UYARI: cizim ogesi cizilemedi ({e.get('n')}): {str(ex)[:80]}", flush=True)
+                cizim_katman_yatay._uyar = True
+    kucuk = s.im.resize((YW, YH), Image.LANCZOS)
+    kare = Image.new("RGBA", (YW, YH), (0, 0, 0, 0))
+    yari = kucuk.resize((YW // 2, YH // 2), Image.BILINEAR)
+    golge = Image.new("RGBA", yari.size, (0, 0, 0, 0))
+    golge.putalpha(yari.getchannel("A").point(lambda v: int(v * 0.6)))
+    golge = golge.filter(ImageFilter.GaussianBlur(7)).resize((YW, YH), Image.BILINEAR)
+    kare.alpha_composite(golge, (0, 5))
+    kare.alpha_composite(kucuk)
+    return kare
+

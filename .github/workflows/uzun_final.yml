@@ -7,8 +7,13 @@ on:
         description: "plan dosyasi"
         required: true
         default: "uzun_zengin.json"
+      yayin:
+        description: "bos degil ise: hazir olunca YouTube'a ozel+planli yukler (ISO, orn 2026-11-22T18:30:00+03:00)"
+        required: false
+        default: ""
 permissions:
   contents: write
+  actions: write
 concurrency: uzun-test
 jobs:
   final:
@@ -48,7 +53,8 @@ jobs:
           set -e
           ID=$(python -c "import json;print(json.load(open('${{ github.event.inputs.plan }}'))['id'])")
           C=efekt_testi/cikti
-          python uzun_kapak.py $C/uzun_${ID}_kapak.jpg
+          KP=$(python -c "import json;print(json.load(open('${{ github.event.inputs.plan }}')).get('kapak',''))")
+          if [ -n "$KP" ] && [ -f "$KP" ]; then cp "$KP" $C/uzun_${ID}_kapak.jpg; else python uzun_kapak.py $C/uzun_${ID}_kapak.jpg; fi
           FF=$(python -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())")
           $FF -y -loglevel error -i $C/uzun_${ID}.mp4 -vf scale=1280:720 -c:v libx264 -preset veryfast -crf 29 -c:a aac -b:a 96k -movflags +faststart $C/uzun_${ID}_tg.mp4
           ls -la $C
@@ -61,6 +67,8 @@ jobs:
           PY
           gh release delete uzun-$ID --yes --cleanup-tag 2>/dev/null || true
           gh release create uzun-$ID --title "uzun $ID" --notes "otomatik" $C/uzun_${ID}.mp4 $C/uzun_${ID}_kapak.jpg $C/uzun_${ID}_youtube.json
+          Y="${{ github.event.inputs.yayin }}"
+          if [ -n "$Y" ]; then gh api -X POST repos/${GITHUB_REPOSITORY}/actions/workflows/uzun_yayin.yml/dispatches -f ref=main -f "inputs[id]=$ID" -f "inputs[yayin]=$Y"; fi
       - name: Kontrol kareleri (efekt-test)
         if: success()
         env:
