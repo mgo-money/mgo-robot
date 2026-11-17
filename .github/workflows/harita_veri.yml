@@ -1,0 +1,28 @@
+name: Harita verisi
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: harita-veri
+jobs:
+  veri:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Veri uret
+        run: |
+          mkdir -p /tmp/h && cd /tmp/h && npm init -y >/dev/null && npm i world-atlas@2 topojson-client@3 --silent
+          cp $GITHUB_WORKSPACE/tools/harita_veri.js /tmp/h/ && NODE_PATH=/tmp/h/node_modules node harita_veri.js
+          cp /tmp/h/harita_veri.json $GITHUB_WORKSPACE/harita_veri.json
+      - name: Kaydet
+        run: |
+          git config user.name "MGO Robot"
+          git config user.email "robot@users.noreply.github.com"
+          git add harita_veri.json
+          git diff --cached --quiet || (git commit -m "harita verisi" && git pull --rebase -X theirs && git push)
