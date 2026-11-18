@@ -7901,5 +7901,509 @@
         ]
       }
     ]
+  },
+  {
+    "id": "adim",
+    "kanal": "finans",
+    "format": "v2",
+    "muzik": "merak",
+    "yapildi": false,
+    "baslik": "Hayatınızı Değiştirecek 3 Temel Finansal Adım #shorts",
+    "aciklama": "Hayatını değiştirecek 3 finansal adım ve doğru sırası: önce borçları faiz oranına göre kapatmak (çığ yöntemi), sonra acil durum fonu, sonra birikimi çalıştırmak. Genel bilgidir; kişisel durumun için kendi araştırmanı yap.",
+    "etiketler": [
+      "finansal adımlar",
+      "borç",
+      "acil durum fonu",
+      "birikim",
+      "çığ yöntemi"
+    ],
+    "kaynaklar": [],
+    "kapak": {
+      "satirlar": [
+        "HAYATINIZI DEĞİŞTİRECEK",
+        "3 TEMEL",
+        "FİNANSAL ADIM"
+      ],
+      "foto": {
+        "pb": [
+          "credit card",
+          "money",
+          "coins"
+        ]
+      },
+      "karisim": 0.0,
+      "yazi_merkez": 1010,
+      "karartma": 55
+    },
+    "sahneler": [
+      {
+        "konusma": "Hayatını değiştirecek üç finansal adım var, sırası çok önemli.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "sayi",
+              "bas_deger": 0,
+              "bit": 3,
+              "sayma": 1.2,
+              "son_ek": " ADIM",
+              "x": 540,
+              "y": 520,
+              "boyut": 170,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.4,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "SIRASI ÇOK ÖNEMLİ",
+              "x": 540,
+              "y": 900,
+              "boyut": 84,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 2.2,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "money",
+          "coins",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "Çoğu kişi önce yatırıma koşuyor. Oysa kredi kartı borcun varken yatırımın getirisi çoğu zaman faizin gerisinde kalır.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "kart",
+              "x": 300,
+              "y": 430,
+              "b": 1.0,
+              "bas": 0.3,
+              "giris": "sol",
+              "dongu": "sarsinti"
+            },
+            {
+              "n": "grafik_yukari",
+              "x": 790,
+              "y": 430,
+              "b": 0.9,
+              "bas": 1.6,
+              "giris": "sag",
+              "dongu": "bob"
+            },
+            {
+              "n": "yazi",
+              "metin": "BORÇ VARKEN YATIRIM?",
+              "x": 540,
+              "y": 900,
+              "boyut": 80,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 3.0,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "credit card",
+          "bank",
+          "money"
+        ]
+      },
+      {
+        "konusma": "İlk adım borç. Hepsini faiz oranına göre sırala, en pahalıdan başla. Buna çığ yöntemi deniyor.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "kart",
+              "x": 300,
+              "y": 420,
+              "b": 0.9,
+              "bas": 0.3,
+              "giris": "sol",
+              "dongu": "bob"
+            },
+            {
+              "n": "ok",
+              "x": 470,
+              "y": 430,
+              "x2": 610,
+              "y2": 430,
+              "bas": 1.2,
+              "sure": 0.5,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "kalinlik": 14
+            },
+            {
+              "n": "tik",
+              "x": 790,
+              "y": 430,
+              "b": 0.9,
+              "bas": 2.0,
+              "giris": "pop",
+              "dongu": "pulse"
+            },
+            {
+              "n": "yazi",
+              "metin": "1. ADIM: BORÇ",
+              "x": 540,
+              "y": 880,
+              "boyut": 92,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.6,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "ÇIĞ YÖNTEMİ",
+              "x": 540,
+              "y": 975,
+              "boyut": 70,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 3.4,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "credit card",
+          "calculator",
+          "bank"
+        ]
+      },
+      {
+        "konusma": "İkinci adım acil durum fonu. Diyelim ki yarın işin bitti. Kaç ay dayanırsın?",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "kalkan",
+              "x": 330,
+              "y": 430,
+              "b": 0.9,
+              "bas": 1.2,
+              "giris": "sol",
+              "dongu": "bob"
+            },
+            {
+              "n": "soru",
+              "x": 780,
+              "y": 430,
+              "b": 0.85,
+              "bas": 2.8,
+              "giris": "pop",
+              "dongu": "pulse"
+            },
+            {
+              "n": "yazi",
+              "metin": "2. ADIM: ACİL DURUM FONU",
+              "x": 540,
+              "y": 880,
+              "boyut": 76,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.4,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "office",
+          "savings",
+          "coins"
+        ]
+      },
+      {
+        "konusma": "Aylık zorunlu giderinin üç ila altı katını hızlı çekebileceğin bir yerde tut. Vadesiz hesapta unutursan enflasyon eritir.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "takvim",
+              "x": 320,
+              "y": 420,
+              "b": 0.95,
+              "bas": 0.4,
+              "giris": "sol",
+              "dongu": "bob"
+            },
+            {
+              "n": "grafik_asagi",
+              "x": 790,
+              "y": 430,
+              "b": 0.85,
+              "bas": 3.2,
+              "giris": "sag",
+              "dongu": "bob"
+            },
+            {
+              "n": "yazi",
+              "metin": "3-6 AY GİDER",
+              "x": 540,
+              "y": 860,
+              "boyut": 100,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 1.6,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "ENFLASYON ERİTİR",
+              "x": 540,
+              "y": 990,
+              "boyut": 70,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 4.2,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "calendar",
+          "money",
+          "savings"
+        ]
+      },
+      {
+        "konusma": "Üçüncü adım, birikimi çalıştırmak. Kenarda duran para her ay biraz daha az şey alır.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "para_yigini",
+              "x": 330,
+              "y": 430,
+              "b": 0.95,
+              "bas": 0.5,
+              "giris": "sol",
+              "dongu": "bob"
+            },
+            {
+              "n": "sepet",
+              "x": 790,
+              "y": 430,
+              "b": 0.85,
+              "bas": 2.2,
+              "giris": "sag",
+              "dongu": "bob"
+            },
+            {
+              "n": "yazi",
+              "metin": "3. ADIM: BİRİKİMİ ÇALIŞTIR",
+              "x": 540,
+              "y": 880,
+              "boyut": 72,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.4,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "coins",
+          "shopping cart",
+          "market"
+        ]
+      },
+      {
+        "konusma": "Küçük ama düzenli yatırım, zamanla getirisinin de getirisini üretir.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "coin",
+              "x": 330,
+              "y": 430,
+              "b": 1.0,
+              "bas": 0.3,
+              "giris": "sol",
+              "dongu": "bob"
+            },
+            {
+              "n": "grafik_yukari",
+              "x": 780,
+              "y": 430,
+              "b": 1.0,
+              "bas": 1.6,
+              "giris": "sag",
+              "dongu": "bob"
+            },
+            {
+              "n": "yazi",
+              "metin": "DÜZENLİ = KARTOPU",
+              "x": 540,
+              "y": 900,
+              "boyut": 86,
+              "renk": [
+                64,
+                201,
+                120
+              ],
+              "bas": 1.2,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "growth",
+          "coins",
+          "business"
+        ]
+      },
+      {
+        "konusma": "Sıra şu: önce borç, sonra güvenlik, sonra büyüme.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "kart",
+              "x": 230,
+              "y": 430,
+              "b": 0.7,
+              "bas": 0.3,
+              "giris": "sol",
+              "dongu": "bob"
+            },
+            {
+              "n": "ok",
+              "x": 320,
+              "y": 430,
+              "x2": 460,
+              "y2": 430,
+              "bas": 0.9,
+              "sure": 0.5,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "kalinlik": 14
+            },
+            {
+              "n": "kalkan",
+              "x": 540,
+              "y": 430,
+              "b": 0.7,
+              "bas": 1.4,
+              "giris": "pop",
+              "dongu": "bob"
+            },
+            {
+              "n": "ok",
+              "x": 630,
+              "y": 430,
+              "x2": 770,
+              "y2": 430,
+              "bas": 1.9,
+              "sure": 0.5,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "kalinlik": 14
+            },
+            {
+              "n": "roket",
+              "x": 850,
+              "y": 430,
+              "b": 0.75,
+              "bas": 2.4,
+              "giris": "pop",
+              "dongu": "bob"
+            },
+            {
+              "n": "yazi",
+              "metin": "BORÇ → GÜVENLİK → BÜYÜME",
+              "x": 540,
+              "y": 880,
+              "boyut": 60,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.8,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "money",
+          "finance",
+          "business"
+        ]
+      },
+      {
+        "konusma": "Peki sen şu an hangi adımdasın?",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "soru",
+              "x": 540,
+              "y": 430,
+              "b": 1.2,
+              "bas": 0.3,
+              "giris": "pop",
+              "dongu": "pulse"
+            },
+            {
+              "n": "yazi",
+              "metin": "SEN HANGİ ADIMDASIN?",
+              "x": 540,
+              "y": 880,
+              "boyut": 80,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.8,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "money",
+          "coins",
+          "finance"
+        ]
+      }
+    ]
   }
 ]
