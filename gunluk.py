@@ -361,7 +361,8 @@ YAYIN_SAATLERI = {"finans": "18:30", "money": "01:00"}  # finans 18:30: Mustafa 
 def yayinla(kanallar=KANALLAR):
     import youtube_yukle as yy
     tarih = bugun()
-    if dt.datetime.now(TR).hour < 5:
+    gece = dt.datetime.now(TR).hour < 5
+    if gece:
         # Gece yarisindan sonra geciken yedek calisma: dunun videosunu tamamlar, yarininkine dokunmaz
         tarih = tarih - dt.timedelta(days=1)
         mesaj(f"gece calismasi: {tarih} gunu icin kontrol ediliyor")
@@ -383,6 +384,12 @@ def yayinla(kanallar=KANALLAR):
     for kanal in kanallar:
         h = json_oku(f"hazir_{kanal}.json", {}) or {}
         hazir_simdi = False
+        if gece:
+            # Gece (00-05 TR) hicbir sey yuklenmez/hazirlanmaz: yayin saati disinda yukleme yapilmasin (Mustafa, 19 Kasim).
+            # Dunun videosu zaten yuklendiyse is yok; degilse sabah/gunduz calismalari halleder, bugunun hazir videosuna dokunulmaz.
+            mesaj(f"{kanal}: gece calismasi, yukleme yapilmiyor (yayin saati disinda)")
+            durum["youtube"][kanal] = "tamam"
+            continue
         if h.get("tarih") != tarih.isoformat() or not h.get("video") or str(onay.get(kanal, "")).startswith("red"):
             # Her gun video sart: hazir degilse simdi yap
             mesaj(f"{kanal}: bugun icin onayli video yok, simdi hazirlaniyor")
@@ -397,7 +404,9 @@ def yayinla(kanallar=KANALLAR):
             mesaj(f"{kanal}: {h['video']} zaten yuklenmis, yapilacak is yok")
             durum["youtube"][kanal] = "tamam"
             continue
-        if not hazir_simdi and not artifact_indir(kanal, tarih):
+        _yol_v = os.path.join(KLASOR, "videolar", h["video"])
+        _dosya_var = os.path.exists(_yol_v) and os.path.exists(os.path.splitext(_yol_v)[0] + ".json")
+        if not (hazir_simdi and _dosya_var) and not artifact_indir(kanal, tarih):
             mesaj(f"{kanal}: hazir video indirilemedi, ayni metinden yeniden yapiliyor")
             ayni_metni_ac(kanal, h["video"])
             hazirla([kanal], zorla=True)
