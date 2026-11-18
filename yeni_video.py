@@ -541,10 +541,12 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
         if cz is not None:
             img = cz
             img.alpha_composite(c.golge)
-            img.alpha_composite(c.ust, (0, 0))
+            if rozet is None:
+                img.alpha_composite(c.ust, (0, 0))
         else:
             img = c.golge.copy()
-            img.alpha_composite(c.ust, (0, 0))
+            if rozet is None:   # eski "MGO FINANS" ust yazisi rozetle ust uste biniyordu (Mustafa, 19 Kasim): rozet varsa kullanilmaz
+                img.alpha_composite(c.ust, (0, 0))
         fx = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
         for e in efektler:
             if e["bas"] <= t < (e["bas"] + e["sure"] if e.get("sure") else e["sahne_son"]):
@@ -565,7 +567,7 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
                 fx = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
                 fx.alpha_composite(z.crop(((w2 - G) // 2 + dx, (h2 - Y) // 2 + dy, (w2 - G) // 2 + dx + G, (h2 - Y) // 2 + dy + Y)), (0, 0))
         img.alpha_composite(fx)
-        if rozet is not None and t >= 0.9:
+        if rozet is not None:
             img.alpha_composite(rozet, (36, 150))
         parca = None
         for p in parcalar:

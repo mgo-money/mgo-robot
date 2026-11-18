@@ -8064,7 +8064,7 @@
               "n": "yazi",
               "metin": "1. ADIM: BORÇ",
               "x": 540,
-              "y": 880,
+              "y": 800,
               "boyut": 92,
               "renk": [
                 227,
@@ -8078,7 +8078,7 @@
               "n": "yazi",
               "metin": "ÇIĞ YÖNTEMİ",
               "x": 540,
-              "y": 975,
+              "y": 930,
               "boyut": 70,
               "renk": [
                 226,
@@ -8370,7 +8370,7 @@
         ]
       },
       {
-        "konusma": "Peki sen şu an hangi adımdasın?",
+        "konusma": "Peki sen bunlardan birini yapıyor musun?",
         "cizim": {
           "ogeler": [
             {
@@ -8384,10 +8384,10 @@
             },
             {
               "n": "yazi",
-              "metin": "SEN HANGİ ADIMDASIN?",
+              "metin": "BİRİNİ YAPIYOR MUSUN?",
               "x": 540,
               "y": 880,
-              "boyut": 80,
+              "boyut": 76,
               "renk": [
                 227,
                 179,
