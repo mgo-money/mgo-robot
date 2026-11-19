@@ -2,8 +2,11 @@ name: Gunluk video
 on:
   schedule:
     - cron: "7 6 * * *"     # 09:07 TR: istatistik + Telegram sabah raporu
-    - cron: "23 9 * * *"     # 12:23 TR: hazirla (yuvarlak olmayan dakika: GitHub yogunlukta atliyor)
-    - cron: "41 10 * * *"    # 13:41 TR: hazirla yedek (ayni gun zaten hazirsa atlanir)
+    # Mustafa karari 2026-11-19: konu o gun hazirlanir, video 13:30 civari Telegram'a gelir (onceden hazirlik yok).
+    - cron: "7 10 * * *"     # 13:07 TR: hazirla (~20 dk surer -> 13:30 Telegram)
+    - cron: "17 10 * * *"    # 13:17 TR: hazirla yedek (ayni gun zaten hazirsa atlanir)
+    - cron: "31 10 * * *"    # 13:31 TR: hazirla yedek
+    - cron: "49 10 * * *"    # 13:49 TR: hazirla yedek
     # 14:00 TR sert piyasa soku taramasi KALDIRILDI (Mustafa karari 2026-11-06: sert piyasa haberi yapmiyoruz)
     # GitHub zamanli calismalari bazen hic baslatmiyor (26 Ekim: 17:15 ve 18:17 atlandi, video 25 dk gec cikti).
     # Bu yuzden her 10 dk bir deneme var: yayin saatine >50 dk varsa hemen cikar, <=50 dk ise yayin saatine kadar bekler, gecse hemen yukler.
@@ -39,7 +42,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 90
     env:
-      MOD: ${{ github.event.inputs.mod || ((github.event.schedule == '23 9 * * *' || github.event.schedule == '41 10 * * *') && 'hazirla' || (github.event.schedule == '7 6 * * *' && 'istatistik' || (github.event.schedule == '0 11 * * *' && 'olay' || 'yayinla'))) }}
+      MOD: ${{ github.event.inputs.mod || ((github.event.schedule == '7 10 * * *' || github.event.schedule == '17 10 * * *' || github.event.schedule == '31 10 * * *' || github.event.schedule == '49 10 * * *') && 'hazirla' || (github.event.schedule == '7 6 * * *' && 'istatistik' || (github.event.schedule == '0 11 * * *' && 'olay' || 'yayinla'))) }}
       KANAL: ${{ github.event.inputs.kanal || ((contains(github.event.schedule, ' 14 * * *') || contains(github.event.schedule, ' 15 * * *') || github.event.schedule == '17 17 * * *') && 'finans') || ((contains(github.event.schedule, ' 21 * * *') || contains(github.event.schedule, ' 22 * * *')) && 'money') || '' }}
       YAYIN_SAATI: ${{ github.event.inputs.yayin_saati || '' }}
       GH_TOKEN: ${{ github.token }}
