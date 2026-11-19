@@ -7,6 +7,7 @@
 # fx tipleri: yazi, sayac, kaynak, balon, takvim, kisi, cember, ok, sarsinti, konfeti, yorum
 # Ust duzey: "kapak": {"satirlar":[..], "foto":"ozel/x.jpg" ya da {"ck":"arama"}, "logo":"File:...svg"}
 import html
+import json
 import os
 import re
 import subprocess
@@ -136,12 +137,20 @@ def serbest_video(R, aramalar, bu_videoda):
         return None
     onbellek = os.path.join(R.GECICI_KLASOR, "pixabay")
     os.makedirs(onbellek, exist_ok=True)
-    yasak = {"kid", "kids", "child", "children", "baby", "toddler", "girl", "boy"}
+    yasak = {"kid", "kids", "child", "children", "baby", "toddler", "girl", "boy",
+             "man", "men", "woman", "women", "people", "person", "businessman", "businesswoman", "happy", "smile", "smiling",
+             "celebrate", "celebration", "celebrating", "winner", "success", "successful", "excited", "cheering", "joy", "joyful",
+             "victory", "party", "money rain", "throwing", "throw"}
+    kayit_yol = os.path.join(os.path.dirname(os.path.abspath(__file__)), "kullanilan_serbest.json")
+    try:
+        kayit = json.load(open(kayit_yol))
+    except Exception:
+        kayit = {}
     for q in aramalar:
         hl = [h for h in R._pixabay_ara("video", q, anahtar)
               if R.etiket_uyar(q, h.get("tags", "")) and h["id"] not in R._KOTU_VIDEOLAR and h["id"] not in bu_videoda
               and not ({t.strip() for t in h.get("tags", "").lower().replace(",", " ").split()} & yasak)]
-        hl.sort(key=lambda h: -(h.get("downloads", 0) + 20 * h.get("likes", 0)))
+        hl.sort(key=lambda h: (kayit.get(str(h["id"]), 0), -(h.get("downloads", 0) + 20 * h.get("likes", 0))))  # az kullanilan once: ayni klip her videoda cikmasin
         for h in hl[:6]:
             secim = None
             for boy in ("large", "medium", "small"):
@@ -160,6 +169,11 @@ def serbest_video(R, aramalar, bu_videoda):
                     R._KOTU_VIDEOLAR.add(h["id"])
                     continue
                 bu_videoda.add(h["id"])
+                kayit[str(h["id"])] = kayit.get(str(h["id"]), 0) + 1
+                try:
+                    json.dump(kayit, open(kayit_yol, "w"))
+                except Exception:
+                    pass
                 return yol
             except Exception as ex:
                 R.mesaj(f"   serbest video hatasi {h['id']}: {str(ex)[:80]}")
