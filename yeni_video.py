@@ -278,7 +278,7 @@ def kapak_ciz(R, metin, gecici):
     try:                                           # seri kimligi rozeti (sol ust)
         from kapak import font as _kf
         f = _kf(46)
-        yz = "MGO PARA HİKÂYELERİ"
+        yz = ("MGO " + metin["seri"]) if metin.get("seri") else "MGO PARA HİKÂYELERİ"
         bb = ImageDraw.Draw(Image.new("RGBA", (10, 10))).textbbox((0, 0), yz, font=f)
         w, h = bb[2] - bb[0] + 56, bb[3] - bb[1] + 38
         r = Image.new("RGBA", (w, h), (0, 0, 0, 0))
@@ -526,7 +526,7 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
     def _rozet_yap():
         from kapak import font as _kf
         f = _kf(36)
-        yz = "MGO PARA HİKÂYELERİ"
+        yz = ("MGO " + metin["seri"]) if metin.get("seri") else "MGO PARA HİKÂYELERİ"
         bb = ImageDraw.Draw(Image.new("RGBA", (10, 10))).textbbox((0, 0), yz, font=f)
         w, h = bb[2] - bb[0] + 44, bb[3] - bb[1] + 30
         r = Image.new("RGBA", (w, h), (0, 0, 0, 0))
