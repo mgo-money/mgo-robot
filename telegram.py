@@ -117,6 +117,11 @@ def rapor():
     except Exception:
         return
     simdi = dt.datetime.utcnow()
+    # GitHub zamanlayici gorevi saatlerce gecikebiliyor: sabah raporu ogleden sonra/aksam gelmesin (TR 06-12 disinda sessiz gec)
+    tr_saat = (simdi + dt.timedelta(hours=3)).hour
+    if not (6 <= tr_saat < 12):
+        print("sabah raporu atlandi: gec calisti (TR saat %d)" % tr_saat)
+        return
     onceki = None
     for g in gecmis[:-1]:
         z = dt.datetime.strptime(g["zaman"], "%Y-%m-%dT%H:%MZ")
