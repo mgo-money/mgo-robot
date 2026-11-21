@@ -455,7 +455,7 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
                     break
             if kp:
                 pass
-            elif s["cizim"].get("zemin", "para") != "duz" and s["cizim"].get("sablon") != "hucum":
+            elif s["cizim"].get("zemin", metin.get("zemin", "para")) != "duz" and s["cizim"].get("sablon") != "hucum":
                 kp = serbest_video(R, s["cizim"].get("zemin_ara") or s.get("zemin_ara") or metin.get("zemin_ara") or ["money", "cash", "banknotes", "coins"], bu_videoda)   # konuya gore secilir
             if kp:
                 seffaf_sahneler.add(i)
