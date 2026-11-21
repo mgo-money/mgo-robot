@@ -244,7 +244,7 @@ def kapak_ciz(R, metin, gecici):
     gd = ImageDraw.Draw(gr)
     for i in range(Y):
         if merkez is not None:                   # foto net kalir; yalniz yazinin arkasinda hafif, yumusak koyu bant
-            a = int(float(ayar.get("karartma", 70)) * max(0.0, 1 - abs(i - merkez) / 360))
+            a = int(float(ayar.get("karartma", 70)) * min(1.0, max(0.0, 1 - abs(i - merkez) / 560) * 1.9))   # genis, yumusak koyu bant: yazi fotoyla karismasin
             gd.line([(0, i), (G, i)], fill=(5, 8, 20, min(255, a)))
             continue
         if orta:                                 # fotodan koyu zemine yumusak gecis; yazi bu gecisin altinda
