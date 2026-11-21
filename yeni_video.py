@@ -139,9 +139,16 @@ _ALAKASIZ_ETIKET = {"sea", "ocean", "water", "pier", "beach", "sunset", "sunrise
                     "candle", "jewelry", "ring", "necklace", "wedding", "fashion", "wallpaper", "background", "abstract", "particles", "bokeh"}
 
 
+_KONU_ETIKET = {"bitcoin", "gold", "dollar", "dollars", "banknote", "banknotes", "stock", "stocks", "trading", "trader", "chart", "graph",
+                "candlestick", "crypto", "cryptocurrency", "bullion", "forex", "finance", "financial", "investment", "currency", "cash"}
+
+
 def _finans_klip_mi(etiketler):
-    t = {x.strip() for e in etiketler.lower().split(",") for x in e.split()}
-    return len(t & _FINANS_ETIKET) >= 2 and not (t & _ALAKASIZ_ETIKET)
+    """Mustafa 2026-11-21: yalniz bitcoin/altin/dolar/borsa/grafik klipleri. Ilk 4 etiketten en az 2'si konu etiketi, alakasiz etiket hic olmayacak."""
+    liste = [x.strip() for x in etiketler.lower().split(",") if x.strip()]
+    ilk = {w for e in liste[:4] for w in e.split()}
+    tum = {w for e in liste for w in e.split()}
+    return len(ilk & _KONU_ETIKET) >= 2 and not (tum & _ALAKASIZ_ETIKET)
 
 
 def serbest_video(R, aramalar, bu_videoda):

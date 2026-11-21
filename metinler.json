@@ -9155,8 +9155,8 @@
     },
     "zemin_ara": [
      "stock market",
-     "gold bars",
-     "stock exchange"
+     "bitcoin",
+     "gold bars"
     ]
    },
    {
@@ -9207,8 +9207,7 @@
     },
     "zemin_ara": [
      "gold bars",
-     "gold coins",
-     "gold"
+     "gold coins"
     ]
    },
    {
@@ -9268,8 +9267,7 @@
     },
     "zemin_ara": [
      "gold bars",
-     "gold coins",
-     "gold jewelry"
+     "gold coins"
     ]
    },
    {
@@ -9329,8 +9327,7 @@
     },
     "zemin_ara": [
      "stock market",
-     "stock exchange",
-     "trading chart"
+     "stock exchange"
     ]
    },
    {
@@ -9387,8 +9384,7 @@
     },
     "zemin_ara": [
      "dollar bills",
-     "counting money",
-     "money"
+     "dollar"
     ]
    },
    {
@@ -9462,9 +9458,8 @@
      ]
     },
     "zemin_ara": [
-     "bank",
      "dollar bills",
-     "money"
+     "stock market"
     ]
    },
    {
@@ -9536,8 +9531,7 @@
     },
     "zemin_ara": [
      "stock market",
-     "stock exchange",
-     "trading chart"
+     "bitcoin"
     ]
    },
    {
@@ -9594,8 +9588,7 @@
     },
     "zemin_ara": [
      "stock market",
-     "stock exchange",
-     "dollar bills"
+     "stock exchange"
     ]
    },
    {
@@ -9665,9 +9658,8 @@
      ]
     },
     "zemin_ara": [
-     "gold coins",
-     "dollar bills",
-     "money"
+     "gold bars",
+     "dollar bills"
     ]
    },
    {
@@ -9724,13 +9716,12 @@
      ]
     },
     "zemin_ara": [
-     "counting money",
      "dollar bills",
+     "bitcoin",
      "stock market"
     ]
    }
-  ],
-  "zemin": "duz"
+  ]
  },
  {
   "id": "yzalis",
