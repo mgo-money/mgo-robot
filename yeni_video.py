@@ -138,7 +138,7 @@ def serbest_video(R, aramalar, bu_videoda):
     onbellek = os.path.join(R.GECICI_KLASOR, "pixabay")
     os.makedirs(onbellek, exist_ok=True)
     yasak = {"kid", "kids", "child", "children", "baby", "toddler", "girl", "boy",
-             "man", "men", "woman", "women", "people", "person", "businessman", "businesswoman", "happy", "smile", "smiling",
+             "man", "men", "businessman", "businesswoman", "happy", "smile", "smiling",
              "celebrate", "celebration", "celebrating", "winner", "success", "successful", "excited", "cheering", "joy", "joyful",
              "victory", "party", "money rain", "throwing", "throw"}
     kayit_yol = os.path.join(os.path.dirname(os.path.abspath(__file__)), "kullanilan_serbest.json")

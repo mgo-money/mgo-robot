@@ -7066,7 +7066,20 @@
       "yazi_merkez": 1010,
       "karartma": 55
     },
+<<<<<<< Updated upstream
     "sahneler": [
+=======
+    "zemin_ara": [
+     "stock market",
+     "gold bars",
+     "stock exchange"
+    ]
+   },
+   {
+    "konusma": "Önce altına bakalım. Ons altın bir haftada yüzde 9 düşüp 3.526 dolara indi. Mart'tan beri en sert hafta. Yılbaşındaki zirveden bu yana yüzde 37'den fazla eridi.",
+    "cizim": {
+     "ogeler": [
+>>>>>>> Stashed changes
       {
         "konusma": "Musk'ın 760 milyar dolarlık ödülünün şartı: Mars'ta 1 milyon insan! Evet, yanlış duymadın.",
         "cizim": {
@@ -7436,7 +7449,574 @@
           "ozel/musk_para.jpg"
         ]
       }
+<<<<<<< Updated upstream
     ]
+=======
+     ]
+    },
+    "zemin_ara": [
+     "gold bars",
+     "gold coins",
+     "gold"
+    ]
+   },
+   {
+    "konusma": "Bizde gram altın 5.812 liraya geriledi. Yani bir haftada yüzde 7,6 değer kaybetti. Dolar yükseldiği için gram altın, ons altından biraz daha az düştü.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "altin",
+       "x": 300,
+       "y": 430,
+       "b": 1.0,
+       "bas": 0.3,
+       "giris": "sol",
+       "dongu": "bob"
+      },
+      {
+       "n": "sayi",
+       "bas_deger": 6290,
+       "bit": 5812,
+       "son_ek": " TL",
+       "x": 700,
+       "y": 430,
+       "boyut": 104,
+       "sayma": 2.0,
+       "bas": 0.8,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "GRAM ALTIN %7,6 DÜŞTÜ",
+       "x": 540,
+       "y": 800,
+       "boyut": 76,
+       "renk": [
+        226,
+        72,
+        61
+       ],
+       "bas": 1.0,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "DOLAR YÜKSELDİ, KAYIP HAFİF KALDI",
+       "x": 540,
+       "y": 920,
+       "boyut": 50,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 5.0,
+       "giris": "fade"
+      }
+     ]
+    },
+    "zemin_ara": [
+     "gold bars",
+     "gold coins",
+     "gold jewelry"
+    ]
+   },
+   {
+    "konusma": "Borsa tarafı da farklı değil. BIST 100 haftada yüzde 6 kaybetti ve 11 bin puanın hemen üstüne indi. Cuma günü en çok madencilik hisseleri düştü, ardından holdingler ve bankalar geldi.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "grafik",
+       "x": 290,
+       "y": 430,
+       "b": 1.0,
+       "bas": 0.3,
+       "yon": "asagi",
+       "giris": "sol"
+      },
+      {
+       "n": "sayi",
+       "bas_deger": 0,
+       "bit": 6,
+       "son_ek": "%",
+       "x": 760,
+       "y": 430,
+       "boyut": 190,
+       "sayma": 1.2,
+       "bas": 0.8,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "BIST 100: 11.131 PUAN",
+       "x": 540,
+       "y": 800,
+       "boyut": 72,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 1.0,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "MADEN, HOLDİNG, BANKA DÜŞTÜ",
+       "x": 540,
+       "y": 920,
+       "boyut": 54,
+       "renk": [
+        226,
+        72,
+        61
+       ],
+       "bas": 5.0,
+       "giris": "fade"
+      }
+     ]
+    },
+    "zemin_ara": [
+     "stock market",
+     "stock exchange",
+     "trading chart"
+    ]
+   },
+   {
+    "konusma": "Dolar bazında bakarsan kayıp yaklaşık yüzde 6,4. Hatta emeklilik fonları bile bir haftada yüzde 1,4 düştü. Sadece para piyasası fonları artıda kaldı. Dolar da öyle. Haftayı kazançla kapatan tek büyük araç oydu.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "bina",
+       "x": 290,
+       "y": 430,
+       "b": 0.9,
+       "bas": 0.3,
+       "giris": "sol",
+       "dongu": "bob"
+      },
+      {
+       "n": "para",
+       "x": 780,
+       "y": 430,
+       "b": 0.95,
+       "bas": 3.0,
+       "giris": "pop",
+       "dongu": "pulse"
+      },
+      {
+       "n": "yazi",
+       "metin": "EMEKLİLİK FONLARI %1,4 DÜŞTÜ",
+       "x": 540,
+       "y": 790,
+       "boyut": 56,
+       "renk": [
+        226,
+        72,
+        61
+       ],
+       "bas": 1.0,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "TEK KAZANAN: DOLAR",
+       "x": 540,
+       "y": 910,
+       "boyut": 76,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 5.0,
+       "giris": "fade"
+      }
+     ]
+    },
+    "zemin_ara": [
+     "dollar bills",
+     "counting money",
+     "money"
+    ]
+   },
+   {
+    "konusma": "Neden böyle oldu? Amerika'da bir Fed yetkilisi, Aralık'ta faizin beklenenden iki kat fazla artabileceğini söyledi. Tahvil faizi yüzde 5 civarında. Faiz getiren tahvil varken, hiçbir şey getirmeyen altın cazibesini kaybediyor.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "sayi",
+       "bas_deger": 0,
+       "bit": 5,
+       "son_ek": "%",
+       "x": 300,
+       "y": 430,
+       "boyut": 200,
+       "sayma": 1.2,
+       "bas": 0.4,
+       "giris": "fade"
+      },
+      {
+       "n": "ok",
+       "x": 470,
+       "y": 430,
+       "x2": 620,
+       "y2": 430,
+       "bas": 1.8,
+       "sure": 0.5,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "kalinlik": 14
+      },
+      {
+       "n": "altin",
+       "x": 800,
+       "y": 430,
+       "b": 0.85,
+       "bas": 2.4,
+       "giris": "pop",
+       "dongu": "sarsinti"
+      },
+      {
+       "n": "yazi",
+       "metin": "TAHVİL FAİZ VERİYOR, ALTIN VERMİYOR",
+       "x": 540,
+       "y": 800,
+       "boyut": 52,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 1.2,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "FED: ARTIŞ GELEBİLİR",
+       "x": 540,
+       "y": 920,
+       "boyut": 70,
+       "renk": [
+        226,
+        72,
+        61
+       ],
+       "bas": 5.5,
+       "giris": "fade"
+      }
+     ]
+    },
+    "zemin_ara": [
+     "bank",
+     "dollar bills",
+     "money"
+    ]
+   },
+   {
+    "konusma": "Üstüne yapay zekâ hisselerinde satış başladı, dünyada risk iştahı kapandı. Bizim borsa da bundan nasibini aldı.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "beyin",
+       "x": 290,
+       "y": 430,
+       "b": 0.95,
+       "bas": 0.3,
+       "giris": "sol",
+       "dongu": "pulse"
+      },
+      {
+       "n": "ok",
+       "x": 450,
+       "y": 430,
+       "x2": 600,
+       "y2": 430,
+       "bas": 1.6,
+       "sure": 0.5,
+       "renk": [
+        226,
+        72,
+        61
+       ],
+       "kalinlik": 14
+      },
+      {
+       "n": "dunya",
+       "x": 790,
+       "y": 430,
+       "b": 0.95,
+       "bas": 2.0,
+       "giris": "pop",
+       "dongu": "bob"
+      },
+      {
+       "n": "yazi",
+       "metin": "YAPAY ZEKÂ HİSSELERİ SATILDI",
+       "x": 540,
+       "y": 800,
+       "boyut": 58,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 0.8,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "RİSK İŞTAHI KAPANDI",
+       "x": 540,
+       "y": 920,
+       "boyut": 68,
+       "renk": [
+        226,
+        72,
+        61
+       ],
+       "bas": 3.5,
+       "giris": "fade"
+      }
+     ]
+    },
+    "zemin_ara": [
+     "stock market",
+     "stock exchange",
+     "trading chart"
+    ]
+   },
+   {
+    "konusma": "Şimdi ne olacak? Bana göre asıl tehlike düşüşün kendisi değil, korkuyla verilen karar. Gözün Aralık'ın 8-9'undaki Fed toplantısında olsun. Piyasa o güne kadar sert dalgalanabilir. Borsada analistler 11 bin puanı destek olarak izliyor.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "takvim",
+       "x": 290,
+       "y": 430,
+       "b": 0.95,
+       "bas": 0.3,
+       "giris": "sol",
+       "dongu": "bob"
+      },
+      {
+       "n": "bayrak",
+       "x": 790,
+       "y": 430,
+       "b": 0.95,
+       "bas": 3.5,
+       "giris": "pop",
+       "dongu": "salinim"
+      },
+      {
+       "n": "yazi",
+       "metin": "8-9 ARALIK: FED TOPLANTISI",
+       "x": 540,
+       "y": 790,
+       "boyut": 62,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 0.8,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "BIST DESTEĞİ: 11.000",
+       "x": 540,
+       "y": 910,
+       "boyut": 72,
+       "renk": [
+        226,
+        72,
+        61
+       ],
+       "bas": 4.0,
+       "giris": "fade"
+      }
+     ]
+    },
+    "zemin_ara": [
+     "stock market",
+     "stock exchange",
+     "dollar bills"
+    ]
+   },
+   {
+    "konusma": "Üç öneri. Bir: Bütün parayı tek araca yatırma. Altın, hisse ve nakit arasında dağıt. İki: Alımı parça parça yap, hepsini tek günde alma. Üç: Borçla yatırım yapma.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "pasta",
+       "x": 290,
+       "y": 430,
+       "b": 0.95,
+       "bas": 0.3,
+       "giris": "sol",
+       "dongu": "don"
+      },
+      {
+       "n": "kalkan",
+       "x": 790,
+       "y": 430,
+       "b": 0.95,
+       "bas": 3.0,
+       "giris": "pop",
+       "dongu": "pulse"
+      },
+      {
+       "n": "yazi",
+       "metin": "1. TEK ARACA YÜKLENME",
+       "x": 540,
+       "y": 780,
+       "boyut": 60,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 0.8,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "2. PARÇA PARÇA AL",
+       "x": 540,
+       "y": 860,
+       "boyut": 60,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 3.4,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "3. BORÇLA YATIRIM YAPMA",
+       "x": 540,
+       "y": 940,
+       "boyut": 60,
+       "renk": [
+        226,
+        72,
+        61
+       ],
+       "bas": 6.0,
+       "giris": "fade"
+      }
+     ]
+    },
+    "zemin_ara": [
+     "gold coins",
+     "dollar bills",
+     "money"
+    ]
+   },
+   {
+    "konusma": "Ve kendine şunu sor: Bu paraya yarın ihtiyacım olsa, bugün zararına satmak zorunda kalır mıydım? Cevap evetse, sorun piyasada değil, pozisyonunun büyüklüğünde. Sen bu düşüşte ne yaptın? Sattın mı, bekledin mi, yoksa aldın mı? Yoruma yaz.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "soru",
+       "x": 290,
+       "y": 430,
+       "b": 1.0,
+       "bas": 0.3,
+       "giris": "pop",
+       "dongu": "pulse"
+      },
+      {
+       "n": "kisi",
+       "x": 790,
+       "y": 430,
+       "b": 0.95,
+       "bas": 2.0,
+       "giris": "sag",
+       "dongu": "bob",
+       "duygu": "dusunceli"
+      },
+      {
+       "n": "yazi",
+       "metin": "YARIN İHTİYACIM OLSA?",
+       "x": 540,
+       "y": 790,
+       "boyut": 66,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 0.8,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "SATTIN MI? BEKLEDİN Mİ? ALDIN MI?",
+       "x": 540,
+       "y": 910,
+       "boyut": 50,
+       "renk": [
+        226,
+        72,
+        61
+       ],
+       "bas": 9.0,
+       "giris": "fade"
+      }
+     ]
+    },
+    "zemin_ara": [
+     "counting money",
+     "dollar bills",
+     "stock market"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "yzalis",
+  "kanal": "finans",
+  "format": "v2",
+  "muzik": "merak",
+  "yapildi": false,
+  "baslik": "Yapay Zeka Artık Senin Yerine Alışveriş Yapıyor | Yapay Zeka ve Finans #1 #shorts",
+  "aciklama": "Visa, ödeme ağını ChatGPT'ye bağladı: yapay zeka senin adına ürün seçip kartınla sipariş verebilecek. Harcama limiti, onay adımları, iade ve itiraz soruları. Genel bilgidir; yatırım tavsiyesi değildir.",
+  "etiketler": [
+   "yapay zeka",
+   "alışveriş",
+   "Visa",
+   "ChatGPT",
+   "OpenAI",
+   "ödeme"
+  ],
+  "kaynaklar": [
+   "AP / WTOP: Visa plugs its payment network into ChatGPT, letting AI agents shop and pay for users (10.06.2026)",
+   "OpenAI: Accelerating the next phase of AI (31.03.2026)"
+  ],
+  "kapak": {
+   "satirlar": [
+    "YAPAY ZEKA",
+    "KARTINLA",
+    "SİPARİŞ VERİYOR"
+   ],
+   "foto": {
+    "pb": [
+     "credit card",
+     "shopping cart",
+     "online shopping"
+    ]
+   },
+   "karisim": 0.0,
+   "yazi_merkez": 1010,
+   "karartma": 55
+>>>>>>> Stashed changes
   },
   {
     "id": "klyushin",
