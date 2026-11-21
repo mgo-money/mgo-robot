@@ -130,6 +130,20 @@ def _satir_sigdir(d, metin, en, ust=200, alt=70):
     return f, d.textbbox((0, 0), metin, font=f, stroke_width=9)
 
 
+_FINANS_ETIKET = {"gold", "coin", "coins", "money", "dollar", "dollars", "cash", "bank", "banking", "banknote", "banknotes", "currency",
+                  "stock", "stocks", "trading", "trader", "finance", "financial", "chart", "exchange", "investment", "invest", "bitcoin",
+                  "crypto", "cryptocurrency", "bullion", "bar", "bars", "economy", "market", "business", "savings", "wealth", "euro", "price", "graph"}
+_ALAKASIZ_ETIKET = {"sea", "ocean", "water", "pier", "beach", "sunset", "sunrise", "glass", "drink", "wave", "waves", "nature", "sky", "landscape",
+                    "river", "lake", "boat", "ship", "dock", "harbor", "harbour", "mountain", "forest", "flower", "food", "coffee", "tea",
+                    "wine", "beer", "pour", "pouring", "liquid", "kitchen", "animal", "cat", "dog", "city", "traffic", "road", "car", "fire",
+                    "candle", "jewelry", "ring", "necklace", "wedding", "fashion", "wallpaper", "background", "abstract", "particles", "bokeh"}
+
+
+def _finans_klip_mi(etiketler):
+    t = {x.strip() for e in etiketler.lower().split(",") for x in e.split()}
+    return len(t & _FINANS_ETIKET) >= 2 and not (t & _ALAKASIZ_ETIKET)
+
+
 def serbest_video(R, aramalar, bu_videoda):
     """Pixabay'dan hareketli video: finans suzgeci OLMADAN (stadyum, futbol, para...). Etiketler aramayla tam eslesmeli."""
     anahtar = R.pixabay_anahtari()
@@ -150,6 +164,7 @@ def serbest_video(R, aramalar, bu_videoda):
         hl = [h for h in R._pixabay_ara("video", q, anahtar)
               if R.etiket_uyar(q, h.get("tags", "")) and h["id"] not in R._KOTU_VIDEOLAR and h["id"] not in bu_videoda
               and not ({t.strip() for t in h.get("tags", "").lower().replace(",", " ").split()} & yasak)]
+        hl = [h for h in hl if _finans_klip_mi(h.get("tags", ""))]   # Mustafa 2026-11-21: alakasiz (iskele, deniz, bardak) klip yerine duz zemin
         hl.sort(key=lambda h: (kayit.get(str(h["id"]), 0), -(h.get("downloads", 0) + 20 * h.get("likes", 0))))  # az kullanilan once: ayni klip her videoda cikmasin
         for h in hl[:6]:
             secim = None
