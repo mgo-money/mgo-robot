@@ -110,6 +110,9 @@ def tts_parca(metin, kanal):
     if os.path.exists(mp3) and os.path.exists(js):
         with open(js, encoding="utf-8") as f:
             return mp3, json.load(f)
+    if os.environ.get("UZUN_SES_KILIT") == "1":
+        mesaj("HATA: ses onbellekte yok ve kredi kilidi acik (ElevenLabs'e gidilmedi).")
+        sys.exit(3)
     import robot as _R
     okunacak, _harita = (_R.telaffuz_uygula(metin) if kanal.get("turkce") else (metin, []))
     govde = {"text": okunacak, "model_id": kanal.get("model", "eleven_multilingual_v2")}
@@ -178,6 +181,8 @@ def kelimeler_cikar(kayit, etiketli):
 
 
 def ses_hazirla(plan, kanal, sahte=False):
+    if plan.get("ses_kilit"):
+        os.environ["UZUN_SES_KILIT"] = "1"
     """Her sahne icin parcalar -> tek konusma izi. Doner: ses(np), kelimeler, sahne_baslari(gorsel), ses_bitis"""
     sahneler = plan["sahneler"]
     parcalar = []                       # (sahne_no, metin)
@@ -719,7 +724,7 @@ def render(plan, kelimeler, cizelge, ses, toplam, sahne_baslari, cikis_mp4, bas_
     fl = filigran(kanal_ad)
     etiketler = []
     for si, s in enumerate(plan["sahneler"]):
-        if s.get("etiket"):
+        if s.get("etiket") and plan.get("etiket_goster", True):
             etiketler.append((sahne_baslari[si] + 0.25, etiket_katmani(s["etiket"])))
 
     # ses katmanlari
@@ -911,8 +916,9 @@ def render(plan, kelimeler, cizelge, ses, toplam, sahne_baslari, cikis_mp4, bas_
                         img.paste(ak, (0, H - 280), ak)
                         break
                 # ilerleme cubugu
-                d = ImageDraw.Draw(img)
-                d.rectangle([0, H - 6, int(W * t / toplam), H], fill=ALTIN)
+                if plan.get("ilerleme_cubugu", True):
+                    d = ImageDraw.Draw(img)
+                    d.rectangle([0, H - 6, int(W * t / toplam), H], fill=ALTIN)
                 islem.stdin.write(img.tobytes())
                 if (k - ilk) % (FPS * 10) == 0:
                     mesaj(f"   video %{int(100 * (k - ilk) / max(1, son - ilk))}  ({t:.0f} / {toplam:.0f} sn)")
