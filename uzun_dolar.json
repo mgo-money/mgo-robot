@@ -1,0 +1,2748 @@
+{
+ "id": "dolar",
+ "kanal": "finans",
+ "foto_on": "dolar_",
+ "baslik": "Dolarını Bozdurmayanlar İzlesin! 2027'de Kur Ne Olacak?",
+ "aciklama": "Dolar Ocak'ta 43 liraydı, Kasım'da 50 lirayı geçti. Peki dolar tutmak enflasyonu yendi mi? Merkez Bankası anketine göre piyasa 12 ay sonrası için ne bekliyor? Faiz, enflasyon ve beklentiler tek videoda, kendine sorman gereken 5 soruyla.\n\nBu video yatırım tavsiyesi değildir. Rakamlar belirtilen tarihlere aittir; tahminler garanti değildir. Mehmet Bey örneği kurgusaldır.\n\nKaynaklar:\n- TCMB Piyasa Katılımcıları Anketi, 13 Kasım 2026\n- Dolar/TL kuru, Bloomberg HT, 13 Kasım 2026 (yıl başı 43,03; 50,37)\n- TCMB enflasyon tahmini ve politika faizi, Kasım 2026",
+ "etiketler": [
+  "dolar",
+  "dolar kuru",
+  "dolar tl",
+  "2027 dolar tahmini",
+  "enflasyon",
+  "faiz",
+  "döviz",
+  "dolar yorum",
+  "tcmb",
+  "piyasa beklentisi"
+ ],
+ "muzik": "merak",
+ "outro_sn": 8,
+ "abone": false,
+ "kapak": "kapak_aday/uzun_dolar_kapak.jpg",
+ "sahneler": [
+  {
+   "etiket": "01 · AÇILIŞ",
+   "satirlar": [
+    "Dolarını bozdurmadıysan bu video senin için.",
+    "Ocak ayında dolar 43 liraydı. Bugün 50 lirayı geçti.",
+    "Peki bu iyi bir haber mi? Cevap, sandığından karışık.",
+    "Bu videoda doların nereye gittiğini, bankaların ve piyasanın ne beklediğini ve kendine sorman gereken 5 soruyu anlatacağım.",
+    "Baştan söyleyeyim: bu video yatırım tavsiyesi değil."
+   ],
+   "plan": [
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "DOLARI OLAN",
+        "x": 960,
+        "y": 250,
+        "boyut": 140,
+        "bas": 0.1,
+        "giris": "pop",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "İZLESİN!",
+        "x": 960,
+        "y": 430,
+        "boyut": 170,
+        "bas": 0.5,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "para",
+        "x": 960,
+        "y": 658.75,
+        "b": 0.6381578947368421,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Ocak ayında dolar",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "OCAK",
+        "x": 560,
+        "y": 330,
+        "b": 1.6,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.1,
+        "giris": "sol"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 43,
+        "son_ek": " TL",
+        "x": 560,
+        "y": 520,
+        "boyut": 170,
+        "sayma": 1.2,
+        "bas": 0.3,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "etiket",
+        "metin": "BUGÜN",
+        "x": 1360,
+        "y": 330,
+        "b": 1.6,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.9,
+        "giris": "sag"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 50,
+        "son_ek": " TL",
+        "x": 1360,
+        "y": 520,
+        "boyut": 170,
+        "sayma": 1.2,
+        "bas": 1.1,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Peki bu iyi",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "soru",
+        "x": 960,
+        "y": 400,
+        "b": 1.2921052631578946,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "İYİ Mİ?",
+        "x": 960,
+        "y": 720,
+        "boyut": 110,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Bu videoda doların",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "1",
+        "x": 420,
+        "y": 400,
+        "b": 1.5,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "etiket",
+        "metin": "2",
+        "x": 960,
+        "y": 400,
+        "b": 1.5,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.7,
+        "giris": "pop"
+       },
+       {
+        "n": "etiket",
+        "metin": "3",
+        "x": 1500,
+        "y": 400,
+        "b": 1.5,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 1.3,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "DOLAR · BEKLENTİ · 5 SORU",
+        "x": 960,
+        "y": 650,
+        "boyut": 70,
+        "bas": 1.8,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Baştan söyleyeyim",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "uyari",
+        "x": 960,
+        "y": 400,
+        "b": 1.3789473684210527,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "YATIRIM TAVSİYESİ DEĞİL",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "bolum": "Açılış"
+  },
+  {
+   "etiket": "02 · BUGÜN KAÇ?",
+   "satirlar": [
+    "13 Kasım'da dolar 50 lira 37 kuruştu. Yıl başında 43 lira 3 kuruş.",
+    "Yani yaklaşık 7 lira 34 kuruş artış. Yüzde olarak yüzde 17.",
+    "Dolarını Ocak'ta alıp tutan biri, liraya çevirince yüzde 17 kazanmış görünüyor."
+   ],
+   "plan": [
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "13 KASIM",
+        "x": 960,
+        "y": 230,
+        "boyut": 90,
+        "bas": 0.1,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 50.37,
+        "son_ek": " TL",
+        "x": 960,
+        "y": 470,
+        "boyut": 230,
+        "sayma": 1.6,
+        "bas": 0.4,
+        "giris": "fade",
+        "ondalik": 2,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "YIL BAŞI: 43,03 TL",
+        "x": 960,
+        "y": 690,
+        "boyut": 80,
+        "bas": 1.5,
+        "giris": "fade",
+        "renk": [
+         96,
+         140,
+         230
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Yani yaklaşık 7 lira",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "grafik_yukari",
+        "x": 560,
+        "y": 420,
+        "b": 1.3026315789473684,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 17,
+        "son_ek": "%",
+        "x": 1360,
+        "y": 420,
+        "boyut": 260,
+        "sayma": 1.4,
+        "bas": 0.6,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "YIL BAŞINDAN BERİ",
+        "x": 960,
+        "y": 720,
+        "boyut": 70,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Dolarını Ocak'ta",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 440,
+        "b": 1.4,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "mutlu"
+       },
+       {
+        "n": "tik",
+        "x": 1300,
+        "y": 420,
+        "b": 1.2,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "%17 KAZANÇ GİBİ",
+        "x": 1300,
+        "y": 706.0,
+        "boyut": 80,
+        "bas": 1.1,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "bolum": "Bugün kaç?"
+  },
+  {
+   "etiket": "03 · KİMSE BUNU SÖYLEMİYOR",
+   "satirlar": [
+    "Ama aynı dönemde fiyatlar da arttı.",
+    "Ekim ayında yıllık enflasyon yüzde 29,8 oldu. Dolar yüzde 17 arttı.",
+    "Yani kazanç var gibi görünüyor ama market, kira ve fatura daha hızlı arttı.",
+    "Bu, işin ilk sürprizi."
+   ],
+   "plan": [
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "market",
+        "x": 560,
+        "y": 420,
+        "b": 1.2447368421052631,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ev",
+        "x": 1000,
+        "y": 420,
+        "b": 1.2447368421052631,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "kart",
+        "x": 1400,
+        "y": 420,
+        "b": 1.2,
+        "bas": 1.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "FİYATLAR DA ARTTI",
+        "x": 960,
+        "y": 720,
+        "boyut": 90,
+        "bas": 1.3,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Ekim ayında yıllık",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "ENFLASYON",
+        "x": 560,
+        "y": 330,
+        "b": 1.5,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 0.1,
+        "giris": "sol"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 29.8,
+        "son_ek": "%",
+        "x": 560,
+        "y": 540,
+        "boyut": 200,
+        "sayma": 1.4,
+        "bas": 0.4,
+        "giris": "fade",
+        "ondalik": 1,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "etiket",
+        "metin": "DOLAR",
+        "x": 1360,
+        "y": 330,
+        "b": 1.5,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 1.0,
+        "giris": "sag"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 17,
+        "son_ek": "%",
+        "x": 1360,
+        "y": 540,
+        "boyut": 200,
+        "sayma": 1.4,
+        "bas": 1.2,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Yani kazanç var gibi",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "terazi",
+        "x": 960,
+        "y": 400,
+        "b": 1.3789473684210527,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "MARKET · KİRA · FATURA",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Bu, işin ilk",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "unlem",
+        "x": 960,
+        "y": 400,
+        "b": 1.2921052631578946,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "İLK SÜRPRİZ",
+        "x": 960,
+        "y": 720,
+        "boyut": 110,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "bolum": "Kimse bunu söylemiyor"
+  },
+  {
+   "etiket": "04 · MEHMET BEY ÖRNEĞİ",
+   "satirlar": [
+    "Mehmet Bey, 45 yaşında bir memur olsun. Bu bir örnektir.",
+    "Ocak'ta 100 bin lirasını dolara çevirdi. Yaklaşık 2 bin 320 dolar etti.",
+    "Bugün o dolar yaklaşık 117 bin lira. Yüzde 17 kazanç.",
+    "Ama ev sahibi kirayı artırdı, market fişi büyüdü.",
+    "Mehmet Bey'in sorusu şu: Kazandım mı, yoksa sadece yerimde mi saydım?"
+   ],
+   "plan": [
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 620,
+        "y": 440,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "normal"
+       },
+       {
+        "n": "yazi",
+        "metin": "MEHMET BEY",
+        "x": 1300,
+        "y": 380,
+        "boyut": 110,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "45 YAŞ · MEMUR · ÖRNEK",
+        "x": 1300,
+        "y": 540,
+        "boyut": 60,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Ocak'ta 100 bin",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 100000,
+        "son_ek": " TL",
+        "x": 560,
+        "y": 420,
+        "boyut": 170,
+        "sayma": 1.4,
+        "bas": 0.1,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "ok",
+        "x": 760,
+        "y": 420,
+        "x2": 1060,
+        "y2": 420,
+        "bas": 0.8,
+        "kalinlik": 18
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 2320,
+        "son_ek": " $",
+        "x": 1360,
+        "y": 420,
+        "boyut": 170,
+        "sayma": 1.4,
+        "bas": 1.3,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Bugün o dolar",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 117000,
+        "son_ek": " TL",
+        "x": 960,
+        "y": 430,
+        "boyut": 230,
+        "sayma": 1.6,
+        "bas": 0.1,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "YÜZDE 17 KAZANÇ",
+        "x": 960,
+        "y": 690,
+        "boyut": 90,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Ama ev sahibi",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "ev",
+        "x": 620,
+        "y": 430,
+        "b": 1.2210526315789474,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "market",
+        "x": 1300,
+        "y": 430,
+        "b": 1.2210526315789474,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "KİRA ↑  MARKET ↑",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Mehmet Bey'in sorusu",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 620,
+        "y": 440,
+        "b": 1.0560975609756098,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "soru",
+        "x": 1300,
+        "y": 420,
+        "b": 1.2447368421052631,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "KAZANDIM MI?",
+        "x": 960,
+        "y": 720,
+        "boyut": 90,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "bolum": "Mehmet Bey örneği"
+  },
+  {
+   "etiket": "05 · DOLARI ETKİLEYEN GÜÇLER",
+   "satirlar": [
+    "Dolar kuru tek bir şeyle oynamaz.",
+    "Ben dört şeye bakıyorum. Birincisi faiz. İkincisi enflasyon. Üçüncüsü piyasanın beklentisi. Dördüncüsü senin kendi planın.",
+    "Sırayla gidelim."
+   ],
+   "plan": [
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "dunya",
+        "x": 960,
+        "y": 380,
+        "b": 1.4552631578947368,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "TEK ŞEYLE OYNAMAZ",
+        "x": 960,
+        "y": 720,
+        "boyut": 90,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Ben dört şeye",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "FAİZ",
+        "x": 420,
+        "y": 330,
+        "b": 1.5,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.1,
+        "giris": "sol"
+       },
+       {
+        "n": "etiket",
+        "metin": "ENFLASYON",
+        "x": 780,
+        "y": 330,
+        "b": 1.5,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 0.6,
+        "giris": "yukari"
+       },
+       {
+        "n": "etiket",
+        "metin": "BEKLENTİ",
+        "x": 1140,
+        "y": 330,
+        "b": 1.5,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 1.1,
+        "giris": "yukari"
+       },
+       {
+        "n": "etiket",
+        "metin": "PLANIN",
+        "x": 1500,
+        "y": 330,
+        "b": 1.5,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 1.6,
+        "giris": "sag"
+       },
+       {
+        "n": "yazi",
+        "metin": "4 ŞEY",
+        "x": 960,
+        "y": 620,
+        "boyut": 140,
+        "bas": 2.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Sırayla gidelim",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "hedef",
+        "x": 960,
+        "y": 400,
+        "b": 1.3210526315789475,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "SIRAYLA",
+        "x": 960,
+        "y": 720,
+        "boyut": 100,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "bolum": "Doları etkileyen güçler"
+  },
+  {
+   "etiket": "06 · FAİZ",
+   "satirlar": [
+    "Merkez Bankası politika faizi şu an yüzde 36.",
+    "Ekimde 100 puan indirdi, faiz 37'den 36'ya düştü.",
+    "Enflasyon yüzde 29,8 olduğuna göre faiz, enflasyonun yaklaşık 6 puan üstünde.",
+    "Bu, lirada tutanı ödüllendiriyor.",
+    "Faiz düştükçe liranın cazibesi azalır. Kimi insan o zaman dolara yönelir.",
+    "Bu yüzden faiz kararlarını izlemek önemli."
+   ],
+   "plan": [
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "banka",
+        "x": 560,
+        "y": 420,
+        "b": 1.6,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "POLİTİKA FAİZİ",
+        "x": 1300,
+        "y": 360,
+        "b": 1.4,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.5,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 36,
+        "son_ek": "%",
+        "x": 1300,
+        "y": 560,
+        "boyut": 200,
+        "sayma": 1.2,
+        "bas": 0.9,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         96,
+         140,
+         230
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Ekimde 100 puan",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 37,
+        "son_ek": "%",
+        "x": 560,
+        "y": 430,
+        "boyut": 220,
+        "sayma": 1.0,
+        "bas": 0.1,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "ok",
+        "x": 760,
+        "y": 430,
+        "x2": 1060,
+        "y2": 430,
+        "bas": 0.6,
+        "kalinlik": 18
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 36,
+        "son_ek": "%",
+        "x": 1360,
+        "y": 430,
+        "boyut": 220,
+        "sayma": 1.0,
+        "bas": 1.0,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "EKİMDE İNDİRİM",
+        "x": 960,
+        "y": 690,
+        "boyut": 80,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Enflasyon yüzde 29,8",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "FAİZ 36",
+        "x": 560,
+        "y": 380,
+        "b": 1.5,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.1,
+        "giris": "sol"
+       },
+       {
+        "n": "etiket",
+        "metin": "ENFLASYON 29,8",
+        "x": 1360,
+        "y": 380,
+        "b": 1.5,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 0.8,
+        "giris": "sag"
+       },
+       {
+        "n": "yazi",
+        "metin": "FARK ≈ 6 PUAN",
+        "x": 960,
+        "y": 650,
+        "boyut": 100,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Bu, lirada tutanı",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kasa",
+        "x": 960,
+        "y": 400,
+        "b": 1.3789473684210527,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "LİRADA TUTANA ÖDÜL",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Faiz düştükçe",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "grafik_asagi",
+        "x": 560,
+        "y": 420,
+        "b": 1.2447368421052631,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "FAİZ ↓",
+        "x": 560,
+        "y": 720,
+        "boyut": 90,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         96,
+         140,
+         230
+        ]
+       },
+       {
+        "n": "ok",
+        "x": 760,
+        "y": 420,
+        "x2": 1060,
+        "y2": 420,
+        "bas": 0.9,
+        "kalinlik": 18
+       },
+       {
+        "n": "para",
+        "x": 1360,
+        "y": 420,
+        "b": 1.3026315789473684,
+        "bas": 1.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "DOLARA YÖNELİM",
+        "x": 1360,
+        "y": 720,
+        "boyut": 70,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Bu yüzden faiz",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 960,
+        "y": 400,
+        "b": 1.3789473684210527,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "FAİZ KARARLARINI İZLE",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "bolum": "Faiz"
+  },
+  {
+   "etiket": "07 · ENFLASYON",
+   "satirlar": [
+    "Merkez Bankası yıl sonu enflasyon tahminini yüzde 29,5 olarak açıkladı.",
+    "2027 için tahmini yüzde 21. Ara hedef ise yüzde 24'tü.",
+    "Yani hedefin biraz uzağındayız.",
+    "Enflasyon yüksek kaldıkça lira değer kaybetmeye devam eder. Bu, dolara talebi artırır."
+   ],
+   "plan": [
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "YIL SONU TAHMİNİ",
+        "x": 960,
+        "y": 300,
+        "b": 1.4,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 29.5,
+        "son_ek": "%",
+        "x": 960,
+        "y": 520,
+        "boyut": 240,
+        "sayma": 1.6,
+        "bas": 0.5,
+        "giris": "fade",
+        "ondalik": 1,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "2027 için tahmini",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "2027 TAHMİNİ",
+        "x": 560,
+        "y": 330,
+        "b": 1.4,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 0.1,
+        "giris": "sol"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 21,
+        "son_ek": "%",
+        "x": 560,
+        "y": 540,
+        "boyut": 220,
+        "sayma": 1.3,
+        "bas": 0.4,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "etiket",
+        "metin": "ARA HEDEF",
+        "x": 1360,
+        "y": 330,
+        "b": 1.4,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 1.0,
+        "giris": "sag"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 24,
+        "son_ek": "%",
+        "x": 1360,
+        "y": 540,
+        "boyut": 220,
+        "sayma": 1.3,
+        "bas": 1.2,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         96,
+         140,
+         230
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Yani hedefin biraz",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "hedef",
+        "x": 960,
+        "y": 400,
+        "b": 1.3789473684210527,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "HEDEFİN BİRAZ UZAĞINDA",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Enflasyon yüksek kaldıkça",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "para",
+        "x": 560,
+        "y": 420,
+        "b": 1.3026315789473684,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 740,
+        "y": 420,
+        "x2": 1060,
+        "y2": 420,
+        "bas": 0.6,
+        "kalinlik": 18,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 1360,
+        "y": 420,
+        "b": 1.3026315789473684,
+        "bas": 1.0,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "LİRA ZAYIFLAR → DOLAR TALEBİ ↑",
+        "x": 960,
+        "y": 720,
+        "boyut": 70,
+        "bas": 1.5,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "bolum": "Enflasyon"
+  },
+  {
+   "etiket": "08 · MERCEK NOTU: PİYASA NE BEKLİYOR?",
+   "satirlar": [
+    "Merkez Bankası her ay iş dünyasından ve bankalardan beklenti topluyor.",
+    "Kasım anketine göre yıl sonu dolar beklentisi 51 lira 61 kuruş.",
+    "12 ay sonrası için beklenti ise 60 lira 77 kuruş. Bugünkü seviyeye göre yaklaşık yüzde 21 fazlası.",
+    "Bir ay önce 12 ay sonrası beklentisi 59 lira 26 kuruştu.",
+    "Yani beklenti her ay yukarı doğru güncellendi."
+   ],
+   "plan": [
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "buyutec",
+        "x": 560,
+        "y": 420,
+        "b": 1.6,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "MERCEK NOTU",
+        "x": 1300,
+        "y": 380,
+        "boyut": 110,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "TCMB PİYASA ANKETİ",
+        "x": 1300,
+        "y": 540,
+        "boyut": 70,
+        "bas": 1.1,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Kasım anketine göre",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "YIL SONU BEKLENTİSİ",
+        "x": 960,
+        "y": 300,
+        "b": 1.4,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 51.61,
+        "son_ek": " TL",
+        "x": 960,
+        "y": 520,
+        "boyut": 230,
+        "sayma": 1.6,
+        "bas": 0.5,
+        "giris": "fade",
+        "ondalik": 2,
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "12 ay sonrası için",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "12 AY SONRASI",
+        "x": 960,
+        "y": 300,
+        "b": 1.4,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 60.77,
+        "son_ek": " TL",
+        "x": 960,
+        "y": 520,
+        "boyut": 230,
+        "sayma": 1.6,
+        "bas": 0.5,
+        "giris": "fade",
+        "ondalik": 2,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "BUGÜNE GÖRE ≈ %21 FAZLA",
+        "x": 960,
+        "y": 700,
+        "boyut": 70,
+        "bas": 1.8,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Bir ay önce 12 ay",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "GEÇEN AY",
+        "x": 560,
+        "y": 380,
+        "b": 1.3,
+        "renk": [
+         244,
+         241,
+         232
+        ],
+        "bas": 0.1,
+        "giris": "sol"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 59.26,
+        "son_ek": " TL",
+        "x": 560,
+        "y": 560,
+        "boyut": 160,
+        "sayma": 1.2,
+        "bas": 0.4,
+        "giris": "fade",
+        "ondalik": 2,
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "etiket",
+        "metin": "BU AY",
+        "x": 1360,
+        "y": 380,
+        "b": 1.3,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 1.0,
+        "giris": "sag"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 60.77,
+        "son_ek": " TL",
+        "x": 1360,
+        "y": 560,
+        "boyut": 160,
+        "sayma": 1.2,
+        "bas": 1.2,
+        "giris": "fade",
+        "ondalik": 2,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Yani beklenti her ay",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "grafik_yukari",
+        "x": 960,
+        "y": 400,
+        "b": 1.4078947368421053,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "BEKLENTİ YUKARI GÜNCELLENDİ",
+        "x": 960,
+        "y": 720,
+        "boyut": 70,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "bolum": "Piyasa ne bekliyor?"
+  },
+  {
+   "etiket": "09 · AMA DİKKAT: BU BİR TAHMİN",
+   "satirlar": [
+    "Ama dikkat: bu bir tahmin.",
+    "Anket garanti değildir. Beklentiler her ay değişiyor. Geçen ay 59 diyenler bu ay 60 diyor.",
+    "Tahminler çoğu zaman yanılır.",
+    "O yüzden rakamı bilmek önemli, ama ona kilitlenmek tehlikeli."
+   ],
+   "plan": [
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "uyari",
+        "x": 960,
+        "y": 400,
+        "b": 1.3210526315789475,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "BU BİR TAHMİN",
+        "x": 960,
+        "y": 720,
+        "boyut": 100,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Anket garanti",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "carpi",
+        "x": 560,
+        "y": 420,
+        "b": 1.273684210526316,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "GARANTİ DEĞİL",
+        "x": 560,
+        "y": 720,
+        "boyut": 80,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "takvim",
+        "x": 1360,
+        "y": 420,
+        "b": 1.273684210526316,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "HER AY DEĞİŞİYOR",
+        "x": 1360,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Tahminler çoğu zaman",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "hedef",
+        "x": 960,
+        "y": 400,
+        "b": 1.3789473684210527,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "carpi",
+        "x": 960,
+        "y": 400,
+        "b": 0.9,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ÇOĞU ZAMAN ŞAŞAR",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "O yüzden rakamı",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kilit",
+        "x": 960,
+        "y": 400,
+        "b": 1.35,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "RAKAMA KİLİTLENME",
+        "x": 960,
+        "y": 720,
+        "boyut": 90,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "bolum": "Bu bir tahmin"
+  },
+  {
+   "etiket": "10 · MERCEK NOTU: DOLAR MI, ENFLASYON MU?",
+   "satirlar": [
+    "Yıl başından beri dolar yüzde 17 arttı. Yıllık enflasyon yüzde 29,8.",
+    "Bu iki rakam bize şunu gösteriyor: dolar tutmak, bu dönemde fiyat artışını tam karşılamamış görünüyor.",
+    "Dolar yükselince herkes kazanıyor gibi hissediyor. Rakam ise biraz daha sert bir gerçek anlatıyor."
+   ],
+   "plan": [
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "buyutec",
+        "x": 560,
+        "y": 420,
+        "b": 1.6,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "MERCEK NOTU",
+        "x": 1300,
+        "y": 380,
+        "boyut": 110,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "DOLAR MI, ENFLASYON MU?",
+        "x": 1300,
+        "y": 540,
+        "boyut": 60,
+        "bas": 1.1,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Bu iki rakam",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "terazi",
+        "x": 960,
+        "y": 380,
+        "b": 1.513157894736842,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "DOLAR %17  ·  ENFLASYON %29,8",
+        "x": 960,
+        "y": 720,
+        "boyut": 70,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Dolar yükselince",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 440,
+        "b": 1.4,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "yazi",
+        "metin": "HİSSETTİĞİN ≠ RAKAM",
+        "x": 1300,
+        "y": 420,
+        "boyut": 80,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "unlem",
+        "x": 1300,
+        "y": 629.0,
+        "b": 0.7947368421052632,
+        "bas": 1.3,
+        "giris": "pop",
+        "dongu": "pulse"
+       }
+      ]
+     }
+    }
+   ],
+   "bolum": "Dolar mı, enflasyon mu?"
+  },
+  {
+   "etiket": "11 · DOLARIN RİSKİ",
+   "satirlar": [
+    "Dolar hep yükselir diye bir kural yok.",
+    "Kur bazen yatay gider, bazen sıçrar.",
+    "Faiz düşerse ya da dünyada bir şey olursa hareket değişebilir.",
+    "Dolarda tutmanın bir faiz getirisi de yok. Para elinde dururken sadece kura bakıyorsun."
+   ],
+   "plan": [
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "grafik_yukari",
+        "x": 560,
+        "y": 420,
+        "b": 1.3026315789473686,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "carpi",
+        "x": 560,
+        "y": 420,
+        "b": 0.8,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "HEP YÜKSELİR DİYE KURAL YOK",
+        "x": 960,
+        "y": 720,
+        "boyut": 70,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 1360,
+        "y": 420,
+        "b": 1.3026315789473686,
+        "bas": 1.4,
+        "giris": "pop"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Kur bazen yatay",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "YATAY",
+        "x": 560,
+        "y": 420,
+        "boyut": 110,
+        "bas": 0.1,
+        "giris": "sol",
+        "renk": [
+         96,
+         140,
+         230
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "SIÇRAR",
+        "x": 1360,
+        "y": 420,
+        "boyut": 110,
+        "bas": 0.9,
+        "giris": "sag",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Faiz düşerse ya da",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "dunya",
+        "x": 560,
+        "y": 420,
+        "b": 1.3026315789473686,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 740,
+        "y": 420,
+        "x2": 1060,
+        "y2": 420,
+        "bas": 0.6,
+        "kalinlik": 18
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 1360,
+        "y": 420,
+        "b": 1.3026315789473684,
+        "bas": 1.0,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "HAREKET DEĞİŞEBİLİR",
+        "x": 960,
+        "y": 720,
+        "boyut": 70,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Dolarda tutmanın",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kasa",
+        "x": 560,
+        "y": 420,
+        "b": 1.4,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "FAİZ GETİRİSİ YOK",
+        "x": 1300,
+        "y": 420,
+        "boyut": 80,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "bolum": "Doların riski"
+  },
+  {
+   "etiket": "12 · KENDİNE SORACAĞIN 5 SORU",
+   "satirlar": [
+    "Sana al ya da sat demeyeceğim. Ama kendine şu 5 soruyu sor.",
+    "Bir: Doları ne için tutuyorum? Korunmak için mi, kazanmak için mi?",
+    "İki: Birikimimin ne kadarı dolarda? Hepsi tek yerde mi?",
+    "Üç: Bu parayı ne zaman kullanacağım? Birkaç ay sonra mı, yıllar sonra mı?",
+    "Dört: Alış ve satış arasındaki farkı hesapladım mı?",
+    "Beş: Plan yaptım mı, yoksa sadece haberleri mi izliyorum?"
+   ],
+   "plan": [
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "soru",
+        "x": 960,
+        "y": 380,
+        "b": 1.3105263157894738,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "5 SORU",
+        "x": 960,
+        "y": 720,
+        "boyut": 140,
+        "bas": 0.6,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Bir: Doları ne için",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "1",
+        "x": 420,
+        "y": 400,
+        "b": 1.5,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "NE İÇİN TUTUYORUM?",
+        "x": 1130,
+        "y": 400,
+        "boyut": 80,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "kalkan",
+        "x": 1130,
+        "y": 610.0,
+        "b": 0.8,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     }
+    },
+    {
+     "an": "İki: Birikimimin ne",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "2",
+        "x": 420,
+        "y": 400,
+        "b": 1.5,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "NE KADARI DOLARDA?",
+        "x": 1130,
+        "y": 400,
+        "boyut": 80,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "pasta",
+        "x": 1130,
+        "y": 610.0,
+        "b": 0.8,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Üç: Bu parayı ne",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "3",
+        "x": 420,
+        "y": 400,
+        "b": 1.5,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "NE ZAMAN KULLANACAĞIM?",
+        "x": 1130,
+        "y": 400,
+        "boyut": 80,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "takvim",
+        "x": 1130,
+        "y": 610.0,
+        "b": 0.8,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Dört: Alış ve satış",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "4",
+        "x": 420,
+        "y": 400,
+        "b": 1.5,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "ALIŞ-SATIŞ FARKI?",
+        "x": 1130,
+        "y": 400,
+        "boyut": 80,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "terazi",
+        "x": 1130,
+        "y": 610.0,
+        "b": 0.8,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Beş: Plan yaptım",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "5",
+        "x": 420,
+        "y": 400,
+        "b": 1.5,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "PLANIM VAR MI?",
+        "x": 1130,
+        "y": 400,
+        "boyut": 80,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "hedef",
+        "x": 1130,
+        "y": 610.0,
+        "b": 0.8,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     }
+    }
+   ],
+   "bolum": "Kendine soracağın 5 soru"
+  },
+  {
+   "etiket": "13 · TOPARLAYALIM",
+   "satirlar": [
+    "Toparlayalım.",
+    "Ocak'ta 43 olan dolar 50'yi geçti. Yüzde 17 arttı ama enflasyon yüzde 29,8.",
+    "Piyasa 12 ay sonrası için 60 lira civarı bekliyor, ama tahminler değişiyor.",
+    "Faize, enflasyona ve kendi planına bak."
+   ],
+   "plan": [
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kasa",
+        "x": 960,
+        "y": 400,
+        "b": 1.2921052631578949,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "TOPARLAYALIM",
+        "x": 960,
+        "y": 720,
+        "boyut": 110,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Ocak'ta 43 olan",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 43,
+        "son_ek": " → 50",
+        "x": 420,
+        "y": 420,
+        "boyut": 170,
+        "sayma": 1.2,
+        "bas": 0.1,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "etiket",
+        "metin": "DOLAR %17",
+        "x": 1400,
+        "y": 360,
+        "b": 1.3,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.8,
+        "giris": "pop"
+       },
+       {
+        "n": "etiket",
+        "metin": "ENFLASYON %29,8",
+        "x": 1400,
+        "y": 540,
+        "b": 1.3,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 1.3,
+        "giris": "pop"
+       }
+      ]
+     }
+    },
+    {
+     "an": "Piyasa 12 ay",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 60.77,
+        "son_ek": " TL",
+        "x": 960,
+        "y": 430,
+        "boyut": 230,
+        "sayma": 1.6,
+        "bas": 0.1,
+        "giris": "fade",
+        "ondalik": 2,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "12 AY SONRASI BEKLENTİ",
+        "x": 960,
+        "y": 690,
+        "boyut": 70,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Faize, enflasyona",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "FAİZ",
+        "x": 420,
+        "y": 420,
+        "b": 1.5,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.1,
+        "giris": "sol"
+       },
+       {
+        "n": "etiket",
+        "metin": "ENFLASYON",
+        "x": 960,
+        "y": 420,
+        "b": 1.5,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 0.7,
+        "giris": "yukari"
+       },
+       {
+        "n": "etiket",
+        "metin": "PLANIN",
+        "x": 1500,
+        "y": 420,
+        "b": 1.5,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 1.3,
+        "giris": "sag"
+       }
+      ]
+     }
+    }
+   ],
+   "bolum": "Toparlayalım"
+  },
+  {
+   "etiket": "14 · SON",
+   "satirlar": [
+    "Senin dolarla hikâyen ne?",
+    "Ne zaman aldın, hâlâ tutuyor musun?",
+    "Yorumlarda yaz. Görüşmek üzere."
+   ],
+   "plan": [
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 620,
+        "y": 440,
+        "b": 1.1097560975609757,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "soru",
+        "x": 1300,
+        "y": 420,
+        "b": 1.3026315789473686,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "SENİN DOLARLA HİKÂYEN NE?",
+        "x": 960,
+        "y": 720,
+        "boyut": 70,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Ne zaman aldın",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 960,
+        "y": 400,
+        "b": 1.35,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "NE ZAMAN ALDIN?",
+        "x": 960,
+        "y": 720,
+        "boyut": 90,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Yorumlarda yaz",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "telefon",
+        "x": 960,
+        "y": 400,
+        "b": 1.3210526315789475,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "YORUMLARDA YAZ",
+        "x": 960,
+        "y": 720,
+        "boyut": 100,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "bolum": "Son"
+  }
+ ],
+ "yorum": "Senin dolarla hikâyen ne? Ne zaman aldın, hâlâ tutuyor musun? Yaz, birlikte bakalım."
+}
