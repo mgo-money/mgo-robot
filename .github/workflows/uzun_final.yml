@@ -1,13 +1,6 @@
 name: Uzun video final
 # Elle calisir. Tam kalite uretir, kapak yapar, Telegram'a kucuk kopyayi yollar, dosyalari Release'e koyar. YouTube'a dokunmaz.
 on:
-  schedule:
-    # Pazar 22 Kasim 2026: vurgun videosu otomatik. GitHub atlayabilir diye birkac deneme; release varsa atlanir.
-    - cron: "17 6 22 11 *"
-    - cron: "41 6 22 11 *"
-    - cron: "13 7 22 11 *"
-    - cron: "37 7 22 11 *"
-    - cron: "11 8 22 11 *"
   workflow_dispatch:
     inputs:
       plan:
