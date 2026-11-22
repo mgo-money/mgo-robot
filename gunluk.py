@@ -355,7 +355,7 @@ def kayitta(anahtar, video):
     return any(x.get("video") == video and x.get(anahtar) for x in json_oku("yuklenenler.json", []))
 
 
-YAYIN_SAATLERI = {"finans": "18:30", "money": "01:00"}  # finans 18:30: Mustafa karari 2026-11-07 (once 19:00) (izleyici zirvesi 20-22)  # Money: ABD Dogu 18:00 = TR 01:00, gece yarisindan SONRA (Mustafa karari 2026-10-26)
+YAYIN_SAATLERI = {"finans": "18:00", "money": "01:00"}  # finans 18:30: Mustafa karari 2026-11-07 (once 19:00) (izleyici zirvesi 20-22)  # Money: ABD Dogu 18:00 = TR 01:00, gece yarisindan SONRA (Mustafa karari 2026-10-26)
 
 
 def yayinla(kanallar=KANALLAR):
