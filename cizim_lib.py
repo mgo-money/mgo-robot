@@ -712,7 +712,7 @@ def _nesne_katmani(ad, t, p):
 
 _STATIK_DEGIL = {"fabrika", "kilit_", "grafik", "grafik_yukari", "grafik_asagi", "sutun", "pasta", "hedef", "beyin",
                  "ampul", "saat", "roket", "bitki", "tuzak", "elmas", "bayrak", "kisi", "tik", "kasa", "uyari", "unlem",
-                 "dunya"}
+                 "dunya", "atm", "para_yagmuru"}
 
 
 def eleman_ciz(s, e, t):

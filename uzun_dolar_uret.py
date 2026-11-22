@@ -80,8 +80,14 @@ def S(an,cizim=None,hv=None,**k):
     if cizim: d["cizim"]=cizim
     d.update(k); return d
 
-sahneler=[]
 W_=[244,241,232]
+def HARITA(bolge,vurgu,rotalar,kutu=(150,150,1620,560),bas=0.0):
+    return {"n":"harita","kutu":list(kutu),"bolge":bolge,"vurgu":vurgu,"rotalar":rotalar,"bas":bas}
+HV_PARA=["dollar bills","money counting"]
+HV_BANKA=["bank","dollar"]
+def S2(an,cizim,g,hv=None,kr=0.5):
+    return S(an,cizim,hv,g=g,karart=kr)
+sahneler=[]
 # ---- 1 ACILIS
 sahneler.append({"etiket":"01 · AÇILIŞ","satirlar":[
  "Dolarını bozdurmadıysan bu video senin için.",
@@ -90,20 +96,24 @@ sahneler.append({"etiket":"01 · AÇILIŞ","satirlar":[
  "Bu videoda doların nereye gittiğini, bankaların ve piyasanın ne beklediğini ve kendine sorman gereken 5 soruyu anlatacağım.",
  "Baştan söyleyeyim: bu video yatırım tavsiyesi değil."],
  "plan":[
-  S(None,C(Y("DOLARI OLAN",960,250,140,W_,0.1,"pop"),Y("İZLESİN!",960,430,170,GOLD,0.5,"pop"),O("para",960,620,1.0,0.9))),
-  S("Ocak ayında dolar",C(T("OCAK",560,330,BLU,0.1,1.6,"sol"),N(0,43,560,520,170," TL",0.3,1.2,W_),T("BUGÜN",1360,330,GOLD,0.9,1.6,"sag"),N(0,50,1360,520,170," TL",1.1,1.2,GOLD))),
-  S("Peki bu iyi",C(O("soru",960,400,1.8,0.1,dg="pulse"),Y("İYİ Mİ?",960,680,110,GOLD,0.6))),
-  S("Bu videoda doların",C(T("1",420,400,GRN,0.1,1.5),T("2",960,400,BLU,0.7,1.5),T("3",1500,400,GOLD,1.3,1.5),Y("DOLAR · BEKLENTİ · 5 SORU",960,650,70,W_,1.8))),
-  S("Baştan söyleyeyim",C(O("uyari",960,400,1.7,0.1),Y("YATIRIM TAVSİYESİ DEĞİL",960,690,80,RED,0.7)))]})
+  S2(None,C(Y("DOLARI OLAN",960,230,150,W_,0.1,"pop"),Y("İZLESİN!",960,410,190,GOLD,0.5,"pop"),O("para_yagmuru",960,640,1.3,0.8,dg=None)),"kasa",HV_PARA),
+  S2("Ocak ayında dolar",C(O("takvim",420,400,1.3,0.1),T("OCAK",420,610,BLU,0.3,1.3),N(0,43,960,400,230," TL",0.5,1.2,W_),O("kisi",1500,430,1.2,1.0,duygu="normal"),Y("DOLAR",960,610,70,GOLD,0.6)),"kasa",HV_PARA),
+  S2("Bugün 50 lirayı",C(O("takvim",420,400,1.3,0.1),T("BUGÜN",420,610,GOLD,0.2,1.3),N(43,50,960,400,240," TL",0.4,1.4,GOLD),O("kisi",1500,430,1.3,0.9,duygu="sasirmis"),O("grafik_yukari",1500,620,0.9,1.4,dg=None)),"yukselis"),
+  S2("Peki bu iyi",C(O("kisi",620,440,1.6,0.1,duygu="dusunceli"),O("konusma",1280,330,1.5,0.7,metin="İYİ Mİ?")),"telefon"),
+  S2("Cevap, sandığından karışık",C(O("terazi",960,400,2.0,0.1),Y("SANDIĞINDAN KARIŞIK",960,690,90,GOLD,0.7)),"doviz"),
+  S2("Bu videoda doların",C(O("dunya",420,400,1.5,0.1),Y("NEREYE GİDİYOR",420,640,60,W_,0.4),O("banka",960,400,1.5,0.9),Y("BANKALAR NE DİYOR",960,640,60,W_,1.2),O("soru",1500,400,1.5,1.7,dg="pulse"),Y("5 SORU",1500,640,60,GOLD,2.0)),"dusus"),
+  S2("Baştan söyleyeyim",C(O("uyari",960,400,1.8,0.1),Y("YATIRIM TAVSİYESİ DEĞİL",960,690,80,RED,0.7)),"kasa")]})
 # ---- 2 BUGUN KAC
 sahneler.append({"etiket":"02 · BUGÜN KAÇ?","satirlar":[
  "13 Kasım'da dolar 50 lira 37 kuruştu. Yıl başında 43 lira 3 kuruş.",
  "Yani yaklaşık 7 lira 34 kuruş artış. Yüzde olarak yüzde 17.",
  "Dolarını Ocak'ta alıp tutan biri, liraya çevirince yüzde 17 kazanmış görünüyor."],
  "plan":[
-  S(None,C(Y("13 KASIM",960,230,90,W_,0.1),N(0,50.37,960,470,230," TL",0.4,1.6,GOLD,2),Y("YIL BAŞI: 43,03 TL",960,690,80,BLU,1.5))),
-  S("Yani yaklaşık 7 lira",C(O("grafik_yukari",560,420,1.7,0.1,dg=None),N(0,17,1360,420,260,"%",0.6,1.4,GRN),Y("YIL BAŞINDAN BERİ",960,700,70,W_,1.2))),
-  S("Dolarını Ocak'ta",C(O("kisi",560,440,1.4,0.1,duygu="mutlu"),O("tik",1300,420,1.2,0.7),Y("%17 KAZANÇ GİBİ",1300,640,80,GRN,1.1)))]})
+  S2(None,C(O("takvim",460,400,1.3,0.1),T("13 KASIM",460,610,W_,0.3,1.3),N(0,50.37,1180,400,230," TL",0.5,1.8,GOLD,2),O("para",1700,300,0.8,1.0)),"doviz"),
+  S2("Yıl başında 43",C(O("takvim",460,400,1.3,0.1),T("YIL BAŞI",460,610,BLU,0.3,1.3),N(0,43.03,1180,400,230," TL",0.5,1.6,W_,2),O("kisi",1700,430,1.2,1.0,duygu="normal")),"doviz"),
+  S2("Yani yaklaşık 7 lira",C(O("grafik_yukari",560,420,1.9,0.1,dg=None),T("+7,34 TL",1360,330,GRN,0.8,1.6),O("para_yagmuru",1360,560,1.0,1.0,dg=None)),"yukselis"),
+  S2("Yüzde olarak yüzde",C(N(0,17,960,400,330,"%",0.1,1.4,GRN),Y("YIL BAŞINDAN BERİ",960,690,80,W_,0.8)),"yukselis"),
+  S2("Dolarını Ocak'ta",C(O("kisi",560,440,1.5,0.1,duygu="mutlu"),O("konusma",1280,330,1.4,0.7,metin="KAZANDIM!"),O("tik",1280,600,1.0,1.4)),"telefon")]})
 # ---- 3 ENFLASYON
 sahneler.append({"etiket":"03 · KİMSE BUNU SÖYLEMİYOR","satirlar":[
  "Ama aynı dönemde fiyatlar da arttı.",
@@ -111,10 +121,12 @@ sahneler.append({"etiket":"03 · KİMSE BUNU SÖYLEMİYOR","satirlar":[
  "Yani kazanç var gibi görünüyor ama market, kira ve fatura daha hızlı arttı.",
  "Bu, işin ilk sürprizi."],
  "plan":[
-  S(None,C(O("market",560,420,1.5,0.1),O("ev",1000,420,1.3,0.6),O("kart",1400,420,1.2,1.1),Y("FİYATLAR DA ARTTI",960,690,90,RED,1.3))),
-  S("Ekim ayında yıllık",C(T("ENFLASYON",560,330,RED,0.1,1.5,"sol"),N(0,29.8,560,540,200,"%",0.4,1.4,RED,1),T("DOLAR",1360,330,GOLD,1.0,1.5,"sag"),N(0,17,1360,540,200,"%",1.2,1.4,GOLD))),
-  S("Yani kazanç var gibi",C(O("terazi",960,400,1.8,0.1),Y("MARKET · KİRA · FATURA",960,690,80,W_,0.8))),
-  S("Bu, işin ilk",C(O("unlem",960,400,1.7,0.1,dg="pulse"),Y("İLK SÜRPRİZ",960,690,110,GOLD,0.7)))]})
+  S2(None,C(O("market",460,400,1.5,0.1),O("ev",960,400,1.3,0.6),O("kart",1460,400,1.2,1.1),Y("FİYATLAR DA ARTTI",960,690,90,RED,1.4)),"basim"),
+  S2("Ekim ayında yıllık",C(T("ENFLASYON",560,300,RED,0.1,1.6,"sol"),N(0,29.8,560,520,210,"%",0.4,1.5,RED,1),O("grafik_yukari",560,660,0.7,0.9,dg=None)),"basim"),
+  S2("Dolar yüzde 17",C(T("DOLAR",1360,300,GOLD,0.1,1.6,"sag"),N(0,17,1360,520,210,"%",0.4,1.4,GOLD)),"basim"),
+  S2("Yani kazanç var",C(O("terazi",960,400,2.0,0.1),Y("KAZANÇ VAR GİBİ",960,690,80,GRN,0.7)),"basim"),
+  S2("market, kira ve",C(O("market",460,400,1.4,0.1),A(620,400,800,400,0.4,16,RED),O("ev",960,400,1.4,0.9),A(1120,400,1300,400,1.3,16,RED),O("kart",1500,400,1.3,1.7),Y("HEPSİ DAHA HIZLI ARTTI",960,690,70,RED,2.2)),"basim"),
+  S2("Bu, işin ilk",C(O("unlem",960,400,1.9,0.1,dg="pulse"),Y("İLK SÜRPRİZ",960,690,110,GOLD,0.7)),"dusus")]})
 # ---- 4 MEHMET BEY
 sahneler.append({"etiket":"04 · MEHMET BEY ÖRNEĞİ","satirlar":[
  "Mehmet Bey, 45 yaşında bir memur olsun. Bu bir örnektir.",
@@ -123,20 +135,27 @@ sahneler.append({"etiket":"04 · MEHMET BEY ÖRNEĞİ","satirlar":[
  "Ama ev sahibi kirayı artırdı, market fişi büyüdü.",
  "Mehmet Bey'in sorusu şu: Kazandım mı, yoksa sadece yerimde mi saydım?"],
  "plan":[
-  S(None,C(O("kisi",620,440,1.5,0.1,duygu="normal"),Y("MEHMET BEY",1300,380,110,GOLD,0.6),Y("45 YAŞ · MEMUR · ÖRNEK",1300,540,60,W_,1.2))),
-  S("Ocak'ta 100 bin",C(N(0,100000,560,420,170," TL",0.1,1.4,W_),A(760,420,1060,420,0.8),N(0,2320,1360,420,170," $",1.3,1.4,GRN))),
-  S("Bugün o dolar",C(N(0,117000,960,430,230," TL",0.1,1.6,GRN),Y("YÜZDE 17 KAZANÇ",960,690,90,GOLD,1.2))),
-  S("Ama ev sahibi",C(O("ev",620,430,1.5,0.1),O("market",1300,430,1.5,0.7),Y("KİRA ↑  MARKET ↑",960,690,80,RED,1.2))),
-  S("Mehmet Bey'in sorusu",C(O("kisi",620,440,1.4,0.1,duygu="dusunceli"),O("soru",1300,420,1.7,0.7,dg="pulse"),Y("KAZANDIM MI?",960,700,90,GOLD,1.2)))]})
+  S2(None,C(O("kisi",600,440,1.7,0.1,duygu="normal"),Y("MEHMET BEY",1330,360,110,GOLD,0.6),Y("45 YAŞ · MEMUR",1330,500,70,W_,1.2),T("ÖRNEKTİR",1330,630,BLU,2.2,1.1)),"telefon",HV_PARA),
+  S2("Ocak'ta 100 bin",C(O("kisi",420,440,1.3,0.1,duygu="normal"),N(0,100000,960,330,150," TL",0.3,1.4,W_),O("banka",1560,400,1.2,0.5)),"telefon"),
+  S2("Yaklaşık 2 bin",C(O("banka",420,420,1.3,0.1),A(600,420,1000,420,0.3,20,GRN),O("para",1250,420,1.3,0.9),N(0,2320,1600,420,140," $",1.0,1.3,GRN)),"telefon"),
+  S2("Bugün o dolar",C(N(0,117000,960,400,240," TL",0.1,1.6,GRN),O("kisi",420,640,1.0,0.8,duygu="mutlu"),O("para_yagmuru",1500,560,1.0,0.6,dg=None)),"kasa"),
+  S2("Yüzde 17 kazanç",C(O("grafik_yukari",560,420,1.8,0.1,dg=None),N(0,17,1360,420,300,"%",0.5,1.3,GRN)),"yukselis"),
+  S2("Ama ev sahibi",C(O("kisi",420,440,1.3,0.1,duygu="uzgun"),O("ev",1000,420,1.5,0.6),O("konusma",1500,300,1.3,1.1,metin="KİRA ↑"),Y("KİRA ARTTI",1000,660,70,RED,1.4)),"basim"),
+  S2("market fişi büyüdü",C(O("market",560,420,1.6,0.1),O("belge",1250,420,1.5,0.7),Y("FİŞ BÜYÜDÜ",1250,660,80,RED,1.2)),"basim"),
+  S2("Mehmet Bey'in sorusu",C(O("kisi",560,440,1.6,0.1,duygu="dusunceli"),O("soru",1280,400,1.8,0.7,dg="pulse"),Y("KAZANDIM MI?",960,700,100,GOLD,1.3)),"telefon"),
+  S2("yoksa sadece yerimde",C(O("terazi",960,400,2.0,0.1),Y("YERİMDE Mİ SAYDIM?",960,690,90,GOLD,0.6)),"doviz")]})
 # ---- 5 DORT GUC
 sahneler.append({"etiket":"05 · DOLARI ETKİLEYEN GÜÇLER","satirlar":[
  "Dolar kuru tek bir şeyle oynamaz.",
  "Ben dört şeye bakıyorum. Birincisi faiz. İkincisi enflasyon. Üçüncüsü piyasanın beklentisi. Dördüncüsü senin kendi planın.",
  "Sırayla gidelim."],
  "plan":[
-  S(None,C(O("dunya",960,380,1.8,0.1),Y("TEK ŞEYLE OYNAMAZ",960,690,90,GOLD,0.7))),
-  S("Ben dört şeye",C(T("FAİZ",420,330,BLU,0.1,1.5,"sol"),T("ENFLASYON",780,330,RED,0.6,1.5,"yukari"),T("BEKLENTİ",1140,330,GOLD,1.1,1.5,"yukari"),T("PLANIN",1500,330,GRN,1.6,1.5,"sag"),Y("4 ŞEY",960,620,140,W_,2.2))),
-  S("Sırayla gidelim",C(O("hedef",960,400,1.6,0.1),Y("SIRAYLA",960,690,100,GOLD,0.6)))]})
+  S2(None,C(O("dunya",560,400,1.9,0.1),O("para_yagmuru",1360,420,1.4,0.6,dg=None),Y("TEK ŞEYLE OYNAMAZ",960,690,90,GOLD,0.9)),"basim"),
+  S2("Birincisi faiz",C(O("banka",960,400,1.9,0.1),T("1 · FAİZ",960,640,BLU,0.4,1.6)),"basim"),
+  S2("İkincisi enflasyon",C(O("market",960,400,1.9,0.1),T("2 · ENFLASYON",960,640,RED,0.4,1.6)),"basim"),
+  S2("Üçüncüsü piyasanın beklentisi",C(O("buyutec",960,400,1.9,0.1),T("3 · BEKLENTİ",960,640,GOLD,0.4,1.6)),"basim"),
+  S2("Dördüncüsü senin kendi",C(O("kisi",960,440,1.9,0.1,duygu="mutlu"),T("4 · SENİN PLANIN",960,660,GRN,0.4,1.6)),"basim"),
+  S2("Sırayla gidelim",C(O("hedef",960,400,1.7,0.1),Y("SIRAYLA",960,690,110,GOLD,0.6)),"kasa")]})
 # ---- 6 FAIZ
 sahneler.append({"etiket":"06 · FAİZ","satirlar":[
  "Merkez Bankası politika faizi şu an yüzde 36.",
@@ -146,12 +165,13 @@ sahneler.append({"etiket":"06 · FAİZ","satirlar":[
  "Faiz düştükçe liranın cazibesi azalır. Kimi insan o zaman dolara yönelir.",
  "Bu yüzden faiz kararlarını izlemek önemli."],
  "plan":[
-  S(None,C(O("banka",560,420,1.6,0.1),T("POLİTİKA FAİZİ",1300,360,BLU,0.5,1.4),N(0,36,1300,560,200,"%",0.9,1.2,BLU))),
-  S("Ekimde 100 puan",C(N(0,37,560,430,220,"%",0.1,1.0,W_),A(760,430,1060,430,0.6),N(0,36,1360,430,220,"%",1.0,1.0,GOLD),Y("EKİMDE İNDİRİM",960,690,80,W_,1.4))),
-  S("Enflasyon yüzde 29,8",C(T("FAİZ 36",560,380,BLU,0.1,1.5,"sol"),T("ENFLASYON 29,8",1360,380,RED,0.8,1.5,"sag"),Y("FARK ≈ 6 PUAN",960,650,100,GOLD,1.6))),
-  S("Bu, lirada tutanı",C(O("kasa",960,400,1.6,0.1),Y("LİRADA TUTANA ÖDÜL",960,690,80,GRN,0.7))),
-  S("Faiz düştükçe",C(O("grafik_asagi",560,420,1.5,0.1,dg=None),Y("FAİZ ↓",560,660,90,BLU,0.5),A(760,420,1060,420,0.9),O("para",1360,420,1.4,1.3),Y("DOLARA YÖNELİM",1360,660,70,GOLD,1.6))),
-  S("Bu yüzden faiz",C(O("takvim",960,400,1.6,0.1),Y("FAİZ KARARLARINI İZLE",960,690,80,GOLD,0.7)))]})
+  S2(None,C(O("banka",560,400,1.9,0.1),T("POLİTİKA FAİZİ",1330,320,BLU,0.5,1.5),N(0,36,1330,520,230,"%",0.9,1.3,BLU)),"kasa",HV_BANKA),
+  S2("Ekimde 100 puan",C(O("takvim",420,400,1.3,0.1),T("EKİM",420,610,W_,0.3,1.2),N(0,37,960,400,230,"%",0.4,1.0,W_),A(1130,400,1380,400,0.9,18,RED),N(0,36,1640,400,230,"%",1.2,1.0,GOLD)),"kasa"),
+  S2("Enflasyon yüzde 29,8",C(T("FAİZ 36",520,330,BLU,0.1,1.6,"sol"),O("terazi",960,430,1.6,0.5),T("ENFLASYON 29,8",1400,330,RED,0.8,1.6,"sag")),"basim"),
+  S2("faiz, enflasyonun yaklaşık",C(Y("FARK ≈ 6 PUAN",960,400,170,GOLD,0.1,"pop"),O("grafik_yukari",960,620,0.8,0.7,dg=None)),"yukselis"),
+  S2("Bu, lirada tutanı",C(O("kasa",560,420,1.7,0.1),O("kisi",1360,440,1.4,0.6,duygu="mutlu"),O("para_yagmuru",960,560,1.0,1.0,dg=None),Y("LİRADA TUTANA ÖDÜL",960,700,80,GRN,1.2)),"kasa"),
+  S2("Faiz düştükçe liranın",C(O("grafik_asagi",460,420,1.6,0.1,dg=None),Y("FAİZ ↓",460,660,90,BLU,0.5),A(680,420,1000,420,0.9,18,GOLD),O("kisi",1240,440,1.4,1.3,duygu="dusunceli"),O("konusma",1640,330,1.2,1.9,metin="DOLAR?")),"dusus"),
+  S2("Bu yüzden faiz",C(O("takvim",560,420,1.6,0.1),O("banka",1360,420,1.6,0.6),Y("FAİZ KARARLARINI İZLE",960,700,80,GOLD,1.0)),"kasa")]})
 # ---- 7 ENFLASYON
 sahneler.append({"etiket":"07 · ENFLASYON","satirlar":[
  "Merkez Bankası yıl sonu enflasyon tahminini yüzde 29,5 olarak açıkladı.",
@@ -159,10 +179,12 @@ sahneler.append({"etiket":"07 · ENFLASYON","satirlar":[
  "Yani hedefin biraz uzağındayız.",
  "Enflasyon yüksek kaldıkça lira değer kaybetmeye devam eder. Bu, dolara talebi artırır."],
  "plan":[
-  S(None,C(T("YIL SONU TAHMİNİ",960,300,RED,0.1,1.4),N(0,29.5,960,520,240,"%",0.5,1.6,RED,1))),
-  S("2027 için tahmini",C(T("2027 TAHMİNİ",560,330,GRN,0.1,1.4,"sol"),N(0,21,560,540,220,"%",0.4,1.3,GRN),T("ARA HEDEF",1360,330,BLU,1.0,1.4,"sag"),N(0,24,1360,540,220,"%",1.2,1.3,BLU))),
-  S("Yani hedefin biraz",C(O("hedef",960,400,1.6,0.1),Y("HEDEFİN BİRAZ UZAĞINDA",960,690,80,GOLD,0.7))),
-  S("Enflasyon yüksek kaldıkça",C(O("para",560,420,1.4,0.1),A(740,420,1060,420,0.6,18,RED),O("grafik_yukari",1360,420,1.4,1.0,dg=None),Y("LİRA ZAYIFLAR → DOLAR TALEBİ ↑",960,690,70,GOLD,1.5)))]})
+  S2(None,C(O("banka",460,400,1.6,0.1),T("YIL SONU TAHMİNİ",1300,320,RED,0.6,1.4),N(0,29.5,1300,520,240,"%",1.0,1.5,RED,1)),"basim"),
+  S2("2027 için tahmini",C(T("2027 TAHMİNİ",520,320,GRN,0.1,1.5,"sol"),N(0,21,520,520,230,"%",0.4,1.3,GRN),O("takvim",520,680,0.7,0.8)),"basim"),
+  S2("Ara hedef ise",C(T("ARA HEDEF",1400,320,BLU,0.1,1.5,"sag"),N(0,24,1400,520,230,"%",0.4,1.3,BLU),O("hedef",1400,690,0.7,0.9)),"basim"),
+  S2("Yani hedefin biraz",C(O("hedef",760,400,1.8,0.1),O("ok_yok",0,0,0,0) if False else A(960,400,1300,400,0.7,18,RED),O("kisi",1560,440,1.4,1.0,duygu="dusunceli"),Y("BİRAZ UZAKTA",960,690,80,GOLD,1.4)),"basim"),
+  S2("lira değer kaybetmeye",C(O("para",460,420,1.5,0.1),A(660,420,980,420,0.6,20,RED),O("grafik_asagi",1260,420,1.5,1.0,dg=None),Y("LİRA ZAYIFLAR",960,690,80,RED,1.1)),"dusus"),
+  S2("Bu, dolara talebi",C(O("kalabalik" if False else "kullanici_kalabalik",560,420,1.5,0.1),A(800,420,1100,420,0.6,18,GOLD),O("atm",1380,420,1.6,1.0),Y("DOLARA TALEP ↑",960,700,80,GOLD,1.4)),"yukselis")]})
 # ---- 8 ANKET
 sahneler.append({"etiket":"08 · MERCEK NOTU: PİYASA NE BEKLİYOR?","satirlar":[
  "Merkez Bankası her ay iş dünyasından ve bankalardan beklenti topluyor.",
@@ -171,11 +193,13 @@ sahneler.append({"etiket":"08 · MERCEK NOTU: PİYASA NE BEKLİYOR?","satirlar":
  "Bir ay önce 12 ay sonrası beklentisi 59 lira 26 kuruştu.",
  "Yani beklenti her ay yukarı doğru güncellendi."],
  "plan":[
-  S(None,C(O("buyutec",560,420,1.6,0.1),Y("MERCEK NOTU",1300,380,110,GOLD,0.6),Y("TCMB PİYASA ANKETİ",1300,540,70,W_,1.1))),
-  S("Kasım anketine göre",C(T("YIL SONU BEKLENTİSİ",960,300,BLU,0.1,1.4),N(0,51.61,960,520,230," TL",0.5,1.6,W_,2))),
-  S("12 ay sonrası için",C(T("12 AY SONRASI",960,300,GOLD,0.1,1.4),N(0,60.77,960,520,230," TL",0.5,1.6,GOLD,2),Y("BUGÜNE GÖRE ≈ %21 FAZLA",960,700,70,W_,1.8))),
-  S("Bir ay önce 12 ay",C(T("GEÇEN AY",560,380,W_,0.1,1.3,"sol"),N(0,59.26,560,560,160," TL",0.4,1.2,W_,2),T("BU AY",1360,380,GOLD,1.0,1.3,"sag"),N(0,60.77,1360,560,160," TL",1.2,1.2,GOLD,2))),
-  S("Yani beklenti her ay",C(O("grafik_yukari",960,400,1.8,0.1,dg=None),Y("BEKLENTİ YUKARI GÜNCELLENDİ",960,690,70,GOLD,0.7)))]})
+  S2(None,C(O("buyutec",460,420,1.7,0.1),Y("MERCEK NOTU",1260,330,110,GOLD,0.6),Y("TCMB PİYASA ANKETİ",1260,490,70,W_,1.1)),"yukselis"),
+  S2("iş dünyasından ve bankalardan",C(O("banka",560,420,1.5,0.1),O("fabrika",960,420,1.4,0.6),O("kullanici_kalabalik",1400,420,1.3,1.1),Y("BEKLENTİ TOPLUYOR",960,690,80,W_,1.5)),"yukselis"),
+  S2("Kasım anketine göre",C(T("YIL SONU BEKLENTİSİ",960,300,BLU,0.1,1.4),N(0,51.61,960,520,240," TL",0.5,1.7,W_,2),O("takvim",360,520,0.9,0.4)),"yukselis"),
+  S2("12 ay sonrası için",C(T("12 AY SONRASI",960,300,GOLD,0.1,1.4),N(0,60.77,960,520,240," TL",0.5,1.8,GOLD,2),O("grafik_yukari",1600,500,1.0,1.0,dg=None)),"yukselis"),
+  S2("Bugünkü seviyeye göre",C(N(0,21,960,400,300,"%",0.1,1.4,GRN),Y("BUGÜNE GÖRE FAZLA",960,690,80,W_,0.8)),"yukselis"),
+  S2("Bir ay önce 12",C(T("GEÇEN AY",560,320,W_,0.1,1.4,"sol"),N(0,59.26,560,520,170," TL",0.4,1.3,W_,2),T("BU AY",1360,320,GOLD,1.0,1.4,"sag"),N(0,60.77,1360,520,170," TL",1.2,1.3,GOLD,2)),"yukselis"),
+  S2("Yani beklenti her ay",C(O("grafik_yukari",960,400,2.0,0.1,dg=None),Y("HER AY YUKARI GÜNCELLENDİ",960,690,70,GOLD,0.7)),"yukselis")]})
 # ---- 9 TAHMIN
 sahneler.append({"etiket":"09 · AMA DİKKAT: BU BİR TAHMİN","satirlar":[
  "Ama dikkat: bu bir tahmin.",
@@ -183,19 +207,25 @@ sahneler.append({"etiket":"09 · AMA DİKKAT: BU BİR TAHMİN","satirlar":[
  "Tahminler çoğu zaman yanılır.",
  "O yüzden rakamı bilmek önemli, ama ona kilitlenmek tehlikeli."],
  "plan":[
-  S(None,C(O("uyari",960,400,1.8,0.1),Y("BU BİR TAHMİN",960,690,100,RED,0.7))),
-  S("Anket garanti",C(O("carpi",560,420,1.3,0.1),Y("GARANTİ DEĞİL",560,650,80,RED,0.5),O("takvim",1360,420,1.3,0.9),Y("HER AY DEĞİŞİYOR",1360,650,80,W_,1.3))),
-  S("Tahminler çoğu zaman",C(O("hedef",960,400,1.6,0.1),O("carpi",960,400,0.9,0.7),Y("ÇOĞU ZAMAN ŞAŞAR",960,690,80,RED,1.0))),
-  S("O yüzden rakamı",C(O("kilit",960,400,1.6,0.1,dg=None),Y("RAKAMA KİLİTLENME",960,690,90,GOLD,0.7)))]})
+  S2(None,C(O("uyari",960,400,2.0,0.1),Y("BU BİR TAHMİN",960,690,110,RED,0.7)),"dusus"),
+  S2("Anket garanti değildir",C(O("belge",560,420,1.6,0.1),O("carpi",560,420,0.9,0.7),Y("GARANTİ DEĞİL",560,660,80,RED,0.6)),"dusus"),
+  S2("Beklentiler her ay",C(O("takvim",460,420,1.4,0.1),A(660,420,960,420,0.5,16,GOLD),O("takvim",1160,420,1.4,0.9),Y("HER AY DEĞİŞİYOR",810,660,80,W_,1.3)),"dusus"),
+  S2("Geçen ay 59",C(O("kisi",560,440,1.5,0.1,duygu="normal"),O("konusma",1000,330,1.3,0.5,metin="59"),O("kisi",1400,440,1.5,1.2,duygu="normal",ters=True),O("konusma",1740,330,1.3,1.6,metin="60")),"dusus"),
+  S2("Tahminler çoğu zaman",C(O("hedef",760,400,1.8,0.1),O("carpi",760,400,1.0,0.6),Y("ÇOĞU ZAMAN ŞAŞAR",960,690,90,RED,1.0),O("kisi",1480,440,1.5,1.4,duygu="sasirmis")),"dusus"),
+  S2("O yüzden rakamı",C(O("kilit",960,400,1.9,0.1,dg=None),Y("RAKAMA KİLİTLENME",960,690,90,GOLD,0.7)),"dusus")]})
 # ---- 10 DOLAR MI ENFLASYON MU
 sahneler.append({"etiket":"10 · MERCEK NOTU: DOLAR MI, ENFLASYON MU?","satirlar":[
  "Yıl başından beri dolar yüzde 17 arttı. Yıllık enflasyon yüzde 29,8.",
  "Bu iki rakam bize şunu gösteriyor: dolar tutmak, bu dönemde fiyat artışını tam karşılamamış görünüyor.",
  "Dolar yükselince herkes kazanıyor gibi hissediyor. Rakam ise biraz daha sert bir gerçek anlatıyor."],
  "plan":[
-  S(None,C(O("buyutec",560,420,1.6,0.1),Y("MERCEK NOTU",1300,380,110,GOLD,0.6),Y("DOLAR MI, ENFLASYON MU?",1300,540,60,W_,1.1))),
-  S("Bu iki rakam",C(O("terazi",960,380,1.9,0.1),Y("DOLAR %17  ·  ENFLASYON %29,8",960,690,70,GOLD,0.8))),
-  S("Dolar yükselince",C(O("kisi",560,440,1.4,0.1,duygu="dusunceli"),Y("HİSSETTİĞİN ≠ RAKAM",1300,420,80,GOLD,0.7),O("unlem",1300,600,0.8,1.3,dg="pulse")))]})
+  S2(None,C(O("buyutec",460,420,1.7,0.1),Y("MERCEK NOTU",1260,330,110,GOLD,0.6),Y("DOLAR MI, ENFLASYON MU?",1260,490,60,W_,1.1)),"doviz"),
+  S2("Yıl başından beri dolar",C(T("DOLAR",560,320,GOLD,0.1,1.5,"sol"),N(0,17,560,520,230,"%",0.4,1.3,GOLD),O("para",560,690,0.8,0.8)),"doviz"),
+  S2("Yıllık enflasyon yüzde",C(T("ENFLASYON",1360,320,RED,0.1,1.5,"sag"),N(0,29.8,1360,520,230,"%",0.4,1.4,RED,1),O("market",1360,690,0.8,0.8)),"doviz"),
+  S2("Bu iki rakam",C(O("terazi",960,400,2.0,0.1),Y("DOLAR %17  ·  ENFLASYON %29,8",960,690,70,GOLD,0.8)),"doviz"),
+  S2("dolar tutmak, bu dönemde",C(O("kasa",560,420,1.6,0.1),A(760,420,1060,420,0.5,18,RED),O("market",1300,420,1.6,0.9),Y("TAM KARŞILAMAMIŞ GÖRÜNÜYOR",960,690,65,RED,1.4)),"doviz"),
+  S2("Dolar yükselince herkes",C(O("kisi",560,440,1.6,0.1,duygu="mutlu"),O("konusma",1280,330,1.4,0.6,metin="KAZANIYORUM"),O("para_yagmuru",1560,560,0.9,0.8,dg=None)),"yukselis"),
+  S2("Rakam ise biraz",C(O("kisi",560,440,1.6,0.1,duygu="sasirmis"),O("unlem",1280,400,1.5,0.6,dg="pulse"),Y("RAKAM DAHA SERT",1280,660,80,RED,1.0)),"doviz")]})
 # ---- 11 RISK
 sahneler.append({"etiket":"11 · DOLARIN RİSKİ","satirlar":[
  "Dolar hep yükselir diye bir kural yok.",
@@ -203,10 +233,13 @@ sahneler.append({"etiket":"11 · DOLARIN RİSKİ","satirlar":[
  "Faiz düşerse ya da dünyada bir şey olursa hareket değişebilir.",
  "Dolarda tutmanın bir faiz getirisi de yok. Para elinde dururken sadece kura bakıyorsun."],
  "plan":[
-  S(None,C(O("grafik_yukari",560,420,1.5,0.1,dg=None),O("carpi",560,420,0.8,0.6),Y("HEP YÜKSELİR DİYE KURAL YOK",960,690,70,RED,1.0),O("grafik_asagi",1360,420,1.5,1.4,dg=None))),
-  S("Kur bazen yatay",C(Y("YATAY",560,420,110,BLU,0.1,"sol"),Y("SIÇRAR",1360,420,110,GOLD,0.9,"sag"))),
-  S("Faiz düşerse ya da",C(O("dunya",560,420,1.5,0.1),A(740,420,1060,420,0.6),O("grafik_yukari",1360,420,1.4,1.0,dg=None),Y("HAREKET DEĞİŞEBİLİR",960,690,70,W_,1.4))),
-  S("Dolarda tutmanın",C(O("kasa",560,420,1.4,0.1),Y("FAİZ GETİRİSİ YOK",1300,420,80,RED,0.7)))]})
+  S2(None,C(O("grafik_yukari",560,420,1.7,0.1,dg=None),O("carpi",560,420,0.9,0.8),Y("HEP YÜKSELİR DİYE KURAL YOK",960,690,70,RED,1.0),O("grafik_asagi",1360,420,1.7,1.5,dg=None)),"dusus"),
+  S2("Kur bazen yatay",C(Y("YATAY",560,400,130,BLU,0.1,"sol"),A(400,520,720,520,0.4,16,BLU)),"dusus"),
+  S2("bazen sıçrar",C(Y("SIÇRAR",1360,400,130,GOLD,0.1,"sag"),O("roket",1360,600,1.2,0.5)),"yukselis"),
+  S2("Faiz düşerse ya da",C(O("banka",460,420,1.5,0.1),O("grafik_asagi",460,640,0.7,0.5,dg=None),A(660,420,1000,420,0.7,18,GOLD),O("dunya",1300,420,1.5,1.2),Y("YA DA DÜNYADA BİR ŞEY",960,700,65,W_,1.6)),"dusus"),
+  S2("hareket değişebilir",C(O("grafik_yukari",660,420,1.6,0.1,dg=None),O("grafik_asagi",1260,420,1.6,0.6,dg=None),Y("YÖN DEĞİŞEBİLİR",960,690,80,GOLD,0.8)),"dusus"),
+  S2("Dolarda tutmanın bir",C(O("kasa",560,420,1.7,0.1),O("carpi",1300,420,1.3,0.8),Y("FAİZ GETİRİSİ YOK",1300,660,80,RED,1.1)),"kasa"),
+  S2("Para elinde dururken",C(O("kisi",560,440,1.5,0.1,duygu="dusunceli"),O("grafik",1300,420,1.5,0.7),Y("SADECE KURA BAKIYORSUN",960,700,70,GOLD,1.2)),"kasa")]})
 # ---- 12 BES SORU
 sahneler.append({"etiket":"12 · KENDİNE SORACAĞIN 5 SORU","satirlar":[
  "Sana al ya da sat demeyeceğim. Ama kendine şu 5 soruyu sor.",
@@ -216,12 +249,14 @@ sahneler.append({"etiket":"12 · KENDİNE SORACAĞIN 5 SORU","satirlar":[
  "Dört: Alış ve satış arasındaki farkı hesapladım mı?",
  "Beş: Plan yaptım mı, yoksa sadece haberleri mi izliyorum?"],
  "plan":[
-  S(None,C(O("soru",960,380,1.8,0.1,dg="pulse"),Y("5 SORU",960,680,140,GOLD,0.6,"pop"))),
-  S("Bir: Doları ne için",C(T("1",420,400,GRN,0.1,1.5),Y("NE İÇİN TUTUYORUM?",1130,400,80,W_,0.5),O("kalkan",1130,600,0.8,1.2))),
-  S("İki: Birikimimin ne",C(T("2",420,400,BLU,0.1,1.5),Y("NE KADARI DOLARDA?",1130,400,80,W_,0.5),O("pasta",1130,600,0.8,1.2))),
-  S("Üç: Bu parayı ne",C(T("3",420,400,GOLD,0.1,1.5),Y("NE ZAMAN KULLANACAĞIM?",1130,400,80,W_,0.5),O("takvim",1130,600,0.8,1.2))),
-  S("Dört: Alış ve satış",C(T("4",420,400,RED,0.1,1.5),Y("ALIŞ-SATIŞ FARKI?",1130,400,80,W_,0.5),O("terazi",1130,600,0.8,1.2))),
-  S("Beş: Plan yaptım",C(T("5",420,400,GRN,0.1,1.5),Y("PLANIM VAR MI?",1130,400,80,W_,0.5),O("hedef",1130,600,0.8,1.2)))]})
+  S2(None,C(O("soru",960,380,2.0,0.1,dg="pulse"),Y("5 SORU",960,690,150,GOLD,0.6,"pop")),"kasa"),
+  S2("Bir: Doları ne",C(T("1",360,420,GRN,0.1,1.6),Y("NE İÇİN TUTUYORUM?",1000,330,80,W_,0.5),O("kalkan",760,600,1.1,1.0),O("grafik_yukari",1240,600,1.0,1.6,dg=None)),"kasa"),
+  S2("İki: Birikimimin ne",C(T("2",360,420,BLU,0.1,1.6),Y("NE KADARI DOLARDA?",1000,330,80,W_,0.5),O("pasta",1000,600,1.2,1.0)),"telefon"),
+  S2("Hepsi tek yerde",C(O("kasa",760,420,1.5,0.1),O("uyari",1260,420,1.3,0.6),Y("HEPSİ TEK YERDE Mİ?",1000,690,80,RED,1.0)),"kasa"),
+  S2("Üç: Bu parayı ne",C(T("3",360,420,GOLD,0.1,1.6),Y("NE ZAMAN KULLANACAĞIM?",1000,330,80,W_,0.5),O("takvim",800,600,1.2,1.0),O("saat",1200,600,1.2,1.6)),"yukselis"),
+  S2("Dört: Alış ve satış",C(T("4",360,420,RED,0.1,1.6),Y("ALIŞ-SATIŞ FARKI",1000,330,80,W_,0.5),O("terazi",1000,580,1.3,1.0)),"doviz",HV_PARA),
+  S2("Beş: Plan yaptım",C(T("5",360,420,GRN,0.1,1.6),Y("PLANIM VAR MI?",1000,330,80,W_,0.5),O("belge",800,600,1.2,1.0),O("tik",1200,600,1.0,1.6)),"basim"),
+  S2("yoksa sadece haberleri",C(O("kisi",560,440,1.5,0.1,duygu="dusunceli"),O("telefon",1280,420,1.6,0.6),Y("SADECE HABER Mİ?",960,700,80,GOLD,1.0)),"telefon")]})
 # ---- 13 TOPARLAYALIM
 sahneler.append({"etiket":"13 · TOPARLAYALIM","satirlar":[
  "Toparlayalım.",
@@ -229,23 +264,25 @@ sahneler.append({"etiket":"13 · TOPARLAYALIM","satirlar":[
  "Piyasa 12 ay sonrası için 60 lira civarı bekliyor, ama tahminler değişiyor.",
  "Faize, enflasyona ve kendi planına bak."],
  "plan":[
-  S(None,C(O("kasa",960,400,1.6,0.1),Y("TOPARLAYALIM",960,690,110,GOLD,0.7))),
-  S("Ocak'ta 43 olan",C(N(0,43,420,420,170," → 50",0.1,1.2,W_),T("DOLAR %17",1400,360,GOLD,0.8,1.3),T("ENFLASYON %29,8",1400,540,RED,1.3,1.3))),
-  S("Piyasa 12 ay",C(N(0,60.77,960,430,230," TL",0.1,1.6,GOLD,2),Y("12 AY SONRASI BEKLENTİ",960,690,70,W_,1.0))),
-  S("Faize, enflasyona",C(T("FAİZ",420,420,BLU,0.1,1.5,"sol"),T("ENFLASYON",960,420,RED,0.7,1.5,"yukari"),T("PLANIN",1500,420,GRN,1.3,1.5,"sag")))]})
+  S2(None,C(O("kasa",960,400,1.9,0.1),Y("TOPARLAYALIM",960,690,110,GOLD,0.7)),"kasa"),
+  S2("Ocak'ta 43 olan",C(N(0,43,420,400,200,"",0.1,1.0,W_),A(560,400,820,400,0.6,18,GOLD),N(43,50,960,400,200," TL",0.9,1.0,GOLD),O("para_yagmuru",1560,460,1.2,1.0,dg=None)),"yukselis"),
+  S2("Yüzde 17 arttı ama",C(T("DOLAR %17",560,330,GOLD,0.1,1.6,"sol"),T("ENFLASYON %29,8",1360,330,RED,0.8,1.6,"sag"),O("terazi",960,560,1.3,1.3)),"doviz"),
+  S2("Piyasa 12 ay",C(N(0,60.77,960,400,240," TL",0.1,1.8,GOLD,2),Y("12 AY SONRASI BEKLENTİ",960,690,70,W_,1.0)),"yukselis"),
+  S2("ama tahminler değişiyor",C(O("takvim",960,400,1.8,0.1),Y("TAHMİNLER DEĞİŞİYOR",960,690,80,RED,0.7)),"dusus"),
+  S2("Faize, enflasyona ve",C(O("banka",420,420,1.5,0.1),T("FAİZ",420,650,BLU,0.4,1.3),O("market",960,420,1.5,0.7),T("ENFLASYON",960,650,RED,1.0,1.3),O("kisi",1500,440,1.5,1.3,duygu="mutlu"),T("PLANIN",1500,670,GRN,1.6,1.3)),"kasa")]})
 # ---- 14 KAPANIS
 sahneler.append({"etiket":"14 · SON","satirlar":[
  "Senin dolarla hikâyen ne?",
  "Ne zaman aldın, hâlâ tutuyor musun?",
  "Yorumlarda yaz. Görüşmek üzere."],
  "plan":[
-  S(None,C(O("kisi",620,440,1.5,0.1,duygu="dusunceli"),O("soru",1300,420,1.6,0.7,dg="pulse"),Y("SENİN DOLARLA HİKÂYEN NE?",960,700,70,GOLD,1.0))),
-  S("Ne zaman aldın",C(O("takvim",960,400,1.6,0.1),Y("NE ZAMAN ALDIN?",960,690,90,W_,0.6))),
-  S("Yorumlarda yaz",C(O("telefon",960,400,1.6,0.1),Y("YORUMLARDA YAZ",960,690,100,GOLD,0.6)))]})
+  S2(None,C(O("kisi",620,440,1.7,0.1,duygu="dusunceli"),O("konusma",1280,330,1.6,0.7,metin="DOLAR?"),Y("SENİN DOLARLA HİKÂYEN NE?",960,700,70,GOLD,1.0)),"telefon"),
+  S2("Ne zaman aldın",C(O("takvim",560,420,1.6,0.1),O("kasa",1360,420,1.6,0.7),Y("NE ZAMAN ALDIN? HÂLÂ TUTUYOR MUSUN?",960,700,60,W_,1.0)),"kasa"),
+  S2("Yorumlarda yaz",C(O("telefon",960,400,1.9,0.1),Y("YORUMLARDA YAZ",960,690,110,GOLD,0.6)),"yukselis")]})
 
 plan={"id":"dolar","kanal":"finans","foto_on":"dolar_",
  "baslik":"Dolarını Bozdurmayanlar İzlesin! 2027'de Kur Ne Olacak?",
- "aciklama":"Dolar Ocak'ta 43 liraydı, Kasım'da 50 lirayı geçti. Peki dolar tutmak enflasyonu yendi mi? Merkez Bankası anketine göre piyasa 12 ay sonrası için ne bekliyor? Faiz, enflasyon ve beklentiler tek videoda, kendine sorman gereken 5 soruyla.\n\nBu video yatırım tavsiyesi değildir. Rakamlar belirtilen tarihlere aittir; tahminler garanti değildir. Mehmet Bey örneği kurgusaldır.\n\nKaynaklar:\n- TCMB Piyasa Katılımcıları Anketi, 13 Kasım 2026\n- Dolar/TL kuru, Bloomberg HT, 13 Kasım 2026 (yıl başı 43,03; 50,37)\n- TCMB enflasyon tahmini ve politika faizi, Kasım 2026",
+ "aciklama":"Dolar Ocak'ta 43 liraydı, Kasım'da 50 lirayı geçti. Peki dolar tutmak enflasyonu yendi mi? Merkez Bankası anketine göre piyasa 12 ay sonrası için ne bekliyor? Faiz, enflasyon ve beklentiler tek videoda, kendine sorman gereken 5 soruyla.\n\nBu video yatırım tavsiyesi değildir. Rakamlar belirtilen tarihlere aittir; tahminler garanti değildir. Mehmet Bey örneği kurgusaldır. Videodaki görsellerin bir kısmı yapay zekâ ile üretilmiştir.\n\nKaynaklar:\n- TCMB Piyasa Katılımcıları Anketi, 13 Kasım 2026\n- Dolar/TL kuru, Bloomberg HT, 13 Kasım 2026 (yıl başı 43,03; 50,37)\n- TCMB enflasyon tahmini ve politika faizi, Kasım 2026",
  "etiketler":["dolar","dolar kuru","dolar tl","2027 dolar tahmini","enflasyon","faiz","döviz","dolar yorum","tcmb","piyasa beklentisi"],
  "muzik":"merak","outro_sn":8,"abone":False,"kapak":"kapak_aday/uzun_dolar_kapak.jpg","sahneler":sahneler}
 _AD=["Açılış","Bugün kaç?","Kimse bunu söylemiyor","Mehmet Bey örneği","Doları etkileyen güçler","Faiz","Enflasyon","Piyasa ne bekliyor?","Bu bir tahmin","Dolar mı, enflasyon mu?","Doların riski","Kendine soracağın 5 soru","Toparlayalım","Son"]

@@ -390,3 +390,36 @@ def n_kullanici_kalabalik(c, t, p):
             col = L.GOMLEK[(i + sira) % len(L.GOMLEK)]
             c.elips(x, y - 14, 15, 16, L.TENLER[(i * 2 + sira) % 4])
             c.elips(x, y + 22, 24, 22, col)
+
+
+# ================================================================ ATM / PARA YAGMURU (dolar videosu)
+
+@nesne("atm")
+def n_atm(c, t, p):
+    c.elips(0, 140, 96, 10, (0, 0, 0, 70))
+    c.rect(-84, -130, 84, 134, (70, 86, 112), 16)
+    c.rect(-70, -116, 70, -26, (14, 38, 32), 10)
+    c.cerceve(-70, -116, 70, -26, 4, (150, 190, 170), 10)
+    c.yazi(0, -76, p.get("sembol", "$"), 56, YESIL, anton=True)
+    for r_ in range(3):
+        for k in range(3):
+            c.rect(-46 + k * 34, -10 + r_ * 20, -24 + k * 34, 6 + r_ * 20, (160, 172, 190), 3)
+    c.rect(-50, 62, 50, 76, (24, 30, 40), 4)
+    c.rect(-58, 84, 58, 118, (18, 22, 30), 6)
+    ph = (t % 2.4) / 2.4
+    kay = min(1.0, ph / 0.45) if ph < 0.8 else max(0.0, 1.0 - (ph - 0.8) / 0.2)
+    if kay > 0:
+        y1 = 112 - 46 * kay
+        c.rect(-44, y1 - 24, 44, y1 + 6, (88, 196, 120), 4)
+        c.yazi(0, y1 - 9, p.get("sembol", "$"), 26, (220, 250, 228))
+
+
+@nesne("para_yagmuru")
+def n_para_yagmuru(c, t, p):
+    for i in range(9):
+        per = 1.7 + (i % 3) * 0.35
+        ph = ((t + i * 0.41) % per) / per
+        x = -170 + i * 42 + 10 * math.sin(t * 2 + i)
+        y = -150 + ph * 310
+        c.rect(x - 22, y - 12, x + 22, y + 12, (88, 196, 120), 4)
+        c.yazi(x, y, p.get("sembol", "$"), 20, (220, 250, 228))

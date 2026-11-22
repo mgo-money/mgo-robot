@@ -3,7 +3,7 @@
  "kanal": "finans",
  "foto_on": "dolar_",
  "baslik": "Dolarını Bozdurmayanlar İzlesin! 2027'de Kur Ne Olacak?",
- "aciklama": "Dolar Ocak'ta 43 liraydı, Kasım'da 50 lirayı geçti. Peki dolar tutmak enflasyonu yendi mi? Merkez Bankası anketine göre piyasa 12 ay sonrası için ne bekliyor? Faiz, enflasyon ve beklentiler tek videoda, kendine sorman gereken 5 soruyla.\n\nBu video yatırım tavsiyesi değildir. Rakamlar belirtilen tarihlere aittir; tahminler garanti değildir. Mehmet Bey örneği kurgusaldır.\n\nKaynaklar:\n- TCMB Piyasa Katılımcıları Anketi, 13 Kasım 2026\n- Dolar/TL kuru, Bloomberg HT, 13 Kasım 2026 (yıl başı 43,03; 50,37)\n- TCMB enflasyon tahmini ve politika faizi, Kasım 2026",
+ "aciklama": "Dolar Ocak'ta 43 liraydı, Kasım'da 50 lirayı geçti. Peki dolar tutmak enflasyonu yendi mi? Merkez Bankası anketine göre piyasa 12 ay sonrası için ne bekliyor? Faiz, enflasyon ve beklentiler tek videoda, kendine sorman gereken 5 soruyla.\n\nBu video yatırım tavsiyesi değildir. Rakamlar belirtilen tarihlere aittir; tahminler garanti değildir. Mehmet Bey örneği kurgusaldır. Videodaki görsellerin bir kısmı yapay zekâ ile üretilmiştir.\n\nKaynaklar:\n- TCMB Piyasa Katılımcıları Anketi, 13 Kasım 2026\n- Dolar/TL kuru, Bloomberg HT, 13 Kasım 2026 (yıl başı 43,03; 50,37)\n- TCMB enflasyon tahmini ve politika faizi, Kasım 2026",
  "etiketler": [
   "dolar",
   "dolar kuru",
@@ -32,14 +32,18 @@
    ],
    "plan": [
     {
+     "hv": [
+      "dollar bills",
+      "money counting"
+     ],
      "cizim": {
       "ogeler": [
        {
         "n": "yazi",
         "metin": "DOLARI OLAN",
         "x": 960,
-        "y": 250,
-        "boyut": 140,
+        "y": 230,
+        "boyut": 150,
         "bas": 0.1,
         "giris": "pop",
         "renk": [
@@ -52,8 +56,8 @@
         "n": "yazi",
         "metin": "İZLESİN!",
         "x": 960,
-        "y": 430,
-        "boyut": 170,
+        "y": 410,
+        "boyut": 190,
         "bas": 0.5,
         "giris": "pop",
         "renk": [
@@ -63,45 +67,59 @@
         ]
        },
        {
-        "n": "para",
+        "n": "para_yagmuru",
         "x": 960,
-        "y": 658.75,
-        "b": 0.6381578947368421,
-        "bas": 0.9,
-        "giris": "pop",
-        "dongu": "bob"
+        "y": 654.25,
+        "b": 0.6618421052631579,
+        "bas": 0.8,
+        "giris": "pop"
        }
       ]
-     }
+     },
+     "g": "kasa",
+     "karart": 0.5
     },
     {
      "an": "Ocak ayında dolar",
+     "hv": [
+      "dollar bills",
+      "money counting"
+     ],
      "cizim": {
       "ogeler": [
        {
+        "n": "takvim",
+        "x": 420,
+        "y": 400,
+        "b": 0.8521755806520348,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
         "n": "etiket",
         "metin": "OCAK",
-        "x": 560,
-        "y": 330,
-        "b": 1.6,
+        "x": 420,
+        "y": 720,
+        "b": 1.3,
         "renk": [
          96,
          140,
          230
         ],
-        "bas": 0.1,
-        "giris": "sol"
+        "bas": 0.3,
+        "giris": "pop"
        },
        {
         "n": "sayi",
         "bas_deger": 0,
         "bit": 43,
         "son_ek": " TL",
-        "x": 560,
-        "y": 520,
-        "boyut": 170,
+        "x": 960,
+        "y": 720,
+        "boyut": 230,
         "sayma": 1.2,
-        "bas": 0.3,
+        "bas": 0.5,
         "giris": "fade",
         "ondalik": 0,
         "renk": [
@@ -111,59 +129,21 @@
         ]
        },
        {
-        "n": "etiket",
-        "metin": "BUGÜN",
-        "x": 1360,
-        "y": 330,
-        "b": 1.6,
-        "renk": [
-         255,
-         196,
-         46
-        ],
-        "bas": 0.9,
-        "giris": "sag"
-       },
-       {
-        "n": "sayi",
-        "bas_deger": 0,
-        "bit": 50,
-        "son_ek": " TL",
-        "x": 1360,
-        "y": 520,
-        "boyut": 170,
-        "sayma": 1.2,
-        "bas": 1.1,
-        "giris": "fade",
-        "ondalik": 0,
-        "renk": [
-         255,
-         196,
-         46
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "an": "Peki bu iyi",
-     "cizim": {
-      "ogeler": [
-       {
-        "n": "soru",
-        "x": 960,
-        "y": 400,
-        "b": 1.2921052631578946,
-        "bas": 0.1,
+        "n": "kisi",
+        "x": 1500,
+        "y": 430,
+        "b": 1.2,
+        "bas": 1.0,
         "giris": "pop",
-        "dongu": "pulse"
+        "dongu": "bob",
+        "duygu": "normal"
        },
        {
         "n": "yazi",
-        "metin": "İYİ Mİ?",
+        "metin": "DOLAR",
         "x": 960,
-        "y": 720,
-        "boyut": 110,
+        "y": 610,
+        "boyut": 70,
         "bas": 0.6,
         "giris": "fade",
         "renk": [
@@ -173,70 +153,216 @@
         ]
        }
       ]
-     }
+     },
+     "g": "kasa",
+     "karart": 0.5
+    },
+    {
+     "an": "Bugün 50 lirayı",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 420,
+        "y": 400,
+        "b": 0.826064351161304,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "BUGÜN",
+        "x": 420,
+        "y": 720,
+        "b": 1.3,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.2,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 43,
+        "bit": 50,
+        "son_ek": " TL",
+        "x": 960,
+        "y": 720,
+        "boyut": 240,
+        "sayma": 1.4,
+        "bas": 0.4,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "kisi",
+        "x": 1500,
+        "y": 430,
+        "b": 1.3,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "sasirmis"
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 1500,
+        "y": 620,
+        "b": 0.45,
+        "bas": 1.4,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "yukselis",
+     "karart": 0.5
+    },
+    {
+     "an": "Peki bu iyi",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 620,
+        "y": 440,
+        "b": 1.6,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "konusma",
+        "x": 1280,
+        "y": 330,
+        "b": 1.5,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "İYİ Mİ?"
+       }
+      ]
+     },
+     "g": "telefon",
+     "karart": 0.5
+    },
+    {
+     "an": "Cevap, sandığından karışık",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "terazi",
+        "x": 960,
+        "y": 400,
+        "b": 1.35,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "SANDIĞINDAN KARIŞIK",
+        "x": 960,
+        "y": 720,
+        "boyut": 90,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "doviz",
+     "karart": 0.5
     },
     {
      "an": "Bu videoda doların",
      "cizim": {
       "ogeler": [
        {
-        "n": "etiket",
-        "metin": "1",
+        "n": "dunya",
         "x": 420,
         "y": 400,
-        "b": 1.5,
-        "renk": [
-         64,
-         160,
-         100
-        ],
+        "b": 1.436842105263158,
         "bas": 0.1,
-        "giris": "pop"
-       },
-       {
-        "n": "etiket",
-        "metin": "2",
-        "x": 960,
-        "y": 400,
-        "b": 1.5,
-        "renk": [
-         96,
-         140,
-         230
-        ],
-        "bas": 0.7,
-        "giris": "pop"
-       },
-       {
-        "n": "etiket",
-        "metin": "3",
-        "x": 1500,
-        "y": 400,
-        "b": 1.5,
-        "renk": [
-         255,
-         196,
-         46
-        ],
-        "bas": 1.3,
-        "giris": "pop"
+        "giris": "pop",
+        "dongu": "bob"
        },
        {
         "n": "yazi",
-        "metin": "DOLAR · BEKLENTİ · 5 SORU",
-        "x": 960,
-        "y": 650,
-        "boyut": 70,
-        "bas": 1.8,
+        "metin": "NEREYE GİDİYOR",
+        "x": 420,
+        "y": 720,
+        "boyut": 60,
+        "bas": 0.4,
         "giris": "fade",
         "renk": [
          244,
          241,
          232
         ]
+       },
+       {
+        "n": "banka",
+        "x": 960,
+        "y": 400,
+        "b": 1.436842105263158,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "BANKALAR NE DİYOR",
+        "x": 960,
+        "y": 720,
+        "boyut": 60,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "soru",
+        "x": 1500,
+        "y": 400,
+        "b": 1.436842105263158,
+        "bas": 1.7,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "5 SORU",
+        "x": 1500,
+        "y": 720,
+        "boyut": 60,
+        "bas": 2.0,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
        }
       ]
-     }
+     },
+     "g": "dusus",
+     "karart": 0.5
     },
     {
      "an": "Baştan söyleyeyim",
@@ -266,7 +392,9 @@
         ]
        }
       ]
-     }
+     },
+     "g": "kasa",
+     "karart": 0.5
     }
    ],
    "bolum": "Açılış"
@@ -283,29 +411,38 @@
      "cizim": {
       "ogeler": [
        {
-        "n": "yazi",
-        "metin": "13 KASIM",
-        "x": 960,
-        "y": 230,
-        "boyut": 90,
+        "n": "takvim",
+        "x": 460,
+        "y": 400,
+        "b": 1.1726315789473682,
         "bas": 0.1,
-        "giris": "fade",
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "13 KASIM",
+        "x": 460,
+        "y": 720,
+        "b": 1.3,
         "renk": [
          244,
          241,
          232
-        ]
+        ],
+        "bas": 0.3,
+        "giris": "pop"
        },
        {
         "n": "sayi",
         "bas_deger": 0,
         "bit": 50.37,
         "son_ek": " TL",
-        "x": 960,
-        "y": 470,
+        "x": 1180,
+        "y": 592.5,
         "boyut": 230,
-        "sayma": 1.6,
-        "bas": 0.4,
+        "sayma": 1.8,
+        "bas": 0.5,
         "giris": "fade",
         "ondalik": 2,
         "renk": [
@@ -315,21 +452,78 @@
         ]
        },
        {
-        "n": "yazi",
-        "metin": "YIL BAŞI: 43,03 TL",
-        "x": 960,
-        "y": 690,
-        "boyut": 80,
-        "bas": 1.5,
-        "giris": "fade",
+        "n": "para",
+        "x": 1620,
+        "y": 300,
+        "b": 0.8,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "doviz",
+     "karart": 0.5
+    },
+    {
+     "an": "Yıl başında 43",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 460,
+        "y": 400,
+        "b": 1.1726315789473682,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "YIL BAŞI",
+        "x": 460,
+        "y": 720,
+        "b": 1.3,
         "renk": [
          96,
          140,
          230
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 43.03,
+        "son_ek": " TL",
+        "x": 1180,
+        "y": 400,
+        "boyut": 230,
+        "sayma": 1.6,
+        "bas": 0.5,
+        "giris": "fade",
+        "ondalik": 2,
+        "renk": [
+         244,
+         241,
+         232
         ]
+       },
+       {
+        "n": "kisi",
+        "x": 1620,
+        "y": 663.5,
+        "b": 0.6,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "normal"
        }
       ]
-     }
+     },
+     "g": "doviz",
+     "karart": 0.5
     },
     {
      "an": "Yani yaklaşık 7 lira",
@@ -339,20 +533,51 @@
         "n": "grafik_yukari",
         "x": 560,
         "y": 420,
-        "b": 1.3026315789473684,
+        "b": 1.9,
         "bas": 0.1,
         "giris": "pop"
        },
+       {
+        "n": "etiket",
+        "metin": "+7,34 TL",
+        "x": 1360,
+        "y": 330,
+        "b": 1.6,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 0.8,
+        "giris": "pop"
+       },
+       {
+        "n": "para_yagmuru",
+        "x": 1360,
+        "y": 613.2,
+        "b": 0.8778947368421053,
+        "bas": 1.0,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "yukselis",
+     "karart": 0.5
+    },
+    {
+     "an": "Yüzde olarak yüzde",
+     "cizim": {
+      "ogeler": [
        {
         "n": "sayi",
         "bas_deger": 0,
         "bit": 17,
         "son_ek": "%",
-        "x": 1360,
-        "y": 420,
-        "boyut": 260,
+        "x": 960,
+        "y": 400,
+        "boyut": 330,
         "sayma": 1.4,
-        "bas": 0.6,
+        "bas": 0.1,
         "giris": "fade",
         "ondalik": 0,
         "renk": [
@@ -365,9 +590,9 @@
         "n": "yazi",
         "metin": "YIL BAŞINDAN BERİ",
         "x": 960,
-        "y": 720,
-        "boyut": 70,
-        "bas": 1.2,
+        "y": 690,
+        "boyut": 80,
+        "bas": 0.8,
         "giris": "fade",
         "renk": [
          244,
@@ -376,7 +601,9 @@
         ]
        }
       ]
-     }
+     },
+     "g": "yukselis",
+     "karart": 0.5
     },
     {
      "an": "Dolarını Ocak'ta",
@@ -386,37 +613,35 @@
         "n": "kisi",
         "x": 560,
         "y": 440,
-        "b": 1.4,
+        "b": 1.5,
         "bas": 0.1,
         "giris": "pop",
         "dongu": "bob",
         "duygu": "mutlu"
        },
        {
-        "n": "tik",
-        "x": 1300,
-        "y": 420,
-        "b": 1.2,
+        "n": "konusma",
+        "x": 1280,
+        "y": 330,
+        "b": 1.4,
         "bas": 0.7,
         "giris": "pop",
-        "dongu": "bob"
+        "dongu": "bob",
+        "metin": "KAZANDIM!"
        },
        {
-        "n": "yazi",
-        "metin": "%17 KAZANÇ GİBİ",
-        "x": 1300,
-        "y": 706.0,
-        "boyut": 80,
-        "bas": 1.1,
-        "giris": "fade",
-        "renk": [
-         64,
-         160,
-         100
-        ]
+        "n": "tik",
+        "x": 1280,
+        "y": 600,
+        "b": 1.0,
+        "bas": 1.4,
+        "giris": "pop",
+        "dongu": "bob"
        }
       ]
-     }
+     },
+     "g": "telefon",
+     "karart": 0.5
     }
    ],
    "bolum": "Bugün kaç?"
@@ -435,26 +660,26 @@
       "ogeler": [
        {
         "n": "market",
-        "x": 560,
-        "y": 420,
-        "b": 1.2447368421052631,
+        "x": 460,
+        "y": 400,
+        "b": 1.35,
         "bas": 0.1,
         "giris": "pop",
         "dongu": "bob"
        },
        {
         "n": "ev",
-        "x": 1000,
-        "y": 420,
-        "b": 1.2447368421052631,
+        "x": 960,
+        "y": 400,
+        "b": 1.3,
         "bas": 0.6,
         "giris": "pop",
         "dongu": "bob"
        },
        {
         "n": "kart",
-        "x": 1400,
-        "y": 420,
+        "x": 1460,
+        "y": 400,
         "b": 1.2,
         "bas": 1.1,
         "giris": "pop",
@@ -466,7 +691,7 @@
         "x": 960,
         "y": 720,
         "boyut": 90,
-        "bas": 1.3,
+        "bas": 1.4,
         "giris": "fade",
         "renk": [
          226,
@@ -475,7 +700,9 @@
         ]
        }
       ]
-     }
+     },
+     "g": "basim",
+     "karart": 0.5
     },
     {
      "an": "Ekim ayında yıllık",
@@ -485,8 +712,8 @@
         "n": "etiket",
         "metin": "ENFLASYON",
         "x": 560,
-        "y": 330,
-        "b": 1.5,
+        "y": 300,
+        "b": 1.6,
         "renk": [
          226,
          72,
@@ -501,9 +728,9 @@
         "bit": 29.8,
         "son_ek": "%",
         "x": 560,
-        "y": 540,
-        "boyut": 200,
-        "sayma": 1.4,
+        "y": 520,
+        "boyut": 210,
+        "sayma": 1.5,
         "bas": 0.4,
         "giris": "fade",
         "ondalik": 1,
@@ -514,17 +741,34 @@
         ]
        },
        {
+        "n": "grafik_yukari",
+        "x": 560,
+        "y": 716.0,
+        "b": 0.35,
+        "bas": 0.9,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "basim",
+     "karart": 0.5
+    },
+    {
+     "an": "Dolar yüzde 17",
+     "cizim": {
+      "ogeler": [
+       {
         "n": "etiket",
         "metin": "DOLAR",
         "x": 1360,
-        "y": 330,
-        "b": 1.5,
+        "y": 300,
+        "b": 1.6,
         "renk": [
          255,
          196,
          46
         ],
-        "bas": 1.0,
+        "bas": 0.1,
         "giris": "sag"
        },
        {
@@ -533,10 +777,10 @@
         "bit": 17,
         "son_ek": "%",
         "x": 1360,
-        "y": 540,
-        "boyut": 200,
+        "y": 520,
+        "boyut": 210,
         "sayma": 1.4,
-        "bas": 1.2,
+        "bas": 0.4,
         "giris": "fade",
         "ondalik": 0,
         "renk": [
@@ -546,10 +790,12 @@
         ]
        }
       ]
-     }
+     },
+     "g": "basim",
+     "karart": 0.5
     },
     {
-     "an": "Yani kazanç var gibi",
+     "an": "Yani kazanç var",
      "cizim": {
       "ogeler": [
        {
@@ -563,20 +809,100 @@
        },
        {
         "n": "yazi",
-        "metin": "MARKET · KİRA · FATURA",
+        "metin": "KAZANÇ VAR GİBİ",
         "x": 960,
         "y": 720,
         "boyut": 80,
-        "bas": 0.8,
+        "bas": 0.7,
         "giris": "fade",
         "renk": [
-         244,
-         241,
-         232
+         64,
+         160,
+         100
         ]
        }
       ]
-     }
+     },
+     "g": "basim",
+     "karart": 0.5
+    },
+    {
+     "an": "market, kira ve",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "market",
+        "x": 460,
+        "y": 400,
+        "b": 1.4,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 620,
+        "y": 400,
+        "x2": 800,
+        "y2": 400,
+        "bas": 0.4,
+        "kalinlik": 16,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "ev",
+        "x": 960,
+        "y": 400,
+        "b": 1.4,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 1120,
+        "y": 400,
+        "x2": 1300,
+        "y2": 400,
+        "bas": 1.3,
+        "kalinlik": 16,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "kart",
+        "x": 1500,
+        "y": 400,
+        "b": 1.3,
+        "bas": 1.7,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "HEPSİ DAHA HIZLI ARTTI",
+        "x": 960,
+        "y": 718.5,
+        "boyut": 70,
+        "bas": 2.2,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "basim",
+     "karart": 0.5
     },
     {
      "an": "Bu, işin ilk",
@@ -606,7 +932,9 @@
         ]
        }
       ]
-     }
+     },
+     "g": "dusus",
+     "karart": 0.5
     }
    ],
    "bolum": "Kimse bunu söylemiyor"
@@ -622,13 +950,17 @@
    ],
    "plan": [
     {
+     "hv": [
+      "dollar bills",
+      "money counting"
+     ],
      "cizim": {
       "ogeler": [
        {
         "n": "kisi",
-        "x": 620,
+        "x": 600,
         "y": 440,
-        "b": 1.5,
+        "b": 1.7,
         "bas": 0.1,
         "giris": "pop",
         "dongu": "bob",
@@ -637,8 +969,8 @@
        {
         "n": "yazi",
         "metin": "MEHMET BEY",
-        "x": 1300,
-        "y": 380,
+        "x": 1330,
+        "y": 360,
         "boyut": 110,
         "bas": 0.6,
         "giris": "fade",
@@ -650,10 +982,10 @@
        },
        {
         "n": "yazi",
-        "metin": "45 YAŞ · MEMUR · ÖRNEK",
-        "x": 1300,
-        "y": 540,
-        "boyut": 60,
+        "metin": "45 YAŞ · MEMUR",
+        "x": 1330,
+        "y": 500,
+        "boyut": 70,
         "bas": 1.2,
         "giris": "fade",
         "renk": [
@@ -661,24 +993,50 @@
          241,
          232
         ]
+       },
+       {
+        "n": "etiket",
+        "metin": "ÖRNEKTİR",
+        "x": 1330,
+        "y": 630,
+        "b": 1.1,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 2.2,
+        "giris": "pop"
        }
       ]
-     }
+     },
+     "g": "telefon",
+     "karart": 0.5
     },
     {
      "an": "Ocak'ta 100 bin",
      "cizim": {
       "ogeler": [
        {
+        "n": "kisi",
+        "x": 420,
+        "y": 440,
+        "b": 1.3,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "normal"
+       },
+       {
         "n": "sayi",
         "bas_deger": 0,
         "bit": 100000,
         "son_ek": " TL",
-        "x": 560,
-        "y": 420,
-        "boyut": 170,
+        "x": 960,
+        "y": 330,
+        "boyut": 150,
         "sayma": 1.4,
-        "bas": 0.1,
+        "bas": 0.3,
         "giris": "fade",
         "ondalik": 0,
         "renk": [
@@ -688,24 +1046,65 @@
         ]
        },
        {
-        "n": "ok",
-        "x": 760,
+        "n": "banka",
+        "x": 1560,
+        "y": 400,
+        "b": 1.2,
+        "bas": 0.5,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "telefon",
+     "karart": 0.5
+    },
+    {
+     "an": "Yaklaşık 2 bin",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "banka",
+        "x": 420,
         "y": 420,
-        "x2": 1060,
+        "b": 1.3,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 600,
+        "y": 420,
+        "x2": 1000,
         "y2": 420,
-        "bas": 0.8,
-        "kalinlik": 18
+        "bas": 0.3,
+        "kalinlik": 20,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "para",
+        "x": 1250,
+        "y": 420,
+        "b": 1.1,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
        },
        {
         "n": "sayi",
         "bas_deger": 0,
         "bit": 2320,
         "son_ek": " $",
-        "x": 1360,
-        "y": 420,
-        "boyut": 170,
-        "sayma": 1.4,
-        "bas": 1.3,
+        "x": 1600,
+        "y": 720,
+        "boyut": 140,
+        "sayma": 1.3,
+        "bas": 1.0,
         "giris": "fade",
         "ondalik": 0,
         "renk": [
@@ -715,7 +1114,9 @@
         ]
        }
       ]
-     }
+     },
+     "g": "telefon",
+     "karart": 0.5
     },
     {
      "an": "Bugün o dolar",
@@ -727,8 +1128,8 @@
         "bit": 117000,
         "son_ek": " TL",
         "x": 960,
-        "y": 430,
-        "boyut": 230,
+        "y": 400,
+        "boyut": 240,
         "sayma": 1.6,
         "bas": 0.1,
         "giris": "fade",
@@ -740,48 +1141,141 @@
         ]
        },
        {
-        "n": "yazi",
-        "metin": "YÜZDE 17 KAZANÇ",
-        "x": 960,
-        "y": 690,
-        "boyut": 90,
-        "bas": 1.2,
+        "n": "kisi",
+        "x": 420,
+        "y": 640,
+        "b": 1.0,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "mutlu"
+       },
+       {
+        "n": "para_yagmuru",
+        "x": 1500,
+        "y": 663.0,
+        "b": 0.6157894736842106,
+        "bas": 0.6,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "kasa",
+     "karart": 0.5
+    },
+    {
+     "an": "Yüzde 17 kazanç",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "grafik_yukari",
+        "x": 560,
+        "y": 420,
+        "b": 0.9,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 17,
+        "son_ek": "%",
+        "x": 1360,
+        "y": 720,
+        "boyut": 300,
+        "sayma": 1.3,
+        "bas": 0.5,
         "giris": "fade",
+        "ondalik": 0,
         "renk": [
-         255,
-         196,
-         46
+         64,
+         160,
+         100
         ]
        }
       ]
-     }
+     },
+     "g": "yukselis",
+     "karart": 0.5
     },
     {
      "an": "Ama ev sahibi",
      "cizim": {
       "ogeler": [
        {
+        "n": "kisi",
+        "x": 420,
+        "y": 440,
+        "b": 1.3,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "uzgun"
+       },
+       {
         "n": "ev",
-        "x": 620,
-        "y": 430,
-        "b": 1.2210526315789474,
+        "x": 1000,
+        "y": 420,
+        "b": 1.3026315789473686,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "konusma",
+        "x": 1500,
+        "y": 300,
+        "b": 1.3,
+        "bas": 1.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "KİRA ↑"
+       },
+       {
+        "n": "yazi",
+        "metin": "KİRA ARTTI",
+        "x": 1000,
+        "y": 720,
+        "boyut": 70,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "basim",
+     "karart": 0.5
+    },
+    {
+     "an": "market fişi büyüdü",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "market",
+        "x": 560,
+        "y": 420,
+        "b": 1.6,
         "bas": 0.1,
         "giris": "pop",
         "dongu": "bob"
        },
        {
-        "n": "market",
-        "x": 1300,
-        "y": 430,
-        "b": 1.2210526315789474,
+        "n": "belge",
+        "x": 1250,
+        "y": 420,
+        "b": 1.2736842105263158,
         "bas": 0.7,
         "giris": "pop",
         "dongu": "bob"
        },
        {
         "n": "yazi",
-        "metin": "KİRA ↑  MARKET ↑",
-        "x": 960,
+        "metin": "FİŞ BÜYÜDÜ",
+        "x": 1250,
         "y": 720,
         "boyut": 80,
         "bas": 1.2,
@@ -793,7 +1287,9 @@
         ]
        }
       ]
-     }
+     },
+     "g": "basim",
+     "karart": 0.5
     },
     {
      "an": "Mehmet Bey'in sorusu",
@@ -801,9 +1297,9 @@
       "ogeler": [
        {
         "n": "kisi",
-        "x": 620,
+        "x": 560,
         "y": 440,
-        "b": 1.0560975609756098,
+        "b": 1.0292682926829269,
         "bas": 0.1,
         "giris": "pop",
         "dongu": "bob",
@@ -811,9 +1307,9 @@
        },
        {
         "n": "soru",
-        "x": 1300,
-        "y": 420,
-        "b": 1.2447368421052631,
+        "x": 1280,
+        "y": 400,
+        "b": 1.3210526315789475,
         "bas": 0.7,
         "giris": "pop",
         "dongu": "pulse"
@@ -823,8 +1319,8 @@
         "metin": "KAZANDIM MI?",
         "x": 960,
         "y": 720,
-        "boyut": 90,
-        "bas": 1.2,
+        "boyut": 100,
+        "bas": 1.3,
         "giris": "fade",
         "renk": [
          255,
@@ -833,7 +1329,41 @@
         ]
        }
       ]
-     }
+     },
+     "g": "telefon",
+     "karart": 0.5
+    },
+    {
+     "an": "yoksa sadece yerimde",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "terazi",
+        "x": 960,
+        "y": 400,
+        "b": 1.35,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "YERİMDE Mİ SAYDIM?",
+        "x": 960,
+        "y": 720,
+        "boyut": 90,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "doviz",
+     "karart": 0.5
     }
    ],
    "bolum": "Mehmet Bey örneği"
@@ -851,12 +1381,20 @@
       "ogeler": [
        {
         "n": "dunya",
-        "x": 960,
-        "y": 380,
-        "b": 1.4552631578947368,
+        "x": 560,
+        "y": 400,
+        "b": 1.3499999999999999,
         "bas": 0.1,
         "giris": "pop",
         "dongu": "bob"
+       },
+       {
+        "n": "para_yagmuru",
+        "x": 1360,
+        "y": 420,
+        "b": 1.2447368421052631,
+        "bas": 0.6,
+        "giris": "pop"
        },
        {
         "n": "yazi",
@@ -864,7 +1402,7 @@
         "x": 960,
         "y": 720,
         "boyut": 90,
-        "bas": 0.7,
+        "bas": 0.9,
         "giris": "fade",
         "renk": [
          255,
@@ -873,84 +1411,138 @@
         ]
        }
       ]
-     }
+     },
+     "g": "basim",
+     "karart": 0.5
     },
     {
-     "an": "Ben dört şeye",
+     "an": "Birincisi faiz",
      "cizim": {
       "ogeler": [
        {
+        "n": "banka",
+        "x": 960,
+        "y": 400,
+        "b": 1.0715789473684212,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
         "n": "etiket",
-        "metin": "FAİZ",
-        "x": 420,
-        "y": 330,
-        "b": 1.5,
+        "metin": "1 · FAİZ",
+        "x": 960,
+        "y": 720,
+        "b": 1.6,
         "renk": [
          96,
          140,
          230
         ],
+        "bas": 0.4,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "basim",
+     "karart": 0.5
+    },
+    {
+     "an": "İkincisi enflasyon",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "market",
+        "x": 960,
+        "y": 400,
+        "b": 1.0715789473684212,
         "bas": 0.1,
-        "giris": "sol"
+        "giris": "pop",
+        "dongu": "bob"
        },
        {
         "n": "etiket",
-        "metin": "ENFLASYON",
-        "x": 780,
-        "y": 330,
-        "b": 1.5,
+        "metin": "2 · ENFLASYON",
+        "x": 960,
+        "y": 720,
+        "b": 1.6,
         "renk": [
          226,
          72,
          61
         ],
-        "bas": 0.6,
-        "giris": "yukari"
+        "bas": 0.4,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "basim",
+     "karart": 0.5
+    },
+    {
+     "an": "Üçüncüsü piyasanın beklentisi",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "buyutec",
+        "x": 960,
+        "y": 400,
+        "b": 1.0715789473684212,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
        },
        {
         "n": "etiket",
-        "metin": "BEKLENTİ",
-        "x": 1140,
-        "y": 330,
-        "b": 1.5,
+        "metin": "3 · BEKLENTİ",
+        "x": 960,
+        "y": 720,
+        "b": 1.6,
         "renk": [
          255,
          196,
          46
         ],
-        "bas": 1.1,
-        "giris": "yukari"
+        "bas": 0.4,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "basim",
+     "karart": 0.5
+    },
+    {
+     "an": "Dördüncüsü senin kendi",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 960,
+        "y": 440,
+        "b": 0.7980487804878049,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "mutlu"
        },
        {
         "n": "etiket",
-        "metin": "PLANIN",
-        "x": 1500,
-        "y": 330,
-        "b": 1.5,
+        "metin": "4 · SENİN PLANIN",
+        "x": 960,
+        "y": 720,
+        "b": 1.6,
         "renk": [
          64,
          160,
          100
         ],
-        "bas": 1.6,
-        "giris": "sag"
-       },
-       {
-        "n": "yazi",
-        "metin": "4 ŞEY",
-        "x": 960,
-        "y": 620,
-        "boyut": 140,
-        "bas": 2.2,
-        "giris": "fade",
-        "renk": [
-         244,
-         241,
-         232
-        ]
+        "bas": 0.4,
+        "giris": "pop"
        }
       ]
-     }
+     },
+     "g": "basim",
+     "karart": 0.5
     },
     {
      "an": "Sırayla gidelim",
@@ -960,7 +1552,7 @@
         "n": "hedef",
         "x": 960,
         "y": 400,
-        "b": 1.3210526315789475,
+        "b": 1.2921052631578946,
         "bas": 0.1,
         "giris": "pop",
         "dongu": "bob"
@@ -970,7 +1562,7 @@
         "metin": "SIRAYLA",
         "x": 960,
         "y": 720,
-        "boyut": 100,
+        "boyut": 110,
         "bas": 0.6,
         "giris": "fade",
         "renk": [
@@ -980,7 +1572,9 @@
         ]
        }
       ]
-     }
+     },
+     "g": "kasa",
+     "karart": 0.5
     }
    ],
    "bolum": "Doları etkileyen güçler"
@@ -997,13 +1591,17 @@
    ],
    "plan": [
     {
+     "hv": [
+      "bank",
+      "dollar"
+     ],
      "cizim": {
       "ogeler": [
        {
         "n": "banka",
         "x": 560,
-        "y": 420,
-        "b": 1.6,
+        "y": 400,
+        "b": 1.9,
         "bas": 0.1,
         "giris": "pop",
         "dongu": "bob"
@@ -1011,9 +1609,9 @@
        {
         "n": "etiket",
         "metin": "POLİTİKA FAİZİ",
-        "x": 1300,
-        "y": 360,
-        "b": 1.4,
+        "x": 1330,
+        "y": 320,
+        "b": 1.5,
         "renk": [
          96,
          140,
@@ -1027,10 +1625,10 @@
         "bas_deger": 0,
         "bit": 36,
         "son_ek": "%",
-        "x": 1300,
-        "y": 560,
-        "boyut": 200,
-        "sayma": 1.2,
+        "x": 1330,
+        "y": 520,
+        "boyut": 230,
+        "sayma": 1.3,
         "bas": 0.9,
         "giris": "fade",
         "ondalik": 0,
@@ -1041,22 +1639,47 @@
         ]
        }
       ]
-     }
+     },
+     "g": "kasa",
+     "karart": 0.5
     },
     {
      "an": "Ekimde 100 puan",
      "cizim": {
       "ogeler": [
        {
+        "n": "takvim",
+        "x": 420,
+        "y": 400,
+        "b": 0.8766545919454509,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "EKİM",
+        "x": 420,
+        "y": 720,
+        "b": 1.2,
+        "renk": [
+         244,
+         241,
+         232
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
         "n": "sayi",
         "bas_deger": 0,
         "bit": 37,
         "son_ek": "%",
-        "x": 560,
-        "y": 430,
-        "boyut": 220,
+        "x": 960,
+        "y": 720,
+        "boyut": 230,
         "sayma": 1.0,
-        "bas": 0.1,
+        "bas": 0.4,
         "giris": "fade",
         "ondalik": 0,
         "renk": [
@@ -1067,23 +1690,28 @@
        },
        {
         "n": "ok",
-        "x": 760,
-        "y": 430,
-        "x2": 1060,
-        "y2": 430,
-        "bas": 0.6,
-        "kalinlik": 18
+        "x": 1130,
+        "y": 400,
+        "x2": 1380,
+        "y2": 400,
+        "bas": 0.9,
+        "kalinlik": 18,
+        "renk": [
+         226,
+         72,
+         61
+        ]
        },
        {
         "n": "sayi",
         "bas_deger": 0,
         "bit": 36,
         "son_ek": "%",
-        "x": 1360,
-        "y": 430,
-        "boyut": 220,
+        "x": 1620,
+        "y": 400,
+        "boyut": 230,
         "sayma": 1.0,
-        "bas": 1.0,
+        "bas": 1.2,
         "giris": "fade",
         "ondalik": 0,
         "renk": [
@@ -1091,23 +1719,11 @@
          196,
          46
         ]
-       },
-       {
-        "n": "yazi",
-        "metin": "EKİMDE İNDİRİM",
-        "x": 960,
-        "y": 690,
-        "boyut": 80,
-        "bas": 1.4,
-        "giris": "fade",
-        "renk": [
-         244,
-         241,
-         232
-        ]
        }
       ]
-     }
+     },
+     "g": "kasa",
+     "karart": 0.5
     },
     {
      "an": "Enflasyon yüzde 29,8",
@@ -1116,9 +1732,9 @@
        {
         "n": "etiket",
         "metin": "FAİZ 36",
-        "x": 560,
-        "y": 380,
-        "b": 1.5,
+        "x": 520,
+        "y": 330,
+        "b": 1.6,
         "renk": [
          96,
          140,
@@ -1128,11 +1744,20 @@
         "giris": "sol"
        },
        {
+        "n": "terazi",
+        "x": 960,
+        "y": 613.2,
+        "b": 0.8778947368421053,
+        "bas": 0.5,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
         "n": "etiket",
         "metin": "ENFLASYON 29,8",
-        "x": 1360,
-        "y": 380,
-        "b": 1.5,
+        "x": 1400,
+        "y": 330,
+        "b": 1.6,
         "renk": [
          226,
          72,
@@ -1140,23 +1765,42 @@
         ],
         "bas": 0.8,
         "giris": "sag"
-       },
+       }
+      ]
+     },
+     "g": "basim",
+     "karart": 0.5
+    },
+    {
+     "an": "faiz, enflasyonun yaklaşık",
+     "cizim": {
+      "ogeler": [
        {
         "n": "yazi",
         "metin": "FARK ≈ 6 PUAN",
         "x": 960,
-        "y": 650,
-        "boyut": 100,
-        "bas": 1.6,
-        "giris": "fade",
+        "y": 400,
+        "boyut": 170,
+        "bas": 0.1,
+        "giris": "pop",
         "renk": [
          255,
          196,
          46
         ]
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 960,
+        "y": 643.75,
+        "b": 0.7171052631578948,
+        "bas": 0.7,
+        "giris": "pop"
        }
       ]
-     }
+     },
+     "g": "yukselis",
+     "karart": 0.5
     },
     {
      "an": "Bu, lirada tutanı",
@@ -1164,12 +1808,30 @@
       "ogeler": [
        {
         "n": "kasa",
-        "x": 960,
-        "y": 400,
-        "b": 1.3789473684210527,
+        "x": 560,
+        "y": 420,
+        "b": 1.2736842105263158,
         "bas": 0.1,
         "giris": "pop",
         "dongu": "bob"
+       },
+       {
+        "n": "kisi",
+        "x": 1360,
+        "y": 440,
+        "b": 1.0829268292682925,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "mutlu"
+       },
+       {
+        "n": "para_yagmuru",
+        "x": 960,
+        "y": 560,
+        "b": 0.5368421052631579,
+        "bas": 1.0,
+        "giris": "pop"
        },
        {
         "n": "yazi",
@@ -1177,7 +1839,7 @@
         "x": 960,
         "y": 720,
         "boyut": 80,
-        "bas": 0.7,
+        "bas": 1.2,
         "giris": "fade",
         "renk": [
          64,
@@ -1186,24 +1848,26 @@
         ]
        }
       ]
-     }
+     },
+     "g": "kasa",
+     "karart": 0.5
     },
     {
-     "an": "Faiz düştükçe",
+     "an": "Faiz düştükçe liranın",
      "cizim": {
       "ogeler": [
        {
         "n": "grafik_asagi",
-        "x": 560,
+        "x": 460,
         "y": 420,
-        "b": 1.2447368421052631,
+        "b": 1.2447368421052634,
         "bas": 0.1,
         "giris": "pop"
        },
        {
         "n": "yazi",
         "metin": "FAİZ ↓",
-        "x": 560,
+        "x": 460,
         "y": 720,
         "boyut": 90,
         "bas": 0.5,
@@ -1216,38 +1880,42 @@
        },
        {
         "n": "ok",
-        "x": 760,
+        "x": 680,
         "y": 420,
-        "x2": 1060,
+        "x2": 1000,
         "y2": 420,
         "bas": 0.9,
-        "kalinlik": 18
-       },
-       {
-        "n": "para",
-        "x": 1360,
-        "y": 420,
-        "b": 1.3026315789473684,
-        "bas": 1.3,
-        "giris": "pop",
-        "dongu": "bob"
-       },
-       {
-        "n": "yazi",
-        "metin": "DOLARA YÖNELİM",
-        "x": 1360,
-        "y": 720,
-        "boyut": 70,
-        "bas": 1.6,
-        "giris": "fade",
+        "kalinlik": 18,
         "renk": [
          255,
          196,
          46
         ]
+       },
+       {
+        "n": "kisi",
+        "x": 1240,
+        "y": 440,
+        "b": 1.4,
+        "bas": 1.3,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "konusma",
+        "x": 1620,
+        "y": 330,
+        "b": 1.2,
+        "bas": 1.9,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "DOLAR?"
        }
       ]
-     }
+     },
+     "g": "dusus",
+     "karart": 0.5
     },
     {
      "an": "Bu yüzden faiz",
@@ -1255,10 +1923,19 @@
       "ogeler": [
        {
         "n": "takvim",
-        "x": 960,
-        "y": 400,
-        "b": 1.3789473684210527,
+        "x": 560,
+        "y": 420,
+        "b": 1.2736842105263158,
         "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "banka",
+        "x": 1360,
+        "y": 420,
+        "b": 1.2736842105263158,
+        "bas": 0.6,
         "giris": "pop",
         "dongu": "bob"
        },
@@ -1268,7 +1945,7 @@
         "x": 960,
         "y": 720,
         "boyut": 80,
-        "bas": 0.7,
+        "bas": 1.0,
         "giris": "fade",
         "renk": [
          255,
@@ -1277,7 +1954,9 @@
         ]
        }
       ]
-     }
+     },
+     "g": "kasa",
+     "karart": 0.5
     }
    ],
    "bolum": "Faiz"
@@ -1295,17 +1974,26 @@
      "cizim": {
       "ogeler": [
        {
+        "n": "banka",
+        "x": 460,
+        "y": 400,
+        "b": 1.6,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
         "n": "etiket",
         "metin": "YIL SONU TAHMİNİ",
-        "x": 960,
-        "y": 300,
+        "x": 1300,
+        "y": 320,
         "b": 1.4,
         "renk": [
          226,
          72,
          61
         ],
-        "bas": 0.1,
+        "bas": 0.6,
         "giris": "pop"
        },
        {
@@ -1313,11 +2001,11 @@
         "bas_deger": 0,
         "bit": 29.5,
         "son_ek": "%",
-        "x": 960,
+        "x": 1300,
         "y": 520,
         "boyut": 240,
-        "sayma": 1.6,
-        "bas": 0.5,
+        "sayma": 1.5,
+        "bas": 1.0,
         "giris": "fade",
         "ondalik": 1,
         "renk": [
@@ -1327,7 +2015,9 @@
         ]
        }
       ]
-     }
+     },
+     "g": "basim",
+     "karart": 0.5
     },
     {
      "an": "2027 için tahmini",
@@ -1336,9 +2026,9 @@
        {
         "n": "etiket",
         "metin": "2027 TAHMİNİ",
-        "x": 560,
-        "y": 330,
-        "b": 1.4,
+        "x": 520,
+        "y": 320,
+        "b": 1.5,
         "renk": [
          64,
          160,
@@ -1352,9 +2042,9 @@
         "bas_deger": 0,
         "bit": 21,
         "son_ek": "%",
-        "x": 560,
-        "y": 540,
-        "boyut": 220,
+        "x": 520,
+        "y": 520,
+        "boyut": 230,
         "sayma": 1.3,
         "bas": 0.4,
         "giris": "fade",
@@ -1366,17 +2056,35 @@
         ]
        },
        {
+        "n": "takvim",
+        "x": 520,
+        "y": 727.0,
+        "b": 0.35,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "basim",
+     "karart": 0.5
+    },
+    {
+     "an": "Ara hedef ise",
+     "cizim": {
+      "ogeler": [
+       {
         "n": "etiket",
         "metin": "ARA HEDEF",
-        "x": 1360,
-        "y": 330,
-        "b": 1.4,
+        "x": 1400,
+        "y": 320,
+        "b": 1.5,
         "renk": [
          96,
          140,
          230
         ],
-        "bas": 1.0,
+        "bas": 0.1,
         "giris": "sag"
        },
        {
@@ -1384,11 +2092,11 @@
         "bas_deger": 0,
         "bit": 24,
         "son_ek": "%",
-        "x": 1360,
-        "y": 540,
-        "boyut": 220,
+        "x": 1400,
+        "y": 520,
+        "boyut": 230,
         "sayma": 1.3,
-        "bas": 1.2,
+        "bas": 0.4,
         "giris": "fade",
         "ondalik": 0,
         "renk": [
@@ -1396,9 +2104,20 @@
          140,
          230
         ]
+       },
+       {
+        "n": "hedef",
+        "x": 1400,
+        "y": 727.0,
+        "b": 0.35,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
        }
       ]
-     }
+     },
+     "g": "basim",
+     "karart": 0.5
     },
     {
      "an": "Yani hedefin biraz",
@@ -1406,7 +2125,7 @@
       "ogeler": [
        {
         "n": "hedef",
-        "x": 960,
+        "x": 760,
         "y": 400,
         "b": 1.3789473684210527,
         "bas": 0.1,
@@ -1414,42 +2133,12 @@
         "dongu": "bob"
        },
        {
-        "n": "yazi",
-        "metin": "HEDEFİN BİRAZ UZAĞINDA",
-        "x": 960,
-        "y": 720,
-        "boyut": 80,
-        "bas": 0.7,
-        "giris": "fade",
-        "renk": [
-         255,
-         196,
-         46
-        ]
-       }
-      ]
-     }
-    },
-    {
-     "an": "Enflasyon yüksek kaldıkça",
-     "cizim": {
-      "ogeler": [
-       {
-        "n": "para",
-        "x": 560,
-        "y": 420,
-        "b": 1.3026315789473684,
-        "bas": 0.1,
-        "giris": "pop",
-        "dongu": "bob"
-       },
-       {
         "n": "ok",
-        "x": 740,
-        "y": 420,
-        "x2": 1060,
-        "y2": 420,
-        "bas": 0.6,
+        "x": 960,
+        "y": 400,
+        "x2": 1300,
+        "y2": 400,
+        "bas": 0.7,
         "kalinlik": 18,
         "renk": [
          226,
@@ -1458,20 +2147,22 @@
         ]
        },
        {
-        "n": "grafik_yukari",
-        "x": 1360,
-        "y": 420,
-        "b": 1.3026315789473684,
+        "n": "kisi",
+        "x": 1560,
+        "y": 440,
+        "b": 1.4,
         "bas": 1.0,
-        "giris": "pop"
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
        },
        {
         "n": "yazi",
-        "metin": "LİRA ZAYIFLAR → DOLAR TALEBİ ↑",
+        "metin": "BİRAZ UZAKTA",
         "x": 960,
         "y": 720,
-        "boyut": 70,
-        "bas": 1.5,
+        "boyut": 80,
+        "bas": 1.4,
         "giris": "fade",
         "renk": [
          255,
@@ -1480,7 +2171,118 @@
         ]
        }
       ]
-     }
+     },
+     "g": "basim",
+     "karart": 0.5
+    },
+    {
+     "an": "lira değer kaybetmeye",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "para",
+        "x": 460,
+        "y": 420,
+        "b": 1.2736842105263158,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 660,
+        "y": 420,
+        "x2": 980,
+        "y2": 420,
+        "bas": 0.6,
+        "kalinlik": 20,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 1260,
+        "y": 420,
+        "b": 1.2736842105263158,
+        "bas": 1.0,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "LİRA ZAYIFLAR",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.1,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5
+    },
+    {
+     "an": "Bu, dolara talebi",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kullanici_kalabalik",
+        "x": 560,
+        "y": 420,
+        "b": 1.2736842105263158,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 800,
+        "y": 420,
+        "x2": 1100,
+        "y2": 420,
+        "bas": 0.6,
+        "kalinlik": 18,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "atm",
+        "x": 1380,
+        "y": 420,
+        "b": 1.2736842105263158,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "DOLARA TALEP ↑",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "yukselis",
+     "karart": 0.5
     }
    ],
    "bolum": "Enflasyon"
@@ -1500,9 +2302,9 @@
       "ogeler": [
        {
         "n": "buyutec",
-        "x": 560,
+        "x": 460,
         "y": 420,
-        "b": 1.6,
+        "b": 1.7,
         "bas": 0.1,
         "giris": "pop",
         "dongu": "bob"
@@ -1510,8 +2312,8 @@
        {
         "n": "yazi",
         "metin": "MERCEK NOTU",
-        "x": 1300,
-        "y": 380,
+        "x": 1260,
+        "y": 330,
         "boyut": 110,
         "bas": 0.6,
         "giris": "fade",
@@ -1524,8 +2326,8 @@
        {
         "n": "yazi",
         "metin": "TCMB PİYASA ANKETİ",
-        "x": 1300,
-        "y": 540,
+        "x": 1260,
+        "y": 490,
         "boyut": 70,
         "bas": 1.1,
         "giris": "fade",
@@ -1536,7 +2338,59 @@
         ]
        }
       ]
-     }
+     },
+     "g": "yukselis",
+     "karart": 0.5
+    },
+    {
+     "an": "iş dünyasından ve bankalardan",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "banka",
+        "x": 560,
+        "y": 420,
+        "b": 1.2736842105263158,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "fabrika",
+        "x": 960,
+        "y": 420,
+        "b": 1.2736842105263158,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "kullanici_kalabalik",
+        "x": 1400,
+        "y": 420,
+        "b": 1.273684210526316,
+        "bas": 1.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "BEKLENTİ TOPLUYOR",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "yukselis",
+     "karart": 0.5
     },
     {
      "an": "Kasım anketine göre",
@@ -1563,8 +2417,8 @@
         "son_ek": " TL",
         "x": 960,
         "y": 520,
-        "boyut": 230,
-        "sayma": 1.6,
+        "boyut": 240,
+        "sayma": 1.7,
         "bas": 0.5,
         "giris": "fade",
         "ondalik": 2,
@@ -1573,9 +2427,20 @@
          241,
          232
         ]
+       },
+       {
+        "n": "takvim",
+        "x": 360,
+        "y": 520,
+        "b": 0.9,
+        "bas": 0.4,
+        "giris": "pop",
+        "dongu": "bob"
        }
       ]
-     }
+     },
+     "g": "yukselis",
+     "karart": 0.5
     },
     {
      "an": "12 ay sonrası için",
@@ -1602,8 +2467,8 @@
         "son_ek": " TL",
         "x": 960,
         "y": 520,
-        "boyut": 230,
-        "sayma": 1.6,
+        "boyut": 240,
+        "sayma": 1.8,
         "bas": 0.5,
         "giris": "fade",
         "ondalik": 2,
@@ -1614,12 +2479,47 @@
         ]
        },
        {
-        "n": "yazi",
-        "metin": "BUGÜNE GÖRE ≈ %21 FAZLA",
+        "n": "grafik_yukari",
+        "x": 1600,
+        "y": 500,
+        "b": 1.0,
+        "bas": 1.0,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "yukselis",
+     "karart": 0.5
+    },
+    {
+     "an": "Bugünkü seviyeye göre",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 21,
+        "son_ek": "%",
         "x": 960,
-        "y": 700,
-        "boyut": 70,
-        "bas": 1.8,
+        "y": 400,
+        "boyut": 300,
+        "sayma": 1.4,
+        "bas": 0.1,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "BUGÜNE GÖRE FAZLA",
+        "x": 960,
+        "y": 690,
+        "boyut": 80,
+        "bas": 0.8,
         "giris": "fade",
         "renk": [
          244,
@@ -1628,18 +2528,20 @@
         ]
        }
       ]
-     }
+     },
+     "g": "yukselis",
+     "karart": 0.5
     },
     {
-     "an": "Bir ay önce 12 ay",
+     "an": "Bir ay önce 12",
      "cizim": {
       "ogeler": [
        {
         "n": "etiket",
         "metin": "GEÇEN AY",
         "x": 560,
-        "y": 380,
-        "b": 1.3,
+        "y": 320,
+        "b": 1.4,
         "renk": [
          244,
          241,
@@ -1654,9 +2556,9 @@
         "bit": 59.26,
         "son_ek": " TL",
         "x": 560,
-        "y": 560,
-        "boyut": 160,
-        "sayma": 1.2,
+        "y": 520,
+        "boyut": 170,
+        "sayma": 1.3,
         "bas": 0.4,
         "giris": "fade",
         "ondalik": 2,
@@ -1670,8 +2572,8 @@
         "n": "etiket",
         "metin": "BU AY",
         "x": 1360,
-        "y": 380,
-        "b": 1.3,
+        "y": 320,
+        "b": 1.4,
         "renk": [
          255,
          196,
@@ -1686,9 +2588,9 @@
         "bit": 60.77,
         "son_ek": " TL",
         "x": 1360,
-        "y": 560,
-        "boyut": 160,
-        "sayma": 1.2,
+        "y": 520,
+        "boyut": 170,
+        "sayma": 1.3,
         "bas": 1.2,
         "giris": "fade",
         "ondalik": 2,
@@ -1699,7 +2601,9 @@
         ]
        }
       ]
-     }
+     },
+     "g": "yukselis",
+     "karart": 0.5
     },
     {
      "an": "Yani beklenti her ay",
@@ -1715,7 +2619,7 @@
        },
        {
         "n": "yazi",
-        "metin": "BEKLENTİ YUKARI GÜNCELLENDİ",
+        "metin": "HER AY YUKARI GÜNCELLENDİ",
         "x": 960,
         "y": 720,
         "boyut": 70,
@@ -1728,7 +2632,9 @@
         ]
        }
       ]
-     }
+     },
+     "g": "yukselis",
+     "karart": 0.5
     }
    ],
    "bolum": "Piyasa ne bekliyor?"
@@ -1749,7 +2655,7 @@
         "n": "uyari",
         "x": 960,
         "y": 400,
-        "b": 1.3210526315789475,
+        "b": 1.2921052631578946,
         "bas": 0.1,
         "giris": "pop",
         "dongu": "bob"
@@ -1759,7 +2665,7 @@
         "metin": "BU BİR TAHMİN",
         "x": 960,
         "y": 720,
-        "boyut": 100,
+        "boyut": 110,
         "bas": 0.7,
         "giris": "fade",
         "renk": [
@@ -1769,18 +2675,29 @@
         ]
        }
       ]
-     }
+     },
+     "g": "dusus",
+     "karart": 0.5
     },
     {
-     "an": "Anket garanti",
+     "an": "Anket garanti değildir",
      "cizim": {
       "ogeler": [
+       {
+        "n": "belge",
+        "x": 560,
+        "y": 420,
+        "b": 1.2736842105263158,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
        {
         "n": "carpi",
         "x": 560,
         "y": 420,
-        "b": 1.273684210526316,
-        "bas": 0.1,
+        "b": 0.9,
+        "bas": 0.7,
         "giris": "pop",
         "dongu": "bob"
        },
@@ -1790,19 +2707,51 @@
         "x": 560,
         "y": 720,
         "boyut": 80,
-        "bas": 0.5,
+        "bas": 0.6,
         "giris": "fade",
         "renk": [
          226,
          72,
          61
         ]
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5
+    },
+    {
+     "an": "Beklentiler her ay",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 460,
+        "y": 420,
+        "b": 1.2736842105263158,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 660,
+        "y": 420,
+        "x2": 960,
+        "y2": 420,
+        "bas": 0.5,
+        "kalinlik": 16,
+        "renk": [
+         255,
+         196,
+         46
+        ]
        },
        {
         "n": "takvim",
-        "x": 1360,
+        "x": 1160,
         "y": 420,
-        "b": 1.273684210526316,
+        "b": 1.2736842105263158,
         "bas": 0.9,
         "giris": "pop",
         "dongu": "bob"
@@ -1810,7 +2759,7 @@
        {
         "n": "yazi",
         "metin": "HER AY DEĞİŞİYOR",
-        "x": 1360,
+        "x": 810,
         "y": 720,
         "boyut": 80,
         "bas": 1.3,
@@ -1822,7 +2771,59 @@
         ]
        }
       ]
-     }
+     },
+     "g": "dusus",
+     "karart": 0.5
+    },
+    {
+     "an": "Geçen ay 59",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 440,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "normal"
+       },
+       {
+        "n": "konusma",
+        "x": 1000,
+        "y": 330,
+        "b": 1.3,
+        "bas": 0.5,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "59"
+       },
+       {
+        "n": "kisi",
+        "x": 1400,
+        "y": 440,
+        "b": 1.5,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "normal",
+        "ters": true
+       },
+       {
+        "n": "konusma",
+        "x": 1620,
+        "y": 330,
+        "b": 1.3,
+        "bas": 1.6,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "60"
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5
     },
     {
      "an": "Tahminler çoğu zaman",
@@ -1830,19 +2831,19 @@
       "ogeler": [
        {
         "n": "hedef",
-        "x": 960,
+        "x": 760,
         "y": 400,
-        "b": 1.3789473684210527,
+        "b": 1.35,
         "bas": 0.1,
         "giris": "pop",
         "dongu": "bob"
        },
        {
         "n": "carpi",
-        "x": 960,
+        "x": 760,
         "y": 400,
-        "b": 0.9,
-        "bas": 0.7,
+        "b": 1.0,
+        "bas": 0.6,
         "giris": "pop",
         "dongu": "bob"
        },
@@ -1851,7 +2852,7 @@
         "metin": "ÇOĞU ZAMAN ŞAŞAR",
         "x": 960,
         "y": 720,
-        "boyut": 80,
+        "boyut": 90,
         "bas": 1.0,
         "giris": "fade",
         "renk": [
@@ -1859,9 +2860,21 @@
          72,
          61
         ]
+       },
+       {
+        "n": "kisi",
+        "x": 1480,
+        "y": 440,
+        "b": 1.5,
+        "bas": 1.4,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "sasirmis"
        }
       ]
-     }
+     },
+     "g": "dusus",
+     "karart": 0.5
     },
     {
      "an": "O yüzden rakamı",
@@ -1871,7 +2884,7 @@
         "n": "kilit",
         "x": 960,
         "y": 400,
-        "b": 1.35,
+        "b": 1.3499999999999999,
         "bas": 0.1,
         "giris": "pop"
        },
@@ -1890,7 +2903,9 @@
         ]
        }
       ]
-     }
+     },
+     "g": "dusus",
+     "karart": 0.5
     }
    ],
    "bolum": "Bu bir tahmin"
@@ -1908,9 +2923,9 @@
       "ogeler": [
        {
         "n": "buyutec",
-        "x": 560,
+        "x": 460,
         "y": 420,
-        "b": 1.6,
+        "b": 1.7,
         "bas": 0.1,
         "giris": "pop",
         "dongu": "bob"
@@ -1918,8 +2933,8 @@
        {
         "n": "yazi",
         "metin": "MERCEK NOTU",
-        "x": 1300,
-        "y": 380,
+        "x": 1260,
+        "y": 330,
         "boyut": 110,
         "bas": 0.6,
         "giris": "fade",
@@ -1932,8 +2947,8 @@
        {
         "n": "yazi",
         "metin": "DOLAR MI, ENFLASYON MU?",
-        "x": 1300,
-        "y": 540,
+        "x": 1260,
+        "y": 490,
         "boyut": 60,
         "bas": 1.1,
         "giris": "fade",
@@ -1944,7 +2959,109 @@
         ]
        }
       ]
-     }
+     },
+     "g": "doviz",
+     "karart": 0.5
+    },
+    {
+     "an": "Yıl başından beri dolar",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "DOLAR",
+        "x": 560,
+        "y": 320,
+        "b": 1.5,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.1,
+        "giris": "sol"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 17,
+        "son_ek": "%",
+        "x": 560,
+        "y": 520,
+        "boyut": 230,
+        "sayma": 1.3,
+        "bas": 0.4,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "para",
+        "x": 560,
+        "y": 736.5,
+        "b": 0.4,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "doviz",
+     "karart": 0.5
+    },
+    {
+     "an": "Yıllık enflasyon yüzde",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "ENFLASYON",
+        "x": 1360,
+        "y": 320,
+        "b": 1.5,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 0.1,
+        "giris": "sag"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 29.8,
+        "son_ek": "%",
+        "x": 1360,
+        "y": 520,
+        "boyut": 230,
+        "sayma": 1.4,
+        "bas": 0.4,
+        "giris": "fade",
+        "ondalik": 1,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "market",
+        "x": 1360,
+        "y": 736.5,
+        "b": 0.4,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "doviz",
+     "karart": 0.5
     },
     {
      "an": "Bu iki rakam",
@@ -1953,8 +3070,8 @@
        {
         "n": "terazi",
         "x": 960,
-        "y": 380,
-        "b": 1.513157894736842,
+        "y": 400,
+        "b": 1.4078947368421053,
         "bas": 0.1,
         "giris": "pop",
         "dongu": "bob"
@@ -1974,47 +3091,143 @@
         ]
        }
       ]
-     }
+     },
+     "g": "doviz",
+     "karart": 0.5
     },
     {
-     "an": "Dolar yükselince",
+     "an": "dolar tutmak, bu dönemde",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kasa",
+        "x": 560,
+        "y": 420,
+        "b": 1.3171052631578948,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 760,
+        "y": 420,
+        "x2": 1060,
+        "y2": 420,
+        "bas": 0.5,
+        "kalinlik": 18,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "market",
+        "x": 1300,
+        "y": 420,
+        "b": 1.3171052631578948,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "TAM KARŞILAMAMIŞ GÖRÜNÜYOR",
+        "x": 960,
+        "y": 720,
+        "boyut": 65,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "doviz",
+     "karart": 0.5
+    },
+    {
+     "an": "Dolar yükselince herkes",
      "cizim": {
       "ogeler": [
        {
         "n": "kisi",
         "x": 560,
         "y": 440,
-        "b": 1.4,
+        "b": 1.6,
         "bas": 0.1,
         "giris": "pop",
         "dongu": "bob",
-        "duygu": "dusunceli"
+        "duygu": "mutlu"
        },
        {
-        "n": "yazi",
-        "metin": "HİSSETTİĞİN ≠ RAKAM",
-        "x": 1300,
-        "y": 420,
-        "boyut": 80,
-        "bas": 0.7,
-        "giris": "fade",
-        "renk": [
-         255,
-         196,
-         46
-        ]
+        "n": "konusma",
+        "x": 1280,
+        "y": 330,
+        "b": 1.4,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "KAZANIYORUM"
+       },
+       {
+        "n": "para_yagmuru",
+        "x": 1560,
+        "y": 560,
+        "b": 0.9,
+        "bas": 0.8,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "yukselis",
+     "karart": 0.5
+    },
+    {
+     "an": "Rakam ise biraz",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 440,
+        "b": 1.6,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "sasirmis"
        },
        {
         "n": "unlem",
-        "x": 1300,
-        "y": 629.0,
-        "b": 0.7947368421052632,
-        "bas": 1.3,
+        "x": 1280,
+        "y": 400,
+        "b": 1.3789473684210525,
+        "bas": 0.6,
         "giris": "pop",
         "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "RAKAM DAHA SERT",
+        "x": 1280,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
        }
       ]
-     }
+     },
+     "g": "doviz",
+     "karart": 0.5
     }
    ],
    "bolum": "Dolar mı, enflasyon mu?"
@@ -2035,7 +3248,7 @@
         "n": "grafik_yukari",
         "x": 560,
         "y": 420,
-        "b": 1.3026315789473686,
+        "b": 1.3026315789473684,
         "bas": 0.1,
         "giris": "pop"
        },
@@ -2043,8 +3256,8 @@
         "n": "carpi",
         "x": 560,
         "y": 420,
-        "b": 0.8,
-        "bas": 0.6,
+        "b": 0.9,
+        "bas": 0.8,
         "giris": "pop",
         "dongu": "bob"
        },
@@ -2066,12 +3279,14 @@
         "n": "grafik_asagi",
         "x": 1360,
         "y": 420,
-        "b": 1.3026315789473686,
-        "bas": 1.4,
+        "b": 1.3026315789473684,
+        "bas": 1.5,
         "giris": "pop"
        }
       ]
-     }
+     },
+     "g": "dusus",
+     "karart": 0.5
     },
     {
      "an": "Kur bazen yatay",
@@ -2081,8 +3296,8 @@
         "n": "yazi",
         "metin": "YATAY",
         "x": 560,
-        "y": 420,
-        "boyut": 110,
+        "y": 400,
+        "boyut": 130,
         "bas": 0.1,
         "giris": "sol",
         "renk": [
@@ -2092,59 +3307,107 @@
         ]
        },
        {
+        "n": "ok",
+        "x": 400,
+        "y": 520,
+        "x2": 720,
+        "y2": 520,
+        "bas": 0.4,
+        "kalinlik": 16,
+        "renk": [
+         96,
+         140,
+         230
+        ]
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5
+    },
+    {
+     "an": "bazen sıçrar",
+     "cizim": {
+      "ogeler": [
+       {
         "n": "yazi",
         "metin": "SIÇRAR",
         "x": 1360,
-        "y": 420,
-        "boyut": 110,
-        "bas": 0.9,
+        "y": 400,
+        "boyut": 130,
+        "bas": 0.1,
         "giris": "sag",
         "renk": [
          255,
          196,
          46
         ]
+       },
+       {
+        "n": "roket",
+        "x": 1360,
+        "y": 632.75,
+        "b": 0.775,
+        "bas": 0.5,
+        "giris": "pop",
+        "dongu": "bob"
        }
       ]
-     }
+     },
+     "g": "yukselis",
+     "karart": 0.5
     },
     {
      "an": "Faiz düşerse ya da",
      "cizim": {
       "ogeler": [
        {
-        "n": "dunya",
-        "x": 560,
+        "n": "banka",
+        "x": 460,
         "y": 420,
-        "b": 1.3026315789473686,
+        "b": 1.3171052631578948,
         "bas": 0.1,
         "giris": "pop",
         "dongu": "bob"
        },
        {
-        "n": "ok",
-        "x": 740,
-        "y": 420,
-        "x2": 1060,
-        "y2": 420,
-        "bas": 0.6,
-        "kalinlik": 18
-       },
-       {
-        "n": "grafik_yukari",
-        "x": 1360,
-        "y": 420,
-        "b": 1.3026315789473684,
-        "bas": 1.0,
+        "n": "grafik_asagi",
+        "x": 460,
+        "y": 640,
+        "b": 0.7,
+        "bas": 0.5,
         "giris": "pop"
        },
        {
+        "n": "ok",
+        "x": 660,
+        "y": 420,
+        "x2": 1000,
+        "y2": 420,
+        "bas": 0.7,
+        "kalinlik": 18,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "dunya",
+        "x": 1300,
+        "y": 420,
+        "b": 1.3171052631578948,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
         "n": "yazi",
-        "metin": "HAREKET DEĞİŞEBİLİR",
+        "metin": "YA DA DÜNYADA BİR ŞEY",
         "x": 960,
         "y": 720,
-        "boyut": 70,
-        "bas": 1.4,
+        "boyut": 65,
+        "bas": 1.6,
         "giris": "fade",
         "renk": [
          244,
@@ -2153,18 +3416,68 @@
         ]
        }
       ]
-     }
+     },
+     "g": "dusus",
+     "karart": 0.5
     },
     {
-     "an": "Dolarda tutmanın",
+     "an": "hareket değişebilir",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "grafik_yukari",
+        "x": 660,
+        "y": 420,
+        "b": 1.2736842105263158,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 1260,
+        "y": 420,
+        "b": 1.2736842105263158,
+        "bas": 0.6,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "YÖN DEĞİŞEBİLİR",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5
+    },
+    {
+     "an": "Dolarda tutmanın bir",
      "cizim": {
       "ogeler": [
        {
         "n": "kasa",
         "x": 560,
         "y": 420,
-        "b": 1.4,
+        "b": 1.7,
         "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "carpi",
+        "x": 1300,
+        "y": 420,
+        "b": 1.273684210526316,
+        "bas": 0.8,
         "giris": "pop",
         "dongu": "bob"
        },
@@ -2172,9 +3485,9 @@
         "n": "yazi",
         "metin": "FAİZ GETİRİSİ YOK",
         "x": 1300,
-        "y": 420,
+        "y": 720,
         "boyut": 80,
-        "bas": 0.7,
+        "bas": 1.1,
         "giris": "fade",
         "renk": [
          226,
@@ -2183,7 +3496,51 @@
         ]
        }
       ]
-     }
+     },
+     "g": "kasa",
+     "karart": 0.5
+    },
+    {
+     "an": "Para elinde dururken",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 440,
+        "b": 1.1097560975609757,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "grafik",
+        "x": 1300,
+        "y": 420,
+        "b": 1.3026315789473686,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "SADECE KURA BAKIYORSUN",
+        "x": 960,
+        "y": 720,
+        "boyut": 70,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "kasa",
+     "karart": 0.5
     }
    ],
    "bolum": "Doların riski"
@@ -2206,7 +3563,7 @@
         "n": "soru",
         "x": 960,
         "y": 380,
-        "b": 1.3105263157894738,
+        "b": 1.2815789473684212,
         "bas": 0.1,
         "giris": "pop",
         "dongu": "pulse"
@@ -2216,7 +3573,7 @@
         "metin": "5 SORU",
         "x": 960,
         "y": 720,
-        "boyut": 140,
+        "boyut": 150,
         "bas": 0.6,
         "giris": "pop",
         "renk": [
@@ -2226,18 +3583,20 @@
         ]
        }
       ]
-     }
+     },
+     "g": "kasa",
+     "karart": 0.5
     },
     {
-     "an": "Bir: Doları ne için",
+     "an": "Bir: Doları ne",
      "cizim": {
       "ogeler": [
        {
         "n": "etiket",
         "metin": "1",
-        "x": 420,
-        "y": 400,
-        "b": 1.5,
+        "x": 360,
+        "y": 420,
+        "b": 1.6,
         "renk": [
          64,
          160,
@@ -2249,8 +3608,8 @@
        {
         "n": "yazi",
         "metin": "NE İÇİN TUTUYORUM?",
-        "x": 1130,
-        "y": 400,
+        "x": 1000,
+        "y": 330,
         "boyut": 80,
         "bas": 0.5,
         "giris": "fade",
@@ -2262,15 +3621,25 @@
        },
        {
         "n": "kalkan",
-        "x": 1130,
-        "y": 610.0,
-        "b": 0.8,
-        "bas": 1.2,
+        "x": 760,
+        "y": 600,
+        "b": 1.1,
+        "bas": 1.0,
         "giris": "pop",
         "dongu": "bob"
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 1240,
+        "y": 600,
+        "b": 1.0,
+        "bas": 1.6,
+        "giris": "pop"
        }
       ]
-     }
+     },
+     "g": "kasa",
+     "karart": 0.5
     },
     {
      "an": "İki: Birikimimin ne",
@@ -2279,9 +3648,9 @@
        {
         "n": "etiket",
         "metin": "2",
-        "x": 420,
-        "y": 400,
-        "b": 1.5,
+        "x": 360,
+        "y": 420,
+        "b": 1.6,
         "renk": [
          96,
          140,
@@ -2293,8 +3662,8 @@
        {
         "n": "yazi",
         "metin": "NE KADARI DOLARDA?",
-        "x": 1130,
-        "y": 400,
+        "x": 1000,
+        "y": 330,
         "boyut": 80,
         "bas": 0.5,
         "giris": "fade",
@@ -2306,15 +3675,58 @@
        },
        {
         "n": "pasta",
-        "x": 1130,
-        "y": 610.0,
-        "b": 0.8,
-        "bas": 1.2,
+        "x": 1000,
+        "y": 584.0,
+        "b": 1.031578947368421,
+        "bas": 1.0,
         "giris": "pop",
         "dongu": "bob"
        }
       ]
-     }
+     },
+     "g": "telefon",
+     "karart": 0.5
+    },
+    {
+     "an": "Hepsi tek yerde",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kasa",
+        "x": 760,
+        "y": 420,
+        "b": 1.2736842105263158,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "uyari",
+        "x": 1260,
+        "y": 420,
+        "b": 1.273684210526316,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "HEPSİ TEK YERDE Mİ?",
+        "x": 1000,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "kasa",
+     "karart": 0.5
     },
     {
      "an": "Üç: Bu parayı ne",
@@ -2323,9 +3735,9 @@
        {
         "n": "etiket",
         "metin": "3",
-        "x": 420,
-        "y": 400,
-        "b": 1.5,
+        "x": 360,
+        "y": 420,
+        "b": 1.6,
         "renk": [
          255,
          196,
@@ -2337,8 +3749,8 @@
        {
         "n": "yazi",
         "metin": "NE ZAMAN KULLANACAĞIM?",
-        "x": 1130,
-        "y": 400,
+        "x": 1000,
+        "y": 330,
         "boyut": 80,
         "bas": 0.5,
         "giris": "fade",
@@ -2350,26 +3762,41 @@
        },
        {
         "n": "takvim",
-        "x": 1130,
-        "y": 610.0,
-        "b": 0.8,
-        "bas": 1.2,
+        "x": 800,
+        "y": 584.0,
+        "b": 1.031578947368421,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "saat",
+        "x": 1200,
+        "y": 584.0,
+        "b": 1.031578947368421,
+        "bas": 1.6,
         "giris": "pop",
         "dongu": "bob"
        }
       ]
-     }
+     },
+     "g": "yukselis",
+     "karart": 0.5
     },
     {
      "an": "Dört: Alış ve satış",
+     "hv": [
+      "dollar bills",
+      "money counting"
+     ],
      "cizim": {
       "ogeler": [
        {
         "n": "etiket",
         "metin": "4",
-        "x": 420,
-        "y": 400,
-        "b": 1.5,
+        "x": 360,
+        "y": 420,
+        "b": 1.6,
         "renk": [
          226,
          72,
@@ -2380,9 +3807,9 @@
        },
        {
         "n": "yazi",
-        "metin": "ALIŞ-SATIŞ FARKI?",
-        "x": 1130,
-        "y": 400,
+        "metin": "ALIŞ-SATIŞ FARKI",
+        "x": 1000,
+        "y": 330,
         "boyut": 80,
         "bas": 0.5,
         "giris": "fade",
@@ -2394,15 +3821,17 @@
        },
        {
         "n": "terazi",
-        "x": 1130,
-        "y": 610.0,
-        "b": 0.8,
-        "bas": 1.2,
+        "x": 1000,
+        "y": 584.0,
+        "b": 1.0315789473684212,
+        "bas": 1.0,
         "giris": "pop",
         "dongu": "bob"
        }
       ]
-     }
+     },
+     "g": "doviz",
+     "karart": 0.5
     },
     {
      "an": "Beş: Plan yaptım",
@@ -2411,9 +3840,9 @@
        {
         "n": "etiket",
         "metin": "5",
-        "x": 420,
-        "y": 400,
-        "b": 1.5,
+        "x": 360,
+        "y": 420,
+        "b": 1.6,
         "renk": [
          64,
          160,
@@ -2425,8 +3854,8 @@
        {
         "n": "yazi",
         "metin": "PLANIM VAR MI?",
-        "x": 1130,
-        "y": 400,
+        "x": 1000,
+        "y": 330,
         "boyut": 80,
         "bas": 0.5,
         "giris": "fade",
@@ -2437,16 +3866,69 @@
         ]
        },
        {
-        "n": "hedef",
-        "x": 1130,
-        "y": 610.0,
-        "b": 0.8,
-        "bas": 1.2,
+        "n": "belge",
+        "x": 800,
+        "y": 584.0,
+        "b": 1.031578947368421,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "tik",
+        "x": 1200,
+        "y": 600,
+        "b": 1.0,
+        "bas": 1.6,
         "giris": "pop",
         "dongu": "bob"
        }
       ]
-     }
+     },
+     "g": "basim",
+     "karart": 0.5
+    },
+    {
+     "an": "yoksa sadece haberleri",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 440,
+        "b": 1.0829268292682928,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "telefon",
+        "x": 1280,
+        "y": 420,
+        "b": 1.2736842105263158,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "SADECE HABER Mİ?",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "telefon",
+     "karart": 0.5
     }
    ],
    "bolum": "Kendine soracağın 5 soru"
@@ -2467,7 +3949,7 @@
         "n": "kasa",
         "x": 960,
         "y": 400,
-        "b": 1.2921052631578949,
+        "b": 1.2921052631578946,
         "bas": 0.1,
         "giris": "pop",
         "dongu": "bob"
@@ -2487,7 +3969,9 @@
         ]
        }
       ]
-     }
+     },
+     "g": "kasa",
+     "karart": 0.5
     },
     {
      "an": "Ocak'ta 43 olan",
@@ -2497,11 +3981,11 @@
         "n": "sayi",
         "bas_deger": 0,
         "bit": 43,
-        "son_ek": " → 50",
+        "son_ek": "",
         "x": 420,
-        "y": 420,
-        "boyut": 170,
-        "sayma": 1.2,
+        "y": 400,
+        "boyut": 200,
+        "sayma": 1.0,
         "bas": 0.1,
         "giris": "fade",
         "ondalik": 0,
@@ -2512,35 +3996,95 @@
         ]
        },
        {
+        "n": "ok",
+        "x": 560,
+        "y": 400,
+        "x2": 820,
+        "y2": 400,
+        "bas": 0.6,
+        "kalinlik": 18,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 43,
+        "bit": 50,
+        "son_ek": " TL",
+        "x": 960,
+        "y": 400,
+        "boyut": 200,
+        "sayma": 1.0,
+        "bas": 0.9,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "para_yagmuru",
+        "x": 1560,
+        "y": 460,
+        "b": 1.2,
+        "bas": 1.0,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "yukselis",
+     "karart": 0.5
+    },
+    {
+     "an": "Yüzde 17 arttı ama",
+     "cizim": {
+      "ogeler": [
+       {
         "n": "etiket",
         "metin": "DOLAR %17",
-        "x": 1400,
-        "y": 360,
-        "b": 1.3,
+        "x": 560,
+        "y": 330,
+        "b": 1.6,
         "renk": [
          255,
          196,
          46
         ],
-        "bas": 0.8,
-        "giris": "pop"
+        "bas": 0.1,
+        "giris": "sol"
        },
        {
         "n": "etiket",
         "metin": "ENFLASYON %29,8",
-        "x": 1400,
-        "y": 540,
-        "b": 1.3,
+        "x": 1360,
+        "y": 330,
+        "b": 1.6,
         "renk": [
          226,
          72,
          61
         ],
+        "bas": 0.8,
+        "giris": "sag"
+       },
+       {
+        "n": "terazi",
+        "x": 960,
+        "y": 613.2,
+        "b": 0.8778947368421054,
         "bas": 1.3,
-        "giris": "pop"
+        "giris": "pop",
+        "dongu": "bob"
        }
       ]
-     }
+     },
+     "g": "doviz",
+     "karart": 0.5
     },
     {
      "an": "Piyasa 12 ay",
@@ -2552,9 +4096,9 @@
         "bit": 60.77,
         "son_ek": " TL",
         "x": 960,
-        "y": 430,
-        "boyut": 230,
-        "sayma": 1.6,
+        "y": 400,
+        "boyut": 240,
+        "sayma": 1.8,
         "bas": 0.1,
         "giris": "fade",
         "ondalik": 2,
@@ -2579,56 +4123,120 @@
         ]
        }
       ]
-     }
+     },
+     "g": "yukselis",
+     "karart": 0.5
     },
     {
-     "an": "Faize, enflasyona",
+     "an": "ama tahminler değişiyor",
      "cizim": {
       "ogeler": [
+       {
+        "n": "takvim",
+        "x": 960,
+        "y": 400,
+        "b": 1.3789473684210527,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "TAHMİNLER DEĞİŞİYOR",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5
+    },
+    {
+     "an": "Faize, enflasyona ve",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "banka",
+        "x": 420,
+        "y": 420,
+        "b": 1.0673684210526313,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
        {
         "n": "etiket",
         "metin": "FAİZ",
         "x": 420,
-        "y": 420,
-        "b": 1.5,
+        "y": 720,
+        "b": 1.3,
         "renk": [
          96,
          140,
          230
         ],
-        "bas": 0.1,
-        "giris": "sol"
+        "bas": 0.4,
+        "giris": "pop"
+       },
+       {
+        "n": "market",
+        "x": 960,
+        "y": 420,
+        "b": 1.0673684210526313,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob"
        },
        {
         "n": "etiket",
         "metin": "ENFLASYON",
         "x": 960,
-        "y": 420,
-        "b": 1.5,
+        "y": 720,
+        "b": 1.3,
         "renk": [
          226,
          72,
          61
         ],
-        "bas": 0.7,
-        "giris": "yukari"
+        "bas": 1.0,
+        "giris": "pop"
+       },
+       {
+        "n": "kisi",
+        "x": 1500,
+        "y": 440,
+        "b": 0.8917073170731706,
+        "bas": 1.3,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "mutlu"
        },
        {
         "n": "etiket",
         "metin": "PLANIN",
         "x": 1500,
-        "y": 420,
-        "b": 1.5,
+        "y": 720,
+        "b": 1.3,
         "renk": [
          64,
          160,
          100
         ],
-        "bas": 1.3,
-        "giris": "sag"
+        "bas": 1.6,
+        "giris": "pop"
        }
       ]
-     }
+     },
+     "g": "kasa",
+     "karart": 0.5
     }
    ],
    "bolum": "Toparlayalım"
@@ -2655,13 +4263,14 @@
         "duygu": "dusunceli"
        },
        {
-        "n": "soru",
-        "x": 1300,
-        "y": 420,
-        "b": 1.3026315789473686,
+        "n": "konusma",
+        "x": 1280,
+        "y": 330,
+        "b": 1.6,
         "bas": 0.7,
         "giris": "pop",
-        "dongu": "pulse"
+        "dongu": "bob",
+        "metin": "DOLAR?"
        },
        {
         "n": "yazi",
@@ -2678,7 +4287,9 @@
         ]
        }
       ]
-     }
+     },
+     "g": "telefon",
+     "karart": 0.5
     },
     {
      "an": "Ne zaman aldın",
@@ -2686,20 +4297,29 @@
       "ogeler": [
        {
         "n": "takvim",
-        "x": 960,
-        "y": 400,
-        "b": 1.35,
+        "x": 560,
+        "y": 420,
+        "b": 1.3315789473684212,
         "bas": 0.1,
         "giris": "pop",
         "dongu": "bob"
        },
        {
+        "n": "kasa",
+        "x": 1360,
+        "y": 420,
+        "b": 1.3315789473684212,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
         "n": "yazi",
-        "metin": "NE ZAMAN ALDIN?",
+        "metin": "NE ZAMAN ALDIN? HÂLÂ TUTUYOR MUSUN?",
         "x": 960,
         "y": 720,
-        "boyut": 90,
-        "bas": 0.6,
+        "boyut": 60,
+        "bas": 1.0,
         "giris": "fade",
         "renk": [
          244,
@@ -2708,7 +4328,9 @@
         ]
        }
       ]
-     }
+     },
+     "g": "kasa",
+     "karart": 0.5
     },
     {
      "an": "Yorumlarda yaz",
@@ -2718,7 +4340,7 @@
         "n": "telefon",
         "x": 960,
         "y": 400,
-        "b": 1.3210526315789475,
+        "b": 1.2921052631578946,
         "bas": 0.1,
         "giris": "pop",
         "dongu": "bob"
@@ -2728,7 +4350,7 @@
         "metin": "YORUMLARDA YAZ",
         "x": 960,
         "y": 720,
-        "boyut": 100,
+        "boyut": 110,
         "bas": 0.6,
         "giris": "fade",
         "renk": [
@@ -2738,7 +4360,9 @@
         ]
        }
       ]
-     }
+     },
+     "g": "yukselis",
+     "karart": 0.5
     }
    ],
    "bolum": "Son"
