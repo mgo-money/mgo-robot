@@ -497,6 +497,14 @@ def main():
         if gun:
             mesaj(f"{gun} atlama listesinde: bugun video uretilmiyor ve yuklenmiyor (hata degil).")
             return
+    # GitHub zamanli calismalari saatler sonra gec tetikleyebiliyor (22 Kasim: gece 23:42 ve 00:00'da video yuklendi).
+    # Zamanli (otomatik) calismalar sadece kendi saat araliginda islem yapar; elle baslatilanlar etkilenmez.
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule":
+        saat = dt.datetime.now(TR).hour + dt.datetime.now(TR).minute / 60
+        pencere = {"yayinla": (17.0, 20.6), "hazirla": (13.0, 14.2), "istatistik": (9.0, 10.5)}.get(mod)
+        if pencere and not (pencere[0] <= saat <= pencere[1]):
+            mesaj(f"Zamanli calisma {saat:.1f} TR'de geldi ({mod} penceresi {pencere[0]}-{pencere[1]} disinda): hicbir sey yapilmadi.")
+            return
     kanallar = [kanal] if kanal in KANALLAR else list(KANALLAR)
     if mod == "hazirla":
         hazirla(kanallar)
