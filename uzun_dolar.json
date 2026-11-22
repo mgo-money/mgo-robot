@@ -17,6 +17,10 @@
   "piyasa beklentisi"
  ],
  "muzik": "merak",
+ "sahne_bosluk": 0.3,
+ "cumle_bosluk": 0.16,
+ "soru_bosluk": 0.08,
+ "whoosh": 0.0,
  "outro_sn": 8,
  "abone": false,
  "kapak": "kapak_aday/uzun_dolar_kapak.jpg",

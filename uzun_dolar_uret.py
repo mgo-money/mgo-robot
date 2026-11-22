@@ -284,7 +284,7 @@ plan={"id":"dolar","kanal":"finans","foto_on":"dolar_",
  "baslik":"Dolarını Bozdurmayanlar İzlesin! 2027'de Kur Ne Olacak?",
  "aciklama":"Dolar Ocak'ta 43 liraydı, Kasım'da 50 lirayı geçti. Peki dolar tutmak enflasyonu yendi mi? Merkez Bankası anketine göre piyasa 12 ay sonrası için ne bekliyor? Faiz, enflasyon ve beklentiler tek videoda, kendine sorman gereken 5 soruyla.\n\nBu video yatırım tavsiyesi değildir. Rakamlar belirtilen tarihlere aittir; tahminler garanti değildir. Mehmet Bey örneği kurgusaldır. Videodaki görsellerin bir kısmı yapay zekâ ile üretilmiştir.\n\nKaynaklar:\n- TCMB Piyasa Katılımcıları Anketi, 13 Kasım 2026\n- Dolar/TL kuru, Bloomberg HT, 13 Kasım 2026 (yıl başı 43,03; 50,37)\n- TCMB enflasyon tahmini ve politika faizi, Kasım 2026",
  "etiketler":["dolar","dolar kuru","dolar tl","2027 dolar tahmini","enflasyon","faiz","döviz","dolar yorum","tcmb","piyasa beklentisi"],
- "muzik":"merak","outro_sn":8,"abone":False,"kapak":"kapak_aday/uzun_dolar_kapak.jpg","sahneler":sahneler}
+ "muzik":"merak","sahne_bosluk":0.3,"cumle_bosluk":0.16,"soru_bosluk":0.08,"whoosh":0.0,"outro_sn":8,"abone":False,"kapak":"kapak_aday/uzun_dolar_kapak.jpg","sahneler":sahneler}
 _AD=["Açılış","Bugün kaç?","Kimse bunu söylemiyor","Mehmet Bey örneği","Doları etkileyen güçler","Faiz","Enflasyon","Piyasa ne bekliyor?","Bu bir tahmin","Dolar mı, enflasyon mu?","Doların riski","Kendine soracağın 5 soru","Toparlayalım","Son"]
 for _s,_a in zip(sahneler,_AD): _s["bolum"]=_a
 plan["yorum"]="Senin dolarla hikâyen ne? Ne zaman aldın, hâlâ tutuyor musun? Yaz, birlikte bakalım."

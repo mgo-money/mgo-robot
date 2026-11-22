@@ -207,9 +207,9 @@ def ses_hazirla(plan, kanal, sahte=False):
     onceki_son = ""
     for k, (si, metin) in enumerate(parcalar):
         yeni_sahne = sahne_baslari[si] is None
-        bosluk = 0.9 if yeni_sahne else 0.26
+        bosluk = float(plan.get("sahne_bosluk", 0.9)) if yeni_sahne else float(plan.get("cumle_bosluk", 0.26))
         if k > 0 and onceki_son and onceki_son[-1] in "?…:":
-            bosluk += 0.18
+            bosluk += float(plan.get("soru_bosluk", 0.18))
         if k == 0:
             bosluk = 0.25
         if sahte:
@@ -747,7 +747,8 @@ def render(plan, kelimeler, cizelge, ses, toplam, sahne_baslari, cikis_mp4, bas_
             mesaj(f"Not: ses filtresi kontrolu basarisiz ({ex}), ham ses kullaniliyor")
     sfx = [(0.2, "vurus", 0.9)]
     for si in range(1, len(plan["sahneler"])):
-        sfx.append((sahne_baslari[si] - 0.1, "whoosh", 0.6))
+        if float(plan.get("whoosh", 0.6)) > 0:
+            sfx.append((sahne_baslari[si] - 0.1, "whoosh", float(plan.get("whoosh", 0.6))))
     for c in cizelge:
         g = c["graf"]
         if g:
