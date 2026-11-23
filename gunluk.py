@@ -258,6 +258,10 @@ def hazirla(kanallar, zorla=False):
                         e["yapildi"] = False  # ileride tekrar denenecek
                 with open(yol_m, "w", encoding="utf-8") as f:
                     json.dump(m, f, ensure_ascii=False, indent=2)
+        if not v and h.get("tarih") == tarih and h.get("video"):
+            # Bugun zaten hazir video var (ikinci/yedek calisma yeni metin bulamadi): hazir kaydi ASLA bosaltilmaz (23 Kasim hatasi)
+            mesaj(f"{kanal}: bugunun hazir videosu korunuyor ({h['video']}), ikinci calisma kaydi bozmadi")
+            continue
         if not v:
             json_yaz(f"hazir_{kanal}.json", {"tarih": tarih, "video": None, "not": "video yapilamadi"})
             tg(f"⚠️ {KANAL_AD[kanal]}: bugünün videosu hazırlanamadı. Yayın saatinde robot tekrar deneyecek.")
