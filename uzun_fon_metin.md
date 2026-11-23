@@ -44,3 +44,38 @@ Toparlayalım. Hisse fiyatlarının şişmesiyle büyüyen bir sistem, kural de�
 - Euronews TR 17 Eylul 2026; Evrensel 23 Eylul 2026 (455.758); Ekonomi Gazetesi "10 soruda fon krizi"
 - NTV: Gurlek aciklamasi (18 Eylul), Simsek odeme aciklamasi (1 Ekim), tutuklu sayisi haberi (26 Eylul)
 - Halk TV: Yunanistan iddiasi ve vergi cenneti iddiasi (iddia, dogrulanmadi)
+
+---
+# GORSEL VE URETIM PLANI (Mustafa onayi 2026-11-23; HAZIRLIK PAZAR 29 KASIM'DA, "yap" ile)
+
+Durum: Her sey hazir, sadece uretim kaldi. Simdi hicbir sey uretilmez/yuklenmez. Plan dosyasi (uzun_fon.json) pazar gunu "yap" denince uretilir. ElevenLabs sesi pazar gunu bir kez uretilir (kredi kilidi: once metin tamam mi kontrol).
+
+## Mustafa'nin istegi (uretimde mutlaka uygula)
+- Robotun TUM cizim ozellikleri kullanilsin: bol bol, cok efektli, hareketli karikaturler (sevinen / uzulen insan cizimleri), HARITALAR (harita uzerinde ilerleyen oklar/rota), artan/cikan hareketli grafikler, sayaclar, damgalar.
+- Arka planda gonderdigi gorseller, onde robot cizimleri. Her cumleye uygun cizim (dolar videosundaki gibi zengin, daha da iyisi).
+- Dolar videosundaki ayarlar: sahne_bosluk kisa, whoosh 0, etiket_goster False, ilerleme_cubugu False, ses_kilit (kredi korumasi), kapak buyuk yazili.
+- Kisi gorseli yok (bakan/supheli yuzu yok). Yapay gorsellerde "TEMSILI GORSEL" yazisi (ozellikle bolum 6). YouTube yuklerken "degistirilmis/yapay icerik" secenegi isaretlenecek.
+- Kasadaki iki kisi gorseli (fon_kasa_iki_kisi): KULLAN, ama sadece "paralarin yurt disina tasindigi iddia edildi" cumlesinde + "TEMSILI GORSEL" yazisi.
+- Arac gorseli (Rolls/Ferrari/Lambo/G) metindeki markalarla (McLaren, Bentley, Rolls-Royce, Maybach, Audi) uyusmuyor: "TEMSILI GORSEL" yazisi sart.
+- Dikey gorseller (fon_onsonra, ofis_kirmizi, balon, araclar, jet, yat, kelepce) 16:9'a bulanik arka planla oturtulacak (veya kirpilacak).
+- Gazete kupuru (fon_gazete, 564x290 kucuk): gazete kagidi efektiyle, bolum 6, "bir gazete mansetinde yazdigina gore" cumlesiyle; gazete adi yok.
+- Yayin: sadece Mustafa "yukle" + saat deyince. Sabit yayin saati 18:00.
+
+## Gorsel dosyalari (repo: ozel/)
+fon_onsonra (dikey, mutlu->uzgun, telefon), fon_telefon (Fon Hesabim yesil), fon_elsikisma, fon_havuz (insanlar havuza para), fon_banka_dis, fon_banka_ic, fon_adalet, fon_panik (kalabalik), fon_ofis_kirmizi (dikey), fon_pano (hisse panosu), fon_balon (dikey), fon_borsa_bina, fon_araclar (dikey), fon_jet (dikey), fon_yat (dikey), fon_kelepce (dikey, sirtlar donuk), fon_kasa_el (el kasaya uzaniyor), fon_kasa_iki_kisi (yuzler karartilmis), fon_kapak_kasa (KAPAK arka plani: Galata + zincirli kasa + "FON ALIM SATIMA KAPATILDI" damgasi), fon_gazete (kupur "FONDA DUGUM COZULUYOR").
+
+## Bolum -> gorsel -> robot cizimi
+1 Acilis: fon_telefon sonra fon_onsonra | ekranda +%18,72 sayaci, sonra kilit; sevinen->uzulen karikatur adam
+2 Fon nedir: fon_havuz, fon_banka_dis, fon_banka_ic, fon_elsikisma | havuz + parayi atan insanlar, SPK gozu
+3 Mekanizma: fon_pano, fon_balon, fon_borsa_bina | balon sisiyor, para girdikce buyuyor, dongu oku, +%300 sayaci
+4 Cokus: fon_ofis_kirmizi, fon_panik | balon sonuyor, dusen grafik, "%5" , domino, uzulen insanlar
+5 17 Eylul: fon_kapak_kasa, fon_kasa_el, fon_panik | takvim (17 Eylul), 455.758 sayaci, 7 sirket, "130+ fon"
+6 Sorusturma: fon_kelepce, fon_araclar, fon_jet, fon_yat, fon_adalet, fon_gazete, fon_kasa_iki_kisi | "EL KONULDU" damgasi, 200 milyon, 1,8 milyar sayaclari, HARITA (Yunanistan, Virgin Adalari, Isvicre, Dubai, Londra) kesik oklar "IDDIA", 246 hesap
+7 Odemeler: fon_banka_ic, fon_kasa_el | 1 milyon liralik merdiven, 71.899 hesap / 68 milyar sayaci (rakam dogrulanacak)
+8 Ders: fon_telefon, fon_balon | uc simge
+9 Kapanis: fon_onsonra | soru isareti, yorum cagrisi
+
+## Pazar gunu yapilacaklar (siraya)
+1. Guncel rakamlari tekrar kontrol et (tutuklu sayisi, odeme tutari, tasfiye durumu); metni guncelle.
+2. uzun_fon_uret.py + uzun_fon.json (uzun_dolar_uret.py'yi kalip al), kapak (fon_kapak_kasa + buyuk yazi + "FON SKANDALI" rozeti), baslik secimi (Mustafa henuz secmedi).
+3. Mustafa "yap" derse uzun_final.yml ile uret (yayin bos), Telegram'dan izlesin, "yukle" + saat deyince uzun_yayin.yml.
