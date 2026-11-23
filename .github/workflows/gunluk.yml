@@ -1,10 +1,7 @@
 name: Gunluk video
 on:
-  schedule:
-    # Mustafa karari 2026-11-23: her is gunde TEK deneme, sabit saat. Yedek/tekrar denemesi yok.
-    - cron: "7 6 * * *"     # 09:07 TR: istatistik + Telegram sabah raporu
-    - cron: "7 10 * * *"    # 13:07 TR: video hazirla -> ~13:30 Telegram onizleme
-    - cron: "0 15 * * *"    # 18:00 TR: MGO Finans yayin
+  # Zamanlama GitHub'da degil: cron-job.org (dis servis) workflow_dispatch ile tetikler.
+  # 09:07 istatistik, 13:07 hazirla (kanal finans), 18:00 yayinla (kanal finans) - TR saati.
   workflow_dispatch:
     inputs:
       mod:
