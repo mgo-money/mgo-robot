@@ -1,6 +1,8 @@
 name: Uzun video yayin
 # Release'teki hazir uzun videoyu YouTube'a yukler; yayin saati planlidir (varsayilan: 15 Kasim 2026 18:30 TR).
 on:
+  push:
+    paths: ['uzun_tetik.json']
   # cron kapatildi: 15 Kasim video elle erken yuklendi (cift yukleme olmasin)
   workflow_dispatch:
     inputs:
@@ -12,11 +14,11 @@ on:
         default: ""
 permissions:
   contents: write
-concurrency: gunluk
+concurrency: uzun-bekle
 jobs:
   yayin:
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
         with:
@@ -34,11 +36,24 @@ jobs:
           printf '%s' "$YT_CLIENT_SECRET" > client_secret.json
           printf '%s' "$YT_IZIN_FINANS" > youtube_izin_finans.json
           python yt_kasa.py coz || true
+      - name: Bekle (tetik dosyasi, saat gelene kadar)
+        if: github.event_name == 'push'
+        run: |
+          python - <<'PY'
+          import json,time,datetime as dt
+          g=json.load(open("uzun_tetik.json"))
+          h=dt.datetime.fromisoformat(g["saat"])
+          bekle=(h-dt.datetime.now(dt.timezone.utc)).total_seconds()
+          print("bekleme sn:",bekle)
+          if 0<bekle<20000: time.sleep(bekle)
+          open("tetik_id.txt","w").write(g["id"])
+          PY
       - name: Dosyalari indir ve yukle
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           ID="${{ github.event.inputs.id || 'zengin' }}"
+          [ -f tetik_id.txt ] && ID="$(cat tetik_id.txt)"
           YAYIN="${{ github.event.inputs.yayin || '2026-11-15T18:30:00+03:00' }}"
           mkdir -p uzun_indir
           gh release download uzun-$ID -D uzun_indir
