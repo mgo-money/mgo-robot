@@ -10275,5 +10275,526 @@
       }
     ],
     "seri": "YAPAY ZEKA VE FİNANS #1"
+  },
+  {
+    "id": "gunluk200",
+    "kanal": "finans",
+    "format": "v2",
+    "muzik": "merak",
+    "yapildi": false,
+    "baslik": "Günde 200 TL ile 1 Yılda 500.000 TL Olur mu? | Para Dersi #18 #shorts",
+    "aciklama": "Günde 200 TL biriktirirsen yılda 73 bin lira eder. 500 bin liraya ulaşmak için üç yol var: zaman, getiri ve gelir. Getiri oranları örnek varsayımdır; mevduat, fon, hisse ve altın risk taşır. Genel bilgidir; yatırım tavsiyesi değildir.",
+    "etiketler": [
+      "birikim",
+      "günde 200 TL",
+      "bileşik getiri",
+      "finansal özgürlük",
+      "para biriktirme",
+      "yatırım"
+    ],
+    "kaynaklar": [
+      "Hesaplama: 200 TL x 365 gün = 73.000 TL; 500.000 / 365 = yaklaşık 1.370 TL; getiri örnekleri varsayımdır (kendi hesabımız)"
+    ],
+    "kapak": {
+      "satirlar": [
+        "GÜNDE 200 TL",
+        "1 YILDA",
+        "500.000 TL OLUR MU?"
+      ],
+      "foto": {
+        "pb": [
+          "money",
+          "savings",
+          "coins"
+        ]
+      },
+      "karisim": 0.0,
+      "yazi_merkez": 1010,
+      "karartma": 125
+    },
+    "seri": "PARA DERSİ #18",
+    "sahneler": [
+      {
+        "konusma": "Günde 200 TL ile 1 yılda 500 bin lira biriktirilir mi? Hesap yapalım.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "soru",
+              "x": 300,
+              "y": 430,
+              "b": 1.0,
+              "bas": 0.2,
+              "dongu": "pulse"
+            },
+            {
+              "n": "para",
+              "x": 700,
+              "y": 430,
+              "b": 1.0,
+              "bas": 0.8,
+              "giris": "pop",
+              "dongu": "bob"
+            },
+            {
+              "n": "yazi",
+              "metin": "GÜNDE 200 TL",
+              "x": 540,
+              "y": 830,
+              "boyut": 84,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.6,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "1 YILDA 500.000 TL?",
+              "x": 540,
+              "y": 930,
+              "boyut": 60,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 2.2,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "money",
+          "cash",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "200 çarpı 365, yılda 73 bin lira. 500 bine 427 bin eksik. Bu açığı kapatmanın üç yolu var: zaman, getiri ve gelir.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "sayi",
+              "bas_deger": 0,
+              "bit": 73000,
+              "son_ek": " TL",
+              "x": 540,
+              "y": 330,
+              "boyut": 200,
+              "sayma": 1.8,
+              "bas": 0.2,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "200 × 365 = 73.000 TL",
+              "x": 540,
+              "y": 600,
+              "boyut": 64,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.4,
+              "giris": "fade"
+            },
+            {
+              "n": "sutun",
+              "x": 540,
+              "y": 820,
+              "b": 1.2,
+              "bas": 1.0,
+              "veri": [
+                0.15,
+                1.0
+              ],
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "HEDEF 500.000 TL",
+              "x": 540,
+              "y": 960,
+              "boyut": 56,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 3.0,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "calculator",
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "Zaman: sadece biriktirirsen 500 bine yaklaşık 7 yılda varırsın.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "takvim",
+              "x": 330,
+              "y": 430,
+              "b": 1.1,
+              "bas": 0.2,
+              "giris": "sol",
+              "dongu": "bob"
+            },
+            {
+              "n": "ok",
+              "x": 480,
+              "y": 430,
+              "x2": 620,
+              "y2": 430,
+              "bas": 1.0,
+              "sure": 0.5,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "kalinlik": 14
+            },
+            {
+              "n": "sayi",
+              "bas_deger": 0,
+              "bit": 7,
+              "son_ek": " YIL",
+              "x": 800,
+              "y": 430,
+              "boyut": 150,
+              "sayma": 1.5,
+              "bas": 1.2,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "ZAMAN",
+              "x": 540,
+              "y": 830,
+              "boyut": 84,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.5,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "SADECE BİRİKTİRİRSEN",
+              "x": 540,
+              "y": 930,
+              "boyut": 52,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 2.5,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "calendar",
+          "time",
+          "savings"
+        ]
+      },
+      {
+        "konusma": "Getiri: para çalışırsa süre kısalır. Örnek olarak yıllık yüzde 40 getiriyle yaklaşık 3,5 yıl. Ama risk de artar, değer düşebilir.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "grafik",
+              "x": 300,
+              "y": 430,
+              "b": 1.0,
+              "bas": 0.2
+            },
+            {
+              "n": "ok",
+              "x": 480,
+              "y": 430,
+              "x2": 620,
+              "y2": 430,
+              "bas": 1.2,
+              "sure": 0.5,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "kalinlik": 14
+            },
+            {
+              "n": "sayi",
+              "bas_deger": 0,
+              "bit": 3.5,
+              "son_ek": " YIL",
+              "x": 800,
+              "y": 430,
+              "boyut": 150,
+              "sayma": 1.5,
+              "bas": 1.5,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "GETİRİ",
+              "x": 540,
+              "y": 830,
+              "boyut": 84,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.5,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "ÖRNEK: YILLIK %40 • RİSK DE ARTAR",
+              "x": 540,
+              "y": 930,
+              "boyut": 44,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 3.5,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "stock market",
+          "chart",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "Getiriyi mevduat, fon, hisse ya da altın sağlayabilir. Hangisi uyar, riskini bilerek karar ver.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "banka",
+              "x": 250,
+              "y": 380,
+              "b": 0.7,
+              "bas": 0.2,
+              "giris": "sol",
+              "dongu": "bob"
+            },
+            {
+              "n": "pasta",
+              "x": 470,
+              "y": 380,
+              "b": 0.7,
+              "bas": 0.8,
+              "giris": "pop",
+              "dongu": "pulse"
+            },
+            {
+              "n": "sutun",
+              "x": 680,
+              "y": 380,
+              "b": 0.8,
+              "bas": 1.4,
+              "veri": [
+                0.4,
+                0.7
+              ],
+              "giris": "fade"
+            },
+            {
+              "n": "altin",
+              "x": 880,
+              "y": 380,
+              "b": 0.7,
+              "bas": 2.0,
+              "giris": "pop",
+              "dongu": "sarsinti"
+            },
+            {
+              "n": "yazi",
+              "metin": "MEVDUAT • FON • HİSSE • ALTIN",
+              "x": 540,
+              "y": 760,
+              "boyut": 52,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.5,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "RİSKİNİ BİL, ÖYLE KARAR VER",
+              "x": 540,
+              "y": 880,
+              "boyut": 52,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 3.4,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "bank",
+          "stock market",
+          "gold"
+        ]
+      },
+      {
+        "konusma": "Gelir: 1 yılda 500 bin için günde yaklaşık 1.370 lira gerekir. Bunun yolu gelirini büyütmek.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "sayi",
+              "bas_deger": 200,
+              "bit": 1370,
+              "son_ek": " TL",
+              "x": 540,
+              "y": 330,
+              "boyut": 200,
+              "sayma": 1.8,
+              "bas": 0.2,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "1 YILDA 500.000 TL İÇİN",
+              "x": 540,
+              "y": 620,
+              "boyut": 56,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.4,
+              "giris": "fade"
+            },
+            {
+              "n": "roket",
+              "x": 540,
+              "y": 830,
+              "b": 1.0,
+              "bas": 1.8,
+              "giris": "pop",
+              "dongu": "pulse"
+            },
+            {
+              "n": "yazi",
+              "metin": "GELİRİNİ BÜYÜT",
+              "x": 540,
+              "y": 960,
+              "boyut": 64,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 3.0,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "money",
+          "growth",
+          "career"
+        ]
+      },
+      {
+        "konusma": "Sence zor olan günde 200 lira biriktirmek mi, yoksa yapabileceğine inanmak mı? Yoruma yaz.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "kisi",
+              "duygu": "dusunceli",
+              "x": 540,
+              "y": 330,
+              "b": 0.9,
+              "bas": 0.2
+            },
+            {
+              "n": "soru",
+              "x": 820,
+              "y": 260,
+              "b": 0.7,
+              "bas": 0.8,
+              "dongu": "pulse"
+            },
+            {
+              "n": "yazi",
+              "metin": "BİRİKTİRMEK Mİ ZOR,",
+              "x": 540,
+              "y": 760,
+              "boyut": 60,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.6,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "İNANMAK MI?",
+              "x": 540,
+              "y": 860,
+              "boyut": 76,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 2.0,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "YORUMA YAZ",
+              "x": 540,
+              "y": 960,
+              "boyut": 52,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 4.0,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "thinking",
+          "money",
+          "savings"
+        ]
+      }
+    ]
   }
 ]
