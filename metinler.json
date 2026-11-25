@@ -10302,13 +10302,7 @@
         "2. EL ARABA",
         "ALMAK MANTIKLI MI?"
       ],
-      "foto": {
-        "pb": [
-          "car",
-          "car dealership",
-          "car keys"
-        ]
-      },
+      "foto": "ozel/araba_kapak.jpg",
       "karisim": 0.0,
       "yazi_merkez": 1010,
       "karartma": 125
@@ -10370,6 +10364,9 @@
           "car",
           "money",
           "finance"
+        ],
+        "ozel": [
+          "ozel/araba1.jpg"
         ]
       },
       {
@@ -10436,6 +10433,9 @@
           "car",
           "chart",
           "money"
+        ],
+        "ozel": [
+          "ozel/araba2.jpg"
         ]
       },
       {
@@ -10494,6 +10494,9 @@
           "car",
           "insurance",
           "tax"
+        ],
+        "ozel": [
+          "ozel/araba3.jpg"
         ]
       },
       {
@@ -10575,6 +10578,9 @@
           "car repair",
           "car service",
           "car"
+        ],
+        "ozel": [
+          "ozel/araba4.jpg"
         ]
       },
       {
@@ -10641,6 +10647,9 @@
           "gas station",
           "fuel",
           "car"
+        ],
+        "ozel": [
+          "ozel/araba1.jpg"
         ]
       },
       {
@@ -10698,6 +10707,9 @@
           "parked car",
           "car",
           "parking"
+        ],
+        "ozel": [
+          "ozel/araba2.jpg"
         ]
       },
       {
@@ -10774,6 +10786,9 @@
           "credit card",
           "loan",
           "bank"
+        ],
+        "ozel": [
+          "ozel/araba3.jpg"
         ]
       },
       {
@@ -10833,6 +10848,9 @@
           "car dealership",
           "car",
           "sales"
+        ],
+        "ozel": [
+          "ozel/araba4.jpg"
         ]
       },
       {
@@ -10932,6 +10950,9 @@
           "thinking",
           "car",
           "finance"
+        ],
+        "ozel": [
+          "ozel/araba1.jpg"
         ]
       },
       {
@@ -11008,6 +11029,9 @@
           "car",
           "car dealership",
           "money"
+        ],
+        "ozel": [
+          "ozel/araba2.jpg"
         ]
       }
     ]
