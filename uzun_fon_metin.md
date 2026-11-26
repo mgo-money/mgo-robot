@@ -79,3 +79,9 @@ fon_onsonra (dikey, mutlu->uzgun, telefon), fon_telefon (Fon Hesabim yesil), fon
 1. Guncel rakamlari tekrar kontrol et (tutuklu sayisi, odeme tutari, tasfiye durumu); metni guncelle.
 2. uzun_fon_uret.py + uzun_fon.json (uzun_dolar_uret.py'yi kalip al), kapak (fon_kapak_kasa + buyuk yazi + "FON SKANDALI" rozeti), baslik secimi (Mustafa henuz secmedi).
 3. Mustafa "yap" derse uzun_final.yml ile uret (yayin bos), Telegram'dan izlesin, "yukle" + saat deyince uzun_yayin.yml.
+
+## Mustafa onayi 2026-11-27 (Cuma 00:42): "Pazara bu uzun videoyu yap"
+- Metin + baslik ONAYLI. Pazar 29 Kasim'da uret; yayin 18:00 (robot kendi yukler, tetik dosyasi uzun_tetik.json).
+- Kalite en ust seviye: gorseller gazete karesi (beyaz cerceveli kart, lacivert gradient zemin); 9:16 olanlar tam ekran.
+- Bir sahnede 2 gorsel metne gore sirayla gelir: ilk gorsel buyuk, ikincisi gelince ikisi kuculup ust uste/yan yana dizilir (tools/ulukaya_kartlar.py kalibi, yatay 16:9 icin uyarlanacak).
+- Cizimler bol ve efektli: sayaclar, harita, grafik, insan figurleri, oklar, damgalar. Kendi gorsellerinde arka plan karartmasi yok (acik ve net).
