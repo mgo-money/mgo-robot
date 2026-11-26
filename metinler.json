@@ -11843,5 +11843,628 @@
         ]
       }
     ]
+  },
+  {
+    "id": "ulukaya",
+    "kanal": "finans",
+    "format": "v2",
+    "muzik": "merak",
+    "yapildi": false,
+    "baslik": "Yoğurt Satıp Türkiye'nin En Zengini Oldu, Fenerbahçe'ye de Sponsor Oldu: Hamdi Ulukaya | Para Hikâyesi #15 #shorts",
+    "aciklama": "Hamdi Ulukaya: Chobani'nin hikâyesi, Forbes'a göre 2026 serveti, Fenerbahçe ile stadyum isim hakkı ve forma sponsorluğu anlaşması, çalışanlara verdiği hisse. Rakamlar basına yansıyan bilgilerdir. Genel bilgidir; yatırım tavsiyesi değildir.",
+    "etiketler": [
+      "hamdi ulukaya",
+      "chobani",
+      "fenerbahçe",
+      "chobani stadyumu",
+      "türkiye'nin en zengini",
+      "yoğurt",
+      "forbes",
+      "para hikayesi"
+    ],
+    "kaynaklar": [
+      "Forbes Türkiye 2026; Wikipedia; Food Dive / NYT 20.10.2025; Habertürk 26.07.2025; Sportcal; Ekonomi Gazetesi"
+    ],
+    "kapak": {
+      "satirlar": [
+        "TÜRKİYE'NİN EN",
+        "ZENGİNİ YOĞURT",
+        "SATIYOR!"
+      ],
+      "foto": "ozel/ulukaya_kapak_foto.jpg",
+      "logolar": [
+        "ozel/ulukaya_chobani_logo.jpg",
+        "ozel/ulukaya_fener_logo.jpg"
+      ],
+      "logolar_y": 860
+    },
+    "seri": "PARA HİKÂYESİ #15",
+    "sahneler": [
+      {
+        "konusma": "Yoğurdu Amerika'da meşhur edip Türkiye'nin en zengin insanı olan, üstüne Fenerbahçe'nin sponsoru da olan bir Türk var: Hamdi Ulukaya. Peki bunu nasıl başardı?",
+        "ozel": [
+          "ozel/ulukayak_s1a.jpg",
+          "ozel/ulukayak_s1b.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "TÜRKİYE'NİN EN ZENGİNİ",
+              "x": 540,
+              "y": 885,
+              "boyut": 46,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 0.5,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "FENERBAHÇE'NİN SPONSORU",
+              "x": 540,
+              "y": 960,
+              "boyut": 46,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 5.5,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "Forbes'a göre servet 2026'da 13,5 milyar dolar. Bir yıl önce 2,3 milyar dolardı. Yani bir yılda 11 milyar doların üzerinde arttı.",
+        "ozel": [
+          "ozel/ulukayak_s2.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "FORBES 2026",
+              "x": 890,
+              "y": 150,
+              "boyut": 34,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.4,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "2025",
+              "x": 890,
+              "y": 300,
+              "boyut": 36,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 1.2,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "2,3 MİLYAR $",
+              "x": 890,
+              "y": 355,
+              "boyut": 40,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 1.2,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "2026",
+              "x": 890,
+              "y": 520,
+              "boyut": 36,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 4.5,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "13,5 MİLYAR $",
+              "x": 890,
+              "y": 575,
+              "boyut": 40,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 4.5,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "BİR YILDA 11 MİLYAR $'DAN FAZLA ARTIŞ",
+              "x": 540,
+              "y": 930,
+              "boyut": 36,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 7.5,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "Sebebi şu: Ekim 2025'te Chobani 650 milyon dolar yatırım aldı ve şirketin değeri 20 milyar dolar olarak hesaplandı. 2025 satışlarının da 3,8 milyar dolar olması bekleniyor.",
+        "ozel": [
+          "ozel/ulukayak_s3a.jpg",
+          "ozel/ulukayak_s3b.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "EKİM 2025: 650 MİLYON $ YATIRIM",
+              "x": 540,
+              "y": 885,
+              "boyut": 40,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 0.5,
+              "giris": "fade",
+              "son": 4.5
+            },
+            {
+              "n": "yazi",
+              "metin": "ŞİRKET DEĞERİ: 20 MİLYAR $",
+              "x": 540,
+              "y": 885,
+              "boyut": 44,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 4.8,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "2025 SATIŞ (BEKLENEN): 3,8 MİLYAR $",
+              "x": 540,
+              "y": 960,
+              "boyut": 38,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 8.5,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "Peki Fenerbahçe'ye ne kadar ödüyor? Temmuz 2025'te Chobani, Şükrü Saracoğlu Stadyumu'nun isim hakkını aldı. Stadyumun adı artık Chobani Stadyumu. Yılda 10 milyon euro ödeyecek, anlaşma 5 artı 5 yıllık. Avrupa maçlarında forma göğüs sponsoru da oldu, yılda en az 4 milyon euro. Anlaşma, tüm seçenekler kullanılırsa toplamda 120 milyon euroya kadar çıkıyor.",
+        "ozel": [
+          "ozel/ulukayak_s4a.jpg",
+          "ozel/ulukayak_s4b.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "STADYUM İSİM HAKKI (5+5 YIL)",
+              "x": 540,
+              "y": 885,
+              "boyut": 42,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 1.0,
+              "giris": "fade",
+              "son": 11.0
+            },
+            {
+              "n": "yazi",
+              "metin": "YILDA 10 MİLYON €",
+              "x": 540,
+              "y": 960,
+              "boyut": 50,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 3.5,
+              "giris": "fade",
+              "son": 11.0
+            },
+            {
+              "n": "yazi",
+              "metin": "AVRUPA MAÇLARI FORMA SPONSORU",
+              "x": 540,
+              "y": 885,
+              "boyut": 40,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 11.3,
+              "giris": "fade",
+              "son": 17.0
+            },
+            {
+              "n": "yazi",
+              "metin": "YILDA EN AZ 4 MİLYON €",
+              "x": 540,
+              "y": 960,
+              "boyut": 48,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 12.0,
+              "giris": "fade",
+              "son": 17.0
+            },
+            {
+              "n": "yazi",
+              "metin": "TÜM SEÇENEKLERLE TOPLAM",
+              "x": 540,
+              "y": 885,
+              "boyut": 44,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 17.3,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "120 MİLYON €'YA KADAR",
+              "x": 540,
+              "y": 960,
+              "boyut": 50,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 18.0,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "Başlangıç ise çok küçük. Erzincan'ın İliç ilçesinde doğdu. 1994'te İngilizce öğrenmek için Amerika'ya gitti. 2002'de küçük bir peynir fabrikası açtı.",
+        "ozel": [
+          "ozel/ulukaya_ilic_tam.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "İLİÇ, ERZİNCAN",
+              "x": 540,
+              "y": 930,
+              "boyut": 56,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 0.8,
+              "giris": "fade",
+              "son": 3.6
+            },
+            {
+              "n": "yazi",
+              "metin": "1994: AMERİKA'YA GİTTİ",
+              "x": 540,
+              "y": 930,
+              "boyut": 52,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 3.9,
+              "giris": "fade",
+              "son": 6.6
+            },
+            {
+              "n": "yazi",
+              "metin": "2002: PEYNİR FABRİKASI",
+              "x": 540,
+              "y": 930,
+              "boyut": 52,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 6.9,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "2005'te Kraft'ın kapattığı bir yoğurt fabrikasını, küçük işletme kredisi ve yerel teşviklerle satın aldı. 2007'de ilk siparişi, birkaç yüz koli, bir markete gönderdi. 2012'de satışlar 1 milyar doları aştı.",
+        "ozel": [
+          "ozel/ulukayak_s6a.jpg",
+          "ozel/ulukayak_s6b.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "2005: KAPANMIŞ YOĞURT FABRİKASI",
+              "x": 540,
+              "y": 885,
+              "boyut": 40,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 0.5,
+              "giris": "fade",
+              "son": 5.0
+            },
+            {
+              "n": "yazi",
+              "metin": "2007: İLK SİPARİŞ, BİRKAÇ YÜZ KOLİ",
+              "x": 540,
+              "y": 885,
+              "boyut": 38,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 5.3,
+              "giris": "fade",
+              "son": 9.5
+            },
+            {
+              "n": "yazi",
+              "metin": "2012: 1 MİLYAR $ SATIŞ",
+              "x": 540,
+              "y": 960,
+              "boyut": 50,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 9.8,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "En ilginç kararlarından biri de şu: 2016'da çalışanlarına şirketin yüzde 10'unu hisse olarak verdi.",
+        "ozel": [
+          "ozel/ulukayak_s7.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "sayi",
+              "bas_deger": 0,
+              "bit": 10,
+              "son_ek": "%",
+              "x": 890,
+              "y": 150,
+              "boyut": 150,
+              "sayma": 1.5,
+              "bas": 0.4,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "ÇALIŞANLARA HİSSE",
+              "x": 890,
+              "y": 340,
+              "boyut": 30,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 1.0,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "2016",
+              "x": 890,
+              "y": 420,
+              "boyut": 40,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 1.4,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "2016: ŞİRKETİN %10'U ÇALIŞANLARA",
+              "x": 540,
+              "y": 930,
+              "boyut": 38,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 2.5,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "Üstelik servetinin tamamını Türkiye dışında kazandı.",
+        "ozel": [
+          "ozel/ulukayak_s8.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "SERVETİNİ TÜRKİYE DIŞINDA KAZANDI",
+              "x": 540,
+              "y": 930,
+              "boyut": 42,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.6,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "Sence bir fikri milyar dolarlık şirkete çeviren şey ne: cesaret mi, sabır mı, doğru zaman mı? Yoruma yaz.",
+        "ozel": [
+          "ozel/ulukayak_s9.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "CESARET Mİ?",
+              "x": 890,
+              "y": 200,
+              "boyut": 40,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 0.8,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "SABIR MI?",
+              "x": 890,
+              "y": 320,
+              "boyut": 40,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 2.4,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "DOĞRU ZAMAN MI?",
+              "x": 890,
+              "y": 440,
+              "boyut": 34,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 4.0,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "YORUMA YAZ",
+              "x": 540,
+              "y": 940,
+              "boyut": 54,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 5.6,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      }
+    ]
   }
 ]

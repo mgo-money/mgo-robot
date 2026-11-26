@@ -205,6 +205,8 @@ def serbest_video(R, aramalar, bu_videoda):
 def kapak_ciz(R, metin, gecici):
     G, Y = R.G, R.Y
     ayar = metin.get("kapak") or {}
+    if ayar.get("hazir"):   # kapak hazir gelmis (Mustafa'nin kendi kapagi): yazi/rozet eklemeden aynen kullan
+        return Image.open(os.path.join(KLASOR, ayar["hazir"])).convert("RGBA").resize((G, Y), Image.LANCZOS)
     satirlar = ayar.get("satirlar")
     if not satirlar:
         kel = metin["baslik"].replace("#shorts", "").strip().upper().split()
@@ -297,6 +299,25 @@ def kapak_ciz(R, metin, gecici):
                 k.alpha_composite(beyaz, ((G - beyaz.width) // 2, ust))
             except Exception as e:
                 mesaj(f"   kapak logo hatasi: {e}")
+    logolar = ayar.get("logolar")
+    if logolar:                                    # beyaz yuvarlak etiketler icinde marka logolari, fotograf ile yazi arasinda
+        try:
+            etk, toplam_g = [], 0
+            for yol_l in logolar:
+                lg = Image.open(os.path.join(KLASOR, yol_l)).convert("RGB")
+                hh = 104; ww = int(lg.width * hh / lg.height)
+                if ww > 330: ww = 330; hh = int(lg.height * ww / lg.width)
+                lg = lg.resize((ww, hh), Image.LANCZOS)
+                kutu = Image.new("RGBA", (ww + 44, hh + 36), (0, 0, 0, 0))
+                ImageDraw.Draw(kutu).rounded_rectangle((0, 0, kutu.width - 1, kutu.height - 1), radius=26, fill=(255, 255, 255, 255))
+                kutu.alpha_composite(lg.convert("RGBA"), (22, 18))
+                etk.append(kutu); toplam_g += kutu.width
+            bos = 30; x0 = (G - toplam_g - bos * (len(etk) - 1)) // 2
+            for kutu in etk:
+                k.alpha_composite(kutu, (x0, int(ayar.get("logolar_y", 880))))
+                x0 += kutu.width + bos
+        except Exception as e:
+            mesaj(f"   kapak logolar hatasi: {e}")
     try:                                           # seri kimligi rozeti (sol ust)
         from kapak import font as _kf
         f = _kf(46)
