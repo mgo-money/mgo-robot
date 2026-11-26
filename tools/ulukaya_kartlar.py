@@ -90,6 +90,6 @@ if __name__ == "__main__":
     tek("ulukayak_s6a.jpg", "ulukaya_fabrika.jpg", BUYUK_Y)
     cift("ulukayak_s6b.jpg", "ulukaya_fabrika.jpg", "ulukaya_chobani_sanat.jpg")
     tek("ulukayak_s7.jpg", "ulukaya_chobani_sanat.jpg", BUYUK_D)
-    tek("ulukayak_s8.jpg", "ulukaya_portre_sapka.jpg", BUYUK_M)
+    tek("ulukayak_s8.jpg", "ulukaya_portre_sapka.jpg", BUYUK_D)
     tek("ulukayak_s9.jpg", "ulukaya_portre_sapka.jpg", BUYUK_D)
     print("tamam")
