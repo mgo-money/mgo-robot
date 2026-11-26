@@ -11041,7 +11041,7 @@
     "kanal": "finans",
     "format": "v2",
     "muzik": "merak",
-    "yapildi": true,
+    "yapildi": false,
     "baslik": "Dünyanın En İyi Futbolcusundan Finans Dünyasının Yıldızına: Messi | Para Hikâyesi #14 #shorts",
     "aciklama": "Messi yılda yaklaşık 140 milyon dolar kazanıyor ve maaşı bu paranın küçük bir parçası. Apple ve Adidas anlaşmaları, Inter Miami ortaklığı, otel ve içecek yatırımları, servet tahminleri ve Messi mi Ronaldo mu sorusu. Rakamlar basına yansıyan tahminlerdir. Genel bilgidir; yatırım tavsiyesi değildir.",
     "etiketler": [
@@ -11107,7 +11107,7 @@
               "n": "yazi",
               "metin": "DÜNYANIN EN İYİ FUTBOLCUSU",
               "x": 540,
-              "y": 945,
+              "y": 885,
               "boyut": 44,
               "renk": [
                 255,
@@ -11121,7 +11121,7 @@
               "n": "yazi",
               "metin": "PEKİ YATIRIMCI MESSİ?",
               "x": 540,
-              "y": 1020,
+              "y": 960,
               "boyut": 52,
               "renk": [
                 227,
@@ -11185,7 +11185,7 @@
               "n": "yazi",
               "metin": "+ 2022 DÜNYA KUPASI",
               "x": 540,
-              "y": 945,
+              "y": 885,
               "boyut": 46,
               "renk": [
                 255,
@@ -11199,7 +11199,7 @@
               "n": "yazi",
               "metin": "ASIL HİKÂYE: CEBİNE GİREN PARA",
               "x": 540,
-              "y": 1020,
+              "y": 960,
               "boyut": 40,
               "renk": [
                 227,
@@ -11293,7 +11293,7 @@
               "n": "yazi",
               "metin": "FORBES: DÜNYADA 3. SIRA",
               "x": 540,
-              "y": 945,
+              "y": 885,
               "boyut": 44,
               "renk": [
                 255,
@@ -11307,7 +11307,7 @@
               "n": "yazi",
               "metin": "MAAŞ: KÜÇÜK PARÇA",
               "x": 540,
-              "y": 1020,
+              "y": 960,
               "boyut": 44,
               "renk": [
                 255,
@@ -11337,8 +11337,8 @@
               "bit": 20,
               "son_ek": "",
               "x": 300,
-              "y": 810,
-              "boyut": 120,
+              "y": 735,
+              "boyut": 110,
               "sayma": 1.5,
               "bas": 0.4,
               "giris": "fade"
@@ -11347,7 +11347,7 @@
               "n": "yazi",
               "metin": "MİLYON $ GARANTİ",
               "x": 730,
-              "y": 810,
+              "y": 735,
               "boyut": 44,
               "renk": [
                 227,
@@ -11361,7 +11361,7 @@
               "n": "yazi",
               "metin": "ASIL PARA ORTAKLIKTAN",
               "x": 540,
-              "y": 930,
+              "y": 880,
               "boyut": 52,
               "renk": [
                 226,
@@ -11392,8 +11392,8 @@
               "bit": 50,
               "son_ek": "",
               "x": 250,
-              "y": 800,
-              "boyut": 120,
+              "y": 735,
+              "boyut": 110,
               "sayma": 1.5,
               "bas": 0.4,
               "giris": "fade"
@@ -11402,7 +11402,7 @@
               "n": "yazi",
               "metin": "MİLYON $ / APPLE",
               "x": 720,
-              "y": 800,
+              "y": 735,
               "boyut": 40,
               "renk": [
                 227,
@@ -11418,8 +11418,8 @@
               "bit": 25,
               "son_ek": "",
               "x": 250,
-              "y": 930,
-              "boyut": 120,
+              "y": 855,
+              "boyut": 110,
               "sayma": 1.5,
               "bas": 5.0,
               "giris": "fade"
@@ -11428,7 +11428,7 @@
               "n": "yazi",
               "metin": "MİLYON $ / ADIDAS",
               "x": 720,
-              "y": 930,
+              "y": 855,
               "boyut": 40,
               "renk": [
                 227,
@@ -11442,7 +11442,7 @@
               "n": "yazi",
               "metin": "YILLIK, BİLDİRİLEN TUTAR",
               "x": 540,
-              "y": 1020,
+              "y": 950,
               "boyut": 36,
               "renk": [
                 255,
@@ -11479,7 +11479,7 @@
               "n": "yazi",
               "metin": "FUTBOLDAN SONRA",
               "x": 540,
-              "y": 945,
+              "y": 885,
               "boyut": 52,
               "renk": [
                 255,
@@ -11493,8 +11493,8 @@
               "n": "yazi",
               "metin": "KULÜBÜN ORTAĞI",
               "x": 540,
-              "y": 1020,
-              "boyut": 64,
+              "y": 960,
+              "boyut": 60,
               "renk": [
                 227,
                 179,
@@ -11523,7 +11523,7 @@
               "n": "yazi",
               "metin": "YATIRIMA ÇEVİRİYOR",
               "x": 540,
-              "y": 790,
+              "y": 730,
               "boyut": 56,
               "renk": [
                 227,
@@ -11537,7 +11537,7 @@
               "n": "yazi",
               "metin": "OTEL: MiM HOTELS",
               "x": 540,
-              "y": 880,
+              "y": 810,
               "boyut": 52,
               "renk": [
                 255,
@@ -11551,7 +11551,7 @@
               "n": "yazi",
               "metin": "İÇECEK: Más+",
               "x": 540,
-              "y": 955,
+              "y": 885,
               "boyut": 52,
               "renk": [
                 255,
@@ -11565,7 +11565,7 @@
               "n": "yazi",
               "metin": "MARKA • YAPIM • RESTORAN",
               "x": 540,
-              "y": 1025,
+              "y": 955,
               "boyut": 40,
               "renk": [
                 227,
@@ -11593,7 +11593,7 @@
               "n": "yazi",
               "metin": "SERVET TAHMİNİ",
               "x": 540,
-              "y": 790,
+              "y": 725,
               "boyut": 48,
               "renk": [
                 255,
@@ -11607,7 +11607,7 @@
               "n": "yazi",
               "metin": "850 MİLYON - 1 MİLYAR $+",
               "x": 540,
-              "y": 875,
+              "y": 800,
               "boyut": 46,
               "renk": [
                 227,
@@ -11621,7 +11621,7 @@
               "n": "yazi",
               "metin": "RONALDO: 300 MİLYON $",
               "x": 540,
-              "y": 955,
+              "y": 875,
               "boyut": 48,
               "renk": [
                 226,
@@ -11635,7 +11635,7 @@
               "n": "yazi",
               "metin": "MESSİ: 140 MİLYON $",
               "x": 540,
-              "y": 1025,
+              "y": 950,
               "boyut": 48,
               "renk": [
                 227,
@@ -11664,7 +11664,7 @@
               "n": "yazi",
               "metin": "PAGANİ: ~2 MİLYON $",
               "x": 540,
-              "y": 860,
+              "y": 790,
               "boyut": 58,
               "renk": [
                 227,
@@ -11678,7 +11678,7 @@
               "n": "yazi",
               "metin": "ÖZEL JET: ~15 MİLYON $",
               "x": 540,
-              "y": 970,
+              "y": 900,
               "boyut": 58,
               "renk": [
                 226,
@@ -11708,8 +11708,8 @@
               "bit": 29,
               "son_ek": "",
               "x": 250,
-              "y": 800,
-              "boyut": 120,
+              "y": 735,
+              "boyut": 110,
               "sayma": 1.5,
               "bas": 3.5,
               "giris": "fade"
@@ -11718,7 +11718,7 @@
               "n": "yazi",
               "metin": "GOL (2025 MLS)",
               "x": 720,
-              "y": 800,
+              "y": 735,
               "boyut": 40,
               "renk": [
                 227,
@@ -11732,8 +11732,8 @@
               "n": "yazi",
               "metin": "140 MİLYON $ ÷ 29 GOL",
               "x": 540,
-              "y": 890,
-              "boyut": 46,
+              "y": 820,
+              "boyut": 44,
               "renk": [
                 255,
                 255,
@@ -11746,8 +11746,8 @@
               "n": "yazi",
               "metin": "GOL BAŞINA",
               "x": 540,
-              "y": 955,
-              "boyut": 48,
+              "y": 880,
+              "boyut": 46,
               "renk": [
                 255,
                 255,
@@ -11760,8 +11760,8 @@
               "n": "yazi",
               "metin": "~4,8 MİLYON $",
               "x": 540,
-              "y": 1020,
-              "boyut": 76,
+              "y": 955,
+              "boyut": 68,
               "renk": [
                 227,
                 179,
@@ -11811,8 +11811,8 @@
               "n": "yazi",
               "metin": "MESSİ Mİ?",
               "x": 540,
-              "y": 945,
-              "boyut": 72,
+              "y": 885,
+              "boyut": 68,
               "renk": [
                 227,
                 179,
@@ -11825,8 +11825,8 @@
               "n": "yazi",
               "metin": "RONALDO MU?",
               "x": 540,
-              "y": 1020,
-              "boyut": 72,
+              "y": 960,
+              "boyut": 68,
               "renk": [
                 226,
                 72,
