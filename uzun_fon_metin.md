@@ -1,6 +1,6 @@
 # Uzun video: Fon skandalı (hafta sonu, Mustafa onayli metin 2026-11-23)
 
-Durum: METIN ONAYLANDI. Baslik henuz secilmedi. Gorsel plan konusulacak. Mustafa "yap" demeden uretim/yukleme YOK.
+Durum: METIN ONAYLANDI. BASLIK SECILDI (Mustafa 2026-11-27): "Türkiye Tarihinin En Büyük Fon Skandalı; Milyonlar Yetmez Milyarlar Lazım!" (uyari verildi: kaynak yalniz Ekonomi Gazetesi yazarinin yorumu; videoda 'bir ekonomi yazarina gore' atfi ekranda gorunecek). Gorsel plan konusulacak. Mustafa "yap" demeden uretim/yukleme YOK.
 
 Baslik secenekleri:
 1. Türkiye'nin 2026'daki En Büyük Fon Skandalı: 455 Bin Kişinin Parası Nerede?
@@ -11,7 +11,7 @@ Kurallar: isim yok; "iddia / haberlere gore / el konuldu" dili; kesin "vurgun ya
 Yayindan once guncelle: tutuklu sayisi (kirki gecti), odeme tutari (68 milyar TL, tek kaynak), odeme/tasfiye durumu.
 
 ## 1. Açılış
-Bir sabah telefonuna bakıyorsun. Fonun her ay biraz daha yükseliyor, bankadan daha çok kazandırıyor. Sonra bir gün ekranda tek cümle: "Fonunuz alım satıma kapatıldı." Bu, Eylül'de Türkiye'de 455 bin kişinin başına geldi. Para nerede? Kim sorumlu? Lüks arabalar, özel jetler, yurt dışı iddiaları... Şimdi başından anlatıyorum, çok basit.
+Bir sabah telefonuna bakıyorsun. Fonun her ay biraz daha yükseliyor, bankadan daha çok kazandırıyor. Sonra bir gün ekranda tek cümle: "Fonunuz alım satıma kapatıldı." Bu, Eylül'de Türkiye'de 455 bin kişinin başına geldi. Bir ekonomi yazarı bunu Cumhuriyet tarihinin bugüne kadarki en büyük skandalı olarak niteledi. Para nerede? Kim sorumlu? Lüks arabalar, özel jetler, yurt dışı iddiaları... Şimdi başından anlatıyorum, çok basit.
 
 ## 2. Fon nedir?
 Yatırım fonu bir havuzdur. Sen, komşun ve binlerce kişi parayı bu havuza koyuyor. Havuzu bir uzman yönetiyor: hisse alıyor, tahvil alıyor. Devlet denetimi var, SPK izliyor. Bu yüzden milyonlarca kişi fona güvendi.
