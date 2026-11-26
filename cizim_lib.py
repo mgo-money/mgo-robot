@@ -918,7 +918,7 @@ def cizim_kare(spec, t, sure, seffaf=False):
                 cizim_kare._uyar = True
     kucuk = s.im.resize((SW, SH), Image.LANCZOS)
     if seffaf:
-        kare = Image.new("RGBA", (1080, 1920), (6, 10, 24, 105))   # klibi tamamen karartmaz: para gorunur kalir
+        kare = Image.new("RGBA", (1080, 1920), (6, 10, 24, 0 if spec.get("acik") else 105))   # klibi tamamen karartmaz: para gorunur kalir
         golge = Image.new("RGBA", kucuk.size, (0, 0, 0, 0))
         golge.putalpha(kucuk.getchannel("A").point(lambda v: int(v * 0.55)))
         kare.alpha_composite(golge.filter(ImageFilter.GaussianBlur(14)), (0, ST + 6))   # cizimin altina yumusak golge: okunurluk

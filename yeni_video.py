@@ -495,6 +495,7 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
             for _o in (s.get("ozel") or []):               # cizimin arkasinda kullanicinin kendi gorseli (hareketli)
                 kp = R.ozel_klip(_o, sure, i)
                 if kp:
+                    s["cizim"]["acik"] = True       # kendi gorselim: karartma yok, acik ve net gorunsun
                     break
             if kp:
                 pass
