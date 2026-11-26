@@ -12540,5 +12540,399 @@
         ]
       }
     ]
+  },
+  {
+    "id": "paraspsikoloji",
+    "kanal": "finans",
+    "format": "v2",
+    "muzik": "merak",
+    "yapildi": false,
+    "baslik": "Paranı Yönetmeden Önce Beynini Tanı: 3 Para Psikolojisi | Para Dersi #19 #shorts",
+    "aciklama": "Para kararlarını bozan 3 psikolojik tuzak: kayıptan kaçınma, sürü psikolojisi ve batık maliyet yanılgısı. Warren Buffett'ın bilinen sözüyle kapanış. Genel bilgidir; yatırım tavsiyesi değildir.",
+    "etiketler": [
+      "para psikolojisi",
+      "kayıptan kaçınma",
+      "sürü psikolojisi",
+      "batık maliyet",
+      "warren buffett",
+      "davranışsal finans",
+      "yatırım hataları"
+    ],
+    "kaynaklar": [
+      "Kahneman ve Tversky, kayıptan kaçınma (beklenti kuramı); Warren Buffett, New York Times, 16 Ekim 2008"
+    ],
+    "kapak": {
+      "satirlar": [
+        "PARANI KAYBETTİREN",
+        "3 BEYİN OYUNU"
+      ],
+      "foto": {
+        "pb": "money"
+      }
+    },
+    "seri": "PARA DERSİ #19",
+    "sahneler": [
+      {
+        "konusma": "Para kazandığında sevinirsin, ama aynı parayı kaybettiğinde çok daha fazla acı çekersin. Bu tesadüf değil. Beynin, para konusunda sürekli seni kandırıyor ve çoğu insan bunu hayatı boyunca fark etmiyor. Bilmen gereken 3 para psikolojisi var. Üçüncüsü, bugüne kadar yaptığın birçok yanlış kararın sebebi olabilir.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "kisi",
+              "duygu": "mutlu",
+              "x": 300,
+              "y": 400,
+              "b": 1.0,
+              "bas": 0.4
+            },
+            {
+              "n": "yazi",
+              "metin": "KAZANÇ: SEVİNÇ",
+              "x": 300,
+              "y": 640,
+              "boyut": 38,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.8,
+              "giris": "fade"
+            },
+            {
+              "n": "kisi",
+              "duygu": "uzgun",
+              "x": 780,
+              "y": 400,
+              "b": 1.0,
+              "bas": 3.5
+            },
+            {
+              "n": "yazi",
+              "metin": "KAYIP: DAHA ÇOK ACI",
+              "x": 780,
+              "y": 640,
+              "boyut": 38,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 4.0,
+              "giris": "fade"
+            },
+            {
+              "n": "beyin",
+              "x": 540,
+              "y": 220,
+              "b": 0.8,
+              "bas": 9.0,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "BEYNİN SENİ KANDIRIYOR",
+              "x": 540,
+              "y": 885,
+              "boyut": 48,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 9.5,
+              "giris": "fade",
+              "son": 15.0
+            },
+            {
+              "n": "yazi",
+              "metin": "3 PARA PSİKOLOJİSİ",
+              "x": 540,
+              "y": 960,
+              "boyut": 54,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 15.5,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "money",
+          "coins",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "Birincisi, kayıptan kaçınma. Davranış ekonomisi araştırmalarına göre kaybetmenin acısı, aynı miktarı kazanmanın sevincinden yaklaşık iki kat güçlü hissettiriyor. Bu yüzden insanlar zarardaki yatırımı satamıyor, kârdakini de çok erken satıyor.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "terazi",
+              "x": 540,
+              "y": 400,
+              "b": 1.3,
+              "bas": 0.8
+            },
+            {
+              "n": "yazi",
+              "metin": "KAYIPTAN KAÇINMA",
+              "x": 540,
+              "y": 885,
+              "boyut": 52,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.3,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "KAYIP ACISI ≈ 2 KAT",
+              "x": 540,
+              "y": 640,
+              "boyut": 44,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 3.5,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "ZARARI SATAMAZ, KÂRI ERKEN SATAR",
+              "x": 540,
+              "y": 960,
+              "boyut": 34,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 10.0,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "money",
+          "scale",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "İkincisi, sürü psikolojisi. Herkes bir şeye koşunca \"ben de kaçırmayayım\" duygusu devreye giriyor. Çoğu zaman kalabalık geldiğinde fiyat zaten yükselmiş oluyor.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "kullanici_kalabalik",
+              "x": 540,
+              "y": 410,
+              "b": 1.2,
+              "bas": 0.5
+            },
+            {
+              "n": "grafik_yukari",
+              "x": 880,
+              "y": 220,
+              "b": 0.8,
+              "bas": 5.0,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "SÜRÜ PSİKOLOJİSİ",
+              "x": 540,
+              "y": 885,
+              "boyut": 52,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.3,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "ÇOĞU ZAMAN FİYAT ZATEN YÜKSEK OLUR",
+              "x": 540,
+              "y": 960,
+              "boyut": 34,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 6.0,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "crowd",
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "Üçüncüsü, batık maliyet yanılgısı. \"Bu kadar para yatırdım, şimdi bırakamam\" diyerek kötü bir kararı sürdürüyoruz. Oysa harcanan para geri gelmiyor. Önemli olan, bundan sonraki karar.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "para_yigini",
+              "x": 300,
+              "y": 420,
+              "b": 1.0,
+              "bas": 0.6
+            },
+            {
+              "n": "carpi",
+              "x": 300,
+              "y": 420,
+              "b": 1.0,
+              "bas": 8.0,
+              "giris": "pop"
+            },
+            {
+              "n": "kisi",
+              "duygu": "dusunceli",
+              "x": 780,
+              "y": 400,
+              "b": 1.0,
+              "bas": 2.5
+            },
+            {
+              "n": "yazi",
+              "metin": "BATIK MALİYET YANILGISI",
+              "x": 540,
+              "y": 885,
+              "boyut": 48,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.3,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "HARCANAN PARA GERİ GELMEZ",
+              "x": 540,
+              "y": 960,
+              "boyut": 42,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 8.0,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "money",
+          "coins",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "Warren Buffett bunu tek cümleyle özetliyor: \"Başkaları açgözlüyken korkulu ol, başkaları korkarken açgözlü ol.\" Sen hangisine daha çok yakalanıyorsun: korku mu, kalabalık mı, geçmiş harcama mı? Yoruma yaz.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "BAŞKALARI AÇGÖZLÜYKEN KORKULU OL,",
+              "x": 540,
+              "y": 360,
+              "boyut": 40,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 0.8,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "BAŞKALARI KORKARKEN AÇGÖZLÜ OL.",
+              "x": 540,
+              "y": 450,
+              "boyut": 40,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 3.0,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "— WARREN BUFFETT",
+              "x": 540,
+              "y": 540,
+              "boyut": 34,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 5.0,
+              "giris": "fade"
+            },
+            {
+              "n": "soru",
+              "x": 540,
+              "y": 690,
+              "b": 0.7,
+              "bas": 9.5,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "KORKU MU? KALABALIK MI? GEÇMİŞ MI?",
+              "x": 540,
+              "y": 885,
+              "boyut": 38,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 10.0,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "YORUMA YAZ",
+              "x": 540,
+              "y": 960,
+              "boyut": 54,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 12.5,
+              "giris": "fade"
+            }
+          ]
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      }
+    ]
   }
 ]
