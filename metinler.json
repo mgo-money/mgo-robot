@@ -12660,9 +12660,9 @@
           ]
         },
         "zemin_ara": [
-          "money",
-          "coins",
-          "finance"
+          "stock market",
+          "trading",
+          "money"
         ]
       },
       {
@@ -12721,9 +12721,9 @@
           ]
         },
         "zemin_ara": [
-          "money",
-          "scale",
-          "finance"
+          "stock market",
+          "chart",
+          "trading"
         ]
       },
       {
@@ -12776,9 +12776,9 @@
           ]
         },
         "zemin_ara": [
-          "crowd",
-          "money",
-          "finance"
+          "stock exchange",
+          "trading",
+          "stock market"
         ]
       },
       {
@@ -12841,7 +12841,7 @@
         "zemin_ara": [
           "money",
           "coins",
-          "finance"
+          "cash"
         ]
       },
       {
@@ -12929,8 +12929,9 @@
           ]
         },
         "zemin_ara": [
-          "money",
-          "finance"
+          "stock exchange",
+          "finance",
+          "stock market"
         ]
       }
     ]
