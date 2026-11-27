@@ -11849,7 +11849,7 @@
     "kanal": "finans",
     "format": "v2",
     "muzik": "merak",
-    "yapildi": false,
+    "yapildi": true,
     "baslik": "Yoğurt Satıp Türkiye'nin En Zengini Oldu, Fenerbahçe'ye de Sponsor Oldu: Hamdi Ulukaya | Para Hikâyesi #15 #shorts",
     "aciklama": "Hamdi Ulukaya: Chobani'nin hikâyesi, Forbes'a göre 2026 serveti, Fenerbahçe ile stadyum isim hakkı ve forma sponsorluğu anlaşması, çalışanlara verdiği hisse. Rakamlar basına yansıyan bilgilerdir. Genel bilgidir; yatırım tavsiyesi değildir.",
     "etiketler": [
@@ -11916,7 +11916,8 @@
               "bas": 5.5,
               "giris": "fade"
             }
-          ]
+          ],
+          "acik": true
         },
         "zemin_ara": [
           "money",
@@ -12011,7 +12012,8 @@
               "bas": 7.5,
               "giris": "fade"
             }
-          ]
+          ],
+          "acik": true
         },
         "zemin_ara": [
           "money",
@@ -12069,7 +12071,8 @@
               "bas": 8.5,
               "giris": "fade"
             }
-          ]
+          ],
+          "acik": true
         },
         "zemin_ara": [
           "money",
@@ -12172,7 +12175,8 @@
               "bas": 18.0,
               "giris": "fade"
             }
-          ]
+          ],
+          "acik": true
         },
         "zemin_ara": [
           "money",
@@ -12267,7 +12271,8 @@
               "bas": 6.9,
               "giris": "fade"
             }
-          ]
+          ],
+          "acik": true
         },
         "zemin_ara": [
           "money",
@@ -12326,7 +12331,8 @@
               "bas": 9.8,
               "giris": "fade"
             }
-          ]
+          ],
+          "acik": true
         },
         "zemin_ara": [
           "money",
@@ -12405,7 +12411,8 @@
               "bas": 2.5,
               "giris": "fade"
             }
-          ]
+          ],
+          "acik": true
         },
         "zemin_ara": [
           "money",
@@ -12454,7 +12461,8 @@
               "bas": 0.6,
               "giris": "fade"
             }
-          ]
+          ],
+          "acik": true
         },
         "zemin_ara": [
           "money",
@@ -12532,7 +12540,8 @@
               "bas": 5.6,
               "giris": "fade"
             }
-          ]
+          ],
+          "acik": true
         },
         "zemin_ara": [
           "money",
