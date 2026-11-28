@@ -12555,7 +12555,7 @@
     "kanal": "finans",
     "format": "v2",
     "muzik": "merak",
-    "yapildi": true,
+    "yapildi": false,
     "baslik": "Bilmen Gereken 3 Para Psikolojisi: Beynini Tanı | Para Dersi #19 #shorts",
     "aciklama": "Para kararlarını bozan 3 psikolojik tuzak: kayıptan kaçınma, sürü psikolojisi ve batık maliyet yanılgısı. Warren Buffett'ın bilinen sözüyle kapanış. Genel bilgidir; yatırım tavsiyesi değildir.",
     "etiketler": [
@@ -12575,9 +12575,9 @@
         "BİLMEN GEREKEN",
         "3 PARA PSİKOLOJİSİ"
       ],
-      "foto": {
-        "pb": "money"
-      }
+      "foto": "ozel/paraspsikoloji_kapak.jpg",
+      "yazi_merkez": 1340,
+      "karartma": 120
     },
     "seri": "PARA DERSİ #19",
     "sahneler": [
