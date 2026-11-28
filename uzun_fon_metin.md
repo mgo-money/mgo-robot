@@ -98,3 +98,11 @@ Gorsel/cizim: 163 milyon -> 2,17 milyar TL sayaci (x13), takvim 16 Eylul ve 17 E
 ## Eklenenler (Mustafa 2026-11-28, 8-9 dk hedefi): fon fiyati notu, kiyas (Kastelli/Ciftlik/Thodex), sosyal medya, guncel odemeler (15 Kasim: 161 milyar TL, ~445 bin kisi, 371 bini tamamini aldi, iade hesabi 35,6 milyar), genisletilmis dersler. Kaynaklar: Sol/Milliyet/Foreks fon odemeleri 13-15 Kasim; Milli Gazete Kastelli 19.10.2026; Decrypt Thodex 2023; Ekonomi Gazetesi Ciftlik Bank.
 Eklendi (11/28): TMSF devri 30 Eylul (3 banka+2 faktoring), katilim bankasi iddiasi (Basavcilik, 17 Kasim kayyum, genel mudur + kurucu ortak tutuklu; isimsiz). Kaynak: NTV 30.09 ve 17.11.2026.
 Final (Mustafa 2026-11-28): basa donus + Buffett + 'sorumlusu kim? Yorumlara yaz'. Yorumlarda kisi/siyasi suclama gelirse sil/bildir.
+
+## GORSEL KURALI (Mustafa 2026-11-28 13:11) - UZUN VIDEODA ZORUNLU
+- Her sey TAM EKRAN: 16:9 uyan gorseller ve hareketli videolar tam ekran, ustunde bol hareketli cizim.
+- Sadece 16:9'a UYMAYAN gorseller (dikey: onsonra, ofis_kirmizi, balon, araclar, jet, yat, kelepce; kucuk: fon_gazete) gazete karesi/kosesi gibi beyaz cerceveli kart olur; arkada hareketli para videosu/gorseli akar. Gazete kupuru gazete kosesi gibi.
+- Hareketli para videolari MUTLAKA: dolar sayma, para alma, borsa ekrani vb. (stok klip, konuya uygun).
+- Ayni gorsel uzun sure kalmaz: metin akarken gorsel sik degisir (sahne basina 2-4 gorsel/klip), gorsel zenginlik bol.
+- Cizim her cumleye gore SUREKLI: grafik, sayac, hareketli harita, uzulen/sevinen insan, kalabalik, ok, damga, takvim vb.
+- Kart/tam ekran farki: 9:16 olmayan degil, 16:9'a uymayan kart olur.
