@@ -44,7 +44,7 @@ Merkez Bankası likidite desteği verdi. Tasfiyeyi Ziraat Bankası ve İş Banka
 Peki sen ne yapmalısın? Fon kullanıyorsan birkaç şeye bak. Birincisi, fon devlet garantisi değildir, para kaybedebilirsin. İkincisi, getiriye değil getirinin nereden geldiğine bak. Hep yüksek ve hep yukarıysa sor: bu para nereden geliyor? Üçüncüsü, fonun adını TEFAS'ta ara ve içindeki varlıkların dağılımına bak. Tek bir küçük hisseye yığılmışsa dikkat. Dördüncüsü, parayı tek fona ya da tek araca koyma. Sonuncusu, sosyal medyadaki tavsiyeyi bilgi sanma. Bu yatırım tavsiyesi değildir.
 
 ## 9. Kapanış
-Toparlayalım. Hisse fiyatlarının şişmesiyle büyüyen bir sistem, kural değişince çöktü. 455 bin kişi bu sürecin içinde kaldı. Soruşturma sürüyor ve rakamlar değişebilir. Sen fon kullanıyor musun, kullandın mı? Yorumlara yaz.
+Başa dönelim. Bir sabah telefonuna baktın ve tek bir cümle gördün: "Fonunuz alım satıma kapatıldı." Eylül'de 455 bin kişi aynı sabah aynı cümleyi okudu. Belki senin komşun, belki bir tanıdığındı. Hepsinin ortak noktası, yükselen rakama güvenmekti. Çünkü kazanırken kimse soru sormaz. Warren Buffett'ın bilinen sözüyle, sular çekilince kimin çıplak yüzdüğü anlaşılır. Soruşturma sürüyor, rakamlar değişebilir. Para belki geri gelir. Ama bu hikâyeden cebinde kalacak tek şey şu: parana para kazandıran şeye bir kez olsun "bu para nereden geliyor" diye sor. Şimdi asıl soruyu sana bırakıyorum: sence bu fon krizinin sorumlusu ya da sorumluları kim? Yorumlara yaz.
 
 ## Kaynaklar
 - Euronews TR 17 Eylul 2026; Evrensel 23 Eylul 2026 (455.758); Ekonomi Gazetesi "10 soruda fon krizi"
@@ -97,3 +97,4 @@ Gorsel/cizim: 163 milyon -> 2,17 milyar TL sayaci (x13), takvim 16 Eylul ve 17 E
 
 ## Eklenenler (Mustafa 2026-11-28, 8-9 dk hedefi): fon fiyati notu, kiyas (Kastelli/Ciftlik/Thodex), sosyal medya, guncel odemeler (15 Kasim: 161 milyar TL, ~445 bin kisi, 371 bini tamamini aldi, iade hesabi 35,6 milyar), genisletilmis dersler. Kaynaklar: Sol/Milliyet/Foreks fon odemeleri 13-15 Kasim; Milli Gazete Kastelli 19.10.2026; Decrypt Thodex 2023; Ekonomi Gazetesi Ciftlik Bank.
 Eklendi (11/28): TMSF devri 30 Eylul (3 banka+2 faktoring), katilim bankasi iddiasi (Basavcilik, 17 Kasim kayyum, genel mudur + kurucu ortak tutuklu; isimsiz). Kaynak: NTV 30.09 ve 17.11.2026.
+Final (Mustafa 2026-11-28): basa donus + Buffett + 'sorumlusu kim? Yorumlara yaz'. Yorumlarda kisi/siyasi suclama gelirse sil/bildir.
