@@ -29,6 +29,8 @@ Bu döngü, para girdikçe döner. 28 Ağustos'ta SPK yeni kural getirdi: bir fo
 Soruşturma büyüdükçe çıkanlar bir film senaryosu gibi. Haberlere göre tutuklu sayısı kırkı geçti. Aralarında holding başkanları, fon yöneticileri ve Merkez Bankası'nın eski bir başkan yardımcısı var. Bunlar tutuklama kararı, hüküm değil.
 Bir fon şirketi yöneticisinin beş lüks aracına el konuldu: McLaren, Bentley, Rolls-Royce, Maybach ve Audi. Toplam değeri yaklaşık 200 milyon lira. Haberlere göre bu araçlar operasyondan kısa süre önce sadece 26 bin liraya devredilmişti. Başka bir şüphelinin iki özel jetine ve bir yatına el konuldu: değerleri 1,8 milyar lira.
 Bir yöneticinin tekneyle Yunanistan'a kaçtığı iddia edildi. Kendisi bunu reddetti ve İstanbul'a döneceğini söyledi. Bir gazete yazarı da paraların İngiliz Virgin Adaları, İsviçre, Dubai ve Londra'ya taşındığını yazdı. Bu iddia resmi olarak doğrulanmadı, ama adli makamlar para izini sürüyor.
+
+Soruşturmanın en çok konuşulan isimlerinden biri de eski bakanlardan biri, bir kadın. Anlatılana göre bu kişi ve eşi Nisan'da yaklaşık 163 milyon lirayı büyük ölçüde tek bir şirketin hissesine yatırdı. Muhalefet sözcüsüne göre satışlardan yaklaşık 2 milyar 170 milyon lira elde edildi. Yani yaklaşık 5 ayda yaklaşık 13 kat. Normal bir yatırımda bu kadar getiri çok nadirdir, insanların soru sormasının sebebi de bu. Savcılığın dosyasına göre hisseler 16 Eylül'de Tera Yatırım'a devredildi, ertesi gün de fonların kapatılma kararı geldi. SPK raporu, bu kişinin kamuya açıklanmamış bilgiye ulaşmış olabileceğini yazdı. Kendisi böyle bir bilgi almadığını söyledi. 5 Kasım'da tutuklandı, Silivri'deki Marmara Cezaevi'ne gönderildi ve 19 gün sonra ev hapsi şartıyla tahliye edildi. Avukatı, kızının birkaç ay önce açık kalp ameliyatı geçirdiğini söyledi. Eşi hiç tutuklanmadı. Çift, kazancı TMSF'nin bildirdiği hesaba aktardığını söyledi. Mahkeme henüz karar vermedi.
 Adalet Bakanı'na göre ayrıca 246 sosyal medya hesabına erişim engeli geldi, çünkü bu hesaplar piyasayı yönlendirmek için paylaşım yapıyordu. SPK da üç hisse için 38 kişi hakkında suç duyurusunda bulundu.
 
 ## 7. Devlet ne yaptı, para geri gelecek mi?
@@ -85,3 +87,6 @@ fon_onsonra (dikey, mutlu->uzgun, telefon), fon_telefon (Fon Hesabim yesil), fon
 - Kalite en ust seviye: gorseller gazete karesi (beyaz cerceveli kart, lacivert gradient zemin); 9:16 olanlar tam ekran.
 - Bir sahnede 2 gorsel metne gore sirayla gelir: ilk gorsel buyuk, ikincisi gelince ikisi kuculup ust uste/yan yana dizilir (tools/ulukaya_kartlar.py kalibi, yatay 16:9 icin uyarlanacak).
 - Cizimler bol ve efektli: sayaclar, harita, grafik, insan figurleri, oklar, damgalar. Kendi gorsellerinde arka plan karartmasi yok (acik ve net).
+
+## Eklenen bölüm (Mustafa 2026-11-28): eski bakan (isimsiz, kadın) paragrafi 6. bolume eklendi.
+Gorsel/cizim: 163 milyon -> 2,17 milyar TL sayaci (x13), takvim 16 Eylul ve 17 Eylul, '19 GUN' damgasi, 'TEMSILI GORSEL' yok (kisi gorseli yok). Pazar gunu tahliye/ev hapsi durumunu tekrar kontrol et. Cocuk psikolojisi iddiasi dogrulanmadi, YAZILMADI. Parti/siyasi baglanti yok.
