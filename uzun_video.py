@@ -715,6 +715,48 @@ def planla_gorseller(plan, cizelge, sahte, hv_kayit):
                 raise SystemExit(f"gorsel yok: {c['foto']}")
 
 
+_KART_ONBELLEK = {}
+
+
+def kart_yapistir(fr, kt, plan, p):
+    """Beyaz kenarlikli, golgeli gazete karti: ekranin bir yanina (sol/sag/orta) fotograf yapistirir."""
+    from PIL import ImageFilter
+    ad = kt["g"]
+    anah = (ad, kt.get("yuk", 760))
+    if anah not in _KART_ONBELLEK:
+        im = Image.open(os.path.join(KLASOR, "ozel", f"{plan.get('foto_on', 'ron_')}{ad}.jpg")).convert("RGB")
+        yuk = int(kt.get("yuk", 760))
+        w = max(200, int(im.width * yuk / im.height))
+        oran = yuk / im.height
+        im = im.resize((w, yuk), Image.LANCZOS)
+        if oran > 1.2:
+            im = im.filter(ImageFilter.UnsharpMask(radius=2, percent=90, threshold=2))
+        b = 16
+        kart = Image.new("RGB", (w + 2 * b, yuk + 2 * b), (246, 243, 234))
+        kart.paste(im, (b, b))
+        _KART_ONBELLEK[anah] = kart
+    kart = _KART_ONBELLEK[anah]
+    z = 1.0 + 0.035 * p
+    kw, kh = int(kart.width * z), int(kart.height * z)
+    k2 = kart.resize((kw, kh), Image.BICUBIC).convert("RGBA")
+    aci = float(kt.get("aci", 0))
+    gol = Image.new("RGBA", k2.size, (0, 0, 0, 0))
+    gol.paste((0, 0, 0, 150), (0, 0, kw, kh))
+    if aci:
+        k2 = k2.rotate(aci, expand=True, resample=Image.BICUBIC)
+        gol = gol.rotate(aci, expand=True, resample=Image.BICUBIC)
+    gol = gol.filter(ImageFilter.GaussianBlur(18))
+    yan = kt.get("yan", "sol")
+    cx = {"sol": 470, "sag": W - 470, "orta": W // 2}[yan]
+    cx = int(kt.get("x", cx))
+    cy = int(kt.get("y", H // 2))
+    fr = fr.convert("RGBA")
+    fr.alpha_composite(gol, (cx - gol.width // 2 + 12, cy - gol.height // 2 + 16))
+    fr.alpha_composite(k2, (cx - k2.width // 2, cy - k2.height // 2))
+    return fr.convert("RGB")
+
+
+
 def render(plan, kelimeler, cizelge, ses, toplam, sahne_baslari, cikis_mp4, bas_sn=0.0, sure_sn=None):
     kanal_ad = plan.get("kanal_ad", "MGO FİNANS")
     gruplar = altyazi_gruplari(kelimeler)
@@ -822,6 +864,10 @@ def render(plan, kelimeler, cizelge, ses, toplam, sahne_baslari, cikis_mp4, bas_
             kr = float(sh.get("karart", 0.14))
             if kr > 0:
                 fr = Image.blend(fr, Image.new("RGB", (W, H), (0, 0, 0)), kr)
+            kt = sh.get("kart")
+            if kt:
+                for _k in (kt if isinstance(kt, list) else [kt]):
+                    fr = kart_yapistir(fr, _k, plan, p)
             lay = _CL.cizim_katman_yatay(cz, tl, c["bit"] + CROSS - c["bas"])
             fr = fr.convert("RGBA")
             fr.alpha_composite(lay)
