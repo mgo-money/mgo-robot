@@ -276,7 +276,7 @@ plan = {
                  "Kaynaklar:\nEuronews TR (17 Eylül 2026), Evrensel (23 Eylül 2026), Ekonomi Gazetesi \"10 soruda fon krizi\", NTV (Adalet Bakanı ve Bakan Şimşek açıklamaları), Halk TV, Sol/Milliyet/Foreks fon ödemeleri haberleri (13-15 Kasım 2026)."),
     "etiketler": ["fon skandalı", "fon krizi", "tera yatırım", "spk", "tefas", "yatırım fonu", "tasfiye", "tmsf", "finans hikayeleri", "borsa"],
     "muzik": "merak", "sahne_bosluk": 0.3, "cumle_bosluk": 0.16, "soru_bosluk": 0.08, "whoosh": 0.0,
-    "etiket_goster": False, "ilerleme_cubugu": False, "ses_kilit": True, "outro_sn": 8, "abone": False,
+    "etiket_goster": False, "ilerleme_cubugu": False, "ses_kilit": False, "outro_sn": 8, "abone": False,
     "sahneler": sahneler,
     "yorum": "Sence bu fon krizinin sorumlusu ya da sorumluları kim? Yorumlara yaz.",
     "kapak": "kapak_aday/uzun_fon_kapak.jpg",

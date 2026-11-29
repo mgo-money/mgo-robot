@@ -23,7 +23,7 @@
  "whoosh": 0.0,
  "etiket_goster": false,
  "ilerleme_cubugu": false,
- "ses_kilit": true,
+ "ses_kilit": false,
  "outro_sn": 8,
  "abone": false,
  "sahneler": [
