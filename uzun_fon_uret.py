@@ -90,7 +90,11 @@ def SAHNE(bolum, metin, plan):
                 pos = i + 1; break
         else:
             raise SystemExit(f"anchor bulunamadi: {sh['an']} ({bolum})")
-    sahneler.append({"bolum": bolum, "etiket": bolum.upper(), "satirlar": satirlar(metin), "plan": plan})
+    sat = satirlar(metin)
+    if bolum == "Kapanış":   # son soru ayri parca: yeniden seslendirilir (sondaki takilma duzelsin)
+        son = sat[-1]; i = son.find("Şimdi asıl soruyu")
+        if i > 0: sat[-1:] = [son[:i].strip(), son[i:].strip()]
+    sahneler.append({"bolum": bolum, "etiket": bolum.upper(), "satirlar": sat, "plan": plan})
 
 M = {}
 MP = {}

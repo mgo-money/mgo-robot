@@ -105,7 +105,11 @@ def kredi_kontrol(gereken):
 def tts_parca(metin, kanal):
     """Bir metin parcasi icin ses + harf zamanlari. Ayni metin tekrar istenirse onbellekten gelir (kredi harcanmaz)."""
     os.makedirs(ONBELLEK, exist_ok=True)
-    h = hashlib.sha1((kanal["ses_id"] + kanal.get("model", "") + metin).encode("utf-8")).hexdigest()[:20]
+    anahtar_metin = metin
+    if "SPK" in metin and kanal.get("turkce"):      # SPK okunusu degisti: bu parcalar yeniden seslendirilir
+        import robot as _R0
+        anahtar_metin = _R0.telaffuz_uygula(metin)[0]
+    h = hashlib.sha1((kanal["ses_id"] + kanal.get("model", "") + anahtar_metin).encode("utf-8")).hexdigest()[:20]
     mp3, js = os.path.join(ONBELLEK, h + ".mp3"), os.path.join(ONBELLEK, h + ".json")
     if os.path.exists(mp3) and os.path.exists(js):
         with open(js, encoding="utf-8") as f:
