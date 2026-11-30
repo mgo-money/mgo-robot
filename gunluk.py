@@ -496,6 +496,12 @@ def atlanacak_gun():
 def main():
     mod = os.environ.get("MOD", "").strip()
     kanal = os.environ.get("KANAL", "").strip()
+    if mod in ("hazirla", "yayinla") and kanal in ("", "finans") and os.environ.get("DENEME") != "1":
+        try:
+            import uzun_canli
+            (uzun_canli.onizleme if mod == "hazirla" else uzun_canli.yayinla)()
+        except Exception as e:
+            mesaj(f"HATA uzun_canli ({mod}): {str(e)[:200]}")
     if mod in ("hazirla", "yayinla"):
         gun = atlanacak_gun()
         if gun:

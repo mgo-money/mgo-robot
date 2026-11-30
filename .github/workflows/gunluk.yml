@@ -103,7 +103,7 @@ jobs:
         run: |
           git config user.name "MGO Robot"
           git config user.email "robot@users.noreply.github.com"
-          for f in metinler.json yuklenenler.json kullanilan_videolar.json son_durum.json istatistik.json istatistik_gecmis.json hazir_money.json hazir_finans.json telegram_chat.txt kapak_ayar.json olay.json liste_sonuc.txt kullanilan_kapaklar.json kullanilan_serbest.json; do if [ -e "$f" ]; then git add "$f"; fi; done
+          for f in metinler.json yuklenenler.json kullanilan_videolar.json son_durum.json istatistik.json istatistik_gecmis.json hazir_money.json hazir_finans.json telegram_chat.txt kapak_ayar.json olay.json liste_sonuc.txt kullanilan_kapaklar.json kullanilan_serbest.json uzun_canli.json; do if [ -e "$f" ]; then git add "$f"; fi; done
           git add -A kontrol fontlar 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "$MOD $TARIH" && git pull --rebase -X theirs && git push)
       - name: Hata uyarisi (Telegram)
