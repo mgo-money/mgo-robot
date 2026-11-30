@@ -143,6 +143,11 @@ _KONU_ETIKET = {"bitcoin", "gold", "dollar", "dollars", "banknote", "banknotes",
                 "candlestick", "crypto", "cryptocurrency", "bullion", "forex", "finance", "financial", "investment", "currency", "cash"}
 
 
+_ALAKASIZ_UZUN = {"sea", "ocean", "pier", "beach", "wave", "waves", "nature", "landscape", "river", "lake", "boat", "ship", "dock", "harbor",
+                  "harbour", "mountain", "forest", "flower", "fire", "candle", "jewelry", "ring", "necklace", "wedding", "fashion",
+                  "wallpaper", "abstract", "particles", "bokeh", "wine", "beer", "pour", "pouring", "liquid"}
+
+
 def _finans_klip_mi(etiketler):
     """Mustafa 2026-11-21: yalniz bitcoin/altin/dolar/borsa/grafik klipleri. Ilk 4 etiketten en az 2'si konu etiketi, alakasiz etiket hic olmayacak."""
     liste = [x.strip() for x in etiketler.lower().split(",") if x.strip()]
@@ -151,7 +156,7 @@ def _finans_klip_mi(etiketler):
     return len(ilk & _KONU_ETIKET) >= 2 and not (tum & _ALAKASIZ_ETIKET)
 
 
-def serbest_video(R, aramalar, bu_videoda):
+def serbest_video(R, aramalar, bu_videoda, genis=False):
     """Pixabay'dan hareketli video: finans suzgeci OLMADAN (stadyum, futbol, para...). Etiketler aramayla tam eslesmeli."""
     anahtar = R.pixabay_anahtari()
     if not anahtar:
@@ -162,6 +167,8 @@ def serbest_video(R, aramalar, bu_videoda):
              "man", "men", "businessman", "businesswoman", "happy", "smile", "smiling",
              "celebrate", "celebration", "celebrating", "winner", "success", "successful", "excited", "cheering", "joy", "joyful",
              "victory", "party", "money rain", "throwing", "throw"}
+    if genis:   # uzun video: insan/duygu etiketleri serbest, alakasiz dogal manzara hala yasak
+        yasak = {"kid", "kids", "child", "children", "baby", "toddler", "girl", "boy", "party", "money rain", "throwing", "throw", "celebrate", "celebration", "celebrating", "cheering"}
     kayit_yol = os.path.join(os.path.dirname(os.path.abspath(__file__)), "kullanilan_serbest.json")
     try:
         kayit = json.load(open(kayit_yol))
@@ -171,7 +178,10 @@ def serbest_video(R, aramalar, bu_videoda):
         hl = [h for h in R._pixabay_ara("video", q, anahtar)
               if R.etiket_uyar(q, h.get("tags", "")) and h["id"] not in R._KOTU_VIDEOLAR and h["id"] not in bu_videoda
               and not ({t.strip() for t in h.get("tags", "").lower().replace(",", " ").split()} & yasak)]
-        hl = [h for h in hl if _finans_klip_mi(h.get("tags", ""))]   # Mustafa 2026-11-21: alakasiz (iskele, deniz, bardak) klip yerine duz zemin
+        if genis:
+            hl = [h for h in hl if not ({w for e in h.get("tags", "").lower().split(",") for w in e.split()} & _ALAKASIZ_UZUN)]
+        else:
+            hl = [h for h in hl if _finans_klip_mi(h.get("tags", ""))]   # Mustafa 2026-11-21: alakasiz (iskele, deniz, bardak) klip yerine duz zemin
         hl.sort(key=lambda h: (kayit.get(str(h["id"]), 0), -(h.get("downloads", 0) + 20 * h.get("likes", 0))))  # az kullanilan once: ayni klip her videoda cikmasin
         for h in hl[:6]:
             secim = None

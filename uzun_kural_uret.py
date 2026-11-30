@@ -132,5 +132,33 @@ plan = {
     "yorum": "Bu yedi kuraldan hangisi sende en eksik? Ya da bu listeye sen hangi kuralı eklerdin? Yorumlara yaz.",
     "kapak": "kapak_aday/uzun_kural7_kapak.jpg",
 }
+
+# --- klip aramalarini sadelestir (Pixabay'de kisa ve somut aramalar sonuc verir; tum kelimeler etikette olmali)
+_SADE = [("atm", ["atm"]), ("wallet", ["wallet"]), ("coin", ["coins"]), ("counting", ["counting money"]), ("piggy", ["piggy bank"]),
+         ("calculator", ["calculator"]), ("credit card", ["credit card"]), ("shopping", ["shopping"]), ("grocery", ["supermarket"]),
+         ("supermarket", ["supermarket"]), ("calendar", ["calendar"]), ("clock", ["clock"]), ("hourglass", ["hourglass"]),
+         ("phone", ["smartphone"]), ("bill", ["bills"]), ("receipt", ["receipt"]), ("payslip", ["payroll"]), ("paycheck", ["payroll"]),
+         ("notebook", ["notebook"]), ("writing", ["writing"]), ("checklist", ["checklist"]), ("stock", ["stock market"]),
+         ("chart", ["graph"]), ("graph", ["graph"]), ("safe", ["safe"]), ("vault", ["vault"]), ("plant", ["plant"]),
+         ("seed", ["seedling"]), ("snow", ["snowball"]), ("apartment", ["apartment"]), ("keys", ["keys"]), ("restaurant", ["restaurant"]),
+         ("coffee", ["coffee"]), ("price", ["price"]), ("inflation", ["inflation"]), ("book", ["books"]), ("laptop", ["laptop"]),
+         ("typing", ["typing"]), ("keyboard", ["keyboard"]), ("worried", ["stress"]), ("stressed", ["stress"]), ("money", ["cash", "money"]),
+         ("cash", ["cash"]), ("bank", ["bank"]), ("salary", ["salary"]), ("transfer", ["bank"]), ("document", ["documents"]), ("paper", ["paper"]),
+         ("walking", ["walking"]), ("thinking", ["thinking"]), ("rain", ["rain"]), ("stop", ["stop"])]
+def _sade(sorgular):
+    out = []
+    for q in sorgular:
+        ql = q.lower()
+        for k, v in _SADE:
+            if k in ql:
+                for x in v:
+                    if x not in out: out.append(x)
+    for q in sorgular:
+        if q not in out: out.append(q)
+    return out[:5]
+for _s in plan["sahneler"]:
+    for _sh in _s["plan"]:
+        if _sh.get("hv"):
+            _sh["hv"] = _sade(_sh["hv"])
 json.dump(plan, open("uzun_kural.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("sahne", len(sahneler), "shots", sum(len(s["plan"]) for s in sahneler), "kelime", sum(len(" ".join(s["satirlar"]).split()) for s in sahneler))

@@ -406,7 +406,7 @@ def klip_bul(sorgular, kullanilan):
     try:
         import robot as R
         import yeni_video as YV
-        return YV.serbest_video(R, sorgular, kullanilan)
+        return YV.serbest_video(R, sorgular, kullanilan, genis=True)
     except Exception as e:
         mesaj(f"   klip aranamadi {sorgular}: {str(e)[:100]}")
         return None

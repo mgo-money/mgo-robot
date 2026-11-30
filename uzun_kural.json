@@ -38,8 +38,11 @@
     {
      "an": "İlk maaşını aldığın",
      "hv": [
-      "bank atm",
-      "wallet money"
+      "atm",
+      "bank",
+      "wallet",
+      "cash",
+      "money"
      ],
      "yedek": "genel",
      "cizim": {
@@ -86,6 +89,7 @@
     {
      "an": "Bankadan çıkıyorsun",
      "hv": [
+      "walking",
       "woman walking city",
       "man walking street"
      ],
@@ -294,8 +298,11 @@
     {
      "an": "Sonra bir bakıyorsun",
      "hv": [
-      "empty wallet",
-      "worried man money"
+      "wallet",
+      "stress",
+      "cash",
+      "money",
+      "empty wallet"
      ],
      "yedek": "genel",
      "cizim": {
@@ -342,8 +349,11 @@
     {
      "an": "İyi haber şu",
      "hv": [
-      "money coins",
-      "growth plant coins"
+      "coins",
+      "cash",
+      "money",
+      "plant",
+      "money coins"
      ],
      "yedek": "genel",
      "cizim": {
@@ -400,8 +410,11 @@
     {
      "an": "Birkaç basit kuralla",
      "hv": [
-      "checklist notebook",
-      "writing notes"
+      "notebook",
+      "checklist",
+      "books",
+      "writing",
+      "checklist notebook"
      ],
      "yedek": "genel",
      "cizim": {
@@ -484,6 +497,9 @@
     {
      "an": "Birinci kural: elli",
      "hv": [
+      "salary",
+      "cash",
+      "money",
       "salary payday",
       "money budget"
      ],
@@ -528,8 +544,11 @@
     {
      "an": "Eline geçen paranın",
      "hv": [
-      "rent apartment keys",
-      "grocery shopping"
+      "apartment",
+      "keys",
+      "shopping",
+      "supermarket",
+      "rent apartment keys"
      ],
      "yedek": "genel",
      "cizim": {
@@ -586,6 +605,8 @@
     {
      "an": "Yüzde otuzu isteklere",
      "hv": [
+      "restaurant",
+      "shopping",
       "restaurant dinner",
       "shopping bags"
      ],
@@ -645,6 +666,9 @@
      "an": "Kalan yüzde yirmisi",
      "hv": [
       "piggy bank",
+      "bank",
+      "cash",
+      "money",
       "saving money"
      ],
      "yedek": "genel",
@@ -702,6 +726,8 @@
     {
      "an": "Bir örnek: aylık",
      "hv": [
+      "payroll",
+      "salary",
       "salary payslip",
       "paycheck"
      ],
@@ -774,6 +800,7 @@
     {
      "an": "Mantık çok basit",
      "hv": [
+      "calculator",
       "calculator desk",
       "calculation"
      ],
@@ -818,8 +845,8 @@
     {
      "an": "Bu kural seni",
      "hv": [
-      "organized folders",
-      "checklist"
+      "checklist",
+      "organized folders"
      ],
      "yedek": "genel",
      "cizim": {
@@ -857,6 +884,7 @@
     {
      "an": "Bir not: bu oranlar",
      "hv": [
+      "apartment",
       "turkey istanbul city",
       "apartment rent"
      ],
@@ -924,6 +952,8 @@
     {
      "an": "İkinci kural: önce",
      "hv": [
+      "salary",
+      "bank",
       "pay yourself first",
       "salary transfer"
      ],
@@ -968,6 +998,8 @@
     {
      "an": "Çoğumuz maaş yatınca",
      "hv": [
+      "shopping",
+      "credit card",
       "shopping spree",
       "credit card shopping"
      ],
@@ -1030,6 +1062,7 @@
     {
      "an": "Hiç kalmıyor",
      "hv": [
+      "wallet",
       "empty pocket",
       "empty wallet"
      ],
@@ -1069,6 +1102,9 @@
     {
      "an": "Kuralı tersine çevir",
      "hv": [
+      "salary",
+      "smartphone",
+      "bank",
       "salary payday",
       "bank transfer phone"
      ],
@@ -1140,6 +1176,8 @@
     {
      "an": "Mümkünse otomatik",
      "hv": [
+      "smartphone",
+      "bank",
       "phone banking app",
       "automatic payment"
      ],
@@ -1179,6 +1217,7 @@
     {
      "an": "Yüzde on da olsa",
      "hv": [
+      "coins",
       "coins jar",
       "saving coins"
      ],
@@ -1228,6 +1267,7 @@
     {
      "an": "Gözünün görmediği para",
      "hv": [
+      "safe",
       "eyes closed",
       "locked safe"
      ],
@@ -1291,6 +1331,7 @@
     {
      "an": "Üçüncü kural: acil",
      "hv": [
+      "rain",
       "emergency fund",
       "umbrella rain"
      ],
@@ -1365,6 +1406,7 @@
     {
      "an": "Telefon bozulur",
      "hv": [
+      "smartphone",
       "broken phone",
       "angry man phone"
      ],
@@ -1432,6 +1474,9 @@
     {
      "an": "İşte o an",
      "hv": [
+      "credit card",
+      "bills",
+      "stress",
       "credit card debt",
       "worried man bills"
      ],
@@ -1494,6 +1539,7 @@
     {
      "an": "Kural şu: en az",
      "hv": [
+      "calendar",
       "calendar months",
       "calendar pages"
      ],
@@ -1552,6 +1598,7 @@
     {
      "an": "Kira, market, faturalar",
      "hv": [
+      "bills",
       "rent bills groceries",
       "household bills"
      ],
@@ -1610,6 +1657,7 @@
     {
      "an": "Bu para yatırım",
      "hv": [
+      "safe",
       "safety net",
       "life jacket"
      ],
@@ -1663,8 +1711,11 @@
     {
      "an": "O yüzden ihtiyaç",
      "hv": [
-      "bank vault",
-      "safe money"
+      "vault",
+      "bank",
+      "safe",
+      "cash",
+      "money"
      ],
      "yedek": "genel",
      "cizim": {
@@ -1708,6 +1759,8 @@
      "an": "Diyelim ki aylık",
      "hv": [
       "counting money",
+      "cash",
+      "money",
       "money savings"
      ],
      "yedek": "genel",
@@ -1775,6 +1828,7 @@
     {
      "an": "Dördüncü kural: yetmeyen",
      "hv": [
+      "receipt",
       "expense tracking",
       "receipts"
      ],
@@ -1819,6 +1873,9 @@
     {
      "an": "Çoğumuz param yetmiyor",
      "hv": [
+      "wallet",
+      "stress",
+      "bills",
       "worried woman wallet",
       "stressed bills"
      ],
@@ -1849,6 +1906,9 @@
     {
      "an": "Ama bazen asıl",
      "hv": [
+      "cash",
+      "money",
+      "coins",
       "money disappearing",
       "coins falling"
      ],
@@ -1902,8 +1962,11 @@
     {
      "an": "Basit bir test",
      "hv": [
-      "writing notebook",
-      "pen paper"
+      "notebook",
+      "writing",
+      "books",
+      "paper",
+      "writing notebook"
      ],
      "yedek": "genel",
      "cizim": {
@@ -1955,6 +2018,7 @@
     {
      "an": "Her biri için",
      "hv": [
+      "thinking",
       "thinking man",
       "man thinking"
      ],
@@ -1999,6 +2063,7 @@
     {
      "an": "Cevap hayır",
      "hv": [
+      "coffee",
       "coffee takeaway",
       "fast food"
      ],
@@ -2052,6 +2117,7 @@
     {
      "an": "Belki de kenara",
      "hv": [
+      "coins",
       "small coins",
       "pocket change"
      ],
@@ -2106,8 +2172,9 @@
     {
      "an": "Beşinci kural: yetmiş",
      "hv": [
-      "time clock",
-      "hourglass"
+      "clock",
+      "hourglass",
+      "time clock"
      ],
      "yedek": "genel",
      "cizim": {
@@ -2150,6 +2217,9 @@
     {
      "an": "Paranın ne zaman",
      "hv": [
+      "cash",
+      "money",
+      "coins",
       "money doubling",
       "coins stack growing"
      ],
@@ -2237,6 +2307,8 @@
     {
      "an": "Yıllık yüzde sekiz",
      "hv": [
+      "graph",
+      "stock market",
       "growth chart",
       "stock chart rising"
      ],
@@ -2295,6 +2367,8 @@
     {
      "an": "Yüzde on ikiyle",
      "hv": [
+      "stock market",
+      "graph",
       "stock market green",
       "graph growth"
      ],
@@ -2383,6 +2457,9 @@
     {
      "an": "Bu kural, enflasyonu",
      "hv": [
+      "price",
+      "inflation",
+      "supermarket",
       "inflation prices",
       "supermarket prices"
      ],
@@ -2436,6 +2513,7 @@
     {
      "an": "Diyelim ki yıllık",
      "hv": [
+      "price",
       "rising prices",
       "price tags"
      ],
@@ -2485,6 +2563,8 @@
     {
      "an": "Parayı hiç değerlendirmeden",
      "hv": [
+      "cash",
+      "money",
       "melting ice",
       "money melting"
      ],
@@ -2542,6 +2622,8 @@
     {
      "an": "Yani yastığın altındaki",
      "hv": [
+      "cash",
+      "money",
       "pillow cash",
       "money under pillow"
      ],
@@ -2586,6 +2668,7 @@
     {
      "an": "Burada rakam örnektir",
      "hv": [
+      "documents",
       "statistics office",
       "documents data"
      ],
@@ -2684,6 +2767,7 @@
     {
      "an": "Kredi kartı güvence",
      "hv": [
+      "credit card",
       "credit card swipe",
       "credit card payment"
      ],
@@ -2737,6 +2821,7 @@
     {
      "an": "Asgari tutarı ödediğinde",
      "hv": [
+      "bills",
       "bill payment",
       "paying bills"
      ],
@@ -2799,6 +2884,7 @@
     {
      "an": "Kural basit: kartı",
      "hv": [
+      "calendar",
       "end of month calendar",
       "paid in full"
      ],
@@ -2852,6 +2938,7 @@
     {
      "an": "Kapatamıyorsan",
      "hv": [
+      "stop",
       "stop sign",
       "saying no"
      ],
@@ -2905,6 +2992,7 @@
     {
      "an": "Taksitli alışverişte",
      "hv": [
+      "shopping",
       "installments shopping",
       "buying electronics"
      ],
@@ -2963,6 +3051,9 @@
     {
      "an": "Enflasyonlu ülkede",
      "hv": [
+      "calendar",
+      "stress",
+      "bills",
       "worried man calendar",
       "bills pressure"
      ],
@@ -3031,6 +3122,7 @@
     {
      "an": "Yedinci kural: erken",
      "hv": [
+      "laptop",
       "young person laptop",
       "sunrise start"
      ],
@@ -3114,6 +3206,8 @@
     {
      "an": "Bileşik getiri dediğimiz",
      "hv": [
+      "plant",
+      "seedling",
       "plant growing",
       "seed growth"
      ],
@@ -3167,6 +3261,9 @@
     {
      "an": "Bir örnek: her",
      "hv": [
+      "coins",
+      "piggy bank",
+      "bank",
       "saving every month",
       "coins piggy bank"
      ],
@@ -3225,6 +3322,7 @@
     {
      "an": "Bu bir varsayım",
      "hv": [
+      "calculator",
       "calculator desk",
       "numbers calculation"
      ],
@@ -3255,6 +3353,9 @@
     {
      "an": "On yılda cebinden",
      "hv": [
+      "graph",
+      "cash",
+      "money",
       "money growth chart",
       "savings chart"
      ],
@@ -3406,6 +3507,8 @@
     {
      "an": "Fark, yatırdığın",
      "hv": [
+      "hourglass",
+      "clock",
       "time hourglass",
       "clock ticking"
      ],
@@ -3536,6 +3639,9 @@
     {
      "an": "Kısaca özetleyelim",
      "hv": [
+      "notebook",
+      "checklist",
+      "books",
       "checklist notebook",
       "list items"
      ],
@@ -3608,6 +3714,7 @@
     {
      "an": "Bu yedi kuralın",
      "hv": [
+      "checklist",
       "checklist done",
       "tick list"
      ],
@@ -3740,6 +3847,8 @@
     {
      "an": "Bu bir genel",
      "hv": [
+      "documents",
+      "paper",
       "documents desk",
       "papers"
      ],
@@ -3784,8 +3893,8 @@
     {
      "an": "Şimdi sana bir",
      "hv": [
-      "question mark",
-      "thinking"
+      "thinking",
+      "question mark"
      ],
      "yedek": "genel",
      "cizim": {
@@ -3837,6 +3946,8 @@
     {
      "an": "Yorumlara yaz",
      "hv": [
+      "typing",
+      "keyboard",
       "comments typing",
       "typing keyboard"
      ],
@@ -3867,6 +3978,7 @@
     {
      "an": "Bazen yıllardır aradığın",
      "hv": [
+      "books",
       "library books",
       "light bulb idea"
      ],

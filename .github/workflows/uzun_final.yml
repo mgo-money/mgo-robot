@@ -79,7 +79,7 @@ jobs:
           print("telegram:", ok)
           PY
           gh release delete uzun-$ID --yes --cleanup-tag 2>/dev/null || true
-          gh release create uzun-$ID --title "uzun $ID" --notes "otomatik" $C/uzun_${ID}.mp4 $C/uzun_${ID}_kapak.jpg $C/uzun_${ID}_youtube.json
+          gh release create uzun-$ID --title "uzun $ID" --notes "otomatik" $C/uzun_${ID}.mp4 $C/uzun_${ID}_kapak.jpg $C/uzun_${ID}_youtube.json $C/uzun_${ID}_tg.mp4
           Y="${{ env.YAYIN }}"
           if [ -n "$Y" ]; then gh api -X POST repos/${GITHUB_REPOSITORY}/actions/workflows/uzun_yayin.yml/dispatches -f ref=main -f "inputs[id]=$ID" -f "inputs[yayin]=$Y"; fi
       - name: Kontrol kareleri (efekt-test)
