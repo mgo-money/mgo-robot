@@ -145,7 +145,9 @@ _KONU_ETIKET = {"bitcoin", "gold", "dollar", "dollars", "banknote", "banknotes",
 
 _ALAKASIZ_UZUN = {"sea", "ocean", "pier", "beach", "wave", "waves", "nature", "landscape", "river", "lake", "boat", "ship", "dock", "harbor",
                   "harbour", "mountain", "forest", "flower", "fire", "candle", "jewelry", "ring", "necklace", "wedding", "fashion",
-                  "wallpaper", "abstract", "particles", "bokeh", "wine", "beer", "pour", "pouring", "liquid"}
+                  "wallpaper", "abstract", "particles", "bokeh", "wine", "beer", "pour", "pouring", "liquid",
+                  "bird", "birds", "vulture", "eagle", "duck", "ducks", "animal", "animals", "wildlife", "feather", "feathers", "owl", "fish", "pet",
+                  "dog", "cat", "food", "meat", "steak", "bacon", "fan", "garden", "plant", "plants", "leaf", "leaves", "grass", "water", "hands", "washing"}
 
 
 _PARA_UZUN = {"money", "cash", "coin", "coins", "banknote", "banknotes", "bank", "banking", "finance", "financial", "currency", "dollar", "dollars",
@@ -186,7 +188,7 @@ def serbest_video(R, aramalar, bu_videoda, genis=False):
               if R.etiket_uyar(q, h.get("tags", "")) and h["id"] not in R._KOTU_VIDEOLAR and h["id"] not in bu_videoda
               and not ({t.strip() for t in h.get("tags", "").lower().replace(",", " ").split()} & yasak)]
         if genis:
-            hl = [h for h in hl if (lambda t: not (t & _ALAKASIZ_UZUN) and bool(t & _PARA_UZUN))({w for e in h.get("tags", "").lower().split(",") for w in e.split()})]   # klip etiketinde para/finans/alisveris kelimesi sart; yoksa yedek zemin
+            hl = [h for h in hl if (lambda t, ilk: not (t & _ALAKASIZ_UZUN) and bool(ilk & _PARA_UZUN))({w for e in h.get("tags", "").lower().split(",") for w in e.split()}, {w for e in h.get("tags", "").lower().split(",")[:4] for w in e.split()})]   # klip etiketinde para/finans/alisveris kelimesi sart; yoksa yedek zemin
         else:
             hl = [h for h in hl if _finans_klip_mi(h.get("tags", ""))]   # Mustafa 2026-11-21: alakasiz (iskele, deniz, bardak) klip yerine duz zemin
         hl.sort(key=lambda h: (kayit.get(str(h["id"]), 0), -(h.get("downloads", 0) + 20 * h.get("likes", 0))))  # az kullanilan once: ayni klip her videoda cikmasin
