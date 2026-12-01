@@ -124,7 +124,7 @@ UYGULA(sahneler)
 
 plan = {
     "id": "kural7", "kanal": "finans", "foto_on": "fon_",
-    "baslik": "Keşke 20'li Yaşımda Bilseydim: Maaşın Neden Yetmiyor? 7 Para Kuralı",
+    "baslik": "Keşke 20'li Yaşlarımda Bilseydim Diyeceğin 7 Para Kuralı",
     "aciklama": ("Maaş yatıyor, birkaç gün sonra bitiyor... Bu videoda ay sonunu getirememenin sebebini ve çözümünü 7 basit para kuralıyla anlatıyorum: "
                  "50/30/20 bütçe kuralı, önce kendine öde, acil durum fonu, harcamaları takip, 72 kuralı, borç kuralı ve bileşik getiri. Rakamlı, sade, hemen uygulanabilir.\n\n"
                  "👇 Hangi kural sende en eksik? Yorumlara yaz, birlikte konuşalım. Videoyu beğendiysen abone olmayı unutma.\n\n"
