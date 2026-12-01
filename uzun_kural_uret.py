@@ -124,11 +124,14 @@ UYGULA(sahneler)
 
 plan = {
     "id": "kural7", "kanal": "finans", "foto_on": "fon_",
-    "baslik": "Keşke 20'li Yaşımda Bilseydim: 7 Para Kuralı",
-    "aciklama": ("Maaşın neden ay sonunu getirmiyor? Para yönetiminin 7 temel kuralı: 50/30/20 bütçe, önce kendine öde, acil durum fonu, harcamaları takip, 72 kuralı, borç kuralı ve bileşik getiri. Sade, rakamlı, uygulanabilir.\n\n"
-                 "Videodaki getiri ve enflasyon rakamları örnektir, garanti değildir. Genel bilgidir; yatırım tavsiyesi değildir. Bazı görseller yapay zekâ ile üretilmiş ya da temsilîdir.\n\n"
-                 "Bölümler: 50/30/20, Önce kendine öde, Acil durum fonu, Takip edilmeyen para, 72 kuralı, Borç kuralı, Erken başla."),
-    "etiketler": ["para yönetimi", "finansal özgürlük", "50 30 20 kuralı", "72 kuralı", "acil durum fonu", "bileşik getiri", "birikim", "bütçe", "kişisel finans", "para dersi"],
+    "baslik": "Keşke 20'li Yaşımda Bilseydim: Maaşın Neden Yetmiyor? 7 Para Kuralı",
+    "aciklama": ("Maaş yatıyor, birkaç gün sonra bitiyor... Bu videoda ay sonunu getirememenin sebebini ve çözümünü 7 basit para kuralıyla anlatıyorum: "
+                 "50/30/20 bütçe kuralı, önce kendine öde, acil durum fonu, harcamaları takip, 72 kuralı, borç kuralı ve bileşik getiri. Rakamlı, sade, hemen uygulanabilir.\n\n"
+                 "👇 Hangi kural sende en eksik? Yorumlara yaz, birlikte konuşalım. Videoyu beğendiysen abone olmayı unutma.\n\n"
+                 "📌 İçindekiler: 50/30/20 kuralı • Önce kendine öde • Acil durum fonu (kaç aylık gider?) • Takip edilmeyen para • 72 kuralı ile paranın ikiye katlanması • Kredi kartı ve borç kuralı • Erken başlamanın gücü (bileşik getiri)\n\n"
+                 "⚠️ Videodaki getiri ve enflasyon rakamları örnektir, garanti değildir. Genel bilgidir; yatırım tavsiyesi değildir. Bazı görseller yapay zekâ ile üretilmiş ya da temsilîdir."),
+    "etiketler": ["keşke 20'li yaşımda bilseydim", "para yönetimi", "maaş yetmiyor", "para biriktirme", "kişisel finans", "finansal özgürlük", "50 30 20 kuralı", "72 kuralı",
+                  "acil durum fonu", "bileşik getiri", "borç yönetimi", "bütçe nasıl yapılır", "enflasyon", "birikim", "para dersi", "mgo finans"],
     "muzik": "merak", "sahne_bosluk": 0.3, "cumle_bosluk": 0.16, "soru_bosluk": 0.08, "whoosh": 0.0,
     "etiket_goster": False, "ilerleme_cubugu": False, "ses_kilit": False, "outro_sn": 8, "abone": False,
     "sahneler": sahneler,
