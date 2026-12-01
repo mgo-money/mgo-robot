@@ -148,6 +148,13 @@ _ALAKASIZ_UZUN = {"sea", "ocean", "pier", "beach", "wave", "waves", "nature", "l
                   "wallpaper", "abstract", "particles", "bokeh", "wine", "beer", "pour", "pouring", "liquid"}
 
 
+_PARA_UZUN = {"money", "cash", "coin", "coins", "banknote", "banknotes", "bank", "banking", "finance", "financial", "currency", "dollar", "dollars",
+              "euro", "wallet", "credit", "card", "cards", "calculator", "savings", "saving", "investment", "invest", "investing", "stock", "stocks",
+              "economy", "economic", "price", "prices", "shopping", "supermarket", "grocery", "receipt", "bill", "bills", "payment", "payments", "pay",
+              "salary", "income", "debt", "loan", "piggy", "atm", "accounting", "tax", "budget", "graph", "chart", "inflation", "rich", "wealth",
+              "profit", "trading", "trader", "exchange", "gold", "mortgage", "rent", "invoice"}
+
+
 def _finans_klip_mi(etiketler):
     """Mustafa 2026-11-21: yalniz bitcoin/altin/dolar/borsa/grafik klipleri. Ilk 4 etiketten en az 2'si konu etiketi, alakasiz etiket hic olmayacak."""
     liste = [x.strip() for x in etiketler.lower().split(",") if x.strip()]
@@ -179,7 +186,7 @@ def serbest_video(R, aramalar, bu_videoda, genis=False):
               if R.etiket_uyar(q, h.get("tags", "")) and h["id"] not in R._KOTU_VIDEOLAR and h["id"] not in bu_videoda
               and not ({t.strip() for t in h.get("tags", "").lower().replace(",", " ").split()} & yasak)]
         if genis:
-            hl = [h for h in hl if not ({w for e in h.get("tags", "").lower().split(",") for w in e.split()} & _ALAKASIZ_UZUN)]
+            hl = [h for h in hl if (lambda t: not (t & _ALAKASIZ_UZUN) and bool(t & _PARA_UZUN))({w for e in h.get("tags", "").lower().split(",") for w in e.split()})]   # klip etiketinde para/finans/alisveris kelimesi sart; yoksa yedek zemin
         else:
             hl = [h for h in hl if _finans_klip_mi(h.get("tags", ""))]   # Mustafa 2026-11-21: alakasiz (iskele, deniz, bardak) klip yerine duz zemin
         hl.sort(key=lambda h: (kayit.get(str(h["id"]), 0), -(h.get("downloads", 0) + 20 * h.get("likes", 0))))  # az kullanilan once: ayni klip her videoda cikmasin
