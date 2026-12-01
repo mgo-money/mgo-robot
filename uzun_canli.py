@@ -32,6 +32,23 @@ def _indir(id_):
     subprocess.run(["gh", "release", "download", f"uzun-{id_}", "-D", "uzun_indir", "--clobber"], check=True)
 
 
+def _meta(id_, d):
+    """Baslik/aciklama/etiketler/kapak: repodaki plan dosyasindan (Release'e dokunmadan guncellenebilir)."""
+    b = json.load(open(f"uzun_indir/uzun_{id_}_youtube.json", encoding="utf-8"))
+    kapak = f"uzun_indir/uzun_{id_}_kapak.jpg"
+    pl = d.get("plan")
+    if pl and os.path.exists(pl):
+        P = json.load(open(pl, encoding="utf-8"))
+        for k in ("baslik", "aciklama", "etiketler", "yorum"):
+            if P.get(k):
+                b[k] = P[k]
+        if P.get("kapak") and os.path.exists(P["kapak"]):
+            kapak = P["kapak"]
+    yol = f"uzun_indir/uzun_{id_}_youtube_son.json"
+    json.dump(b, open(yol, "w", encoding="utf-8"), ensure_ascii=False)
+    return b, yol, kapak
+
+
 def onizleme():
     d = _oku()
     if not d or d.get("gun") != _bugun().isoformat() or d.get("durum") != "bekliyor":
@@ -40,12 +57,12 @@ def onizleme():
     id_ = d["id"]
     try:
         _indir(id_)
-        b = json.load(open(f"uzun_indir/uzun_{id_}_youtube.json", encoding="utf-8"))
+        b, _y, _k = _meta(id_, d)
         telegram.gonder_video(
             "UZUN VIDEO ONIZLEME: " + b["baslik"] + "\nBugun 18:00'de herkese acik yayinlanir. Duzeltilecek bir sey varsa yaz, "
             "iptal icin 'red finans' yaz (Telegram icin kucultulmus kopya; yayinda tam kalite).",
             f"uzun_indir/uzun_{id_}_tg.mp4", 1280, 720)
-        telegram.gonder("Kapak:", f"uzun_indir/uzun_{id_}_kapak.jpg")
+        telegram.gonder("Kapak:", _k)
         d["onizleme"] = True
         _yaz(d)
     except Exception as e:
@@ -72,8 +89,8 @@ def yayinla():
         return
     try:
         _indir(id_)
-        yy.yukle_uzun(f"uzun_indir/uzun_{id_}.mp4", f"uzun_indir/uzun_{id_}_youtube.json", f"uzun_indir/uzun_{id_}_kapak.jpg",
-                      kanal="finans", yayin=None)
+        _b, yol, kapak = _meta(id_, d)
+        yy.yukle_uzun(f"uzun_indir/uzun_{id_}.mp4", yol, kapak, kanal="finans", yayin=None)
         d["durum"] = "yuklendi"
         _yaz(d)
         telegram.gonder("Uzun video YouTube'da HERKESE ACIK yayinlandi. Studio'da kontrol et, yapay icerik kutusunu isaretle, yorumu sabitle.")
