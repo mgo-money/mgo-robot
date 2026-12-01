@@ -120,6 +120,8 @@ def UYGULA(sahneler):
         for sh in sc["plan"]:
             if sh["an"] in YENI:
                 o, hv = YENI[sh["an"]]
+                for _e in o:
+                    if _e.get("n") == "yazi" and _e.get("y", 0) > 825: _e["y"] = 825   # alt yazi ile cakismasin
                 sh["cizim"]["ogeler"] = o
                 kullanilan.add(sh["an"])
                 if hv:

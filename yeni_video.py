@@ -147,7 +147,7 @@ _ALAKASIZ_UZUN = {"sea", "ocean", "pier", "beach", "wave", "waves", "nature", "l
                   "harbour", "mountain", "forest", "flower", "fire", "candle", "jewelry", "ring", "necklace", "wedding", "fashion",
                   "wallpaper", "abstract", "particles", "bokeh", "wine", "beer", "pour", "pouring", "liquid",
                   "bird", "birds", "vulture", "eagle", "duck", "ducks", "animal", "animals", "wildlife", "feather", "feathers", "owl", "fish", "pet",
-                  "dog", "cat", "food", "meat", "steak", "bacon", "fan", "garden", "plant", "plants", "leaf", "leaves", "grass", "water", "hands", "washing"}
+                  "poker", "casino", "gambling", "playing", "game", "games", "dog", "cat", "food", "meat", "steak", "bacon", "fan", "garden", "plant", "plants", "leaf", "leaves", "grass", "water", "hands", "washing"}
 
 
 _PARA_UZUN = {"money", "cash", "coin", "coins", "banknote", "banknotes", "bank", "banking", "finance", "financial", "currency", "dollar", "dollars",
