@@ -119,6 +119,9 @@ SAHNE("Kapanış", KAP, [
  V("Bazen yıllardır aradığın", hv=["library books", "light bulb idea"], o=[O("ampul", 960, 380, b=1.6), Y("CEVAP BAZEN TEK SATIRDA", 960, 690, bo=60, r=WH, bas=1.0)]),
 ])
 
+exec(open("uzun_kural_cizim.py", encoding="utf-8").read())
+UYGULA(sahneler)
+
 plan = {
     "id": "kural7", "kanal": "finans", "foto_on": "fon_",
     "baslik": "Keşke 20'li Yaşımda Bilseydim: 7 Para Kuralı",
