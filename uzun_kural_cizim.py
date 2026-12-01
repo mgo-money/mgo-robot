@@ -91,7 +91,7 @@ S("Asgari tutarı ödediğinde", [O("kart", 420, 430, b=1.3), GIT("coin", 600, 4
 S("Kural basit: kartı", [O("kart", 480, 430, b=1.4), O("takvim", 1000, 430, b=1.3, bas=0.7), O("tik", 1500, 430, b=1.4, bas=1.5), A(680, 430, 840, 430, bas=0.6), A(1180, 430, 1340, 430, bas=1.2), Y("AY SONU", 1000, 700, bo=54, r=WH, bas=0.7), Y("TAMAMEN KAPAT", 1250, 860, bo=76, r=GRN, bas=1.5)], ["credit card", "bank"])
 S("Kapatamıyorsan", [O("kart", 560, 430, b=1.4), O("carpi", 560, 430, b=1.4, bas=1.2), O("sepet", 1200, 430, b=1.3, bas=0.5), O("carpi", 1200, 430, b=1.3, bas=1.8), Y("KAPATAMIYORSAN,", 960, 780, bo=64, r=WH, bas=0.4), Y("O HARCAMAYI YAPMA", 960, 890, bo=76, r=RED, bas=1.2)], ["credit card", "shopping"])
 S("Taksitli alışverişte", [O("sepet", 440, 430, b=1.3), O("sutun", 1060, 430, b=1.3, bas=0.8, veri=[0.25, 0.25, 0.25, 0.25, 0.25]), O("kasa", 1560, 430, b=1.2, bas=1.6), Y("TAKSİTLER", 960, 160, bo=84, r=WH, bas=0.3), Y("GELİRİNİN MAKUL BİR KISMINI GEÇMESİN", 960, 800, bo=56, r=GOLD, bas=1.0)], ["shopping", "credit card"])
-S("Enflasyonlu ülkede", [O("saat", 480, 430, b=1.3), A(680, 430, 920, 430, bas=0.8), O("unlem", 1100, 430, b=1.4, bas=1.4), O("kart", 1560, 430, b=1.2, bas=1.8), Y("TAKSİT ZAMANLA HAFİFLER AMA", 960, 760, bo=50, r=WH, bas=0.4), Y("BUGÜN SEni ZORLAYAN ÖDEME SIKIŞTIRABİLİR".upper(), 960, 860, bo=52, r=RED, bas=2.0)], ["bills", "payment"])
+S("Enflasyonlu ülkede", [O("saat", 480, 430, b=1.3), A(680, 430, 920, 430, bas=0.8), O("unlem", 1100, 430, b=1.4, bas=1.4), O("kart", 1560, 430, b=1.2, bas=1.8), Y("TAKSİT ZAMANLA HAFİFLER AMA", 960, 760, bo=50, r=WH, bas=0.4), Y("BUGÜN SENİ ZORLAYAN ÖDEME SIKIŞTIRABİLİR", 960, 860, bo=52, r=RED, bas=2.0)], ["bills", "payment"])
 
 # ---- KURAL 7
 S("Yedinci kural: erken", [Y("7", 330, 300, bo=300, r=GOLD), O("kartopu", 1250, 430, b=0.8, b2=1.9, buyu=6.0, bas=0.4), T("ERKEN BAŞLA", 960, 780, GOLD, b=1.8, bas=0.5)], ["money", "coins"])
@@ -120,8 +120,11 @@ def UYGULA(sahneler):
         for sh in sc["plan"]:
             if sh["an"] in YENI:
                 o, hv = YENI[sh["an"]]
-                for _e in o:
-                    if _e.get("n") == "yazi" and _e.get("y", 0) > 825: _e["y"] = 825   # alt yazi ile cakismasin
+                _ys = sorted([_e for _e in o if _e.get("n") == "yazi" and _e.get("y", 0) > 640], key=lambda e: -e["y"])   # alttan yukari
+                _alt = 825
+                for _e in _ys:
+                    _e["y"] = min(_e["y"], _alt)
+                    _alt = _e["y"] - int(_e.get("boyut", 50) * 1.25) - 8   # alt yazi ile ve birbiriyle cakismasin
                 sh["cizim"]["ogeler"] = o
                 kullanilan.add(sh["an"])
                 if hv:
