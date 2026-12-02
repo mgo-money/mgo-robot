@@ -551,5 +551,12 @@
     "kanal": "finans",
     "zaman": "2026-12-01 15:04",
     "durum": "acik"
+  },
+  {
+    "video": "finans_fakirlik.mp4",
+    "youtube_id": "QUebowOy3XM",
+    "kanal": "finans",
+    "zaman": "2026-12-02 15:01",
+    "durum": "gizli"
   }
 ]
