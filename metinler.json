@@ -14064,5 +14064,413 @@
         ]
       }
     ]
+  },
+  {
+    "id": "baykar",
+    "kanal": "finans",
+    "format": "v2",
+    "muzik": "merak",
+    "yapildi": false,
+    "baslik": "Parça Üreten Küçük Atölye Olarak Başladı, Bugün 2,2 Milyar Dolarlık İhracat Yapıyor: Baykar | Para Hikâyesi #16 #shorts",
+    "aciklama": "Baykar, 1984'te büyük firmalara parça üreten küçük bir atölye olarak başladı. 2025'te 2,5 milyar dolar gelirin 2,2 milyar dolarını ihracattan elde etti. Selçuk Bayraktar'ın MIT yılları, 2007'de Türkiye'ye dönüşü ve Piaggio Aerospace satın alması. Videodaki bazı görseller yapay zekâ ile üretilmiş temsili görsellerdir. Genel bilgidir; yatırım tavsiyesi değildir.",
+    "etiketler": [
+      "baykar",
+      "selçuk bayraktar",
+      "bayraktar tb2",
+      "akıncı",
+      "baykar ihracat",
+      "piaggio aerospace",
+      "türk şirketleri",
+      "para hikayesi",
+      "başarı hikayesi"
+    ],
+    "kaynaklar": [
+      "NTV: Dünya SİHA ihracat pazarının lideri 2025'te de Baykar oldu (2025 gelir 2,5 mr $, ihracat 2,2 mr $, %88, TB2 36 ülke, Akıncı 16 ülke); Wikipedia: Baykar (1984 kuruluş, MIT 2006, 2007 dönüş, mini İHA 2007, Piaggio Aerospace 27 Aralık 2024)"
+    ],
+    "kapak": {
+      "hazir": "ozel/baykar_kapak.jpg"
+    },
+    "seri": "PARA HİKÂYESİ #16",
+    "sahneler": [
+      {
+        "konusma": "Küçük bir tezgâh atölyesi olarak başlayıp bugün gelirinin yüzde 88'ini yurt dışından kazanan bir Türk şirketi var: Baykar. Peki bunu nasıl başardı?",
+        "ozel": [
+          "ozel/baykark_s1.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "GELİRİNİN %88'İ İHRACAT",
+              "x": 540,
+              "y": 885,
+              "boyut": 46,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 3.0,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "2025'te geliri 2,5 milyar dolar. Bunun 2,2 milyar doları ihracattan geldi. Yani şirketin kazandığı her 100 liranın 88'i yurt dışından.",
+        "ozel": [
+          "ozel/baykark_s2.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "2025 GELİRİ: 2,5 MİLYAR $",
+              "x": 540,
+              "y": 885,
+              "boyut": 46,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 0.4,
+              "giris": "fade",
+              "son": 4.0
+            },
+            {
+              "n": "yazi",
+              "metin": "İHRACAT: 2,2 MİLYAR $",
+              "x": 540,
+              "y": 960,
+              "boyut": 50,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 3.6,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "Üstelik sattığı şey pilotsuz uçak. Bayraktar TB2 için 36 ülkeyle anlaşma yapıldı.",
+        "ozel": [
+          "ozel/baykark_s3a.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "BAYRAKTAR TB2: 36 ÜLKE",
+              "x": 540,
+              "y": 885,
+              "boyut": 46,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 1.8,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "Akıncı için 16 ülkeyle anlaşma var. İnsansız hava araçlarında ihracat şampiyonu, savunma ve havacılıkta ise ikinci.",
+        "ozel": [
+          "ozel/baykark_s3b.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "AKINCI: 16 ÜLKE",
+              "x": 540,
+              "y": 885,
+              "boyut": 46,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 0.4,
+              "giris": "fade",
+              "son": 4.5
+            },
+            {
+              "n": "yazi",
+              "metin": "İHA İHRACATINDA 1., SAVUNMADA 2.",
+              "x": 540,
+              "y": 960,
+              "boyut": 40,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 4.8,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "Başlangıç çok küçük. Baykar 1984'te Özdemir Bayraktar tarafından kuruldu. İlk işi büyük firmalara parça üretmekti.",
+        "ozel": [
+          "ozel/baykark_s4.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "1984: KURULUŞ",
+              "x": 540,
+              "y": 885,
+              "boyut": 46,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 1.5,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "Sonra oğlu Selçuk Bayraktar geliyor.",
+        "ozel": [
+          "ozel/baykark_s5a.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "SELÇUK BAYRAKTAR",
+              "x": 540,
+              "y": 885,
+              "boyut": 46,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.5,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "2006'da MIT'de yüksek lisansını bitirdi.",
+        "ozel": [
+          "ozel/baykark_s5b.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "MIT · 2006",
+              "x": 540,
+              "y": 885,
+              "boyut": 46,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.5,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "Doktoraya başladı, konusu insansız helikopterlerdi.",
+        "ozel": [
+          "ozel/baykark_s5c.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "KONU: İNSANSIZ HELİKOPTER",
+              "x": 540,
+              "y": 885,
+              "boyut": 42,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.5,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "Ama 2007'de doktoraya ara verip Türkiye'ye döndü ve Baykar'da çalışmaya başladı. Aynı yıl yerli mini insansız hava aracı, Türk Silahlı Kuvvetleri'nin envanterine girdi.",
+        "ozel": [
+          "ozel/baykark_s6.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "2007: TÜRKİYE'YE DÖNÜŞ",
+              "x": 540,
+              "y": 885,
+              "boyut": 46,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 0.4,
+              "giris": "fade",
+              "son": 5.5
+            },
+            {
+              "n": "yazi",
+              "metin": "MİNİ İHA ENVANTERE GİRDİ",
+              "x": 540,
+              "y": 960,
+              "boyut": 44,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 5.8,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "En ilginç hamlelerinden biri de şu: Aralık 2024'te İtalyan havacılık şirketi Piaggio Aerospace'i satın aldı. Yani parça üreten atölye, bir Avrupa havacılık şirketine sahip oldu.",
+        "ozel": [
+          "ozel/baykark_s7.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "ARALIK 2024",
+              "x": 540,
+              "y": 1250,
+              "boyut": 46,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 2.0,
+              "giris": "fade",
+              "son": 7.0
+            },
+            {
+              "n": "yazi",
+              "metin": "PIAGGIO AEROSPACE SATIN ALINDI",
+              "x": 540,
+              "y": 1320,
+              "boyut": 40,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 5.0,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "Sence bir şirketi büyüten şey ne: sabır mı, doğru zaman mı, yoksa doğru insan mı? Yoruma yaz.",
+        "ozel": [
+          "ozel/baykark_s8.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "YORUMLARA YAZ",
+              "x": 540,
+              "y": 885,
+              "boyut": 46,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 3.0,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      }
+    ]
   }
 ]
