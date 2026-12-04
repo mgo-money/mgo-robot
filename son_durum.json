@@ -1,7 +1,10 @@
 {
-  "tarih": "2026-12-03",
+  "tarih": "2026-12-04",
   "youtube": {
     "finans": "tamam"
   },
-  "kontrol": {}
+  "kontrol": {
+    "tarih": "2026-12-04",
+    "finans": "red"
+  }
 }
