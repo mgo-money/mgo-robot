@@ -14479,7 +14479,7 @@
     "kanal": "finans",
     "format": "v2",
     "muzik": "merak",
-    "yapildi": true,
+    "yapildi": false,
     "uyari_kabul": true,
     "baslik": "Taksicilere Savaş Açan Adam: Oğuz Alper Öktem | Para Hikâyesi #17 #shorts",
     "aciklama": "Martı'nın kurucusu Oğuz Alper Öktem'in Koç Lisesi'nden New York borsasına uzanan hikâyesi, Martı TAG ile taksici odaları arasındaki dava, UKOME toplantısı, Martı festivali ve sürücüsüz araç projesi RoboMartı. Tehdit iddiası Öktem'e aittir, taksici odası başkanı iddiayı reddetmiştir. Videodaki bazı görseller temsilidir. Genel bilgidir; yatırım tavsiyesi değildir.",
@@ -14894,12 +14894,16 @@
         "cizim": {
           "ogeler": [
             {
-              "n": "takvim",
+              "n": "sayi",
+              "bas_deger": 0,
+              "bit": 4,
+              "son_ek": " YIL",
               "x": 300,
               "y": 330,
-              "b": 1.2,
+              "boyut": 150,
+              "sayma": 1.5,
               "bas": 0.3,
-              "giris": "pop"
+              "giris": "fade"
             },
             {
               "n": "belge",
@@ -14991,7 +14995,7 @@
               "n": "yazi",
               "metin": "ROBOMARTI",
               "x": 540,
-              "y": 885,
+              "y": 913,
               "boyut": 50,
               "renk": [
                 227,
@@ -15005,7 +15009,7 @@
               "n": "yazi",
               "metin": "28 EKİM 2026",
               "x": 540,
-              "y": 960,
+              "y": 988,
               "boyut": 46,
               "renk": [
                 255,
@@ -15071,7 +15075,7 @@
         "cizim": {
           "ogeler": [
             {
-              "n": "takvim",
+              "n": "saat",
               "x": 300,
               "y": 400,
               "b": 1.2,
