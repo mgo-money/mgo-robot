@@ -14473,5 +14473,748 @@
         ]
       }
     ]
+  },
+  {
+    "id": "oktem",
+    "kanal": "finans",
+    "format": "v2",
+    "muzik": "merak",
+    "yapildi": false,
+    "uyari_kabul": true,
+    "baslik": "Taksicilere Savaş Açan Adam: Oğuz Alper Öktem | Para Hikâyesi #17 #shorts",
+    "aciklama": "Martı'nın kurucusu Oğuz Alper Öktem'in Koç Lisesi'nden New York borsasına uzanan hikâyesi, Martı TAG ile taksici odaları arasındaki dava, UKOME toplantısı, Martı festivali ve sürücüsüz araç projesi RoboMartı. Tehdit iddiası Öktem'e aittir, taksici odası başkanı iddiayı reddetmiştir. Videodaki bazı görseller temsilidir. Genel bilgidir; yatırım tavsiyesi değildir.",
+    "etiketler": [
+      "oğuz alper öktem",
+      "martı",
+      "martı tag",
+      "taksiciler",
+      "robomartı",
+      "sürücüsüz araç",
+      "taksi plakası",
+      "para hikayesi",
+      "türk girişimciler"
+    ],
+    "kaynaklar": [
+      "Webrazzi 28.10.2026: RoboMartı tanıtıldı (test sürüşleri tamam, hizmet tarihi açıklanmadı); Diken: Martı-Tensor iş birliği; CNN Türk: Eyüp Aksu tehdit iddiasını reddetti; Martı ekip sayfası: Koç Okulu tam burs; Wamda/Daily Sabah: NYSE American 2023, Martı 2018; İşçi Haber: UKOME toplantısına alınmadı; Bigpara: 4 yıllık dava, istinaf kararı, barış çağrısı"
+    ],
+    "kapak": {
+      "satirlar": [
+        "TAKSİCİLERE",
+        "SAVAŞ AÇAN ADAM"
+      ],
+      "foto": "ozel/oktem_kapak_foto.jpg",
+      "karisim": 0.0,
+      "yazi_merkez": 1250,
+      "karartma": 130
+    },
+    "seri": "PARA HİKÂYESİ #17",
+    "sahneler": [
+      {
+        "konusma": "Taksicilere savaş açan bu adamın adı Oğuz Alper Öktem. Hikâyesi Kocaeli'de başlıyor.",
+        "ozel": [
+          "ozel/oktem_v_miting_gercek.mp4"
+        ]
+      },
+      {
+        "konusma": "Zengin bir okulun koridorlarında yürüyen çocuk değil, Koç Lisesi'ni tam burslu okuyan çocuktu.",
+        "ozel": [
+          "ozel/oktem_k_koc.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "KOÇ LİSESİ",
+              "x": 540,
+              "y": 885,
+              "boyut": 46,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.4,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "TAM BURSLU",
+              "x": 540,
+              "y": 960,
+              "boyut": 52,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 1.6,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "Sonra Amerika'da okudu, takım elbiseyle camlı binalarda bankacılık yaptı. Ama o hayatı bırakıp sokağa indi.",
+        "ozel": [
+          "ozel/oktem_k_takim.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "ESKİ BANKACI",
+              "x": 540,
+              "y": 885,
+              "boyut": 46,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.4,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "HAYATINI BIRAKTI",
+              "x": 540,
+              "y": 960,
+              "boyut": 50,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 3.6,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "27 yaşındayken kız kardeşiyle Martı'yı kurdu. İstanbul'un kaldırımlarına elektrikli scooterlar dizdi.",
+        "ozel": [
+          "ozel/oktem_k_scooter.jpg",
+          "ozel/oktem_k_moped.jpg"
+        ],
+        "hv": [
+          "money"
+        ]
+      },
+      {
+        "konusma": "Beş yıl sonra şirketi New York borsasında işlem görüyordu.",
+        "ozel": [
+          "ozel/oktem_k_nyse1.jpg",
+          "ozel/oktem_k_nyse2.jpg"
+        ],
+        "hv": [
+          "money"
+        ]
+      },
+      {
+        "konusma": "Ama onu asıl tanıtan şey, boş koltuklu arabalarla yolcuları buluşturan uygulaması oldu: Martı TAG. Fikir basitti, aynı yöne giden iki kişi, tek araç.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "kisi",
+              "x": 250,
+              "y": 430,
+              "b": 1.1,
+              "duygu": "mutlu",
+              "bas": 2.4,
+              "giris": "pop"
+            },
+            {
+              "n": "ok",
+              "x": 370,
+              "y": 430,
+              "x2": 710,
+              "y2": 430,
+              "bas": 3.4
+            },
+            {
+              "n": "kisi",
+              "x": 830,
+              "y": 430,
+              "b": 1.1,
+              "duygu": "mutlu",
+              "bas": 3.9,
+              "giris": "pop"
+            },
+            {
+              "n": "telefon",
+              "x": 540,
+              "y": 200,
+              "b": 0.9,
+              "bas": 0.3,
+              "giris": "pop",
+              "dongu": "bob"
+            },
+            {
+              "n": "yazi",
+              "metin": "MARTI TAG",
+              "x": 540,
+              "y": 885,
+              "boyut": 60,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.4,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "AYNI YÖN • TEK ARAÇ",
+              "x": 540,
+              "y": 960,
+              "boyut": 50,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 5.5,
+              "giris": "fade"
+            }
+          ],
+          "zemin": "duz"
+        }
+      },
+      {
+        "konusma": "Oysa İstanbul'da otuz yılı aşkın süredir yeni taksi plakası verilmiyor, plakalar milyonlara satılıyordu. Uygulama tam bu düzenin ortasına düştü.",
+        "ozel": [
+          "ozel/oktem_k_taksi.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "1990'DAN BERİ YENİ PLAKA YOK",
+              "x": 540,
+              "y": 885,
+              "boyut": 40,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.4,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "PLAKA: MİLYONLARCA LİRA",
+              "x": 540,
+              "y": 960,
+              "boyut": 46,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 4.2,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "Taksiciler odası buna korsanlık dedi ve yargıya gitti. Kavga hızla sokağa taştı.",
+        "ozel": [
+          "ozel/oktem_v_aciklama.mp4"
+        ]
+      },
+      {
+        "konusma": "Öktem, odanın başkanının kendisini tehdit ettiğini iddia etti, karşı taraf bunu reddetti.",
+        "ozel": [
+          "ozel/oktem_k_selfie.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "ÖKTEM'İN İDDİASI: TEHDİT",
+              "x": 540,
+              "y": 885,
+              "boyut": 42,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.4,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "KARŞI TARAF: REDDETTİ",
+              "x": 540,
+              "y": 960,
+              "boyut": 46,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 3.0,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "Belediyedeki toplantıya ise, gündemde kendi şirketi olmasına rağmen, binaya alınmadı.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "bina",
+              "x": 300,
+              "y": 400,
+              "b": 1.2,
+              "bas": 0.3,
+              "giris": "pop"
+            },
+            {
+              "n": "kilit",
+              "x": 780,
+              "y": 400,
+              "b": 1.1,
+              "bas": 3.0,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "UKOME TOPLANTISI",
+              "x": 540,
+              "y": 885,
+              "boyut": 50,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.4,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "İÇERİ ALINMADI",
+              "x": 540,
+              "y": 960,
+              "boyut": 56,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 3.2,
+              "giris": "fade"
+            }
+          ],
+          "zemin": "duz"
+        }
+      },
+      {
+        "konusma": "Bir gün sahneye çıktı. Binlerce sürücü ve kullanıcının önünde yaptığı konuşma Martı mitingi diye gündem oldu.",
+        "ozel": [
+          "ozel/oktem_v_miting_temsili.mp4",
+          "ozel/oktem_k_festival.jpg"
+        ],
+        "hv": [
+          "money"
+        ]
+      },
+      {
+        "konusma": "Ertesi gün taksicilere barış çağrısı yaptı. Komisyonsuz çalışabileceklerini, en çok yolculuk yapana da kendi otomobilini hediye edeceğini açıkladı.",
+        "ozel": [
+          "ozel/oktem_k_sahne.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "BARIŞ ÇAĞRISI",
+              "x": 540,
+              "y": 885,
+              "boyut": 46,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.4,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "KOMİSYONSUZ + OTOMOBİL ÖDÜLÜ",
+              "x": 540,
+              "y": 960,
+              "boyut": 38,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 3.2,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "Dava dört yıl sürdü. Mahkeme haksız rekabet dedi ama uygulamayı kapatmadı. İstinaf ise bir faaliyetin mahkeme kararıyla yasaklanamayacağına hükmetti.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "takvim",
+              "x": 300,
+              "y": 330,
+              "b": 1.2,
+              "bas": 0.3,
+              "giris": "pop"
+            },
+            {
+              "n": "belge",
+              "x": 780,
+              "y": 330,
+              "b": 1.1,
+              "bas": 2.3,
+              "giris": "pop"
+            },
+            {
+              "n": "carpi",
+              "x": 540,
+              "y": 640,
+              "b": 0.9,
+              "bas": 4.3,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "4 YIL SÜREN DAVA",
+              "x": 540,
+              "y": 885,
+              "boyut": 50,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.4,
+              "giris": "fade",
+              "son": 2.2
+            },
+            {
+              "n": "yazi",
+              "metin": "HAKSIZ REKABET: VAR",
+              "x": 540,
+              "y": 885,
+              "boyut": 48,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 2.3,
+              "giris": "fade",
+              "son": 4.2
+            },
+            {
+              "n": "yazi",
+              "metin": "KAPATMA KARARI: YOK",
+              "x": 540,
+              "y": 885,
+              "boyut": 48,
+              "renk": [
+                226,
+                72,
+                61
+              ],
+              "bas": 4.3,
+              "giris": "fade",
+              "son": 6.5
+            },
+            {
+              "n": "yazi",
+              "metin": "İSTİNAF: YASAKLANAMAZ",
+              "x": 540,
+              "y": 960,
+              "boyut": 44,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 6.6,
+              "giris": "fade"
+            }
+          ],
+          "zemin": "duz"
+        }
+      },
+      {
+        "konusma": "Sonra bu yıl ekimde yeni bir video geldi. Sokakta duran yeşil bir araç, içinde kimse yok.",
+        "ozel": [
+          "ozel/oktem_k_robo_on.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "ROBOMARTI",
+              "x": 540,
+              "y": 885,
+              "boyut": 50,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.4,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "28 EKİM 2026",
+              "x": 540,
+              "y": 960,
+              "boyut": 46,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 2.0,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "Çağrıldığı noktaya sürücü müdahalesi olmadan geliyor, kapılarını kendi açıyor. Adı RoboMartı. Kamera, lidar ve radarla çevresini algılıyor.",
+        "ozel": [
+          "ozel/oktem_k_robo_yan.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "KAMERA • LİDAR • RADAR",
+              "x": 540,
+              "y": 885,
+              "boyut": 44,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.4,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "SÜRÜCÜSÜZ ARAÇ",
+              "x": 540,
+              "y": 960,
+              "boyut": 50,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 5.5,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      },
+      {
+        "konusma": "Test sürüşleri tamam, ama yolcuların ne zaman çağırabileceği henüz belli değil.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "takvim",
+              "x": 300,
+              "y": 400,
+              "b": 1.2,
+              "bas": 2.8,
+              "giris": "pop"
+            },
+            {
+              "n": "soru",
+              "x": 780,
+              "y": 400,
+              "b": 1.1,
+              "bas": 3.6,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "TEST SÜRÜŞLERİ: TAMAM",
+              "x": 540,
+              "y": 885,
+              "boyut": 48,
+              "renk": [
+                64,
+                150,
+                88
+              ],
+              "bas": 0.4,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "HİZMET TARİHİ: BELLİ DEĞİL",
+              "x": 540,
+              "y": 960,
+              "boyut": 44,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 2.8,
+              "giris": "fade"
+            }
+          ],
+          "zemin": "duz"
+        }
+      },
+      {
+        "konusma": "Taksicilerle kavga sürücüler üzerineydi. Bu araçta ise sürücü yok.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "kisi",
+              "x": 540,
+              "y": 420,
+              "b": 1.3,
+              "duygu": "dusunceli",
+              "bas": 0.3,
+              "giris": "pop"
+            },
+            {
+              "n": "carpi",
+              "x": 540,
+              "y": 420,
+              "b": 1.4,
+              "bas": 3.2,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "TAKSİCİLERLE KAVGA: SÜRÜCÜLER",
+              "x": 540,
+              "y": 885,
+              "boyut": 40,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.4,
+              "giris": "fade",
+              "son": 3.2
+            },
+            {
+              "n": "yazi",
+              "metin": "ROBOMARTI: SÜRÜCÜ YOK",
+              "x": 540,
+              "y": 885,
+              "boyut": 48,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 3.3,
+              "giris": "fade"
+            }
+          ],
+          "zemin": "duz"
+        }
+      },
+      {
+        "konusma": "Peki sence Oğuz Alper Öktem başarılı mı? Taksicilerle girdiği davada haklı mı? Yorumlara yaz, sohbet edelim.",
+        "ozel": [
+          "ozel/oktem_k_roportaj.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "BAŞARILI MI?",
+              "x": 540,
+              "y": 885,
+              "boyut": 56,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.4,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "DAVADA HAKLI MI?",
+              "x": 540,
+              "y": 960,
+              "boyut": 56,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 2.4,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "money",
+          "finance"
+        ]
+      }
+    ]
   }
 ]

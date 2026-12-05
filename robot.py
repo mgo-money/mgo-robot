@@ -797,6 +797,12 @@ def ozel_klip(yol, sure, yon):
         return None
     klasor = os.path.join(GECICI_KLASOR, "ozel")
     os.makedirs(klasor, exist_ok=True)
+    if yol.lower().endswith((".mp4", ".mov")):
+        # Mustafa'nin kendi videosu (sessiz, 1080x1920 hazirlanmis): oldugu gibi kullan. "foto_" oneki -> ilk saniye atlanmaz.
+        hedef = os.path.join(klasor, "foto_" + os.path.splitext(os.path.basename(yol))[0] + ".mp4")
+        if not os.path.exists(hedef):
+            shutil.copyfile(foto, hedef)
+        return hedef
     klip = os.path.join(klasor, f"{os.path.basename(yol)}_{int(sure * 10)}.mp4")
     if not os.path.exists(klip) and not foto_klibi_yap(foto, sure + 0.5, klip, yon):
         return None
