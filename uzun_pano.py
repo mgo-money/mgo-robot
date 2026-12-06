@@ -22,16 +22,16 @@ _KARTLAR = {}
 
 
 def lerp(a, b, p):
-    return a + (b - a) * p
+    return float(a + (b - a) * p)
 
 
 def ease(p):
-    p = min(1.0, max(0.0, p))
+    p = min(1.0, max(0.0, float(p)))
     return p * p * (3 - 2 * p)
 
 
 def geri(p):
-    p = min(1.0, max(0.0, p))
+    p = min(1.0, max(0.0, float(p)))
     c1, c3 = 1.4, 2.4
     return 1 + c3 * (p - 1) ** 3 + c1 * (p - 1) ** 2
 
@@ -160,6 +160,7 @@ def _igne(kat, cx, cy, olcek=1.0):
 
 
 def _yapistir(zemin, kart, cx, cy, aci, p, igne_olcek=1.0, yuksel=0.0):
+    cx, cy, aci, p = float(cx), float(cy), float(aci), float(p)
     """Karti (cx,cy) merkezli, aci derece donuk koy; golge + igne. p: 0..1 giris ilerlemesi."""
     z = lerp(1.16, 1.0, ease(p))
     a = min(1.0, p * 1.8)
@@ -255,6 +256,7 @@ def kontrol(sh, plan):
 def pano_kare(sh, t, p, plan, arka=None):
     """1920x1080 RGB: pano + iginelenmis gorseller. t: shot basindan gecen sure, p: 0..1 shot ilerlemesi.
     Gorsel sayisi arttikca onceki gorseller yeni yerlesime kayar ve kuculur."""
+    t = float(t); p = float(p)
     zemin = (arka or pano_arka()).convert("RGBA")
     pano = sh.get("pano") or []
     orta = bool((sh.get("cizim") or {}).get("ogeler")) and len(pano) <= 2
@@ -301,6 +303,7 @@ _TAM = {}
 
 
 def tam_kare(ad, p, plan):
+    p = float(p)
     """9:16 gorsel: boydan boya, tek basina; yanlar ayni gorselin bulanik/karartilmis hali."""
     anah = (plan.get("foto_on", ""), ad)
     if anah not in _TAM:
