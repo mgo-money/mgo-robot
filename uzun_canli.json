@@ -1,7 +1,7 @@
 {
- "id": "kural7",
- "gun": "2026-12-01",
- "durum": "yuklendi",
+ "id": "market",
+ "gun": "2026-12-07",
+ "durum": "bekliyor",
  "onizleme": true,
- "plan": "uzun_kural.json"
+ "plan": "uzun_market.json"
 }
