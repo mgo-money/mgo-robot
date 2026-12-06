@@ -396,6 +396,15 @@
          196,
          46
         ]
+       },
+       {
+        "n": "beyin",
+        "x": 1330,
+        "y": 700,
+        "b": 0.5,
+        "bas": 2.2,
+        "giris": "pop",
+        "dongu": "bob"
        }
       ],
       "kamera": [
@@ -2565,6 +2574,15 @@
         "bas": 1.8,
         "giris": "pop",
         "dongu": "bob"
+       },
+       {
+        "n": "coin",
+        "x": 1650,
+        "y": 430,
+        "b": 0.446,
+        "bas": 2.2,
+        "giris": "pop",
+        "dongu": "bob"
        }
       ],
       "kamera": [
@@ -3365,11 +3383,20 @@
         ]
        },
        {
+        "n": "dukkan",
+        "x": 470,
+        "y": 560,
+        "b": 0.8,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
         "n": "dunya",
         "x": 1400,
         "y": 420,
         "b": 1.1,
-        "bas": 1.0,
+        "bas": 1.6,
         "giris": "pop",
         "dongu": "bob"
        }
@@ -4227,6 +4254,29 @@
          196,
          46
         ]
+       },
+       {
+        "n": "sepet",
+        "x": 1400,
+        "y": 400,
+        "b": 1.1,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "SOS • PEYNİR",
+        "x": 1400,
+        "y": 587,
+        "boyut": 44,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
        }
       ],
       "kamera": [
@@ -4770,14 +4820,57 @@
       {
        "g": "arabaB",
        "an": "Aslında marketler bize"
-      },
-      {
-       "g": "arabaC",
-       "an": "Ürünleri nasıl göreceğimizi"
       }
      ],
      "cizim": {
-      "ogeler": [],
+      "ogeler": [
+       {
+        "n": "soru",
+        "x": 270,
+        "y": 380,
+        "b": 1.2,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "NE ANLAMA GELİYOR?",
+        "x": 270,
+        "y": 586,
+        "boyut": 38,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "beyin",
+        "x": 1650,
+        "y": 380,
+        "b": 1.0,
+        "bas": 1.6,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ORTAM KARARI ETKİLER",
+        "x": 1650,
+        "y": 560,
+        "boyut": 36,
+        "bas": 1.8,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
       "kamera": [
        1.0,
        1.0
