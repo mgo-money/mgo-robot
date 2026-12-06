@@ -1,0 +1,5121 @@
+{
+ "id": "market",
+ "kanal": "finans",
+ "foto_on": "market_",
+ "pano_arka": true,
+ "baslik": "Market Sepetindeki Psikolojik Hırsızlık: Bunu Bilmeden Alışveriş Yapma",
+ "aciklama": "Bir markete sadece ekmek ve süt için giriyorsunuz, sepetle çıkıyorsunuz. Bu videoda marketlerde karşımıza çıkan 7 psikolojik satış taktiğini anlatıyorum: çıpalama etkisi, birim fiyat tuzağı, seçim mimarisi, kasa önü ürünleri, sol basamak etkisi (99,99 TL), kıtlık etkisi ve FOMO, çapraz satış ve priming.\n\n👇 Bu taktiklerden hangisine en çok yakalanıyorsun? Yorumlara yaz, konuşalım. Videoyu beğendiysen abone olmayı unutma.\n\n⚠️ Her marketin her uygulaması bir tuzak değildir; bu yöntemlerin bir kısmı müşteriye kolaylık da sağlar. Videodaki fiyatlar örnektir. Genel bilgidir; yatırım tavsiyesi değildir. Kapak ve bazı görseller yapay zekâ ile üretilmiş ya da temsilîdir.",
+ "etiketler": [
+  "market psikolojisi",
+  "marketler paramızı nasıl çalıyor",
+  "çıpalama etkisi",
+  "birim fiyat",
+  "99,99 tl",
+  "dürtüsel alışveriş",
+  "kıtlık etkisi",
+  "fomo",
+  "çapraz satış",
+  "priming",
+  "davranışsal ekonomi",
+  "alışveriş psikolojisi",
+  "tasarruf",
+  "kişisel finans",
+  "indirim tuzağı",
+  "mgo finans"
+ ],
+ "muzik": "merak",
+ "sahne_bosluk": 0.3,
+ "cumle_bosluk": 0.16,
+ "soru_bosluk": 0.08,
+ "whoosh": 0.0,
+ "etiket_goster": false,
+ "ilerleme_cubugu": false,
+ "ses_kilit": false,
+ "outro_sn": 8,
+ "abone": false,
+ "sahneler": [
+  {
+   "bolum": "Giriş",
+   "etiket": "GIRIŞ",
+   "satirlar": [
+    "Bir markete girdiğinizi düşünün. Sadece ekmek, süt ve birkaç temel ihtiyaç alacaksınız. Hatta evden çıkmadan önce alacaklarınızın listesini bile yaptınız. Ama marketten çıktığınızda bir bakıyorsunuz ki sepetiniz hiç planlamadığınız ürünlerle dolmuş. Üstelik başlangıçta harcamayı düşündüğünüz paranın neredeyse iki katını ödemişsiniz. Peki nasıl oldu bu? Gerçekten o ürünlere ihtiyacınız mı vardı?",
+    "Yoksa birileri, siz farkında bile olmadan, onları satın almanızı mı sağladı? Aslında marketler yalnızca ürün satmıyor. İnsan psikolojisini, davranışlarını ve beynimizin karar verme mekanizmalarını da çok iyi kullanıyor. Üstelik bunların birçoğunun psikolojide ve davranışsal ekonomide bilimsel isimleri var.",
+    "Bugün marketlerde karşımıza çıkan, çoğu zaman fark etmediğimiz satış taktiklerine ve beynimizin nasıl kolayca ikna edilebildiğine bakacağız. Çünkü videonun sonunda markete girdiğinizde artık eskisi gibi alışveriş yapamayabilirsiniz."
+   ],
+   "plan": [
+    {
+     "an": "Bir markete girdiğinizi",
+     "pano": [
+      {
+       "g": "arabaA"
+      }
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "belge",
+        "x": 270,
+        "y": 360,
+        "b": 1.25,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "LİSTE",
+        "x": 270,
+        "y": 616,
+        "boyut": 52,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "tik",
+        "x": 1650,
+        "y": 330,
+        "b": 0.9,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "3 ÜRÜN",
+        "x": 1650,
+        "y": 505,
+        "boyut": 56,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Ama marketten çıktığınızda",
+     "hv": [
+      "supermarket",
+      "shopping cart",
+      "car"
+     ],
+     "yedek": "genel",
+     "karart": 0.28,
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sepet",
+        "x": 480,
+        "y": 420,
+        "b": 1.3,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "PLANSIZ ÜRÜNLER",
+        "x": 1330,
+        "y": 300,
+        "boyut": 66,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "unlem",
+        "x": 1330,
+        "y": 520,
+        "b": 0.6,
+        "bas": 1.6,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Üstelik başlangıçta harcamayı",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "BEKLENEN",
+        "x": 560,
+        "y": 190,
+        "boyut": 58,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "para_yigini",
+        "x": 560,
+        "y": 430,
+        "b": 1.1,
+        "bas": 0.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 790,
+        "y": 430,
+        "x2": 1010,
+        "y2": 430,
+        "bas": 1.2,
+        "kalinlik": 18
+       },
+       {
+        "n": "yazi",
+        "metin": "ÖDENEN",
+        "x": 1370,
+        "y": 120,
+        "boyut": 58,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "para_yigini",
+        "x": 1370,
+        "y": 450,
+        "b": 1.6,
+        "bas": 1.5,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "NEREDEYSE 2 KAT",
+        "x": 960,
+        "y": 730,
+        "boyut": 70,
+        "bas": 2.2,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Peki nasıl oldu bu?",
+     "pano": [
+      {
+       "g": "arabaB"
+      }
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "soru",
+        "x": 280,
+        "y": 400,
+        "b": 1.472,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "NASIL OLDU?",
+        "x": 280,
+        "y": 644,
+        "boyut": 48,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "sepet",
+        "x": 1650,
+        "y": 400,
+        "b": 1.2,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "İHTİYAÇ MI?",
+        "x": 1650,
+        "y": 603,
+        "boyut": 50,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Yoksa birileri",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 430,
+        "b": 1.4,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "beyin",
+        "x": 1350,
+        "y": 420,
+        "b": 1.4,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 760,
+        "y": 430,
+        "x2": 1130,
+        "y2": 430,
+        "bas": 0.9,
+        "kalinlik": 18
+       },
+       {
+        "n": "yazi",
+        "metin": "SİZ FARKINDA DEĞİLKEN",
+        "x": 960,
+        "y": 730,
+        "boyut": 62,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Aslında marketler yalnızca",
+     "hv": [
+      "supermarket",
+      "supermarket shelves",
+      "grocery store"
+     ],
+     "yedek": "genel",
+     "karart": 0.28,
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "market",
+        "x": 470,
+        "y": 420,
+        "b": 1.4,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "SADECE ÜRÜN DEĞİL",
+        "x": 1330,
+        "y": 340,
+        "boyut": 60,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "PSİKOLOJİ",
+        "x": 1330,
+        "y": 453,
+        "boyut": 100,
+        "bas": 1.5,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Üstelik bunların birçoğunun",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "beyin",
+        "x": 520,
+        "y": 420,
+        "b": 1.4,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "belge",
+        "x": 1000,
+        "y": 420,
+        "b": 1.2,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "mikrofon",
+        "x": 1420,
+        "y": 420,
+        "b": 1.0,
+        "bas": 1.4,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "BİLİMSEL İSİMLERİ VAR",
+        "x": 960,
+        "y": 672,
+        "boyut": 60,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Bugün marketlerde karşımıza",
+     "hv": [
+      "shopping cart",
+      "car",
+      "supermarket"
+     ],
+     "yedek": "genel",
+     "karart": 0.28,
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "buyutec",
+        "x": 480,
+        "y": 420,
+        "b": 1.4,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "GİZLİ SATIŞ",
+        "x": 1330,
+        "y": 340,
+        "boyut": 72,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "TAKTİKLERİ",
+        "x": 1330,
+        "y": 477,
+        "boyut": 96,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Çünkü videonun sonunda",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sepet",
+        "x": 960,
+        "y": 400,
+        "b": 1.6,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "unlem",
+        "x": 1380,
+        "y": 330,
+        "b": 0.8,
+        "bas": 1.4,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ESKİSİ GİBİ ALIŞVERİŞ YOK",
+        "x": 960,
+        "y": 662,
+        "boyut": 58,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "Çıpalama Etkisi",
+   "etiket": "ÇIPALAMA ETKISI",
+   "satirlar": [
+    "Diyelim ki bir markette 1.000 TL’lik bir ürün gördünüz. Hemen yanında ise aynı ürünün 699 TL’ye düştüğünü gösteren kocaman kırmızı bir indirim etiketi var. Ne düşünürsünüz? Muhtemelen 699 TL’nin oldukça iyi bir fiyat olduğunu. Ama ilginç olan şu: Belki de o ürünün gerçek piyasa değeri zaten 650-700 TL civarında. Peki neden 699 TL bize bu kadar avantajlı geliyor?",
+    "Bunun psikolojideki adı Anchoring Effect, yani Çıpalama Etkisi. İnsan beyni bir fiyatla karşılaştığında onu referans noktası olarak kullanabiliyor. Daha sonra gördüğü fiyatları da bu ilk bilgiye göre değerlendiriyor. Yani önce 1.000 TL’yi görüp ardından 699 TL’yi gördüğümüzde, 699 TL’yi ucuz olarak algılamaya daha yatkın oluyoruz. Oysa belki de 699 TL hiç de ucuz değil.",
+    "İşin ilginç tarafı, bu yöntem yalnızca marketlerde değil; otomobil satışlarında, emlak sektöründe ve alışveriş sitelerinde de karşımıza çıkıyor. Bazen bir ürünün ne kadar ucuz olduğunu anlamak için önce ne kadar pahalı gösterildiğine bakmamız gerekiyor."
+   ],
+   "plan": [
+    {
+     "an": "Diyelim ki bir markette",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "1",
+        "x": 360,
+        "y": 330,
+        "boyut": 320,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "etiket",
+        "metin": "ÇIPALAMA ETKİSİ",
+        "x": 1230,
+        "y": 330,
+        "b": 1.7,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "İNDİRİM ETİKETLERİNİN GİZLİ GÜCÜ",
+        "x": 960,
+        "y": 730,
+        "boyut": 44,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Hemen yanında ise",
+     "hv": [
+      "price",
+      "sale",
+      "price tag",
+      "sale sign"
+     ],
+     "yedek": "genel",
+     "karart": 0.28,
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "x": 480,
+        "y": 400,
+        "b": 1.5,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "1.000 TL",
+        "renk": [
+         160,
+         170,
+         185
+        ]
+       },
+       {
+        "n": "etiket",
+        "x": 1430,
+        "y": 400,
+        "b": 1.5,
+        "bas": 1.4,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "699 TL"
+       },
+       {
+        "n": "ok",
+        "x": 805,
+        "y": 410,
+        "x2": 1173,
+        "y2": 410,
+        "bas": 1.0,
+        "kalinlik": 18
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Ne düşünürsünüz?",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 520,
+        "y": 430,
+        "b": 1.288,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "soru",
+        "x": 960,
+        "y": 330,
+        "b": 1.1,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "699 TL İYİ FİYAT",
+        "x": 1400,
+        "y": 430,
+        "boyut": 60,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Ama ilginç olan şu",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "GERÇEK DEĞER",
+        "x": 560,
+        "y": 280,
+        "boyut": 62,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "650–700 TL",
+        "x": 560,
+        "y": 393,
+        "boyut": 100,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "etiket",
+        "x": 1380,
+        "y": 400,
+        "b": 1.4,
+        "bas": 1.4,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "699 TL"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Peki neden 699",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "soru",
+        "x": 960,
+        "y": 400,
+        "b": 2.0,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "NEDEN AVANTAJLI GELİYOR?",
+        "x": 960,
+        "y": 735,
+        "boyut": 58,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Bunun psikolojideki adı",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "beyin",
+        "x": 520,
+        "y": 410,
+        "b": 1.5,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "ANCHORING EFFECT",
+        "x": 1300,
+        "y": 330,
+        "b": 1.3,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "ÇIPALAMA ETKİSİ",
+        "x": 1300,
+        "y": 520,
+        "boyut": 70,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "İnsan beyni bir",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "beyin",
+        "x": 520,
+        "y": 410,
+        "b": 1.4,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 743,
+        "y": 410,
+        "x2": 1024,
+        "y2": 410,
+        "bas": 0.8,
+        "kalinlik": 18
+       },
+       {
+        "n": "hedef",
+        "x": 1250,
+        "y": 410,
+        "b": 1.2,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "İLK FİYAT = REFERANS",
+        "x": 960,
+        "y": 730,
+        "boyut": 58,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Yani önce 1.000",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "1.000 TL",
+        "x": 480,
+        "y": 330,
+        "boyut": 96,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         160,
+         170,
+         185
+        ]
+       },
+       {
+        "n": "ok",
+        "x": 760,
+        "y": 330,
+        "x2": 1030,
+        "y2": 330,
+        "bas": 0.8,
+        "kalinlik": 18
+       },
+       {
+        "n": "yazi",
+        "metin": "699 TL",
+        "x": 1380,
+        "y": 330,
+        "boyut": 104,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "UCUZ GİBİ GELİR",
+        "x": 1380,
+        "y": 434,
+        "boyut": 56,
+        "bas": 2.0,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Oysa belki de",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "x": 960,
+        "y": 400,
+        "b": 1.6,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "699 TL"
+       },
+       {
+        "n": "soru",
+        "x": 1400,
+        "y": 330,
+        "b": 0.9,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "UCUZ MU?",
+        "x": 960,
+        "y": 584,
+        "boyut": 76,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "İşin ilginç tarafı",
+     "hv": [
+      "car",
+      "online shopping",
+      "car dealership",
+      "shopping online"
+     ],
+     "yedek": "genel",
+     "karart": 0.28,
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "dunya",
+        "x": 470,
+        "y": 420,
+        "b": 1.2,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "OTOMOBİL • EMLAK",
+        "x": 1340,
+        "y": 340,
+        "boyut": 56,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "ALIŞVERİŞ SİTELERİ",
+        "x": 1340,
+        "y": 423,
+        "boyut": 56,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Bazen bir ürünün ne",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "UCUZ MU?",
+        "x": 560,
+        "y": 330,
+        "boyut": 90,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "ÖNCE NE KADAR",
+        "x": 1380,
+        "y": 280,
+        "boyut": 56,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         160,
+         170,
+         185
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "PAHALI GÖSTERİLDİĞİNE",
+        "x": 1380,
+        "y": 360,
+        "boyut": 48,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         160,
+         170,
+         185
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "BAK",
+        "x": 1380,
+        "y": 453,
+        "boyut": 110,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "Birim Fiyat Tuzağı",
+   "etiket": "BIRIM FIYAT TUZAĞI",
+   "satirlar": [
+    "Şimdi başka bir örnek düşünelim. Bir markette 500 gramlık bir kahve 200 TL, 1 kilogramlık kahve ise 450 TL. İlk bakışta büyük paketi almak çok daha mantıklı geliyor. Ama marketlerin ve üreticilerin kullandığı ambalaj ve fiyatlandırma stratejileri her zaman bu kadar basit değil. Bazen büyük paket, küçük pakete göre gram başına daha pahalı olabiliyor.",
+    "Bazen de ihtiyacımızdan çok daha fazla ürün satın alarak aslında gereksiz harcama yapıyoruz. Burada devreye Unit Pricing, yani birim fiyat karşılaştırması giriyor. Bir ürünün kilogram, litre veya adet başına ne kadara geldiğini hesaplamak, gerçek fiyat avantajını anlamanın en kolay yollarından biri. Çünkü önemli olan paketin büyüklüğü değil, aynı miktarda ürüne ne kadar para ödediğiniz.",
+    "Bir de işin başka bir boyutu var: Büyük paket aldığınızda ürünü daha hızlı tüketmeye başlayabiliyorsunuz. Davranışsal araştırmalarda buna porsiyon ve ambalaj büyüklüğünün tüketim üzerindeki etkisi deniyor. Yani bazen daha ekonomik olduğunu düşündüğümüz alışveriş, daha fazla tüketmemize neden olabiliyor."
+   ],
+   "plan": [
+    {
+     "an": "Şimdi başka bir örnek",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "2",
+        "x": 360,
+        "y": 330,
+        "boyut": 320,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "etiket",
+        "metin": "BİRİM FİYAT TUZAĞI",
+        "x": 1250,
+        "y": 330,
+        "b": 1.6,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "BÜYÜK PAKET HER ZAMAN UCUZ DEĞİL",
+        "x": 960,
+        "y": 730,
+        "boyut": 44,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Bir markette 500 gramlık",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "x": 520,
+        "y": 380,
+        "b": 1.3,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "200 TL"
+       },
+       {
+        "n": "yazi",
+        "metin": "500 GR KAHVE",
+        "x": 520,
+        "y": 526,
+        "boyut": 52,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "etiket",
+        "x": 1400,
+        "y": 380,
+        "b": 1.6,
+        "bas": 1.5,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "450 TL"
+       },
+       {
+        "n": "yazi",
+        "metin": "1 KG KAHVE",
+        "x": 1400,
+        "y": 553,
+        "boyut": 52,
+        "bas": 1.8,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "İlk bakışta büyük",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "tik",
+        "x": 960,
+        "y": 400,
+        "b": 1.5,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "BÜYÜK PAKET MANTIKLI GİBİ",
+        "x": 960,
+        "y": 662,
+        "boyut": 56,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Ama marketlerin ve",
+     "hv": [
+      "coffee",
+      "supermarket",
+      "coffee beans",
+      "supermarket shelf"
+     ],
+     "yedek": "genel",
+     "karart": 0.28,
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "x": 480,
+        "y": 400,
+        "b": 1.3,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "BOY"
+       },
+       {
+        "n": "yazi",
+        "metin": "AMBALAJ + FİYAT",
+        "x": 1330,
+        "y": 340,
+        "boyut": 56,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "STRATEJİSİ",
+        "x": 1330,
+        "y": 438,
+        "boyut": 80,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Bazen büyük paket",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "500 GR = 200 TL",
+        "x": 560,
+        "y": 280,
+        "boyut": 56,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "1 KG = 400 TL",
+        "x": 560,
+        "y": 353,
+        "boyut": 56,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "1 KG = 450 TL",
+        "x": 1350,
+        "y": 330,
+        "boyut": 64,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "GRAMI PAHALI!",
+        "x": 1350,
+        "y": 408,
+        "boyut": 60,
+        "bas": 2.2,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "unlem",
+        "x": 1350,
+        "y": 590,
+        "b": 0.8,
+        "bas": 2.4,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Bazen de ihtiyacımızdan",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sepet",
+        "x": 520,
+        "y": 420,
+        "b": 1.5,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "para",
+        "x": 1040,
+        "y": 420,
+        "b": 1.0,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "carpi",
+        "x": 1500,
+        "y": 420,
+        "b": 1.0,
+        "bas": 1.6,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "GEREKSİZ HARCAMA",
+        "x": 960,
+        "y": 730,
+        "boyut": 60,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Burada devreye Unit",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "UNIT PRICING",
+        "x": 960,
+        "y": 280,
+        "b": 1.5,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "BİRİM FİYAT KARŞILAŞTIRMASI",
+        "x": 960,
+        "y": 470,
+        "boyut": 58,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "buyutec",
+        "x": 960,
+        "y": 640,
+        "b": 0.9,
+        "bas": 1.4,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Bir ürünün kilogram",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "KİLOGRAM",
+        "x": 480,
+        "y": 380,
+        "boyut": 70,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "LİTRE",
+        "x": 960,
+        "y": 380,
+        "boyut": 70,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "ADET",
+        "x": 1440,
+        "y": 380,
+        "boyut": 70,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "BAŞINA NE KADAR?",
+        "x": 960,
+        "y": 468,
+        "boyut": 76,
+        "bas": 2.0,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Çünkü önemli olan",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "PAKET BÜYÜKLÜĞÜ",
+        "x": 560,
+        "y": 250,
+        "boyut": 60,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         160,
+         170,
+         185
+        ]
+       },
+       {
+        "n": "carpi",
+        "x": 560,
+        "y": 480,
+        "b": 0.7,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ÖDEDİĞİN PARA",
+        "x": 1400,
+        "y": 250,
+        "boyut": 60,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "tik",
+        "x": 1400,
+        "y": 480,
+        "b": 0.7,
+        "bas": 1.4,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Bir de işin başka",
+     "pano": [
+      {
+       "g": "arabaA"
+      }
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sepet",
+        "x": 270,
+        "y": 400,
+        "b": 1.2,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "BÜYÜK PAKET",
+        "x": 270,
+        "y": 603,
+        "boyut": 50,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "saat",
+        "x": 1650,
+        "y": 400,
+        "b": 1.0,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "DAHA HIZLI TÜKETİM",
+        "x": 1650,
+        "y": 599,
+        "boyut": 42,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Davranışsal araştırmalarda buna",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "belge",
+        "x": 520,
+        "y": 420,
+        "b": 1.4,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "PORSİYON VE AMBALAJ",
+        "x": 1300,
+        "y": 340,
+        "boyut": 52,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "BÜYÜKLÜĞÜ ETKİSİ",
+        "x": 1300,
+        "y": 421,
+        "boyut": 52,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Yani bazen daha ekonomik",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "EKONOMİK SANDIK",
+        "x": 560,
+        "y": 330,
+        "boyut": 60,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "ok",
+        "x": 800,
+        "y": 330,
+        "x2": 1060,
+        "y2": 330,
+        "bas": 0.8,
+        "kalinlik": 18
+       },
+       {
+        "n": "yazi",
+        "metin": "DAHA ÇOK TÜKETİM",
+        "x": 1400,
+        "y": 330,
+        "boyut": 60,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 1400,
+        "y": 560,
+        "b": 0.8,
+        "bas": 1.6,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "Seçim Mimarisi",
+   "etiket": "SEÇIM MIMARISI",
+   "satirlar": [
+    "Hiç dikkat ettiniz mi? Marketlerde bazı ürünlere ulaşmak için rafların arasında dolaşmanız gerekiyor. Bazıları ise tam göz hizanızda duruyor. Bunun arkasında Choice Architecture, yani Seçim Mimarisi denilen bir yaklaşım var. Bu kavram, insanların seçimlerini etkileyen ortamın ve seçeneklerin nasıl düzenlendiğini anlatıyor.",
+    "Örneğin göz hizasındaki bir ürün, daha az dikkat çeken alt raflardaki bir ürüne göre daha kolay fark edilebilir. Bu nedenle markalar, ürünlerinin daha görünür noktalarda bulunmasını önemser. Üstelik çocukların göz hizasında renkli ambalajlı ürünler, çizgi film karakterleri ve dikkat çekici görseller bulunabiliyor. Çocuk bir ürünü görüyor, istiyor, ebeveyn de bazen sırf tartışma çıkmasın diye o ürünü sepete atıyor.",
+    "Böylece bir ürünün satın alınması, yalnızca ihtiyaca değil, ürünün nasıl sunulduğuna da bağlı hale geliyor. Yani markette önünüze çıkan her ürün eşit şartlarda yarışmıyor."
+   ],
+   "plan": [
+    {
+     "an": "Hiç dikkat ettiniz mi",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "3",
+        "x": 360,
+        "y": 330,
+        "boyut": 320,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "etiket",
+        "metin": "SEÇİM MİMARİSİ",
+        "x": 1250,
+        "y": 330,
+        "b": 1.6,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "ÜRÜNLER NEDEN TAM O NOKTADA?",
+        "x": 960,
+        "y": 730,
+        "boyut": 44,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Marketlerde bazı ürünlere",
+     "pano": [
+      {
+       "g": "arabaB",
+       "an": "Bazıları ise tam göz"
+      },
+      {
+       "g": "arabaC"
+      }
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "market",
+        "x": 270,
+        "y": 400,
+        "b": 1.012,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "RAFLAR",
+        "x": 270,
+        "y": 615,
+        "boyut": 48,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "hedef",
+        "x": 1650,
+        "y": 400,
+        "b": 1.0,
+        "bas": 1.5,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "GÖZ HİZASI",
+        "x": 1650,
+        "y": 609,
+        "boyut": 44,
+        "bas": 1.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Bunun arkasında Choice",
+     "hv": [
+      "supermarket",
+      "supermarket shelves",
+      "grocery shelves"
+     ],
+     "yedek": "genel",
+     "karart": 0.28,
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "beyin",
+        "x": 470,
+        "y": 420,
+        "b": 1.3,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "CHOICE ARCHITECTURE",
+        "x": 1330,
+        "y": 340,
+        "b": 1.2,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "SEÇİM MİMARİSİ",
+        "x": 1330,
+        "y": 510,
+        "boyut": 64,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Bu kavram, insanların",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 480,
+        "y": 420,
+        "b": 1.3,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 660,
+        "y": 420,
+        "x2": 909,
+        "y2": 420,
+        "bas": 0.7,
+        "kalinlik": 18
+       },
+       {
+        "n": "sutun",
+        "x": 1150,
+        "y": 420,
+        "b": 1.2,
+        "bas": 1.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ORTAM SEÇİMİ ŞEKİLLENDİRİR",
+        "x": 960,
+        "y": 730,
+        "boyut": 52,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Örneğin göz hizasındaki",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "ÜST RAF",
+        "x": 480,
+        "y": 220,
+        "boyut": 50,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         160,
+         170,
+         185
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "GÖZ HİZASI",
+        "x": 480,
+        "y": 306,
+        "boyut": 64,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "tik",
+        "x": 900,
+        "y": 380,
+        "b": 0.8,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ALT RAF",
+        "x": 1360,
+        "y": 574,
+        "boyut": 50,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         160,
+         170,
+         185
+        ]
+       },
+       {
+        "n": "carpi",
+        "x": 1360,
+        "y": 440,
+        "b": 0.7,
+        "bas": 2.0,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Bu nedenle markalar",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "x": 480,
+        "y": 400,
+        "b": 1.3,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "MARKA"
+       },
+       {
+        "n": "hedef",
+        "x": 1000,
+        "y": 400,
+        "b": 1.3,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "dukkan",
+        "x": 1480,
+        "y": 400,
+        "b": 1.016,
+        "bas": 1.5,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "MARKALAR GÖRÜNÜR OLMAK İSTER",
+        "x": 960,
+        "y": 662,
+        "boyut": 50,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Üstelik çocukların göz",
+     "hv": [
+      "children",
+      "supermarket",
+      "children shopping",
+      "kids supermarket"
+     ],
+     "yedek": "genel",
+     "karart": 0.28,
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 470,
+        "y": 450,
+        "b": 0.9,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ÇOCUK GÖZ HİZASI",
+        "x": 1330,
+        "y": 340,
+        "boyut": 60,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "RENKLİ AMBALAJ",
+        "x": 1330,
+        "y": 447,
+        "boyut": 60,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Çocuk bir ürünü",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 460,
+        "y": 450,
+        "b": 0.9,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "kalp",
+        "x": 460,
+        "y": 220,
+        "b": 0.396,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 650,
+        "y": 430,
+        "x2": 940,
+        "y2": 430,
+        "bas": 1.0,
+        "kalinlik": 18
+       },
+       {
+        "n": "sepet",
+        "x": 1180,
+        "y": 430,
+        "b": 1.2,
+        "bas": 1.5,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "“İSTİYORUM!”",
+        "x": 960,
+        "y": 730,
+        "boyut": 70,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Böylece bir ürünün",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "İHTİYAÇ",
+        "x": 560,
+        "y": 330,
+        "boyut": 80,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "+",
+        "x": 960,
+        "y": 330,
+        "boyut": 90,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "SUNUM",
+        "x": 1360,
+        "y": 330,
+        "boyut": 80,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "sepet",
+        "x": 960,
+        "y": 560,
+        "b": 1.0,
+        "bas": 1.6,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Yani markette önünüze",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sepet",
+        "x": 520,
+        "y": 420,
+        "b": 1.2,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "EŞİT ŞARTLARDA",
+        "x": 1300,
+        "y": 340,
+        "boyut": 56,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "YARIŞMIYOR",
+        "x": 1300,
+        "y": 441,
+        "boyut": 80,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "Kasa Önü",
+   "etiket": "KASA ÖNÜ",
+   "satirlar": [
+    "Market alışverişinizi bitirdiniz. Sepetiniz dolu. Artık kasaya gidip ödeme yapacaksınız. Tam o sırada gözünüzün önünde çikolatalar, sakızlar, küçük atıştırmalıklar ve içecekler beliriyor. Aslında bunların orada bulunması oldukça anlamlı. Çünkü alışverişin son aşamasında beklerken çevremizdeki ürünleri incelemeye daha fazla fırsat bulabiliyoruz.",
+    "Üstelik bu ürünlerin çoğu, uzun uzun düşünmeden satın alınabilecek fiyatlarda. Bununla bağlantılı kavramlardan biri Impulse Buying, yani Dürtüsel Satın Alma. Dürtüsel satın alma, önceden planlanmamış ve çoğunlukla anlık bir istekle gerçekleştirilen alışveriştir. Başka bir deyişle markete girerken aklınızda olmayan bir çikolatayı, kasada beklerken bir anda satın almaya karar verebilirsiniz.",
+    "Ve bu harcama tek başına küçük görünse de milyonlarca alışverişte tekrarlandığında oldukça büyük bir satış hacmine dönüşebilir."
+   ],
+   "plan": [
+    {
+     "an": "Market alışverişinizi bitirdiniz",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "4",
+        "x": 360,
+        "y": 330,
+        "boyut": 320,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "etiket",
+        "metin": "KASA ÖNÜ ÜRÜNLERİ",
+        "x": 1250,
+        "y": 330,
+        "b": 1.6,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "KASALARIN YANINDAKİ KÜÇÜK ÜRÜNLER",
+        "x": 960,
+        "y": 730,
+        "boyut": 44,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Sepetiniz dolu.",
+     "hv": [
+      "supermarket",
+      "cashier",
+      "supermarket checkout"
+     ],
+     "yedek": "genel",
+     "karart": 0.28,
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sepet",
+        "x": 470,
+        "y": 430,
+        "b": 1.4,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "kasa",
+        "x": 1330,
+        "y": 420,
+        "b": 1.3,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 702,
+        "y": 430,
+        "x2": 1105,
+        "y2": 430,
+        "bas": 0.7,
+        "kalinlik": 18
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Tam o sırada",
+     "hv": [
+      "chocolate",
+      "candy"
+     ],
+     "yedek": "genel",
+     "karart": 0.28,
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "ÇİKOLATA",
+        "x": 470,
+        "y": 330,
+        "boyut": 64,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "SAKIZ",
+        "x": 470,
+        "y": 431,
+        "boyut": 64,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "İÇECEK",
+        "x": 470,
+        "y": 523,
+        "boyut": 64,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "unlem",
+        "x": 1400,
+        "y": 430,
+        "b": 1.1,
+        "bas": 1.8,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Aslında bunların orada",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "market",
+        "x": 520,
+        "y": 420,
+        "b": 1.3,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "tik",
+        "x": 1300,
+        "y": 420,
+        "b": 1.1,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "TESADÜF DEĞİL",
+        "x": 960,
+        "y": 730,
+        "boyut": 66,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Çünkü alışverişin son",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "saat",
+        "x": 520,
+        "y": 420,
+        "b": 1.4,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "BEKLERKEN",
+        "x": 1300,
+        "y": 340,
+        "boyut": 70,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "ÇEVREYE BAKARIZ",
+        "x": 1300,
+        "y": 420,
+        "boyut": 60,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Üstelik bu ürünlerin çoğu",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "para",
+        "x": 520,
+        "y": 420,
+        "b": 1.0,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "tik",
+        "x": 1000,
+        "y": 420,
+        "b": 1.0,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "DÜŞÜNMEDEN ALINIR",
+        "x": 960,
+        "y": 610,
+        "boyut": 58,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "sepet",
+        "x": 1450,
+        "y": 420,
+        "b": 1.0,
+        "bas": 1.4,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Bununla bağlantılı kavramlardan",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "beyin",
+        "x": 520,
+        "y": 420,
+        "b": 1.4,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "IMPULSE BUYING",
+        "x": 1300,
+        "y": 340,
+        "b": 1.3,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "DÜRTÜSEL SATIN ALMA",
+        "x": 1300,
+        "y": 520,
+        "boyut": 56,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Dürtüsel satın alma,",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "PLANSIZ",
+        "x": 480,
+        "y": 330,
+        "boyut": 76,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "ANLIK İSTEK",
+        "x": 1380,
+        "y": 330,
+        "boyut": 76,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "unlem",
+        "x": 960,
+        "y": 520,
+        "b": 0.9,
+        "bas": 1.4,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Başka bir deyişle",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "market",
+        "x": 480,
+        "y": 420,
+        "b": 1.2,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "AKLINDA YOKTU",
+        "x": 480,
+        "y": 667,
+        "boyut": 44,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         160,
+         170,
+         185
+        ]
+       },
+       {
+        "n": "ok",
+        "x": 736,
+        "y": 420,
+        "x2": 1000,
+        "y2": 420,
+        "bas": 0.9,
+        "kalinlik": 18
+       },
+       {
+        "n": "kasa",
+        "x": 1250,
+        "y": 420,
+        "b": 1.2,
+        "bas": 1.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "KASADA ALDI",
+        "x": 1250,
+        "y": 680,
+        "boyut": 44,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Ve bu harcama tek",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "coin",
+        "x": 400,
+        "y": 420,
+        "b": 0.8,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "coin",
+        "x": 560,
+        "y": 420,
+        "b": 0.41,
+        "bas": 0.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "para_yigini",
+        "x": 960,
+        "y": 420,
+        "b": 1.3,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 1500,
+        "y": 420,
+        "b": 1.2,
+        "bas": 2.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "MİLYONLARCA ALIŞVERİŞ",
+        "x": 960,
+        "y": 607,
+        "boyut": 54,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "Sol Basamak Etkisi",
+   "etiket": "SOL BASAMAK ETKISI",
+   "satirlar": [
+    "Şimdi size çok basit bir soru: 99,99 TL ile 100 TL arasında gerçekten anlamlı bir fark var mı? Matematiksel olarak neredeyse hiç yok. Ama psikolojik olarak var. Bunun adı Left-Digit Effect, yani Sol Basamak Etkisi. İnsanlar fiyatları değerlendirirken çoğu zaman ilk rakamlara daha fazla dikkat ediyor. Bu yüzden 99,99 TL, 100 TL’nin hemen altında olduğu için zihnimizde daha ucuz bir fiyat olarak konumlanabiliyor.",
+    "Bir kuruşluk fark, satın alma kararımızı düşündüğümüzden daha fazla etkileyebiliyor. İşin ilginç tarafı, bu yöntem o kadar yaygın ki artık neredeyse her sektörde karşımıza çıkıyor. Giyim mağazaları, restoranlar, elektronik mağazaları, alışveriş siteleri… Hatta bazen 9.999 TL’lik bir ürünle 10.000 TL’lik bir ürün arasında yalnızca bir lira fark olmasına rağmen ilk fiyat daha avantajlıymış gibi hissediyoruz.",
+    "Yani beynimiz her zaman hesap makinesi gibi çalışmıyor."
+   ],
+   "plan": [
+    {
+     "an": "Şimdi size çok",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "5",
+        "x": 360,
+        "y": 330,
+        "boyut": 320,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "etiket",
+        "metin": "99,99 TL ETKİSİ",
+        "x": 1250,
+        "y": 330,
+        "b": 1.6,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "99,99 TL NEDEN 100 TL'DEN UCUZ HİSSETTİRİYOR?",
+        "x": 960,
+        "y": 730,
+        "boyut": 40,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Matematiksel olarak neredeyse",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "99,99",
+        "x": 520,
+        "y": 380,
+        "boyut": 130,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "≈",
+        "x": 960,
+        "y": 380,
+        "boyut": 110,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "100",
+        "x": 1400,
+        "y": 380,
+        "boyut": 130,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "FARK NEREDEYSE YOK",
+        "x": 960,
+        "y": 459,
+        "boyut": 60,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         160,
+         170,
+         185
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Ama psikolojik olarak",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "beyin",
+        "x": 520,
+        "y": 420,
+        "b": 1.5,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "AMA",
+        "x": 960,
+        "y": 300,
+        "boyut": 90,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "PSİKOLOJİK FARK VAR",
+        "x": 1300,
+        "y": 520,
+        "boyut": 54,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Bunun adı Left-Digit",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "LEFT-DIGIT EFFECT",
+        "x": 960,
+        "y": 300,
+        "b": 1.4,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "SOL BASAMAK ETKİSİ",
+        "x": 960,
+        "y": 500,
+        "boyut": 80,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "İnsanlar fiyatları değerlendirirken",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "buyutec",
+        "x": 520,
+        "y": 420,
+        "b": 1.4,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "İLK RAKAM",
+        "x": 1300,
+        "y": 340,
+        "boyut": 90,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "DAHA ÇOK DİKKAT ÇEKER",
+        "x": 1300,
+        "y": 431,
+        "boyut": 46,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Bu yüzden 99,99",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "99,99",
+        "x": 520,
+        "y": 320,
+        "boyut": 140,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "1 ALTINDA",
+        "x": 520,
+        "y": 443,
+        "boyut": 52,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "100",
+        "x": 1400,
+        "y": 320,
+        "boyut": 140,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         160,
+         170,
+         185
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "UCUZ HİSSEDİLİR",
+        "x": 960,
+        "y": 730,
+        "boyut": 60,
+        "bas": 1.5,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Bir kuruşluk fark",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "coin",
+        "x": 520,
+        "y": 420,
+        "b": 0.9,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "1 KURUŞ",
+        "x": 520,
+        "y": 619,
+        "boyut": 50,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "ok",
+        "x": 740,
+        "y": 420,
+        "x2": 1000,
+        "y2": 420,
+        "bas": 0.8,
+        "kalinlik": 18
+       },
+       {
+        "n": "etiket",
+        "x": 1300,
+        "y": 420,
+        "b": 1.4,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "12 TL"
+       },
+       {
+        "n": "yazi",
+        "metin": "KARARI ETKİLER",
+        "x": 1300,
+        "y": 583,
+        "boyut": 50,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "İşin ilginç tarafı",
+     "hv": [
+      "clothing",
+      "shopping mall",
+      "clothing store"
+     ],
+     "yedek": "genel",
+     "karart": 0.28,
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "HER SEKTÖRDE",
+        "x": 470,
+        "y": 360,
+        "boyut": 60,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "dunya",
+        "x": 1400,
+        "y": 420,
+        "b": 1.1,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Giyim mağazaları, restoranlar,",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "dukkan",
+        "x": 380,
+        "y": 420,
+        "b": 1.0,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "GİYİM",
+        "x": 380,
+        "y": 638,
+        "boyut": 42,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "market",
+        "x": 800,
+        "y": 420,
+        "b": 1.0,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "RESTORAN",
+        "x": 800,
+        "y": 630,
+        "boyut": 42,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "telefon",
+        "x": 1220,
+        "y": 420,
+        "b": 1.0,
+        "bas": 1.4,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ELEKTRONİK",
+        "x": 1220,
+        "y": 640,
+        "boyut": 42,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "sepet",
+        "x": 1640,
+        "y": 420,
+        "b": 1.0,
+        "bas": 2.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ONLİNE",
+        "x": 1640,
+        "y": 592,
+        "boyut": 42,
+        "bas": 2.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Hatta bazen 9.999",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "9.999 TL",
+        "x": 520,
+        "y": 380,
+        "boyut": 100,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "10.000 TL",
+        "x": 1400,
+        "y": 380,
+        "boyut": 100,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         160,
+         170,
+         185
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "SADECE 1 LİRA FARK",
+        "x": 960,
+        "y": 640,
+        "boyut": 60,
+        "bas": 1.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Yani beynimiz her",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "beyin",
+        "x": 520,
+        "y": 420,
+        "b": 1.5,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "carpi",
+        "x": 1000,
+        "y": 420,
+        "b": 1.0,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "HESAP MAKİNESİ DEĞİL",
+        "x": 960,
+        "y": 692,
+        "boyut": 58,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "Kıtlık Etkisi ve FOMO",
+   "etiket": "KITLIK ETKISI VE FOMO",
+   "satirlar": [
+    "Bir alışveriş sitesine girdiniz ve karşınıza şöyle bir mesaj çıktı: SON 2 ÜRÜN! Ya da: BU FIRSAT SADECE BUGÜNE ÖZEL! Ne hissedersiniz? Muhtemelen o ürünü biraz daha hızlı satın alma isteği duyarsınız. Çünkü insan psikolojisinde oldukça güçlü bir mekanizma var: Scarcity Effect, yani Kıtlık Etkisi. Bir şeyin sınırlı olduğunu düşündüğümüzde ona daha fazla değer verme eğiliminde olabiliyoruz.",
+    "Bir ürünün tükenmek üzere olduğunu görmek, onu kaçırma ihtimalini aklımıza getiriyor. Burada bir başka kavram daha devreye giriyor: FOMO (Fear of Missing Out), yani Fırsatı Kaçırma Korkusu. İnsanlar yalnızca bir ürüne sahip olmak istemiyor. Bazen o ürünü alamadıkları için bir fırsatı kaçırdıklarını düşünüyorlar. Ancak burada önemli bir ayrıntı var: Her son ürün veya indirim geri sayımı gerçek değil.",
+    "Gerçek stok bilgisiyle desteklenmeyen yapay aciliyet mesajları da kullanılabiliyor. Bu yüzden bir ürünü gerçekten istediğimiz için mi alıyoruz, yoksa kaçırmaktan korktuğumuz için mi, bunu ayırt etmek gerekiyor."
+   ],
+   "plan": [
+    {
+     "an": "Bir alışveriş sitesine",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "6",
+        "x": 360,
+        "y": 330,
+        "boyut": 320,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "etiket",
+        "metin": "KITLIK ETKİSİ + FOMO",
+        "x": 1250,
+        "y": 330,
+        "b": 1.4,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "SON ÜRÜNLER, SINIRLI STOK",
+        "x": 960,
+        "y": 730,
+        "boyut": 44,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "SON 2 ÜRÜN",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "SON 2 ÜRÜN!",
+        "x": 560,
+        "y": 360,
+        "b": 1.6,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "etiket",
+        "metin": "BUGÜNE ÖZEL!",
+        "x": 1370,
+        "y": 360,
+        "b": 1.6,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 1.4,
+        "giris": "pop"
+       },
+       {
+        "n": "saat",
+        "x": 960,
+        "y": 640,
+        "b": 0.7,
+        "bas": 1.8,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Ne hissedersiniz? Muhtemelen",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 520,
+        "y": 430,
+        "b": 1.288,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "sepet",
+        "x": 1300,
+        "y": 420,
+        "b": 1.3,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 700,
+        "y": 430,
+        "x2": 1049,
+        "y2": 430,
+        "bas": 0.8,
+        "kalinlik": 18
+       },
+       {
+        "n": "yazi",
+        "metin": "HIZLI ALMA İSTEĞİ",
+        "x": 960,
+        "y": 730,
+        "boyut": 56,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Çünkü insan psikolojisinde",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "beyin",
+        "x": 520,
+        "y": 420,
+        "b": 1.5,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "SCARCITY EFFECT",
+        "x": 1300,
+        "y": 340,
+        "b": 1.3,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "KITLIK ETKİSİ",
+        "x": 1300,
+        "y": 520,
+        "boyut": 76,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Bir şeyin sınırlı",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kasa",
+        "x": 520,
+        "y": 420,
+        "b": 1.3,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "SINIRLI",
+        "x": 1300,
+        "y": 340,
+        "boyut": 84,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "= DAHA DEĞERLİ",
+        "x": 1300,
+        "y": 443,
+        "boyut": 64,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Bir ürünün tükenmek",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "bos_kasa",
+        "x": 520,
+        "y": 420,
+        "b": 1.4,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "sepet",
+        "x": 1000,
+        "y": 420,
+        "b": 1.0,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "unlem",
+        "x": 1450,
+        "y": 420,
+        "b": 1.0,
+        "bas": 1.6,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "KAÇIRMA İHTİMALİ",
+        "x": 960,
+        "y": 601,
+        "boyut": 58,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Burada bir başka",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "FOMO",
+        "x": 560,
+        "y": 330,
+        "b": 2.0,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "FEAR OF MISSING OUT",
+        "x": 1370,
+        "y": 280,
+        "boyut": 48,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "FIRSATI KAÇIRMA KORKUSU",
+        "x": 1370,
+        "y": 346,
+        "boyut": 48,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "İnsanlar yalnızca bir",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sepet",
+        "x": 520,
+        "y": 420,
+        "b": 1.2,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "SADECE ÜRÜN DEĞİL",
+        "x": 1300,
+        "y": 340,
+        "boyut": 54,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "FIRSAT KAÇIRMA HİSSİ",
+        "x": 1300,
+        "y": 421,
+        "boyut": 54,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Ancak burada önemli",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "uyari",
+        "x": 520,
+        "y": 420,
+        "b": 1.4,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "HER GERİ SAYIM",
+        "x": 1300,
+        "y": 340,
+        "boyut": 56,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "GERÇEK DEĞİL",
+        "x": 1300,
+        "y": 438,
+        "boyut": 76,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Gerçek stok bilgisiyle",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "bos_kasa",
+        "x": 520,
+        "y": 420,
+        "b": 1.3,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "YAPAY ACİLİYET",
+        "x": 1300,
+        "y": 380,
+        "boyut": 76,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Bu yüzden bir ürünü",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 520,
+        "y": 430,
+        "b": 1.3,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "yazi",
+        "metin": "İSTEDİĞİM İÇİN Mİ?",
+        "x": 1300,
+        "y": 330,
+        "boyut": 52,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "KAÇIRMAKTAN Mİ",
+        "x": 1300,
+        "y": 425,
+        "boyut": 52,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "KORKTUĞUM İÇİN?",
+        "x": 1300,
+        "y": 522,
+        "boyut": 52,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "Çapraz Satış ve Priming",
+   "etiket": "ÇAPRAZ SATIŞ VE PRIMING",
+   "satirlar": [
+    "Şimdi markete girdiniz ve makarna alacaksınız. Makarna reyonuna gittiniz. Ancak makarnanın hemen yakınında makarna sosları, peynirler ve diğer tamamlayıcı ürünler bulunuyor. Bir anda aklınıza şu geliyor: Makarna yapacaksam sos da almalıyım. Bu yaklaşımın pazarlamadaki adı Cross-Selling, yani Çapraz Satış. Amaç, müşterinin satın almak üzere olduğu ürünle ilişkili başka ürünleri de satın almasını sağlamak.",
+    "Bir kahve makinesi alırken kahve kapsülü, telefon alırken kılıf, makarna alırken sos… Bunlar tesadüfen bir araya gelmek zorunda değil. Bir de Priming, yani Ön Etkileme kavramı var. Bu kavram, karşılaştığımız bir uyaranın sonraki düşüncelerimizi ve algılarımızı etkileyebilmesini ifade ediyor.",
+    "Örneğin yemek tarifleri, ürün görselleri ve tamamlayıcı ürünlerin birlikte sunulması, zihnimizde o ürünleri beraber kullanma fikrini canlandırabiliyor. Böylece başlangıçta tek bir ürün almak için girdiğimiz marketten birkaç farklı ürünle çıkabiliyoruz."
+   ],
+   "plan": [
+    {
+     "an": "Şimdi markete girdiniz",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "7",
+        "x": 360,
+        "y": 330,
+        "boyut": 320,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "etiket",
+        "metin": "ÇAPRAZ SATIŞ",
+        "x": 1250,
+        "y": 330,
+        "b": 1.6,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "NEDEN SADECE BİR ÜRÜN ALMAYIZ?",
+        "x": 960,
+        "y": 730,
+        "boyut": 44,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Makarna reyonuna gittiniz.",
+     "hv": [
+      "pasta",
+      "supermarket",
+      "pasta aisle",
+      "supermarket shelves"
+     ],
+     "yedek": "genel",
+     "karart": 0.28,
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "MAKARNA",
+        "x": 470,
+        "y": 400,
+        "boyut": 84,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Ancak makarnanın hemen",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "MAKARNA",
+        "x": 380,
+        "y": 330,
+        "boyut": 60,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "SOS",
+        "x": 960,
+        "y": 330,
+        "boyut": 60,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "PEYNİR",
+        "x": 1540,
+        "y": 330,
+        "boyut": 60,
+        "bas": 1.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "sepet",
+        "x": 960,
+        "y": 560,
+        "b": 1.0,
+        "bas": 2.0,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Bir anda aklınıza",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 520,
+        "y": 430,
+        "b": 1.288,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "konusma",
+        "x": 1000,
+        "y": 330,
+        "b": 1.2,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "“SOS DA ALMALIYIM”",
+        "x": 1380,
+        "y": 520,
+        "boyut": 52,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Bu yaklaşımın pazarlamadaki",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "CROSS-SELLING",
+        "x": 960,
+        "y": 300,
+        "b": 1.4,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "ÇAPRAZ SATIŞ",
+        "x": 960,
+        "y": 500,
+        "boyut": 84,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Amaç, müşterinin satın",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sepet",
+        "x": 520,
+        "y": 420,
+        "b": 1.3,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 720,
+        "y": 420,
+        "x2": 1000,
+        "y2": 420,
+        "bas": 0.8,
+        "kalinlik": 18
+       },
+       {
+        "n": "sepet",
+        "x": 1250,
+        "y": 420,
+        "b": 1.3,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "İLİŞKİLİ ÜRÜNLER",
+        "x": 1250,
+        "y": 634,
+        "boyut": 44,
+        "bas": 1.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Bir kahve makinesi",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "KAHVE MAKİNESİ",
+        "x": 380,
+        "y": 330,
+        "boyut": 40,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "+ KAPSÜL",
+        "x": 380,
+        "y": 404,
+        "boyut": 52,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "TELEFON",
+        "x": 960,
+        "y": 330,
+        "boyut": 40,
+        "bas": 1.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "+ KILIF",
+        "x": 960,
+        "y": 394,
+        "boyut": 52,
+        "bas": 1.8,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "MAKARNA",
+        "x": 1540,
+        "y": 330,
+        "boyut": 40,
+        "bas": 2.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "+ SOS",
+        "x": 1540,
+        "y": 394,
+        "boyut": 52,
+        "bas": 2.9,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Bir de Priming",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "PRIMING",
+        "x": 960,
+        "y": 300,
+        "b": 1.5,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "ÖN ETKİLEME",
+        "x": 960,
+        "y": 502,
+        "boyut": 84,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Bu kavram, karşılaştığımız",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "ampul",
+        "x": 520,
+        "y": 420,
+        "b": 1.4,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 757,
+        "y": 420,
+        "x2": 1000,
+        "y2": 420,
+        "bas": 0.8,
+        "kalinlik": 18
+       },
+       {
+        "n": "beyin",
+        "x": 1250,
+        "y": 420,
+        "b": 1.4,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "İLK İZLENİM SONRAKİ DÜŞÜNCEYİ ETKİLER",
+        "x": 960,
+        "y": 730,
+        "boyut": 40,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Örneğin yemek tarifleri,",
+     "pano": [
+      {
+       "g": "arabaA"
+      },
+      {
+       "g": "arabaB",
+       "an": "tamamlayıcı ürünlerin birlikte"
+      }
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "belge",
+        "x": 270,
+        "y": 380,
+        "b": 1.2,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "TARİF",
+        "x": 270,
+        "y": 624,
+        "boyut": 48,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "sepet",
+        "x": 1650,
+        "y": 380,
+        "b": 1.0,
+        "bas": 1.4,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "BİRLİKTE KULLAN",
+        "x": 1650,
+        "y": 552,
+        "boyut": 40,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Böylece başlangıçta tek",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sepet",
+        "x": 520,
+        "y": 420,
+        "b": 1.0,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "1 ÜRÜN",
+        "x": 520,
+        "y": 596,
+        "boyut": 48,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "ok",
+        "x": 720,
+        "y": 420,
+        "x2": 944,
+        "y2": 420,
+        "bas": 0.9,
+        "kalinlik": 18
+       },
+       {
+        "n": "sepet",
+        "x": 1300,
+        "y": 420,
+        "b": 1.9,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "BİRKAÇ ÜRÜN",
+        "x": 1300,
+        "y": 721,
+        "boyut": 54,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "bolum": "Final",
+   "etiket": "FINAL",
+   "satirlar": [
+    "Peki bütün bunlar ne anlama geliyor? Aslında marketler bize yalnızca ürün satmıyor. Ürünleri nasıl göreceğimizi, fiyatları nasıl değerlendireceğimizi ve hangi seçeneklere yöneleceğimizi etkileyen bir alışveriş ortamı oluşturuyor. Elbette her marketin her uygulaması bir tuzak değil. Bu yöntemlerin bir kısmı müşteriye kolaylık sağlamak için de kullanılıyor.",
+    "Ancak tüketici olarak bilmemiz gereken önemli bir gerçek var: Bir ürünü satın almaya karar vermemiz, her zaman o ürüne gerçekten ihtiyacımız olduğu anlamına gelmiyor. Bazen bir indirim etiketi, bazen göz hizasındaki bir raf, bazen de son iki ürün uyarısı kararımızı etkileyebiliyor.",
+    "Bir dahaki sefere markete girdiğinizde kendinize küçük bir soru sorun: Ben bu ürünü gerçekten istediğim için mi alıyorum, yoksa onu satın almamı kolaylaştıran bir şeyle mi karşılaştım? Çünkü bazen alışveriş sepetimizdeki en pahalı şey, satın aldığımız ürün değil, farkında olmadan verdiğimiz kararlardır."
+   ],
+   "plan": [
+    {
+     "an": "Peki bütün bunlar ne",
+     "pano": [
+      {
+       "g": "arabaA"
+      },
+      {
+       "g": "arabaB",
+       "an": "Aslında marketler bize"
+      },
+      {
+       "g": "arabaC",
+       "an": "Ürünleri nasıl göreceğimizi"
+      }
+     ],
+     "cizim": {
+      "ogeler": [],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Elbette her marketin",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "market",
+        "x": 520,
+        "y": 420,
+        "b": 1.4,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "tik",
+        "x": 1300,
+        "y": 420,
+        "b": 1.0,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "HER UYGULAMA TUZAK DEĞİL",
+        "x": 960,
+        "y": 730,
+        "boyut": 52,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Ancak tüketici olarak",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 520,
+        "y": 430,
+        "b": 1.3,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "beyin",
+        "x": 1300,
+        "y": 420,
+        "b": 1.4,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 700,
+        "y": 430,
+        "x2": 1080,
+        "y2": 430,
+        "bas": 0.7,
+        "kalinlik": 18
+       },
+       {
+        "n": "yazi",
+        "metin": "BİLMEK = FARK ETMEK",
+        "x": 960,
+        "y": 730,
+        "boyut": 56,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Bazen bir indirim",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "x": 380,
+        "y": 420,
+        "b": 1.1,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "%30"
+       },
+       {
+        "n": "yazi",
+        "metin": "İNDİRİM ETİKETİ",
+        "x": 380,
+        "y": 548,
+        "boyut": 36,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "market",
+        "x": 960,
+        "y": 420,
+        "b": 1.1,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "GÖZ HİZASI",
+        "x": 960,
+        "y": 652,
+        "boyut": 36,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "unlem",
+        "x": 1540,
+        "y": 420,
+        "b": 1.1,
+        "bas": 2.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "SON 2 ÜRÜN",
+        "x": 1540,
+        "y": 591,
+        "boyut": 36,
+        "bas": 2.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Bir dahaki sefere markete",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sepet",
+        "x": 480,
+        "y": 420,
+        "b": 1.3,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "soru",
+        "x": 1000,
+        "y": 400,
+        "b": 1.5,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "KÜÇÜK BİR SORU",
+        "x": 960,
+        "y": 665,
+        "boyut": 60,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Ben bu ürünü gerçekten",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "İSTEDİĞİM İÇİN Mİ?",
+        "x": 560,
+        "y": 330,
+        "boyut": 60,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "KOLAYLAŞTIRAN BİR ŞEY Mİ?",
+        "x": 1360,
+        "y": 330,
+        "boyut": 50,
+        "bas": 1.8,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "soru",
+        "x": 960,
+        "y": 560,
+        "b": 1.0,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "an": "Çünkü bazen alışveriş",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sepet",
+        "x": 520,
+        "y": 420,
+        "b": 1.4,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "EN PAHALI ŞEY",
+        "x": 1300,
+        "y": 340,
+        "boyut": 60,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "FARKINDA OLMADAN",
+        "x": 1300,
+        "y": 434,
+        "boyut": 56,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "VERDİĞİN KARARLAR",
+        "x": 1300,
+        "y": 519,
+        "boyut": 56,
+        "bas": 1.8,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ],
+      "kamera": [
+       1.0,
+       1.0
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "yorum": "Bu 7 taktikten hangisine en çok yakalanıyorsun? Ya da markette fark ettiğin başka bir numara var mı? Yorumlara yaz.",
+ "kapak": "kapak_aday/uzun_market_kapak.jpg"
+}

@@ -334,6 +334,21 @@ def zaman_cizelgesi(plan, kelimeler, sahne_baslari, ses_bitis, toplam):
                         uyarilar.append(f"sahne {si + 1}: grafik alt ifadesi bulunamadi: {ifade}")
                         a = gb + 1.0
                     g["alt_zamanlar"].append(a - 0.1)
+            if sh.get("pano") or sh.get("not"):
+                sh = dict(sh)
+                for anah in ("pano", "not"):
+                    yeni_liste = []
+                    for it in sh.get(anah) or []:
+                        it = dict(it)
+                        if it.get("an"):
+                            a = an_bul(kelimeler, it["an"], max(ilk_kelime, bas - 1))
+                            if a is None:
+                                uyarilar.append(f"sahne {si + 1}: pano ifadesi bulunamadi: {it['an']}")
+                            else:
+                                it["t"] = max(0.3, a - 0.1 - bas)
+                        yeni_liste.append(it)
+                    if yeni_liste:
+                        sh[anah] = yeni_liste
             cizelge.append({"bas": bas, "bit": bit, "spec": sh, "sahne": si, "graf": g})
     return cizelge, uyarilar
 
@@ -708,6 +723,9 @@ def planla_gorseller(plan, cizelge, sahte, hv_kayit):
             else:
                 mesaj(f"   klip bulunamadi {sh['hv']}, yedek gorsel kullaniliyor")
         ad = sh.get("g") or sh.get("yedek")
+        if sh.get("pano") or sh.get("tam") or (plan.get("pano_arka") and sh.get("cizim") and not (sh.get("g") or sh.get("hv"))):
+            c["foto"] = None
+            continue
         if sh.get("cizim") and not (sh.get("g") or sh.get("hv")):
             c["foto"] = None
             continue
@@ -849,6 +867,20 @@ def render(plan, kelimeler, cizelge, ses, toplam, sahne_baslari, cikis_mp4, bas_
         p = E.sinir((t - c["bas"]) / max(0.5, c["bit"] + CROSS - c["bas"]))
         sh = c["spec"]
         cz = sh.get("cizim")
+        if sh.get("pano") or sh.get("tam") or (plan.get("pano_arka") and cz and not c["klip"] and not c["foto"]):
+            import uzun_pano as _PN
+            tl = max(0.0, t - c["bas"])
+            if sh.get("tam"):
+                fr = _PN.tam_kare(sh["tam"], p, plan)
+            else:
+                fr = _PN.pano_kare(sh, tl, p, plan)
+            if cz:
+                import cizim_lib as _CL
+                lay = _CL.cizim_katman_yatay(cz, tl, c["bit"] + CROSS - c["bas"])
+                fr = fr.convert("RGBA")
+                fr.alpha_composite(lay)
+                fr = fr.convert("RGB")
+            return fr
         if c["klip"]:
             if i not in okuyucular:
                 okuyucular[i] = KlipOkuyucu(c["klip"], c["bit"] - c["bas"] + CROSS + 1)
