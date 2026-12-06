@@ -260,9 +260,15 @@ def pano_kare(sh, t, p, plan, arka=None):
     zemin = (arka or pano_arka()).convert("RGBA")
     pano = sh.get("pano") or []
     orta = bool((sh.get("cizim") or {}).get("ogeler")) and len(pano) <= 2
-    zam = [float(g.get("t", 0.35 + 0.9 * i)) for i, g in enumerate(pano)]
+    zam = []
+    for i, g in enumerate(pano):
+        z = float(g.get("t", 0.35 + 0.9 * i))
+        if zam:
+            z = max(z, zam[-1] + 0.4)      # gorseller her zaman sirayla gelir
+        zam.append(z)
     GEC = 0.7
     n_simdi = sum(1 for z in zam if t >= z)
+    n_simdi = min(n_simdi, len(pano))
     for i, g in enumerate(pano):
         if t < zam[i]:
             continue
