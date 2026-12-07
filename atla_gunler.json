@@ -1,9 +1,10 @@
 {
-  "aciklama": "Bu tarihlerde robot video uretmez/yuklemez. 15 Kasim: Pazar, ilk uzun video gunu; Shorts atilmiyor (Mustafa karari 2026-11-12, uzun videonun ilk saatleri temiz kalsin). 24 Kasim: Sali, dolar uzun videosu 18:00 (Mustafa karari 2026-11-23); Shorts hazirlanmaz/yuklenmez. 29 Kasim: Pazar, fon skandali uzun videosu 18:00; Shorts hazirlanmaz/yuklenmez (Mustafa onayi 2026-11-27, uzun video gunu kurali). 1 Aralik: Sali, 7 para kurali uzun videosu 18:00 (13:07 onizleme, 18:00 direkt yayin); Shorts hazirlanmaz/yuklenmez.",
-  "gunler": [
-    "2026-11-15",
-    "2026-11-24",
-    "2026-11-29",
-    "2026-12-01"
-  ]
+ "aciklama": "Bu tarihlerde robot video uretmez/yuklemez. 15 Kasim: Pazar, ilk uzun video gunu; Shorts atilmiyor (Mustafa karari 2026-11-12, uzun videonun ilk saatleri temiz kalsin). 24 Kasim: Sali, dolar uzun videosu 18:00 (Mustafa karari 2026-11-23); Shorts hazirlanmaz/yuklenmez. 29 Kasim: Pazar, fon skandali uzun videosu 18:00; Shorts hazirlanmaz/yuklenmez (Mustafa onayi 2026-11-27, uzun video gunu kurali). 1 Aralik: Sali, 7 para kurali uzun videosu 18:00 (13:07 onizleme, 18:00 direkt yayin); Shorts hazirlanmaz/yuklenmez. 7 Aralik: Pazartesi, market uzun videosu 18:00 (Mustafa karari 2026-12-06); Shorts hazirlanmaz/yuklenmez.",
+ "gunler": [
+  "2026-11-15",
+  "2026-11-24",
+  "2026-11-29",
+  "2026-12-01",
+  "2026-12-07"
+ ]
 }
