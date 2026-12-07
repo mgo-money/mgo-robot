@@ -1,7 +1,7 @@
 {
  "id": "market",
  "gun": "2026-12-07",
- "durum": "bekliyor",
+ "durum": "yuklendi",
  "onizleme": true,
  "plan": "uzun_market.json"
 }
