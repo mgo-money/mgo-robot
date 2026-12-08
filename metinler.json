@@ -15220,5 +15220,564 @@
         ]
       }
     ]
+  },
+  {
+    "id": "sosyalyalan",
+    "kanal": "finans",
+    "format": "v2",
+    "muzik": "merak",
+    "yapildi": false,
+    "uyari_kabul": true,
+    "baslik": "Sosyal Medya Yalanları: Zengin Olmak İçin Sana Hayal Satıyorlar | Para Dersi #23 #shorts",
+    "aciklama": "Sosyal medyada duyduğun \"e-ticaret yap milyonlar kazan\", \"YouTube kanalı aç hemen para kazan\" ve \"altın, dolar, hisse al zengin ol\" vaatlerinin görünmeyen tarafı. YouTube Ortaklık Programı şartları: 1.000 abone ve 4.000 izlenme saati ya da 10 milyon Shorts izlenmesi; 1 Şubat 2027'den itibaren yeni kanallar için 8.000 saat ya da 20 milyon Shorts izlenmesi. Videodaki bazı görseller temsilidir. Genel bilgidir; yatırım tavsiyesi değildir.",
+    "etiketler": [
+      "sosyal medya yalanları",
+      "zengin olmak",
+      "e-ticaret",
+      "youtube para kazanma",
+      "altın dolar hisse",
+      "finansal okuryazarlık",
+      "para dersi",
+      "kolay para"
+    ],
+    "kaynaklar": [
+      "YouTube Yardım: YouTube Ortaklık Programı genel bakış ve uygunluk (1.000 abone + 4.000 saat ya da 10 milyon Shorts izlenmesi); YouTube Blog / vidIQ: 1 Şubat 2027'den itibaren yeni kanallar için 8.000 saat ya da 20 milyon Shorts izlenmesi."
+    ],
+    "kapak": {
+      "satirlar": [
+        "SOSYAL MEDYA",
+        "YALANLARI"
+      ],
+      "foto": "ozel/yalanlar_kapak.jpg",
+      "karisim": 0.0,
+      "yazi_merkez": 1440,
+      "karartma": 110
+    },
+    "seri": "PARA DERSİ #23",
+    "sahneler": [
+      {
+        "konusma": "Zengin olmak istiyorsan bu videoyu mutlaka izlemelisin.",
+        "ara": [
+          "money rain",
+          "gold bars",
+          "luxury car"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "ZENGİN OLMAK",
+              "İSTİYORSAN İZLE"
+            ],
+            "ofs": 0.2
+          }
+        ]
+      },
+      {
+        "konusma": "Zengin olmak denince hemen herkesin bakış açısı değişti, değil mi? Gözler parladı. Ama zengin olmanın temel şartları var ve sosyal medyada gördüklerinin çoğu bunları sana anlatmıyor. Çünkü onlar, çıkarları doğrultusunda sana hayal satıyor.",
+        "ara": [
+          "scrolling smartphone screen",
+          "social media app",
+          "man laptop desk"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "telefon",
+              "x": 540,
+              "y": 380,
+              "b": 1.1,
+              "bas": 0.4,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "HAYAL SATIYORLAR",
+              "x": 540,
+              "y": 885,
+              "boyut": 52,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 5.5,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "scrolling smartphone screen",
+          "social media app",
+          "man laptop desk"
+        ]
+      },
+      {
+        "konusma": "O yüzden zengin olmak için değil, doğruyu bilmek için bu videoyu izle. Söyleyeceklerime dikkat et.",
+        "ara": [
+          "businessman thinking",
+          "office window city",
+          "focus man desk"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "DOĞRUYU BİLMEK",
+              "İÇİN İZLE"
+            ],
+            "ofs": 0.2
+          }
+        ]
+      },
+      {
+        "konusma": "Birinci yalan: E-ticaret yap, milyonlar kazan. Bunu söyleyen sana ürün bulmayı, stoku, reklam bütçesini, iadeleri ve müşteri sorunlarını anlatmaz.",
+        "ara": [
+          "warehouse boxes",
+          "package delivery",
+          "online shopping laptop"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "1. YALAN",
+              "x": 540,
+              "y": 885,
+              "boyut": 56,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.3,
+              "giris": "fade"
+            },
+            {
+              "n": "sepet",
+              "x": 300,
+              "y": 420,
+              "b": 1.0,
+              "bas": 1.0,
+              "giris": "pop"
+            },
+            {
+              "n": "etiket",
+              "x": 780,
+              "y": 420,
+              "b": 0.9,
+              "bas": 3.5,
+              "giris": "pop",
+              "metin": "MİLYONLAR"
+            },
+            {
+              "n": "carpi",
+              "x": 780,
+              "y": 420,
+              "b": 0.9,
+              "bas": 6.5,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "E-TİCARET YAP, MİLYONLAR KAZAN",
+              "x": 540,
+              "y": 960,
+              "boyut": 36,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 1.0,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "warehouse boxes",
+          "package delivery",
+          "online shopping laptop"
+        ]
+      },
+      {
+        "konusma": "Çoğu insan reklama para harcar, geri kazanamadan bırakır. Gösterilen ciro da kâr demek değildir.",
+        "ara": [
+          "advertising marketing",
+          "calculator money",
+          "business stress"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "para_yigini",
+              "x": 300,
+              "y": 420,
+              "b": 1.0,
+              "bas": 0.4,
+              "giris": "pop"
+            },
+            {
+              "n": "ok",
+              "x": 470,
+              "y": 420,
+              "b": 0.8,
+              "bas": 1.6,
+              "giris": "pop",
+              "x2": 610,
+              "y2": 420
+            },
+            {
+              "n": "bos_kasa",
+              "x": 780,
+              "y": 420,
+              "b": 1.0,
+              "bas": 2.4,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "CİRO, KÂR DEĞİLDİR",
+              "x": 540,
+              "y": 885,
+              "boyut": 54,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 4.2,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "advertising marketing",
+          "calculator money",
+          "business stress"
+        ]
+      },
+      {
+        "konusma": "İkinci yalan: YouTube kanalı aç, hemen para kazan. Gerçek şu: 1.000 abone ve 4.000 izlenme saati, ya da 1.000 abone ve son 90 günde 10 milyon Shorts izlenmesi gerekiyor.",
+        "ara": [
+          "video camera filming",
+          "video editing",
+          "filming studio"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "2. YALAN",
+              "x": 540,
+              "y": 780,
+              "boyut": 56,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.3,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "1.000 ABONE",
+              "x": 540,
+              "y": 860,
+              "boyut": 52,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 3.5,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "4.000 İZLENME SAATİ",
+              "x": 540,
+              "y": 925,
+              "boyut": 46,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 5.5,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "YA DA 10 MİLYON SHORTS",
+              "x": 540,
+              "y": 990,
+              "boyut": 46,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 8.5,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "video camera filming",
+          "video editing",
+          "filming studio"
+        ]
+      },
+      {
+        "konusma": "Üstelik 2027 Şubat'tan itibaren yeni kanallar için bu eşik iki katına çıkıyor. Hemen para yok, aylar var.",
+        "ara": [
+          "calendar pages",
+          "clock time lapse",
+          "hourglass"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "saat",
+              "x": 540,
+              "y": 380,
+              "b": 1.1,
+              "bas": 0.4,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "ŞUBAT 2027: EŞİK 2 KATI",
+              "x": 540,
+              "y": 885,
+              "boyut": 46,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 1.2,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "HEMEN PARA YOK, AYLAR VAR",
+              "x": 540,
+              "y": 960,
+              "boyut": 42,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 3.4,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "calendar pages",
+          "clock time lapse",
+          "hourglass"
+        ]
+      },
+      {
+        "konusma": "Üçüncü yalan: Altın al, dolar al, hisse al, zengin ol. Fiyatlar düşebilir. Bunların hiçbiri tek başına seni zengin etmez.",
+        "ara": [
+          "gold bars",
+          "dollar bills",
+          "stock market chart"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "3. YALAN",
+              "x": 540,
+              "y": 780,
+              "boyut": 56,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.3,
+              "giris": "fade"
+            },
+            {
+              "n": "altin",
+              "x": 240,
+              "y": 420,
+              "b": 0.9,
+              "bas": 1.0,
+              "giris": "pop"
+            },
+            {
+              "n": "banknot",
+              "x": 540,
+              "y": 420,
+              "b": 0.9,
+              "bas": 2.0,
+              "giris": "pop"
+            },
+            {
+              "n": "grafik_asagi",
+              "x": 840,
+              "y": 420,
+              "b": 0.9,
+              "bas": 3.2,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "TEK BAŞINA YETMEZ",
+              "x": 540,
+              "y": 925,
+              "boyut": 50,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 6.0,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "gold bars",
+          "dollar bills",
+          "stock market chart"
+        ]
+      },
+      {
+        "konusma": "Önce acil durum paran olmalı, sonra bu varlıkların neden hareket ettiğini bilmelisin. Riski anlamadan girilen yer yatırım değil, kumardır.",
+        "ara": [
+          "stock market falling",
+          "trader screen",
+          "casino chips"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "kasa",
+              "x": 300,
+              "y": 420,
+              "b": 1.0,
+              "bas": 0.4,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "ÖNCE ACİL DURUM PARASI",
+              "x": 540,
+              "y": 885,
+              "boyut": 44,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.8,
+              "giris": "fade"
+            },
+            {
+              "n": "uyari",
+              "x": 780,
+              "y": 420,
+              "b": 1.0,
+              "bas": 6.0,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "RİSKİ BİLMEDEN GİRİŞ: KUMAR",
+              "x": 540,
+              "y": 960,
+              "boyut": 40,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 6.5,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "stock market falling",
+          "trader screen",
+          "casino chips"
+        ]
+      },
+      {
+        "konusma": "Zengin olmanın kısa yolu yok. Kısa yolu satan, o yolun müşterisi değil, satıcısıdır.",
+        "ara": [
+          "long road",
+          "highway aerial",
+          "walking path nature"
+        ],
+        "fx": [
+          {
+            "tip": "yazi",
+            "satirlar": [
+              "KISA YOLU SATAN",
+              "SATICIDIR"
+            ],
+            "ofs": 0.2
+          }
+        ]
+      },
+      {
+        "konusma": "Doğru bilgiler edinmek, finansal geleceğine bir ışık tutmak ve farklı bakış açıları öğrenmek istiyorsan, sen de bize katıl.",
+        "ara": [
+          "sunrise city",
+          "light bulb",
+          "skyscraper sunrise"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "ampul",
+              "x": 540,
+              "y": 380,
+              "b": 1.1,
+              "bas": 0.5,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "SEN DE BİZE KATIL",
+              "x": 540,
+              "y": 885,
+              "boyut": 56,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 2.5,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        },
+        "zemin_ara": [
+          "sunrise city",
+          "light bulb",
+          "skyscraper sunrise"
+        ]
+      }
+    ]
   }
 ]
