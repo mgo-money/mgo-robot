@@ -529,6 +529,14 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
                     break
             if kp:
                 pass
+            elif s["cizim"].get("zemin") == "pano":         # cizim, koyu keceli pano zemininin ustunde (kisa_pano.py)
+                try:
+                    import kisa_pano
+                    kp = kisa_pano.tahta_klip(sure + 0.5, os.path.join(gecici, f"foto_tahta_{i}.mp4"), R.ffmpeg_yolu())
+                    if kp:
+                        s["cizim"]["acik"] = True
+                except Exception as ex:
+                    R.mesaj(f"   UYARI: pano zemini yapilamadi: {str(ex)[:120]}")
             elif s["cizim"].get("zemin", metin.get("zemin", "para")) != "duz" and s["cizim"].get("sablon") != "hucum":
                 kp = serbest_video(R, s["cizim"].get("zemin_ara") or s.get("zemin_ara") or metin.get("zemin_ara") or ["money", "cash", "banknotes", "coins"], bu_videoda)   # konuya gore secilir
             if kp:

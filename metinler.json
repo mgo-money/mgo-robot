@@ -15785,7 +15785,7 @@
     "kanal": "finans",
     "format": "v2",
     "muzik": "merak",
-    "yapildi": true,
+    "yapildi": false,
     "uyari_kabul": true,
     "baslik": "Borç Parayla Başlayan Bisküvi İmparatorluğu: Murat Ülker | Para Hikâyesi #18 #shorts",
     "aciklama": "Sirkeci'de borç parayla kurulan küçük bir bisküvi atölyesinden Godiva, United Biscuits ve pladis'e uzanan Ülker hikâyesi; Murat Ülker'in Fenerbahçe ile bağı ve sponsorluk rakamları. Fenerbahçe'ye verilen 500 milyon dolar Murat Ülker'in kendi anlatımıdır. Kapak görseli yapay zekâ ile üretilmiştir, temsilidir; videodaki bazı görseller temsilidir. Genel bilgidir; yatırım tavsiyesi değildir.",
@@ -15897,8 +15897,8 @@
               "giris": "fade"
             }
           ],
-          "zemin": "duz",
-          "acik": false
+          "zemin": "pano",
+          "acik": true
         }
       },
       {
@@ -15906,7 +15906,7 @@
         "pano": [
           {
             "dosya": "ozel/ulker_fabrika_eski.jpg",
-            "bas": 0.4
+            "bas": 0.12
           },
           {
             "dosya": "ozel/ulker_fabrika_yeni.jpg",
@@ -15919,7 +15919,7 @@
         "pano": [
           {
             "dosya": "ozel/ulker_murat_kucuk.jpg",
-            "bas": 0.8
+            "bas": 0.12
           }
         ]
       },
@@ -15978,8 +15978,8 @@
               "giris": "fade"
             }
           ],
-          "zemin": "duz",
-          "acik": false
+          "zemin": "pano",
+          "acik": true
         }
       },
       {
@@ -16026,7 +16026,7 @@
         "pano": [
           {
             "dosya": "ozel/ulker_murat_godiva.jpg",
-            "bas": 0.3
+            "bas": 0.12
           },
           {
             "dosya": "ozel/ulker_godiva_etkinlik.jpg",
@@ -16075,8 +16075,8 @@
               "giris": "fade"
             }
           ],
-          "zemin": "duz",
-          "acik": false
+          "zemin": "pano",
+          "acik": true
         }
       },
       {
@@ -16084,7 +16084,7 @@
         "pano": [
           {
             "dosya": "ozel/ulker_mcvities.jpg",
-            "bas": 1.2
+            "bas": 0.12
           }
         ]
       },
@@ -16129,8 +16129,8 @@
               "giris": "fade"
             }
           ],
-          "zemin": "duz",
-          "acik": false
+          "zemin": "pano",
+          "acik": true
         }
       },
       {
@@ -16138,7 +16138,7 @@
         "pano": [
           {
             "dosya": "ozel/ulker_murat_fener.jpg",
-            "bas": 0.3
+            "bas": 0.12
           },
           {
             "dosya": "ozel/ulker_basket_ulker.jpg",
@@ -16151,7 +16151,7 @@
         "pano": [
           {
             "dosya": "ozel/ulker_arena.jpg",
-            "bas": 0.4
+            "bas": 0.12
           }
         ]
       },
@@ -16197,8 +16197,8 @@
               "giris": "fade"
             }
           ],
-          "zemin": "duz",
-          "acik": false
+          "zemin": "pano",
+          "acik": true
         }
       },
       {
@@ -16242,8 +16242,8 @@
               "giris": "fade"
             }
           ],
-          "zemin": "duz",
-          "acik": false
+          "zemin": "pano",
+          "acik": true
         }
       },
       {
@@ -16287,8 +16287,8 @@
               "giris": "fade"
             }
           ],
-          "zemin": "duz",
-          "acik": false
+          "zemin": "pano",
+          "acik": true
         }
       },
       {
@@ -16296,7 +16296,7 @@
         "pano": [
           {
             "dosya": "ozel/ulker_pladis.jpg",
-            "bas": 0.4
+            "bas": 0.12
           }
         ]
       },
@@ -16349,8 +16349,8 @@
               "giris": "fade"
             }
           ],
-          "zemin": "duz",
-          "acik": false
+          "zemin": "pano",
+          "acik": true
         }
       },
       {
@@ -16398,8 +16398,8 @@
               "giris": "fade"
             }
           ],
-          "zemin": "duz",
-          "acik": false
+          "zemin": "pano",
+          "acik": true
         }
       },
       {
@@ -16407,7 +16407,7 @@
         "pano": [
           {
             "dosya": "ozel/ulker_murat_yakin.jpg",
-            "bas": 0.5
+            "bas": 0.12
           }
         ]
       }

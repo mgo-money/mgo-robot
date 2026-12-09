@@ -19,9 +19,9 @@ def _tahta():
     rng = np.random.default_rng(11)
     yy, xx = np.mgrid[0:Y, 0:G]
     d = np.sqrt(((xx - G / 2) / (G / 2)) ** 2 + ((yy - Y / 2) / (Y / 2)) ** 2)
-    v = 1 - 0.38 * np.clip(d, 0, 1.4)
+    v = 1 - 0.28 * np.clip(d, 0, 1.4)
     taban = np.zeros((Y, G, 3), np.float32)
-    taban[...] = (26, 38, 62)
+    taban[...] = (52, 72, 112)
     n = Image.fromarray(np.clip(128 + rng.normal(0, 46, (Y // 3, G // 3)), 0, 255).astype(np.uint8)).resize((G, Y), Image.BILINEAR)
     n = np.asarray(n, np.float32)[..., None] - 128
     ince = rng.normal(0, 4, (Y, G, 1)).astype(np.float32)
@@ -60,7 +60,7 @@ def _sigdir(en, boy, hucre_w, hucre_h):
 def _duzen(n, oran):
     """n gorselin kutulari: [(cx, cy, hucre_w, hucre_h, aci)]. Gorsellerin en/boy oranina gore en buyuk gorunen duzen secilir."""
     import itertools
-    x0, y0, x1, y1 = 40, 345, 1040, 1365
+    x0, y0, x1, y1 = 20, 330, 1060, 1380
     W, H, B = x1 - x0, y1 - y0, 28
     adaylar = []
     if n == 1:
@@ -175,3 +175,12 @@ if __name__ == "__main__":      # yerel deneme: python kisa_pano.py
               {"dosya": d + "ulker_fabrika_yeni.jpg", "bas": 4.5}]
     pano_klip(ogeler, 7.0, "/tmp/pano_test.mp4")
     print("ok")
+
+
+def tahta_klip(sure, cikis, ffmpeg="ffmpeg"):
+    """Gorselsiz pano (cizim sahneleri icin ayni koyu kece zemin)."""
+    png = cikis + ".png"
+    _tahta().convert("RGB").save(png)
+    r = subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-loop", "1", "-framerate", str(FPS), "-i", png, "-t", f"{sure:.2f}",
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", cikis])
+    return cikis if r.returncode == 0 and os.path.exists(cikis) else None
