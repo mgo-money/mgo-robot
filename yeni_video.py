@@ -509,6 +509,17 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
     seffaf_sahneler = set()
     for i, s in enumerate(sahneler):
         sure = sureler[i]
+        if s.get("pano"):                               # pano sahnesi: koyu keceli panoda iğneli buyuk gorseller (kisa_pano.py)
+            kp = None
+            try:
+                import kisa_pano
+                _og = [{"dosya": os.path.join(KLASOR, o["dosya"]), "bas": float(o.get("bas", 0.3))} for o in s["pano"]]
+                kp = kisa_pano.pano_klip(_og, sure + 0.5, os.path.join(gecici, f"foto_pano_{i}.mp4"), R.ffmpeg_yolu())
+            except Exception as ex:
+                R.mesaj(f"   UYARI: pano yapilamadi: {str(ex)[:120]}")
+            parca_yollari.append(kp)
+            parca_sureleri.append(sure)
+            continue
         if CL and s.get("cizim"):                      # cizim sahnesi: arkada hareketli para klibi (zemin="duz" ise koyu zemin)
             kp = None
             for _o in (s.get("ozel") or []):               # cizimin arkasinda kullanicinin kendi gorseli (hareketli)
