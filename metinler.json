@@ -16418,7 +16418,7 @@
     "kanal": "finans",
     "format": "v2",
     "muzik": "merak",
-    "yapildi": true,
+    "yapildi": false,
     "uyari_kabul": true,
     "baslik": "Rahmi Koç'a Sordular: Bugün Sıfırdan Şirket Kursan Ne Yapardın? #shorts",
     "aciklama": "Rahmi Koç'a \"bugün sıfırdan bir şirket kuracak olsanız hangi sektöre girersiniz?\" diye soruluyor. Cevabı: yapay zekâ. Videonun ilk bölümü, Selamlique İstanbul kanalındaki \"1 Fincan Kahve, 40 Soru\" programından kısa bir alıntıdır; hakları sahibine aittir ve kanalımızın bu yapımla bağlantısı yoktur. Sonraki bölümdeki yorumlar bize aittir. Genel bilgidir; yatırım tavsiyesi değildir.",
@@ -16582,150 +16582,37 @@
       },
       {
         "konusma": "Çünkü yapay zekâ, insan gibi yazan, çizen, konuşan ve saniyeler içinde analiz yapan bir teknoloji.",
-        "cizim": {
-          "ogeler": [
-            {
-              "n": "beyin",
-              "x": 540,
-              "y": 330,
-              "b": 1.1,
-              "bas": 0.2,
-              "giris": "pop",
-              "dongu": "pulse"
-            },
-            {
-              "n": "belge",
-              "x": 180,
-              "y": 470,
-              "b": 0.7,
-              "bas": 1.2,
-              "giris": "pop"
-            },
-            {
-              "n": "konusma",
-              "x": 900,
-              "y": 470,
-              "b": 0.7,
-              "bas": 2.6,
-              "giris": "pop"
-            },
-            {
-              "n": "saat",
-              "x": 540,
-              "y": 610,
-              "b": 0.6,
-              "bas": 4.4,
-              "giris": "pop"
-            },
-            {
-              "n": "yazi",
-              "metin": "YAZAR · ÇİZER · KONUŞUR",
-              "x": 540,
-              "y": 780,
-              "boyut": 52,
-              "renk": [
-                255,
-                255,
-                255
-              ],
-              "bas": 1.2,
-              "giris": "fade"
-            },
-            {
-              "n": "yazi",
-              "metin": "SANİYELERDE ANALİZ",
-              "x": 540,
-              "y": 885,
-              "boyut": 58,
-              "renk": [
-                227,
-                179,
-                65
-              ],
-              "bas": 4.3,
-              "giris": "fade"
-            }
-          ],
-          "zemin": "pano",
-          "acik": true
-        }
+        "pano": [
+          {
+            "dosya": "ozel/rahmi_chatgpt.jpg",
+            "bas": 0.12
+          },
+          {
+            "dosya": "ozel/rahmi_claude.jpg",
+            "bas": 2.0
+          },
+          {
+            "dosya": "ozel/rahmi_gemini.jpg",
+            "bas": 4.0
+          }
+        ]
       },
       {
         "konusma": "Yazıda, tasarımda, sağlıkta, eğitimde, hemen her alanda kullanılıyor ve her yıl daha çok yere giriyor.",
-        "cizim": {
-          "ogeler": [
-            {
-              "n": "dunya",
-              "x": 540,
-              "y": 430,
-              "b": 1.1,
-              "bas": 0.1,
-              "giris": "pop"
-            },
-            {
-              "n": "belge",
-              "x": 170,
-              "y": 330,
-              "b": 0.6,
-              "bas": 0.5,
-              "giris": "pop"
-            },
-            {
-              "n": "elmas",
-              "x": 910,
-              "y": 330,
-              "b": 0.6,
-              "bas": 1.8,
-              "giris": "pop"
-            },
-            {
-              "n": "kalp",
-              "x": 170,
-              "y": 570,
-              "b": 0.6,
-              "bas": 3.0,
-              "giris": "pop"
-            },
-            {
-              "n": "ampul",
-              "x": 910,
-              "y": 570,
-              "b": 0.6,
-              "bas": 4.0,
-              "giris": "pop"
-            },
-            {
-              "n": "yazi",
-              "metin": "YAZI · TASARIM · SAĞLIK · EĞİTİM",
-              "x": 540,
-              "y": 780,
-              "boyut": 44,
-              "renk": [
-                255,
-                255,
-                255
-              ],
-              "bas": 0.5,
-              "giris": "fade"
-            },
-            {
-              "n": "yazi",
-              "metin": "HER YIL DAHA ÇOK YERDE",
-              "x": 540,
-              "y": 885,
-              "boyut": 58,
-              "renk": [
-                227,
-                179,
-                65
-              ],
-              "bas": 5.0,
-              "giris": "fade"
-            }
-          ],
-          "zemin": "pano",
-          "acik": true
-        }
+        "pano": [
+          {
+            "dosya": "ozel/rahmi_is_adami.jpg",
+            "bas": 0.12
+          },
+          {
+            "dosya": "ozel/rahmi_doktor.jpg",
+            "bas": 1.6
+          },
+          {
+            "dosya": "ozel/rahmi_robot_tahta.jpg",
+            "bas": 2.9
+          }
+        ]
       },
       {
         "konusma": "Bu yüzden gelecekte en önemli gelir kapılarından biri olacağı düşünülüyor.",
@@ -16790,61 +16677,12 @@
       },
       {
         "konusma": "Moda gibi gelip geçmez, çünkü iş yapma şeklini değiştiriyor.",
-        "cizim": {
-          "ogeler": [
-            {
-              "n": "yazi",
-              "metin": "MODA",
-              "x": 300,
-              "y": 430,
-              "boyut": 100,
-              "renk": [
-                255,
-                255,
-                255
-              ],
-              "bas": 0.2,
-              "giris": "fade"
-            },
-            {
-              "n": "cizgi",
-              "x": 150,
-              "y": 490,
-              "x2": 450,
-              "y2": 370,
-              "bas": 1.4,
-              "renk": [
-                225,
-                60,
-                60
-              ]
-            },
-            {
-              "n": "laptop",
-              "x": 790,
-              "y": 440,
-              "b": 1.1,
-              "bas": 2.6,
-              "giris": "pop"
-            },
-            {
-              "n": "yazi",
-              "metin": "İŞ YAPMA ŞEKLİ DEĞİŞİYOR",
-              "x": 540,
-              "y": 840,
-              "boyut": 50,
-              "renk": [
-                227,
-                179,
-                65
-              ],
-              "bas": 3.0,
-              "giris": "fade"
-            }
-          ],
-          "zemin": "pano",
-          "acik": true
-        }
+        "pano": [
+          {
+            "dosya": "ozel/rahmi_isci.jpg",
+            "bas": 0.12
+          }
+        ]
       },
       {
         "konusma": "Peki sence yapay zekâ gerçekten her şeyi değiştirecek mi?",
