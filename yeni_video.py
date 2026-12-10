@@ -448,6 +448,135 @@ VARSAYILAN_SES = {"yazi": [("whoosh", 0.6)], "sayac": [("tik", 0.4)] * 0, "kayna
 
 # ---------------------------------------------------------------- ana video
 
+def klip_basi_yap(R, kanal_kodu, metin, cikis):
+    """Videonun basina konusmaci klibi: panoda cerceveli, alt yazili, klibin kendi sesi acik."""
+    import kisa_pano
+    from kapak import font as _kf
+    kb = metin["klip_basi"]
+    G, Y, FPS = R.G, R.Y, R.FPS
+    gecici = R.GECICI_KLASOR
+    sure = float(kb["sure"])
+    klip = os.path.join(KLASOR, kb["dosya"])
+    tahta = kisa_pano.tahta_klip(sure + 0.5, os.path.join(gecici, "klip_tahta.mp4"), R.ffmpeg_yolu())
+    kx, ky, kw = (G - 960) // 2, 345, 960
+    altin, beyaz = (227, 179, 65), (255, 255, 255)
+    yz_font = _kf(76)
+    kucuk = _kf(30)
+    baslik_f = _kf(62)
+
+    def _sar(d, metin_, f, en):
+        satirlar, cur = [], ""
+        for w in metin_.split():
+            deneme = (cur + " " + w).strip()
+            if d.textlength(deneme, font=f) <= en or not cur:
+                cur = deneme
+            else:
+                satirlar.append(cur)
+                cur = w
+        if cur:
+            satirlar.append(cur)
+        return satirlar
+
+    # sabit katman: rozet, baslik, cerceve, golge, kaynak
+    sabit = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
+    gl = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
+    ImageDraw.Draw(gl).rectangle((kx - 4 + 10, ky - 4 + 16, kx + kw + 4 + 10, ky + kw + 4 + 16), fill=(0, 0, 0, 150))
+    from PIL import ImageFilter
+    sabit.alpha_composite(gl.filter(ImageFilter.GaussianBlur(14)))
+    d = ImageDraw.Draw(sabit)
+    d.rectangle((kx - 8, ky - 8, kx + kw + 8, ky + kw + 8), fill=(244, 241, 232, 255))
+    d.rectangle((kx, ky, kx + kw - 1, ky + kw - 1), fill=(0, 0, 0, 0))     # klip penceresi acik kalir
+    # pencere deligi: alpha=0 icin ayri islem
+    delik = Image.new("L", (G, Y), 255)
+    ImageDraw.Draw(delik).rectangle((kx, ky, kx + kw - 1, ky + kw - 1), fill=0)
+    sabit.putalpha(Image.composite(sabit.getchannel("A"), Image.new("L", (G, Y), 0), delik))
+    d = ImageDraw.Draw(sabit)
+    yz = ("MGO " + metin["seri"]) if metin.get("seri") else "MGO PARA HİKÂYELERİ"
+    rf = _kf(36)
+    bb = d.textbbox((0, 0), yz, font=rf)
+    w, h = bb[2] - bb[0] + 44, bb[3] - bb[1] + 30
+    d.rounded_rectangle((36, 150, 36 + w, 150 + h), radius=h // 2, fill=(15, 20, 35, 190), outline=altin + (255,), width=3)
+    d.text((36 + 22 - bb[0], 150 + 15 - bb[1]), yz, font=rf, fill=(244, 241, 232, 255))
+    d.text((G // 2, 262), kb.get("baslik", ""), font=baslik_f, fill=altin + (255,), anchor="mm", stroke_width=6, stroke_fill=(10, 14, 26, 255))
+    if kb.get("kaynak"):
+        d.text((G // 2, ky + kw + 38), kb["kaynak"], font=kucuk, fill=(235, 235, 235, 230), anchor="mm", stroke_width=3, stroke_fill=(10, 14, 26, 255))
+
+    alt = kb["altyazi"]       # [{bas, bit, yazi, soru}]
+    sd = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+    onbellek = {}
+
+    def alt_katman(i):
+        if i in onbellek:
+            return onbellek[i]
+        a = alt[i]
+        im = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
+        dd = ImageDraw.Draw(im)
+        yaz = R.buyuk_harf(a["yazi"], True)
+        boyut = 76
+        while True:
+            f = _kf(boyut)
+            sat = _sar(sd, yaz, f, G - 150)
+            if len(sat) <= 3 or boyut <= 52:
+                break
+            boyut -= 4
+        lh = int(boyut * 1.12)
+        y0 = 1480 - (len(sat) - 1) * lh // 2
+        renk = altin if a.get("soru") else beyaz
+        for k, sx in enumerate(sat):
+            dd.text((G // 2, y0 + k * lh), sx, font=f, fill=renk + (255,), anchor="mm", stroke_width=9, stroke_fill=(10, 14, 26, 255))
+        onbellek[i] = im
+        return im
+
+    boş = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
+    komut = [R.ffmpeg_yolu(), "-y", "-loglevel", "error", "-i", tahta, "-i", klip,
+             "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{G}x{Y}", "-r", str(FPS), "-i", "-",
+             "-filter_complex",
+             f"[0:v]scale={G}:{Y},fps={FPS}[b];[b][1:v]overlay={kx}:{ky}:eof_action=pass[x];[x][2:v]overlay=format=auto:shortest=1,format=yuv420p[v];"
+             "[1:a]aformat=sample_rates=44100:channel_layouts=stereo,apad[a]",
+             "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "160k",
+             "-t", f"{sure:.3f}", "-movflags", "+faststart", cikis]
+    hata = os.path.join(gecici, "klip_ffmpeg_hata.txt")
+    with open(hata, "wb") as hf:
+        islem = subprocess.Popen(komut, stdin=subprocess.PIPE, stderr=hf)
+        n_kare = int(sure * FPS)
+        try:
+            for k in range(n_kare):
+                t = k / FPS
+                img = sabit.copy()
+                for i, a in enumerate(alt):
+                    if a["bas"] <= t < a["bit"]:
+                        img.alpha_composite(alt_katman(i))
+                        break
+                islem.stdin.write(img.tobytes())
+        except BrokenPipeError:
+            pass
+        islem.stdin.close()
+        donus = islem.wait()
+    if donus != 0:
+        R.mesaj("HATA: klip bolumu yapilamadi:")
+        print(open(hata, encoding="utf-8", errors="ignore").read()[-1500:])
+        sys.exit(1)
+    return sure
+
+
+def klip_basi_ekle(R, video_yolu, klip_yolu):
+    """klip bolumu + ana video -> tek video (yeniden kodlama)."""
+    tmp = video_yolu + ".ana.mp4"
+    os.replace(video_yolu, tmp)
+    komut = [R.ffmpeg_yolu(), "-y", "-loglevel", "error", "-i", klip_yolu, "-i", tmp, "-filter_complex",
+             "[0:v]fps=30,format=yuv420p[v0];[1:v]fps=30,format=yuv420p[v1];"
+             "[0:a]aformat=sample_rates=44100:channel_layouts=stereo[a0];[1:a]aformat=sample_rates=44100:channel_layouts=stereo[a1];"
+             "[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]",
+             "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "160k",
+             "-movflags", "+faststart", video_yolu]
+    r = subprocess.run(komut, capture_output=True)
+    if r.returncode != 0:
+        R.mesaj("HATA: klip + ana video birlestirilemedi: " + r.stderr.decode("utf-8", "ignore")[-800:])
+        os.replace(tmp, video_yolu)
+        sys.exit(1)
+    os.remove(tmp)
+
+
 def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
     G, Y, FPS = R.G, R.Y, R.FPS
     gecici = R.GECICI_KLASOR
@@ -647,7 +776,7 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
         for e in efektler:
             if e["bas"] <= t < (e["bas"] + e["sure"] if e.get("sure") else e["sahne_son"]):
                 _fx_ciz(fx, e, t, e["sahne_son"], fk)
-        if 0.3 <= t <= 3.7:
+        if 0.3 <= t <= 3.7 and not metin.get("klip_basi"):
             E.ciz_abone(fx, t - 0.3, sure=3.4)
         if e_abone2 <= t <= e_abone2 + 3.4:
             E.ciz_abone(fx, t - e_abone2, sure=3.4)
@@ -671,7 +800,7 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
                 parca = p
         if parca:
             c._altyazi_ciz(ImageDraw.Draw(img), parca, t)
-        if t < 0.9:
+        if t < 0.9 and not metin.get("klip_basi"):
             a = 1.0 if t < 0.55 else max(0.0, 1 - (t - 0.55) / 0.35)
             kp = kapak.copy()
             kp.putalpha(kp.getchannel("A").point(lambda v: int(v * a)))
@@ -711,6 +840,13 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
         R.mesaj("HATA: v2 video birlestirilemedi:")
         print(open(hata, encoding="utf-8", errors="ignore").read()[-1500:])
         sys.exit(1)
+    if metin.get("klip_basi"):                       # konusmaci klibi + bizim devam konusmamiz
+        R.mesaj("   klip bolumu hazirlaniyor...")
+        kp = os.path.join(gecici, "klip_bolumu.mp4")
+        ks = klip_basi_yap(R, kanal_kodu, metin, kp)
+        klip_basi_ekle(R, video_yolu, kp)
+        video_yap.grafik_araliklari = [(a + ks, b + ks) for a, b in video_yap.grafik_araliklari] + [(0.0, ks)]
+        R.mesaj(f"   klip + devam birlestirildi (klip {ks:.1f} sn)")
 
 
 def aciklamaya_ekle(video_yolu, lisanslar):

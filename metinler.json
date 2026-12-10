@@ -16412,5 +16412,488 @@
         ]
       }
     ]
+  },
+  {
+    "id": "rahmi",
+    "kanal": "finans",
+    "format": "v2",
+    "muzik": "merak",
+    "yapildi": false,
+    "uyari_kabul": true,
+    "baslik": "Rahmi Koç'a Sordular: Bugün Sıfırdan Şirket Kursan Ne Yapardın? #shorts",
+    "aciklama": "Rahmi Koç'a \"bugün sıfırdan bir şirket kuracak olsanız hangi sektöre girersiniz?\" diye soruluyor. Cevabı: yapay zekâ. Videonun ilk bölümü, Selamlique İstanbul kanalındaki \"1 Fincan Kahve, 40 Soru\" programından kısa bir alıntıdır; hakları sahibine aittir ve kanalımızın bu yapımla bağlantısı yoktur. Sonraki bölümdeki yorumlar bize aittir. Genel bilgidir; yatırım tavsiyesi değildir.",
+    "etiketler": [
+      "rahmi koç",
+      "yapay zeka",
+      "startup",
+      "girişimcilik",
+      "sıfırdan şirket kurmak",
+      "para dersi",
+      "1 fincan kahve 40 soru",
+      "gelecek"
+    ],
+    "kaynaklar": [
+      "Selamlique İstanbul: \"1 Fincan Kahve, 40 Soru\" programı, Rahmi M. Koç röportajı (kısa alıntı)."
+    ],
+    "kapak": {
+      "satirlar": [
+        "RAHMİ KOÇ",
+        "YAPAY ZEKÂ DEDİ"
+      ],
+      "foto": "ozel/rahmi_kapak.jpg",
+      "karisim": 0.0,
+      "yazi_merkez": 1450,
+      "karartma": 110
+    },
+    "seri": "PARA DERSİ #24",
+    "klip_basi": {
+      "dosya": "ozel/rahmi_klip.mp4",
+      "sure": 29.0,
+      "baslik": "RAHMİ KOÇ'A SORDULAR",
+      "kaynak": "Kaynak: Selamlique İstanbul · 1 Fincan Kahve, 40 Soru",
+      "altyazi": [
+        {
+          "bas": 0.0,
+          "bit": 3.8,
+          "yazi": "Peki bugün sıfırdan bir şirket kuracak olsanız hangi sektöre girersiniz?",
+          "soru": true
+        },
+        {
+          "bas": 4.4,
+          "bit": 7.3,
+          "yazi": "Herhalde yapay zekâ. Moda o şimdi.",
+          "soru": false
+        },
+        {
+          "bas": 7.5,
+          "bit": 9.5,
+          "yazi": "Zaman zaman moda değişir.",
+          "soru": false
+        },
+        {
+          "bas": 9.6,
+          "bit": 12.1,
+          "yazi": "Bazen moda ihracatçılardı.",
+          "soru": false
+        },
+        {
+          "bas": 12.2,
+          "bit": 15.0,
+          "yazi": "Bazen domates salçası yapanlar.",
+          "soru": false
+        },
+        {
+          "bas": 15.0,
+          "bit": 17.5,
+          "yazi": "Bazen otomotiv grubu.",
+          "soru": false
+        },
+        {
+          "bas": 17.7,
+          "bit": 20.5,
+          "yazi": "Şimdi de yapay zekâ moda oldu.",
+          "soru": false
+        },
+        {
+          "bas": 20.5,
+          "bit": 25.4,
+          "yazi": "Herhalde ben de o yapay zekâ işine girerdim.",
+          "soru": false
+        },
+        {
+          "bas": 25.4,
+          "bit": 29.0,
+          "yazi": "Ve bir startup başlatırdım diye düşünüyorum.",
+          "soru": false
+        }
+      ]
+    },
+    "sahneler": [
+      {
+        "konusma": "Rahmi Koç'a göre bugün sıfırdan başlasa yapay zekâya girerdi. Ve kesinlikle haklı.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "kisi",
+              "x": 290,
+              "y": 420,
+              "b": 1.1,
+              "bas": 0.3,
+              "giris": "pop",
+              "duygu": "dusunceli"
+            },
+            {
+              "n": "ok",
+              "x": 420,
+              "y": 420,
+              "x2": 640,
+              "y2": 420,
+              "bas": 1.0
+            },
+            {
+              "n": "beyin",
+              "x": 800,
+              "y": 420,
+              "b": 1.2,
+              "bas": 1.6,
+              "giris": "pop",
+              "dongu": "pulse"
+            },
+            {
+              "n": "yazi",
+              "metin": "YAPAY ZEKÂ",
+              "x": 540,
+              "y": 780,
+              "boyut": 84,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 2.2,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "KESİNLİKLE HAKLI",
+              "x": 540,
+              "y": 885,
+              "boyut": 56,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 3.9,
+              "giris": "fade"
+            },
+            {
+              "n": "tik",
+              "x": 540,
+              "y": 615,
+              "b": 0.6,
+              "bas": 4.2,
+              "giris": "pop"
+            }
+          ],
+          "zemin": "pano",
+          "acik": true
+        }
+      },
+      {
+        "konusma": "Çünkü yapay zekâ, insan gibi yazan, çizen, konuşan ve saniyeler içinde analiz yapan bir teknoloji.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "beyin",
+              "x": 540,
+              "y": 330,
+              "b": 1.1,
+              "bas": 0.2,
+              "giris": "pop",
+              "dongu": "pulse"
+            },
+            {
+              "n": "belge",
+              "x": 180,
+              "y": 470,
+              "b": 0.7,
+              "bas": 1.2,
+              "giris": "pop"
+            },
+            {
+              "n": "konusma",
+              "x": 900,
+              "y": 470,
+              "b": 0.7,
+              "bas": 2.6,
+              "giris": "pop"
+            },
+            {
+              "n": "saat",
+              "x": 540,
+              "y": 610,
+              "b": 0.6,
+              "bas": 4.4,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "YAZAR · ÇİZER · KONUŞUR",
+              "x": 540,
+              "y": 780,
+              "boyut": 52,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 1.2,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "SANİYELERDE ANALİZ",
+              "x": 540,
+              "y": 885,
+              "boyut": 58,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 4.3,
+              "giris": "fade"
+            }
+          ],
+          "zemin": "pano",
+          "acik": true
+        }
+      },
+      {
+        "konusma": "Yazıda, tasarımda, sağlıkta, eğitimde, hemen her alanda kullanılıyor ve her yıl daha çok yere giriyor.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "dunya",
+              "x": 540,
+              "y": 430,
+              "b": 1.1,
+              "bas": 0.1,
+              "giris": "pop"
+            },
+            {
+              "n": "belge",
+              "x": 170,
+              "y": 330,
+              "b": 0.6,
+              "bas": 0.5,
+              "giris": "pop"
+            },
+            {
+              "n": "elmas",
+              "x": 910,
+              "y": 330,
+              "b": 0.6,
+              "bas": 1.8,
+              "giris": "pop"
+            },
+            {
+              "n": "kalp",
+              "x": 170,
+              "y": 570,
+              "b": 0.6,
+              "bas": 3.0,
+              "giris": "pop"
+            },
+            {
+              "n": "ampul",
+              "x": 910,
+              "y": 570,
+              "b": 0.6,
+              "bas": 4.0,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "YAZI · TASARIM · SAĞLIK · EĞİTİM",
+              "x": 540,
+              "y": 780,
+              "boyut": 44,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 0.5,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "HER YIL DAHA ÇOK YERDE",
+              "x": 540,
+              "y": 885,
+              "boyut": 58,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 5.0,
+              "giris": "fade"
+            }
+          ],
+          "zemin": "pano",
+          "acik": true
+        }
+      },
+      {
+        "konusma": "Bu yüzden gelecekte en önemli gelir kapılarından biri olacağı düşünülüyor.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "kasa",
+              "x": 270,
+              "y": 450,
+              "b": 1.1,
+              "bas": 0.4,
+              "giris": "pop"
+            },
+            {
+              "n": "ok",
+              "x": 400,
+              "y": 450,
+              "x2": 640,
+              "y2": 450,
+              "bas": 1.6
+            },
+            {
+              "n": "para_yigini",
+              "x": 800,
+              "y": 450,
+              "b": 1.1,
+              "bas": 2.2,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "GELİR KAPISI",
+              "x": 540,
+              "y": 780,
+              "boyut": 76,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 1.2,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "DÜŞÜNÜLÜYOR",
+              "x": 540,
+              "y": 885,
+              "boyut": 52,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 3.3,
+              "giris": "fade"
+            }
+          ],
+          "zemin": "pano",
+          "acik": true
+        }
+      },
+      {
+        "konusma": "Moda gibi gelip geçmez, çünkü iş yapma şeklini değiştiriyor.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "MODA",
+              "x": 300,
+              "y": 430,
+              "boyut": 100,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 0.2,
+              "giris": "fade"
+            },
+            {
+              "n": "cizgi",
+              "x": 150,
+              "y": 490,
+              "x2": 450,
+              "y2": 370,
+              "bas": 1.4,
+              "renk": [
+                225,
+                60,
+                60
+              ]
+            },
+            {
+              "n": "laptop",
+              "x": 790,
+              "y": 440,
+              "b": 1.1,
+              "bas": 2.6,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "İŞ YAPMA ŞEKLİ DEĞİŞİYOR",
+              "x": 540,
+              "y": 840,
+              "boyut": 50,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 3.0,
+              "giris": "fade"
+            }
+          ],
+          "zemin": "pano",
+          "acik": true
+        }
+      },
+      {
+        "konusma": "Peki sence yapay zekâ gerçekten her şeyi değiştirecek mi?",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "beyin",
+              "x": 200,
+              "y": 430,
+              "b": 0.8,
+              "bas": 0.3,
+              "giris": "pop"
+            },
+            {
+              "n": "dunya",
+              "x": 880,
+              "y": 430,
+              "b": 0.8,
+              "bas": 1.6,
+              "giris": "pop"
+            },
+            {
+              "n": "soru",
+              "x": 540,
+              "y": 470,
+              "b": 1.1,
+              "bas": 2.4,
+              "giris": "pop",
+              "dongu": "bob"
+            },
+            {
+              "n": "yazi",
+              "metin": "SENCE?",
+              "x": 540,
+              "y": 885,
+              "boyut": 100,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 3.0,
+              "giris": "fade"
+            }
+          ],
+          "zemin": "pano",
+          "acik": true
+        }
+      }
+    ]
   }
 ]
