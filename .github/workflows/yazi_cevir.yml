@@ -1,0 +1,16 @@
+name: yazi_cevir
+on: workflow_dispatch
+jobs:
+  cevir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install faster-whisper
+      - run: |
+          python - <<'PY'
+          from faster_whisper import WhisperModel
+          m = WhisperModel("small", compute_type="int8")
+          segs, info = m.transcribe("ozel/rahmi_ses.wav", language="tr", word_timestamps=True)
+          for s in segs:
+              print(f"[{s.start:.1f}-{s.end:.1f}] {s.text}")
+          PY
