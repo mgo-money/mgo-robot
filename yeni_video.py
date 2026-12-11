@@ -449,8 +449,10 @@ VARSAYILAN_SES = {"yazi": [("whoosh", 0.6)], "sayac": [("tik", 0.4)] * 0, "kayna
 # ---------------------------------------------------------------- ana video
 
 def klip_basi_yap(R, kanal_kodu, metin, cikis):
-    """Videonun basina konusmaci klibi: panoda cerceveli, alt yazili, klibin kendi sesi acik."""
+    """Videonun basina konusmaci klibi: panoda cerceveli (istege bagli egik + igneli), alt yazili, klibin kendi sesi acik."""
+    import math
     import kisa_pano
+    from PIL import ImageFilter
     from kapak import font as _kf
     kb = metin["klip_basi"]
     G, Y, FPS = R.G, R.Y, R.FPS
@@ -458,10 +460,13 @@ def klip_basi_yap(R, kanal_kodu, metin, cikis):
     sure = float(kb["sure"])
     klip = os.path.join(KLASOR, kb["dosya"])
     tahta = kisa_pano.tahta_klip(sure + 0.5, os.path.join(gecici, "klip_tahta.mp4"), R.ffmpeg_yolu())
-    kx, ky, kw = (G - 960) // 2, 345, 960
+    kw, kh = int(kb.get("w", 960)), int(kb.get("h", 960))
+    cy = int(kb.get("merkez_y", 345 + kh // 2))
+    cx = G // 2
+    tilt = float(kb.get("egim", 0.0))                    # derece
+    kenar = 14
     altin, beyaz = (227, 179, 65), (255, 255, 255)
-    yz_font = _kf(76)
-    kucuk = _kf(30)
+    kucuk = _kf(int(kb.get("kaynak_boyut", 30)))
     baslik_f = _kf(62)
 
     def _sar(d, metin_, f, en):
@@ -477,19 +482,22 @@ def klip_basi_yap(R, kanal_kodu, metin, cikis):
             satirlar.append(cur)
         return satirlar
 
-    # sabit katman: rozet, baslik, cerceve, golge, kaynak
+    # golge katmani (kliptan once, egik dikdortgen)
+    ang = math.radians(tilt)
+    hw, hh = kw / 2 + kenar, kh / 2 + kenar
+    def _kose(ox=0, oy=0):
+        pts = []
+        for sx, sy in ((-hw, -hh), (hw, -hh), (hw, hh), (-hw, hh)):
+            pts.append((cx + ox + sx * math.cos(ang) - sy * math.sin(ang), cy + oy + sx * math.sin(ang) + sy * math.cos(ang)))
+        return pts
+    golge = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
+    ImageDraw.Draw(golge).polygon(_kose(10, 16), fill=(0, 0, 0, 160))
+    golge = golge.filter(ImageFilter.GaussianBlur(14))
+    golge_yol = os.path.join(gecici, "klip_golge.png")
+    golge.save(golge_yol)
+
+    # ust katman: rozet, baslik, igne, kaynak
     sabit = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
-    gl = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
-    ImageDraw.Draw(gl).rectangle((kx - 4 + 10, ky - 4 + 16, kx + kw + 4 + 10, ky + kw + 4 + 16), fill=(0, 0, 0, 150))
-    from PIL import ImageFilter
-    sabit.alpha_composite(gl.filter(ImageFilter.GaussianBlur(14)))
-    d = ImageDraw.Draw(sabit)
-    d.rectangle((kx - 8, ky - 8, kx + kw + 8, ky + kw + 8), fill=(244, 241, 232, 255))
-    d.rectangle((kx, ky, kx + kw - 1, ky + kw - 1), fill=(0, 0, 0, 0))     # klip penceresi acik kalir
-    # pencere deligi: alpha=0 icin ayri islem
-    delik = Image.new("L", (G, Y), 255)
-    ImageDraw.Draw(delik).rectangle((kx, ky, kx + kw - 1, ky + kw - 1), fill=0)
-    sabit.putalpha(Image.composite(sabit.getchannel("A"), Image.new("L", (G, Y), 0), delik))
     d = ImageDraw.Draw(sabit)
     yz = ("MGO " + metin["seri"]) if metin.get("seri") else "MGO PARA HİKÂYELERİ"
     rf = _kf(36)
@@ -497,9 +505,16 @@ def klip_basi_yap(R, kanal_kodu, metin, cikis):
     w, h = bb[2] - bb[0] + 44, bb[3] - bb[1] + 30
     d.rounded_rectangle((36, 150, 36 + w, 150 + h), radius=h // 2, fill=(15, 20, 35, 190), outline=altin + (255,), width=3)
     d.text((36 + 22 - bb[0], 150 + 15 - bb[1]), yz, font=rf, fill=(244, 241, 232, 255))
-    d.text((G // 2, 262), kb.get("baslik", ""), font=baslik_f, fill=altin + (255,), anchor="mm", stroke_width=6, stroke_fill=(10, 14, 26, 255))
+    if kb.get("baslik"):
+        d.text((G // 2, int(kb.get("baslik_y", 262))), kb["baslik"], font=baslik_f, fill=altin + (255,), anchor="mm", stroke_width=6, stroke_fill=(10, 14, 26, 255))
+    if kb.get("igne", False):
+        px, py = _kose()[0][0] * 0.5 + _kose()[1][0] * 0.5, _kose()[0][1] * 0.5 + _kose()[1][1] * 0.5 + 6
+        d.ellipse((px - 20, py - 14, px + 24, py + 30), fill=(0, 0, 0, 90))
+        d.ellipse((px - 22, py - 24, px + 22, py + 20), fill=(205, 40, 45, 255), outline=(120, 15, 20, 255), width=3)
+        d.ellipse((px - 12, py - 16, px - 2, py - 6), fill=(255, 190, 190, 230))
     if kb.get("kaynak"):
-        d.text((G // 2, ky + kw + 38), kb["kaynak"], font=kucuk, fill=(235, 235, 235, 230), anchor="mm", stroke_width=3, stroke_fill=(10, 14, 26, 255))
+        ky = _kose()[2][1] if tilt >= 0 else _kose()[3][1]
+        d.text((G // 2, int(max(_kose()[2][1], _kose()[3][1])) + int(kb.get("kaynak_aralik", 34))), kb["kaynak"], font=kucuk, fill=(235, 235, 235, 235), anchor="mm", stroke_width=2, stroke_fill=(10, 14, 26, 255))
 
     alt = kb["altyazi"]       # [{bas, bit, yazi, soru}]
     sd = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
@@ -520,19 +535,25 @@ def klip_basi_yap(R, kanal_kodu, metin, cikis):
                 break
             boyut -= 4
         lh = int(boyut * 1.12)
-        y0 = 1480 - (len(sat) - 1) * lh // 2
+        y0 = int(kb.get("alt_y", 1480)) - (len(sat) - 1) * lh // 2
         renk = altin if a.get("soru") else beyaz
         for k, sx in enumerate(sat):
             dd.text((G // 2, y0 + k * lh), sx, font=f, fill=renk + (255,), anchor="mm", stroke_width=9, stroke_fill=(10, 14, 26, 255))
         onbellek[i] = im
         return im
 
-    boş = Image.new("RGBA", (G, Y), (0, 0, 0, 0))
+    kutu = f"[1:v]pad={kw + 2 * kenar}:{kh + 2 * kenar}:{kenar}:{kenar}:color=0xF4F1E8,format=rgba"
+    if abs(tilt) > 0.01:
+        kutu += f",rotate=a={ang:.5f}:c=none:ow=rotw({ang:.5f}):oh=roth({ang:.5f})"
+    kutu += "[kl]"
+    fc = (f"[0:v]scale={G}:{Y},fps={FPS}[b0];[b0][3:v]overlay=0:0[b];{kutu};"
+          f"[b][kl]overlay=x={cx}-overlay_w/2:y={cy}-overlay_h/2:eof_action=pass[x];"
+          f"[x][2:v]overlay=format=auto:shortest=1,format=yuv420p[v];"
+          "[1:a]aformat=sample_rates=44100:channel_layouts=stereo,apad[a]")
     komut = [R.ffmpeg_yolu(), "-y", "-loglevel", "error", "-i", tahta, "-i", klip,
              "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{G}x{Y}", "-r", str(FPS), "-i", "-",
-             "-filter_complex",
-             f"[0:v]scale={G}:{Y},fps={FPS}[b];[b][1:v]overlay={kx}:{ky}:eof_action=pass[x];[x][2:v]overlay=format=auto:shortest=1,format=yuv420p[v];"
-             "[1:a]aformat=sample_rates=44100:channel_layouts=stereo,apad[a]",
+             "-loop", "1", "-i", golge_yol,
+             "-filter_complex", fc,
              "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "160k",
              "-t", f"{sure:.3f}", "-movflags", "+faststart", cikis]
     hata = os.path.join(gecici, "klip_ffmpeg_hata.txt")

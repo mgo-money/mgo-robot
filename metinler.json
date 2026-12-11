@@ -16733,5 +16733,498 @@
         }
       }
     ]
+  },
+  {
+    "id": "mert",
+    "kanal": "finans",
+    "format": "v2",
+    "muzik": "merak",
+    "yapildi": false,
+    "uyari_kabul": true,
+    "baslik": "İnternetten Para Kazanmak Gerçekten Bu Kadar Kolay mı? | Para Dersi #25 #shorts",
+    "aciklama": "\"Tarihte görülmediği kadar kolay para kazanma fırsatları var\" sözü ne kadar doğru? Videonun ilk bölümü, AkademikLink kanalından kısa bir alıntıdır; hakları sahibine aittir ve kanalımızın bu yapımla bağlantısı yoktur. Sonraki bölümdeki değerlendirme bize aittir. Genel bilgidir; yatırım tavsiyesi değildir.",
+    "etiketler": [
+      "internetten para kazanmak",
+      "kolay para",
+      "finansal özgürlük",
+      "para dersi",
+      "sermayesiz iş",
+      "youtube geliri",
+      "girişimcilik"
+    ],
+    "kaynaklar": [
+      "AkademikLink: kısa video alıntısı (konuşma, kayıt)."
+    ],
+    "kapak": {
+      "satirlar": [
+        "İNTERNETTEN PARA",
+        "GERÇEKTEN KOLAY MI?"
+      ],
+      "foto": "ozel/mert_kisi.jpg",
+      "karisim": 0.0,
+      "yazi_merkez": 1450,
+      "karartma": 110
+    },
+    "seri": "PARA DERSİ #25",
+    "klip_basi": {
+      "dosya": "ozel/mert_klip.mp4",
+      "sure": 33.9,
+      "w": 1000,
+      "h": 718,
+      "merkez_y": 800,
+      "egim": -1.2,
+      "igne": true,
+      "baslik": "ÖNCE BU SÖZÜ DİNLEYİN",
+      "baslik_y": 300,
+      "kaynak": "Kaynak: AkademikLink",
+      "kaynak_boyut": 22,
+      "kaynak_aralik": 30,
+      "alt_y": 1500,
+      "altyazi": [
+        {
+          "bas": 0.0,
+          "bit": 1.9,
+          "yazi": "Mesela dün benim ofisimdeydi ve paylaştım.",
+          "soru": false
+        },
+        {
+          "bas": 2.0,
+          "bit": 4.0,
+          "yazi": "Bir tane genç çocuk geldi, 22 yaşında.",
+          "soru": false
+        },
+        {
+          "bas": 4.1,
+          "bit": 6.2,
+          "yazi": "Liseyi bitirmiş. O da Eskişehirliydi.",
+          "soru": false
+        },
+        {
+          "bas": 6.2,
+          "bit": 9.3,
+          "yazi": "Üniversiteyi de okumamış. Sıkılmış.",
+          "soru": false
+        },
+        {
+          "bas": 9.4,
+          "bit": 11.9,
+          "yazi": "4 yıl önce bir YouTube kanalı açmış.",
+          "soru": false
+        },
+        {
+          "bas": 12.0,
+          "bit": 14.9,
+          "yazi": "45 milyon görüntülenme falan alıyor.",
+          "soru": false
+        },
+        {
+          "bas": 15.0,
+          "bit": 17.5,
+          "yazi": "Kazandığı para böyle böyle, ağzım açık kaldı falan.",
+          "soru": false
+        },
+        {
+          "bas": 17.6,
+          "bit": 19.05,
+          "yazi": "Benden arsa yatırımı yapıyor.",
+          "soru": false
+        },
+        {
+          "bas": 19.05,
+          "bit": 20.55,
+          "yazi": "Şimdi ev yatırımına geçecek falan filan.",
+          "soru": false
+        },
+        {
+          "bas": 20.55,
+          "bit": 23.7,
+          "yazi": "Şimdi bu devirde tarihte görülmediği kadar",
+          "soru": false
+        },
+        {
+          "bas": 23.7,
+          "bit": 27.2,
+          "yazi": "çok kolay para kazanacak fırsatların olduğu bir dönemdeyiz abi.",
+          "soru": false
+        },
+        {
+          "bas": 27.2,
+          "bit": 30.1,
+          "yazi": "Yani eskiden senin baban, benim baban",
+          "soru": false
+        },
+        {
+          "bas": 30.1,
+          "bit": 31.4,
+          "yazi": "işe gitmeden para kazanamazdı.",
+          "soru": false
+        },
+        {
+          "bas": 31.4,
+          "bit": 33.9,
+          "yazi": "Senin baban, benim baban madene girmeden para kazanamazdı.",
+          "soru": false
+        }
+      ]
+    },
+    "sahneler": [
+      {
+        "konusma": "Videoda gördüğünüz kişi, sosyal medyada finansal özgürlük üzerine içerikler paylaşan, sıkça karşılaşabileceğiniz Ahmet Mert Başaran.",
+        "pano": [
+          {
+            "dosya": "ozel/mert_kisi.jpg",
+            "bas": 0.12
+          }
+        ]
+      },
+      {
+        "konusma": "Peki söylediği bu sözler gerçekten doğru mu?",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "soru",
+              "x": 540,
+              "y": 420,
+              "b": 1.5,
+              "bas": 0.2,
+              "giris": "pop",
+              "dongu": "bob"
+            },
+            {
+              "n": "yazi",
+              "metin": "DOĞRU MU?",
+              "x": 540,
+              "y": 840,
+              "boyut": 96,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 1.0,
+              "giris": "fade"
+            }
+          ],
+          "zemin": "pano",
+          "acik": true
+        }
+      },
+      {
+        "konusma": "Bir kısmı doğru. Bugün internet sayesinde sermayesiz, diplomasız bile bir iş başlatmak mümkün.",
+        "pano": [
+          {
+            "dosya": "ozel/mert_laptop_sihir.jpg",
+            "bas": 0.12
+          }
+        ]
+      },
+      {
+        "konusma": "Ama tarihte görülmediği kadar kolay demek biraz fazla iddialı. Kolaylaşan şey işe başlamak, para kazanmak değil.",
+        "pano": [
+          {
+            "dosya": "ozel/mert_el_para_koyu.jpg",
+            "bas": 0.12
+          },
+          {
+            "dosya": "ozel/mert_el_para_beyaz.jpg",
+            "bas": 4.4
+          }
+        ]
+      },
+      {
+        "konusma": "Çünkü kapı herkese açık olunca, rekabet de herkesle oluyor.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "bina",
+              "x": 810,
+              "y": 430,
+              "b": 1.3,
+              "bas": 0.2,
+              "giris": "pop"
+            },
+            {
+              "n": "kisi",
+              "x": 130,
+              "y": 500,
+              "b": 0.65,
+              "bas": 0.8,
+              "giris": "pop"
+            },
+            {
+              "n": "kisi",
+              "x": 270,
+              "y": 500,
+              "b": 0.65,
+              "bas": 1.2,
+              "giris": "pop"
+            },
+            {
+              "n": "kisi",
+              "x": 410,
+              "y": 500,
+              "b": 0.65,
+              "bas": 1.6,
+              "giris": "pop"
+            },
+            {
+              "n": "kisi",
+              "x": 550,
+              "y": 500,
+              "b": 0.65,
+              "bas": 2.0,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "KAPI HERKESE AÇIK",
+              "x": 540,
+              "y": 780,
+              "boyut": 56,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 0.5,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "REKABET HERKESLE",
+              "x": 540,
+              "y": 885,
+              "boyut": 60,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 2.8,
+              "giris": "fade"
+            }
+          ],
+          "zemin": "pano",
+          "acik": true
+        }
+      },
+      {
+        "konusma": "Videodaki örnekte bile dört yıllık bir emek var.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "takvim",
+              "x": 540,
+              "y": 420,
+              "b": 1.4,
+              "bas": 0.3,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "4 YIL",
+              "x": 540,
+              "y": 780,
+              "boyut": 100,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 1.2,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "DÜZENLİ EMEK",
+              "x": 540,
+              "y": 890,
+              "boyut": 56,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 2.2,
+              "giris": "fade"
+            }
+          ],
+          "zemin": "pano",
+          "acik": true
+        }
+      },
+      {
+        "konusma": "YouTube gibi platformlarda gelir de izlenmeye göre değişen, garantisi olmayan bir gelir.",
+        "pano": [
+          {
+            "dosya": "ozel/mert_yt_ikonlar.jpg",
+            "bas": 0.12
+          },
+          {
+            "dosya": "ozel/mert_yt_kadin.jpg",
+            "bas": 2.4
+          }
+        ]
+      },
+      {
+        "konusma": "Yani emek bitmedi, sadece şekli değişti.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "kisi",
+              "x": 230,
+              "y": 430,
+              "b": 1.1,
+              "bas": 0.2,
+              "giris": "pop"
+            },
+            {
+              "n": "ok",
+              "x": 380,
+              "y": 430,
+              "x2": 700,
+              "y2": 430,
+              "bas": 1.0
+            },
+            {
+              "n": "laptop",
+              "x": 850,
+              "y": 430,
+              "b": 1.1,
+              "bas": 1.2,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "EMEK BİTMEDİ",
+              "x": 540,
+              "y": 780,
+              "boyut": 72,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 0.4,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "ŞEKLİ DEĞİŞTİ",
+              "x": 540,
+              "y": 885,
+              "boyut": 72,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 2.0,
+              "giris": "fade"
+            }
+          ],
+          "zemin": "pano",
+          "acik": true
+        }
+      },
+      {
+        "konusma": "Bir de başarılı örnekleri görüyoruz, vazgeçenleri görmüyoruz.",
+        "pano": [
+          {
+            "dosya": "ozel/mert_kazanan.jpg",
+            "bas": 0.12
+          },
+          {
+            "dosya": "ozel/mert_kazanan_kaybeden.jpg",
+            "bas": 2.0
+          }
+        ]
+      },
+      {
+        "konusma": "Fırsat gerçek, ama garanti değil.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "tik",
+              "x": 270,
+              "y": 450,
+              "b": 1.0,
+              "bas": 0.3,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "FIRSAT GERÇEK",
+              "x": 540,
+              "y": 780,
+              "boyut": 64,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 0.4,
+              "giris": "fade"
+            },
+            {
+              "n": "uyari",
+              "x": 810,
+              "y": 450,
+              "b": 1.0,
+              "bas": 1.5,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "GARANTİ DEĞİL",
+              "x": 540,
+              "y": 885,
+              "boyut": 64,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 1.6,
+              "giris": "fade"
+            }
+          ],
+          "zemin": "pano",
+          "acik": true
+        }
+      },
+      {
+        "konusma": "Sizce para kazanmak gerçekten kolaylaştı mı?",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "soru",
+              "x": 540,
+              "y": 430,
+              "b": 1.5,
+              "bas": 0.3,
+              "giris": "pop",
+              "dongu": "bob"
+            },
+            {
+              "n": "yazi",
+              "metin": "SENCE?",
+              "x": 540,
+              "y": 860,
+              "boyut": 100,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 1.2,
+              "giris": "fade"
+            }
+          ],
+          "zemin": "pano",
+          "acik": true
+        }
+      }
+    ]
   }
 ]
