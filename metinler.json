@@ -16739,7 +16739,7 @@
     "kanal": "finans",
     "format": "v2",
     "muzik": "merak",
-    "yapildi": true,
+    "yapildi": false,
     "uyari_kabul": true,
     "baslik": "İnternetten Para Kazanmak Gerçekten Bu Kadar Kolay mı? | Para Dersi #25 #shorts",
     "aciklama": "\"Tarihte görülmediği kadar kolay para kazanma fırsatları var\" sözü ne kadar doğru? Videonun ilk bölümü, AkademikLink kanalından kısa bir alıntıdır; hakları sahibine aittir ve kanalımızın bu yapımla bağlantısı yoktur. Sonraki bölümdeki değerlendirme bize aittir. Genel bilgidir; yatırım tavsiyesi değildir.",
@@ -16757,8 +16757,8 @@
     ],
     "kapak": {
       "satirlar": [
-        "İNTERNETTEN PARA",
-        "GERÇEKTEN KOLAY MI?"
+        "ARTIK PARA KAZANMAK",
+        "ÇOK KOLAY"
       ],
       "foto": "ozel/mert_kisi.jpg",
       "karisim": 0.0,
