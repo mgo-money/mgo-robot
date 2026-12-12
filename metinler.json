@@ -17226,5 +17226,382 @@
         }
       }
     ]
+  },
+  {
+    "id": "iphone18",
+    "kanal": "finans",
+    "format": "v2",
+    "muzik": "merak",
+    "yapildi": false,
+    "uyari_kabul": true,
+    "baslik": "iPhone 18 Pro Max'in En Pahalı Olduğu 5 Ülke | Para Dersi #26 #shorts",
+    "aciklama": "iPhone 18 Pro Max (256 GB) için resmi fiyatların dolara çevrilmiş yaklaşık değerleri; kaynak: VnExpress, Ekim 2026 karşılaştırması. Kur değiştikçe rakamlar değişir. Türkiye fiyatı: Apple Türkiye. Genel bilgidir; yatırım tavsiyesi değildir.",
+    "etiketler": [
+      "iphone 18 pro max",
+      "iphone fiyatları",
+      "en pahalı ülkeler",
+      "türkiye iphone fiyatı",
+      "para dersi",
+      "apple",
+      "vergi"
+    ],
+    "kaynaklar": [
+      "VnExpress: iPhone 18 Pro Max fiyatları, ülke karşılaştırması (Ekim 2026).",
+      "Apple Türkiye resmi fiyat listesi."
+    ],
+    "kapak": {
+      "satirlar": [
+        "EN PAHALI 5 ÜLKE",
+        "iPHONE 18 PRO MAX"
+      ],
+      "foto": "ozel/iphone_kapak.png",
+      "karisim": 0.0,
+      "yazi_merkez": 230,
+      "karartma": 110
+    },
+    "seri": "PARA DERSİ #26",
+    "sahneler": [
+      {
+        "konusma": "iPhone 18 Pro Max'in en pahalı olduğu 5 ülke. Sıralamaya başlıyoruz.",
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "dunya",
+              "x": 740,
+              "y": 420,
+              "b": 1.6,
+              "bas": 0.3,
+              "giris": "pop"
+            },
+            {
+              "n": "telefon",
+              "x": 330,
+              "y": 430,
+              "b": 1.3,
+              "bas": 0.6,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "EN PAHALI 5 ÜLKE",
+              "x": 540,
+              "y": 780,
+              "boyut": 78,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 1.2,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "iPHONE 18 PRO MAX",
+              "x": 540,
+              "y": 885,
+              "boyut": 58,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 1.8,
+              "giris": "fade"
+            }
+          ],
+          "zemin": "pano",
+          "acik": true
+        }
+      },
+      {
+        "konusma": "Beşinci: Portekiz. Yaklaşık bin dokuz yüz üç dolar. KDV yüzde yirmi üç.",
+        "ozel": [
+          "ozel/ipc_portekiz.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "5.",
+              "x": 190,
+              "y": 430,
+              "boyut": 300,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.2,
+              "giris": "pop"
+            },
+            {
+              "n": "etiket",
+              "metin": "~$1.903",
+              "x": 545,
+              "y": 740,
+              "b": 1.2,
+              "bas": 1.3,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "KDV %23",
+              "x": 540,
+              "y": 880,
+              "boyut": 56,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 2.8,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        }
+      },
+      {
+        "konusma": "Dördüncü: Finlandiya. Yaklaşık bin dokuz yüz on dört dolar. KDV yüzde yirmi beş buçuk.",
+        "ozel": [
+          "ozel/ipc_finlandiya.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "4.",
+              "x": 190,
+              "y": 430,
+              "boyut": 300,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.2,
+              "giris": "pop"
+            },
+            {
+              "n": "etiket",
+              "metin": "~$1.914",
+              "x": 545,
+              "y": 740,
+              "b": 1.2,
+              "bas": 1.3,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "KDV %25,5",
+              "x": 540,
+              "y": 880,
+              "boyut": 56,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 2.8,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        }
+      },
+      {
+        "konusma": "Üçüncü: Norveç. Yaklaşık bin dokuz yüz yirmi yedi dolar. KDV yüzde yirmi beş.",
+        "ozel": [
+          "ozel/ipc_norvec.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "3.",
+              "x": 190,
+              "y": 430,
+              "boyut": 300,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.2,
+              "giris": "pop"
+            },
+            {
+              "n": "etiket",
+              "metin": "~$1.927",
+              "x": 545,
+              "y": 740,
+              "b": 1.2,
+              "bas": 1.3,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "KDV %25",
+              "x": 540,
+              "y": 880,
+              "boyut": 56,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 2.8,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        }
+      },
+      {
+        "konusma": "İkinci: Brezilya. Yaklaşık iki bin beş yüz yirmi yedi dolar. ABD'nin neredeyse iki katı. Vergi ve gümrük fiyatı şişiriyor.",
+        "ozel": [
+          "ozel/ipc_brezilya.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "2.",
+              "x": 190,
+              "y": 430,
+              "boyut": 300,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.2,
+              "giris": "pop"
+            },
+            {
+              "n": "etiket",
+              "metin": "~$2.527",
+              "x": 545,
+              "y": 740,
+              "b": 1.2,
+              "bas": 1.3,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "ABD'nin neredeyse 2 katı",
+              "x": 540,
+              "y": 880,
+              "boyut": 56,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 2.8,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        }
+      },
+      {
+        "konusma": "Birinci: Türkiye. Yaklaşık üç bin seksen üç dolar. ABD'den yüzde yüz otuz yedi pahalı. KDV, özel tüketim vergisi ve kayıt ücreti var.",
+        "ozel": [
+          "ozel/ipc_turkiye.jpg"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "1.",
+              "x": 190,
+              "y": 430,
+              "boyut": 300,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.2,
+              "giris": "pop"
+            },
+            {
+              "n": "etiket",
+              "metin": "~$3.083",
+              "x": 545,
+              "y": 740,
+              "b": 1.2,
+              "bas": 1.3,
+              "giris": "pop"
+            },
+            {
+              "n": "yazi",
+              "metin": "ABD'den %137 pahalı",
+              "x": 540,
+              "y": 880,
+              "boyut": 56,
+              "renk": [
+                255,
+                255,
+                255
+              ],
+              "bas": 2.8,
+              "giris": "fade"
+            },
+            {
+              "n": "yazi",
+              "metin": "2 TB = 255.999 TL",
+              "x": 540,
+              "y": 960,
+              "boyut": 50,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 6.0,
+              "giris": "fade"
+            }
+          ],
+          "acik": true
+        }
+      },
+      {
+        "konusma": "En ucuz ülke ABD. Peki sence bu fark adil mi?",
+        "ozel": [
+          "ozel/ip_abd.png"
+        ],
+        "cizim": {
+          "ogeler": [
+            {
+              "n": "yazi",
+              "metin": "EN UCUZ: ABD",
+              "x": 540,
+              "y": 300,
+              "boyut": 90,
+              "renk": [
+                227,
+                179,
+                65
+              ],
+              "bas": 0.3,
+              "giris": "pop"
+            },
+            {
+              "n": "soru",
+              "x": 540,
+              "y": 640,
+              "b": 1.4,
+              "bas": 2.0,
+              "giris": "pop",
+              "dongu": "bob"
+            }
+          ],
+          "acik": true
+        }
+      }
+    ]
   }
 ]
