@@ -322,7 +322,7 @@ plan={"id":"altin","kanal":"finans","foto_on":"altin_","foto_zoom":0.05,
  "baslik":"Altını Olan Mutlaka İzlesin! Altında Son Durum Ne? 2027'de Altın Ne Olacak?",
  "aciklama":"Altın Ocak'ta rekor kırdı, sonra düştü. Peki bugün neredeyiz? Gram altın ve ons altın bu yıl neler yaşadı, Dünya Altın Konseyi verileri ne söylüyor, büyük bankalar 2027 için ne bekliyor, grafik ne anlatıyor ve hangi durumda alım ya da satım mantıklı olabilir? Ev ya da araba için altın biriktirenler için de bir bölüm var.\n\nBu video yatırım tavsiyesi değildir. Fiyatlar 11 Aralık 2026 Cuma kapanışına göredir; tahminler garanti değildir. Grafik: günlük kapanış verisi (ons altın x dolar/lira kuru ÷ 31,1035), Yahoo Finance. Kaynaklar: Dünya Altın Konseyi, TÜİK, TCMB Piyasa Katılımcıları Anketi, Goldman Sachs, UBS, JPMorgan, Bank of America, Wells Fargo tahminleri. Görsellerin bir kısmı yapay zekâ ile üretilmiştir.",
  "etiketler":["altın","gram altın","ons altın","2027 altın tahmini","altın yorum","altın düştü mü","altın alınır mı","altın analiz","altın fiyatları","fed faiz","enflasyon","altın grafiği"],
- "muzik":"merak","sahne_bosluk":0.3,"cumle_bosluk":0.16,"soru_bosluk":0.08,"whoosh":0.0,"etiket_goster":False,"ilerleme_cubugu":False,"ses_kilit":True,"outro_sn":8,"abone":False,
+ "muzik":"merak","sahne_bosluk":0.3,"cumle_bosluk":0.16,"soru_bosluk":0.08,"whoosh":0.0,"etiket_goster":False,"ilerleme_cubugu":False,"ses_kilit":False,"outro_sn":8,"abone":False,
  "kapak":"kapak_aday/uzun_altin_kapak.jpg","sahneler":sahneler}
 plan["yorum"]="Senin altınla hikâyen ne? Ne zaman aldın, hâlâ tutuyor musun? Yorumlarda yaz, birlikte bakalım."
 json.dump(plan,open("/home/claude/mgo-robot/uzun_altin.json","w",encoding="utf-8"),ensure_ascii=False,indent=1)
