@@ -46,7 +46,13 @@
     {
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -151,7 +157,11 @@
      "an": "Herkes altın uçuyor",
      "hv": [
       "gold coins",
-      "coins stack"
+      "gold coin",
+      "coins stack",
+      "coins",
+      "money coins",
+      "gold"
      ],
      "cizim": {
       "ogeler": [
@@ -194,7 +204,11 @@
      "hv": [
       "stock market chart",
       "trading screen",
-      "candlestick chart"
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
      ],
      "cizim": {
       "ogeler": [
@@ -263,7 +277,11 @@
      "hv": [
       "stock market chart",
       "trading screen",
-      "candlestick chart"
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
      ],
      "cizim": {
       "ogeler": [
@@ -304,7 +322,13 @@
      "an": "Hazır bu kadar düşükken",
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -347,7 +371,11 @@
      "hv": [
       "stock market chart",
       "trading screen",
-      "candlestick chart"
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
      ],
      "cizim": {
       "ogeler": [
@@ -391,7 +419,13 @@
      "an": "Çok düştü buradan alırsam",
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -486,7 +520,13 @@
      "an": "Bu videoyu tam bunun",
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -572,7 +612,13 @@
      "an": "Baştan söyleyeyim",
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -720,7 +766,11 @@
      "hv": [
       "stock market chart",
       "trading screen",
-      "candlestick chart"
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
      ],
      "cizim": {
       "ogeler": [
@@ -809,7 +859,11 @@
      "hv": [
       "stock market chart",
       "trading screen",
-      "candlestick chart"
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
      ],
      "cizim": {
       "ogeler": [
@@ -972,7 +1026,11 @@
      "hv": [
       "stock market chart",
       "trading screen",
-      "candlestick chart"
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
      ],
      "cizim": {
       "ogeler": [
@@ -1144,7 +1202,10 @@
      "an": "Mantık basit",
      "hv": [
       "bank interior",
-      "bank building"
+      "bank building",
+      "bank",
+      "atm machine",
+      "money"
      ],
      "cizim": {
       "ogeler": [
@@ -1180,7 +1241,10 @@
      "an": "Faiz yükselince insanlar",
      "hv": [
       "bank interior",
-      "bank building"
+      "bank building",
+      "bank",
+      "atm machine",
+      "money"
      ],
      "cizim": {
       "ogeler": [
@@ -1212,24 +1276,24 @@
         "n": "banka",
         "x": 960,
         "y": 430,
-        "b": 1.0484210526315791,
+        "b": 1.3021052631578944,
         "bas": 1.0,
         "giris": "pop",
         "dongu": "bob"
        },
        {
-        "n": "etiket",
+        "n": "yazi",
         "metin": "MEVDUAT · TAHVİL",
         "x": 960,
         "y": 720,
-        "b": 1.2,
+        "boyut": 52,
+        "bas": 1.2,
+        "giris": "fade",
         "renk": [
          96,
          140,
          230
-        ],
-        "bas": 1.2,
-        "giris": "pop"
+        ]
        }
       ]
      },
@@ -1240,7 +1304,13 @@
      "an": "altın geride kalır",
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -1296,7 +1366,13 @@
     {
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -1342,7 +1418,11 @@
      "an": "Cuma kapanışına göre gram",
      "hv": [
       "dollar bills",
-      "us dollar"
+      "us dollar",
+      "dollar",
+      "banknotes",
+      "money",
+      "currency"
      ],
      "cizim": {
       "ogeler": [
@@ -1402,7 +1482,11 @@
      "hv": [
       "stock market chart",
       "trading screen",
-      "candlestick chart"
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
      ],
      "cizim": {
       "ogeler": [
@@ -1497,7 +1581,13 @@
      "an": "Yani yıl başına göre",
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -1557,7 +1647,11 @@
      "hv": [
       "stock market chart",
       "trading screen",
-      "candlestick chart"
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
      ],
      "cizim": {
       "ogeler": [
@@ -1610,7 +1704,11 @@
      "an": "Cevap dolar kuru",
      "hv": [
       "dollar bills",
-      "us dollar"
+      "us dollar",
+      "dollar",
+      "banknotes",
+      "money",
+      "currency"
      ],
      "cizim": {
       "ogeler": [
@@ -1753,7 +1851,11 @@
      "an": "Dünyada altın düştü",
      "hv": [
       "dollar bills",
-      "us dollar"
+      "us dollar",
+      "dollar",
+      "banknotes",
+      "money",
+      "currency"
      ],
      "cizim": {
       "ogeler": [
@@ -1761,23 +1863,23 @@
         "n": "grafik_asagi",
         "x": 520,
         "y": 430,
-        "b": 1.014736842105263,
+        "b": 1.3021052631578947,
         "bas": 0.1,
         "giris": "pop"
        },
        {
-        "n": "etiket",
+        "n": "yazi",
         "metin": "DÜNYA ALTINI ↓",
         "x": 520,
         "y": 720,
-        "b": 1.3,
+        "boyut": 52,
+        "bas": 0.4,
+        "giris": "fade",
         "renk": [
          226,
          72,
          61
-        ],
-        "bas": 0.4,
-        "giris": "pop"
+        ]
        },
        {
         "n": "grafik_yukari",
@@ -1810,7 +1912,13 @@
      "an": "İkisi birbirini götürdü",
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -1846,7 +1954,10 @@
      "an": "Ve kimsenin söylemediği",
      "hv": [
       "supermarket shopping",
-      "price tags"
+      "price tags",
+      "shopping cart",
+      "grocery store",
+      "supermarket"
      ],
      "cizim": {
       "ogeler": [
@@ -1882,7 +1993,10 @@
      "an": "Aynı sürede fiyatlar",
      "hv": [
       "supermarket shopping",
-      "price tags"
+      "price tags",
+      "shopping cart",
+      "grocery store",
+      "supermarket"
      ],
      "cizim": {
       "ogeler": [
@@ -1986,7 +2100,13 @@
      "an": "Altın bu yıl enflasyonun",
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -2086,7 +2206,13 @@
      "an": "Dünya Altın Konseyi'nin verilerine",
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -2140,7 +2266,13 @@
      "an": "Merkez bankaları ve büyük",
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -2148,7 +2280,7 @@
         "n": "banka",
         "x": 560,
         "y": 430,
-        "b": 0.9810526315789472,
+        "b": 1.3021052631578947,
         "bas": 0.1,
         "giris": "pop",
         "dongu": "bob"
@@ -2171,24 +2303,24 @@
         "n": "altin",
         "x": 1300,
         "y": 430,
-        "b": 0.9810526315789473,
+        "b": 1.3021052631578947,
         "bas": 1.0,
         "giris": "pop",
         "dongu": "bob"
        },
        {
-        "n": "etiket",
+        "n": "yazi",
         "metin": "DÜŞÜŞÜ FIRSAT GÖRDÜ",
         "x": 960,
         "y": 720,
-        "b": 1.4,
+        "boyut": 52,
+        "bas": 1.3,
+        "giris": "fade",
         "renk": [
          64,
          160,
          100
-        ],
-        "bas": 1.3,
-        "giris": "pop"
+        ]
        }
       ]
      },
@@ -2258,7 +2390,11 @@
      "an": "Küçük yatırımcı ise",
      "hv": [
       "gold coins",
-      "coins stack"
+      "gold coin",
+      "coins stack",
+      "coins",
+      "money coins",
+      "gold"
      ],
      "cizim": {
       "ogeler": [
@@ -2309,7 +2445,11 @@
      "an": "Külçe sikke ve mücevher",
      "hv": [
       "gold coins",
-      "coins stack"
+      "gold coin",
+      "coins stack",
+      "coins",
+      "money coins",
+      "gold"
      ],
      "cizim": {
       "ogeler": [
@@ -2363,7 +2503,11 @@
      "an": "Türkiye'de de aynı",
      "hv": [
       "gold coins",
-      "coins stack"
+      "gold coin",
+      "coins stack",
+      "coins",
+      "money coins",
+      "gold"
      ],
      "cizim": {
       "ogeler": [
@@ -2439,7 +2583,13 @@
      "an": "Yılın ilk çeyreğinde alımlar",
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -2844,7 +2994,10 @@
     {
      "hv": [
       "bank interior",
-      "bank building"
+      "bank building",
+      "bank",
+      "atm machine",
+      "money"
      ],
      "cizim": {
       "ogeler": [
@@ -2899,7 +3052,11 @@
      "hv": [
       "stock market chart",
       "trading screen",
-      "candlestick chart"
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
      ],
      "cizim": {
       "ogeler": [
@@ -2992,7 +3149,11 @@
      "hv": [
       "stock market chart",
       "trading screen",
-      "candlestick chart"
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
      ],
      "cizim": {
       "ogeler": [
@@ -3050,7 +3211,10 @@
      "an": "Şimdiki beklentiye bakalım",
      "hv": [
       "bank interior",
-      "bank building"
+      "bank building",
+      "bank",
+      "atm machine",
+      "money"
      ],
      "cizim": {
       "ogeler": [
@@ -3086,7 +3250,10 @@
      "an": "Bankaların çoğu 2027",
      "hv": [
       "bank interior",
-      "bank building"
+      "bank building",
+      "bank",
+      "atm machine",
+      "money"
      ],
      "cizim": {
       "ogeler": [
@@ -3144,23 +3311,29 @@
      "an": "Tahminlerin ortası bugünkü",
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
        {
-        "n": "etiket",
+        "n": "yazi",
         "metin": "TAHMİNLERİN ORTASI",
         "x": 960,
         "y": 300,
-        "b": 1.4,
+        "boyut": 52,
+        "bas": 0.1,
+        "giris": "fade",
         "renk": [
          255,
          196,
          46
-        ],
-        "bas": 0.1,
-        "giris": "pop"
+        ]
        },
        {
         "n": "sayi",
@@ -3203,7 +3376,13 @@
      "an": "En kötümser yaklaşık",
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -3248,7 +3427,13 @@
      "an": "en iyimser yaklaşık",
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -3322,7 +3507,11 @@
      "hv": [
       "stock market chart",
       "trading screen",
-      "candlestick chart"
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
      ],
      "cizim": {
       "ogeler": [
@@ -3330,24 +3519,24 @@
         "n": "takvim",
         "x": 560,
         "y": 430,
-        "b": 0.8019425207756231,
+        "b": 1.0290486495844875,
         "bas": 0.1,
         "giris": "pop",
         "dongu": "bob"
        },
        {
-        "n": "etiket",
+        "n": "yazi",
         "metin": "2027 İKİNCİ YARI",
         "x": 560,
         "y": 720,
-        "b": 1.3,
+        "boyut": 52,
+        "bas": 0.3,
+        "giris": "fade",
         "renk": [
          96,
          140,
          230
-        ],
-        "bas": 0.3,
-        "giris": "pop"
+        ]
        },
        {
         "n": "saat",
@@ -3385,25 +3574,25 @@
         "n": "kisi",
         "x": 420,
         "y": 440,
-        "b": 0.9541463414634148,
+        "b": 1.1580487804878048,
         "bas": 0.1,
         "giris": "pop",
         "dongu": "bob",
         "duygu": "normal"
        },
        {
-        "n": "etiket",
+        "n": "yazi",
         "metin": "BATILI YATIRIMCI",
         "x": 420,
         "y": 720,
-        "b": 1.1,
+        "boyut": 52,
+        "bas": 0.3,
+        "giris": "fade",
         "renk": [
          255,
          196,
          46
-        ],
-        "bas": 0.3,
-        "giris": "pop"
+        ]
        },
        {
         "n": "ok",
@@ -3516,7 +3705,11 @@
      "an": "Bir de kur etkisi var",
      "hv": [
       "dollar bills",
-      "us dollar"
+      "us dollar",
+      "dollar",
+      "banknotes",
+      "money",
+      "currency"
      ],
      "cizim": {
       "ogeler": [
@@ -3552,7 +3745,11 @@
      "an": "Piyasa dolarda 12 ay",
      "hv": [
       "dollar bills",
-      "us dollar"
+      "us dollar",
+      "dollar",
+      "banknotes",
+      "money",
+      "currency"
      ],
      "cizim": {
       "ogeler": [
@@ -3611,7 +3808,13 @@
      "an": "Bu gerçekleşirse dünyada altın",
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -3679,7 +3882,10 @@
      "an": "Ama enflasyon da arttığı",
      "hv": [
       "supermarket shopping",
-      "price tags"
+      "price tags",
+      "shopping cart",
+      "grocery store",
+      "supermarket"
      ],
      "cizim": {
       "ogeler": [
@@ -3739,7 +3945,13 @@
     {
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -3776,7 +3988,11 @@
      "hv": [
       "stock market chart",
       "trading screen",
-      "candlestick chart"
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
      ],
      "cizim": {
       "ogeler": [
@@ -3809,7 +4025,13 @@
      "an": "Almayı düşünenler için",
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -3915,7 +4137,13 @@
      "an": "İki Altının yukarıda",
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -3973,7 +4201,11 @@
      "an": "Üç Tek seferde değil",
      "hv": [
       "gold coins",
-      "coins stack"
+      "gold coin",
+      "coins stack",
+      "coins",
+      "money coins",
+      "gold"
      ],
      "cizim": {
       "ogeler": [
@@ -4042,7 +4274,11 @@
      "hv": [
       "stock market chart",
       "trading screen",
-      "candlestick chart"
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
      ],
      "cizim": {
       "ogeler": [
@@ -4087,7 +4323,13 @@
      "an": "Altını olanlar için ise",
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -4185,7 +4427,13 @@
      "an": "Vaden uzunsa düşüş",
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -4230,7 +4478,11 @@
      "hv": [
       "stock market chart",
       "trading screen",
-      "candlestick chart"
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
      ],
      "cizim": {
       "ogeler": [
@@ -4340,7 +4592,11 @@
      "an": "Şu soruyu sor",
      "hv": [
       "gold coins",
-      "coins stack"
+      "gold coin",
+      "coins stack",
+      "coins",
+      "money coins",
+      "gold"
      ],
      "cizim": {
       "ogeler": [
@@ -4386,7 +4642,11 @@
      "hv": [
       "stock market chart",
       "trading screen",
-      "candlestick chart"
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
      ],
      "cizim": {
       "ogeler": [
@@ -4440,7 +4700,13 @@
      "an": "Hedefin uzaksa zamanın",
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -4566,7 +4832,13 @@
      "an": "Çünkü amaç doğru tahmin",
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -5009,7 +5281,13 @@
     {
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -5061,7 +5339,13 @@
      "an": "Merkez bankaları alıyor",
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -5069,7 +5353,7 @@
         "n": "banka",
         "x": 560,
         "y": 430,
-        "b": 1.014736842105263,
+        "b": 1.3021052631578947,
         "bas": 0.1,
         "giris": "pop",
         "dongu": "bob"
@@ -5092,24 +5376,24 @@
         "n": "altin",
         "x": 1250,
         "y": 430,
-        "b": 1.014736842105263,
+        "b": 1.3021052631578944,
         "bas": 0.9,
         "giris": "pop",
         "dongu": "bob"
        },
        {
-        "n": "etiket",
+        "n": "yazi",
         "metin": "6.000 KRİTİK ÇİZGİ",
         "x": 960,
         "y": 720,
-        "b": 1.3,
+        "boyut": 52,
+        "bas": 1.6,
+        "giris": "fade",
         "renk": [
          255,
          196,
          46
-        ],
-        "bas": 1.6,
-        "giris": "pop"
+        ]
        }
       ]
      },
@@ -5150,7 +5434,13 @@
      "an": "Altını olanlar Önce",
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -5158,25 +5448,25 @@
         "n": "kisi",
         "x": 420,
         "y": 440,
-        "b": 0.922926829268293,
+        "b": 1.1580487804878048,
         "bas": 0.1,
         "giris": "pop",
         "dongu": "bob",
         "duygu": "normal"
        },
        {
-        "n": "etiket",
+        "n": "yazi",
         "metin": "ALTINI OLANLAR",
         "x": 420,
         "y": 720,
-        "b": 1.2,
+        "boyut": 52,
+        "bas": 0.3,
+        "giris": "fade",
         "renk": [
          255,
          196,
          46
-        ],
-        "bas": 0.3,
-        "giris": "pop"
+        ]
        },
        {
         "n": "hedef",
@@ -5219,7 +5509,11 @@
      "an": "Almayı düşünenler Tek",
      "hv": [
       "gold coins",
-      "coins stack"
+      "gold coin",
+      "coins stack",
+      "coins",
+      "money coins",
+      "gold"
      ],
      "cizim": {
       "ogeler": [
@@ -5288,7 +5582,11 @@
      "hv": [
       "stock market chart",
       "trading screen",
-      "candlestick chart"
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
      ],
      "cizim": {
       "ogeler": [
@@ -5370,7 +5668,13 @@
      "an": "Kısa vadede kullanacağın parayı",
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -5433,7 +5737,11 @@
      "an": "Ocak'ta herkes açgözlüydü",
      "hv": [
       "gold coins",
-      "coins stack"
+      "gold coin",
+      "coins stack",
+      "coins",
+      "money coins",
+      "gold"
      ],
      "cizim": {
       "ogeler": [
@@ -5481,7 +5789,11 @@
      "hv": [
       "stock market chart",
       "trading screen",
-      "candlestick chart"
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
      ],
      "cizim": {
       "ogeler": [
@@ -5528,7 +5840,13 @@
      "an": "Dünyanın en ünlü yatırımcılarından",
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [
@@ -5576,7 +5894,13 @@
      "an": "Başkaları açgözlü olduğunda",
      "hv": [
       "gold bars",
-      "gold bullion"
+      "gold bullion",
+      "gold bar",
+      "gold",
+      "bullion",
+      "gold ingot",
+      "gold coins",
+      "gold coin"
      ],
      "cizim": {
       "ogeler": [

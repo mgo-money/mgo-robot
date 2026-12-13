@@ -420,12 +420,24 @@ class KlipOkuyucu:
             pass
 
 
+_SON_KLIP = []
+
+
 def klip_bul(sorgular, kullanilan):
-    """Pixabay'dan hareketli klip (yeni_video.serbest_video ile ayni mantik). Bulunamazsa None."""
+    """Pixabay'dan hareketli klip (yeni_video.serbest_video ile ayni mantik). Bulunamazsa None.
+    Yeni klip kalmadiysa en az kullanilani (son 3 sahnedekiler haric) tekrar kullanir: duragan gorsel yerine hareket."""
     try:
         import robot as R
         import yeni_video as YV
-        return YV.serbest_video(R, sorgular, kullanilan, genis=True)
+        yol = YV.serbest_video(R, sorgular, kullanilan, genis=True)
+        if not yol:
+            yol = YV.serbest_video(R, sorgular, set(_SON_KLIP[-3:]), genis=True)
+        if yol:
+            try:
+                _SON_KLIP.append(int(os.path.basename(yol).split(".")[0]))
+            except Exception:
+                pass
+        return yol
     except Exception as e:
         mesaj(f"   klip aranamadi {sorgular}: {str(e)[:100]}")
         return None

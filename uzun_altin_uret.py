@@ -81,11 +81,11 @@ def IMG(an,cizim,g,kr=0.45,h="zi"):      # yalniz gorsel
     return S(an,cizim,None,g=g,karart=kr,h=h)
 def VID(an,cizim,hv,g="sikke_kulce",kr=0.5):  # hareketli stok klip (+ yedek gorsel)
     return S(an,cizim,hv,g=g,karart=kr)
-GOLDV=["gold bars","gold bullion"]; COINV=["gold coins","coins stack"]
-BORSA=["stock market chart","trading screen","candlestick chart"]
-BANKA=["bank interior","bank building"]
-DOVIZ=["dollar bills","us dollar"]
-MARKET=["supermarket shopping","price tags"]
+GOLDV=["gold bars","gold bullion","gold bar","gold","bullion","gold ingot","gold coins","gold coin"]; COINV=["gold coins","gold coin","coins stack","coins","money coins","gold"]
+BORSA=["stock market chart","trading screen","candlestick chart","stock exchange","stock chart","trader monitors","stock market"]
+BANKA=["bank interior","bank building","bank","atm machine","money"]
+DOVIZ=["dollar bills","us dollar","dollar","banknotes","money","currency"]
+MARKET=["supermarket shopping","price tags","shopping cart","grocery store","supermarket"]
 EV=["house keys","real estate"]
 
 # ---- grafik sahnesi
@@ -147,7 +147,7 @@ SEC("02 · BU YIL ALTINA NE OLDU",[
  IMG("Fed faizi gerçekten artırdı",C(O("banka",560,430,1.6,0.1),O("grafik_yukari",1160,420,1.6,0.8,dg=None),T("FAİZ ARTTI",1160,650,BLU,1.2,1.5)),"fed_bina"),
  IMG("Ertesi gün altın bir",C(O("altin",560,430,1.6,0.1),A(760,430,1120,430,0.7,20,RED),Y("-%4",1380,420,200,RED,1.0,"pop"),Y("BİR GÜNDE",1380,600,60,W_,1.6)),"fed_dusus"),
  VID("Mantık basit",C(O("terazi",960,400,1.9,0.1),Y("FAİZ ÖDEMEZ",960,690,100,GOLD,0.7)),BANKA,"merkez_kasa"),
- VID("Faiz yükselince insanlar",C(O("kisi",420,430,1.3,0.1,duygu="normal"),A(560,430,820,430,0.7,16,GOLD),O("banka",960,430,1.4,1.0),T("MEVDUAT · TAHVİL",960,650,BLU,1.2,1.2)),BANKA,"merkez_kasa"),
+ VID("Faiz yükselince insanlar",C(O("kisi",420,430,1.3,0.1,duygu="normal"),A(560,430,820,430,0.7,16,GOLD),O("banka",960,430,1.4,1.0),Y("MEVDUAT · TAHVİL",960,650,52,BLU,1.2)),BANKA,"merkez_kasa"),
  VID("altın geride kalır",C(O("altin",760,430,1.5,0.1),O("grafik_asagi",1260,430,1.5,0.7,dg=None),Y("ALTIN GERİDE KALIR",1000,690,70,RED,1.2)),GOLDV,"sikke_kulce")],
  "Bu yıl altına ne oldu")
 
@@ -166,7 +166,7 @@ SEC("03 · BUGÜN NEREDEYİZ",[
  VID("Dünya altını bu kadar",C(O("dunya",560,430,1.6,0.1),O("grafik_asagi",1060,430,1.4,0.7,dg=None),O("soru",1450,430,1.3,1.3,dg="pulse"),Y("GRAM NASIL YERİNDE KALDI?",960,690,70,GOLD,1.9)),BORSA,"fed_dusus"),
  VID("Cevap dolar kuru",C(O("banknot",960,400,1.9,0.1),Y("DOLAR KURU",960,690,120,GOLD,0.7,"pop")),DOVIZ,"sikke_kulce"),
  IMG("Gram altın hem dünyadaki",C(O("dunya",470,430,1.5,0.1),T("ONS ALTIN",470,650,GOLD,0.4,1.3),Y("+",800,420,160,W_,1.0),O("banknot",1130,430,1.4,1.2),T("DOLAR KURU",1130,650,GRN,1.6,1.3),Y("=",1450,420,160,W_,2.0),O("altin",1650,430,1.2,2.3),T("GRAM",1650,650,GOLD,2.5,1.2)),"sikke_kulce"),
- VID("Dünyada altın düştü",C(O("grafik_asagi",520,430,1.6,0.1,dg=None),T("DÜNYA ALTINI ↓",520,650,RED,0.4,1.3),O("grafik_yukari",1400,430,1.6,1.3,dg=None),T("DOLAR ↑",1400,650,GRN,1.6,1.3)),DOVIZ,"sikke_kulce"),
+ VID("Dünyada altın düştü",C(O("grafik_asagi",520,430,1.6,0.1,dg=None),Y("DÜNYA ALTINI ↓",520,650,52,RED,0.4),O("grafik_yukari",1400,430,1.6,1.3,dg=None),T("DOLAR ↑",1400,650,GRN,1.6,1.3)),DOVIZ,"sikke_kulce"),
  VID("İkisi birbirini götürdü",C(O("terazi",960,400,2.0,0.1),Y("İKİSİ BİRBİRİNİ GÖTÜRDÜ",960,690,80,GOLD,0.9)),GOLDV,"sikke_kulce"),
  VID("Ve kimsenin söylemediği",C(O("unlem",960,400,1.9,0.1),Y("KİMSENİN SÖYLEMEDİĞİ KISIM",960,690,80,RED,0.7)),MARKET,"kapak_bg"),
  VID("Aynı sürede fiyatlar",C(O("market",560,430,1.7,0.1),O("grafik_yukari",1160,420,1.5,0.7,dg=None),N(0,29,1480,420,180,"%",0.8,1.4,RED)),MARKET,"kapak_bg"),
@@ -183,7 +183,7 @@ SEC("04 · KİM ALIYOR, KİM SATIYOR",[
  "Ama dikkat: Merkez bankası desteği her zaman garanti değil. Yılın ilk çeyreğinde alımlar beklenenden çok daha az kalmıştı."],[
  IMG(None,C(O("kisi",420,440,1.4,0.1,duygu="normal"),O("banka",960,430,1.4,0.6),O("altin",1500,430,1.3,1.1),Y("KİM ALIYOR? KİM SATIYOR?",960,690,75,GOLD,1.6)),"merkez_kasa",0.4),
  VID("Dünya Altın Konseyi'nin verilerine",C(O("dunya",560,430,1.6,0.1),O("altin",1000,430,1.2,0.7),Y("DÜNYA ALTIN KONSEYİ",1260,330,60,GOLD,0.3),O("belge",1400,470,1.2,0.9)),GOLDV,"merkez_kasa"),
- VID("Merkez bankaları ve büyük",C(O("banka",560,430,1.7,0.1),A(760,430,1110,430,0.7,20,GRN),O("altin",1300,430,1.5,1.0),T("DÜŞÜŞÜ FIRSAT GÖRDÜ",960,660,GRN,1.3,1.4)),GOLDV,"merkez_kasa"),
+ VID("Merkez bankaları ve büyük",C(O("banka",560,430,1.7,0.1),A(760,430,1110,430,0.7,20,GRN),O("altin",1300,430,1.5,1.0),Y("DÜŞÜŞÜ FIRSAT GÖRDÜ",960,660,52,GRN,1.3)),GOLDV,"merkez_kasa"),
  IMG("Merkez bankalarının altın alımı",C(O("banka",560,430,1.5,0.1),O("grafik_yukari",1000,430,1.4,0.7,dg=None),N(0,42,1400,420,200,"%",0.9,1.4,GRN),Y("3. ÇEYREK, GEÇEN YILA GÖRE",960,690,55,W_,1.4)),"merkez_kasa"),
  VID("Küçük yatırımcı ise",C(O("kisi",520,440,1.5,0.1,duygu="korkmus"),A(720,430,420,430,0.7,16,RED),T("GERİ ÇEKİLDİ",960,420,RED,0.9,1.6)),COINV,"sikke_kulce"),
  VID("Külçe sikke ve mücevher",C(O("altin",470,430,1.3,0.1),O("coin",960,430,1.3,0.7),O("elmas",1450,430,1.3,1.3),Y("TALEP GERİLEDİ",960,690,80,RED,1.9)),COINV,"sikke_kulce"),
@@ -228,11 +228,11 @@ SEC("06 · BÜYÜK BANKALAR NE BEKLİYOR",[
  VID("Bugün altın o rakamın",C(O("hedef",620,430,1.5,0.1),A(820,430,1120,430,0.6,18,RED),O("grafik_asagi",1300,430,1.5,1.0,dg=None),Y("TAHMİNİN ÇOK ALTINDA",960,690,75,RED,1.4)),BORSA,"fed_dusus"),
  VID("Şimdiki beklentiye bakalım",C(O("buyutec",960,400,1.9,0.1),Y("ŞİMDİKİ BEKLENTİ",960,690,100,GOLD,0.7)),BANKA,"fed_bina"),
  VID("Bankaların çoğu 2027",C(O("takvim",560,430,1.6,0.1),T("2027 SONU",560,650,BLU,0.3,1.3),O("grafik_yukari",1260,430,1.6,0.9,dg=None),Y("ŞİMDİKİNDEN YUKARI",1260,650,65,GRN,1.4)),BANKA,"fed_bina"),
- VID("Tahminlerin ortası bugünkü",C(T("TAHMİNLERİN ORTASI",960,300,GOLD,0.1,1.4),N(0,7900,960,470,220," TL",0.5,1.8,W_),Y("GRAM ALTIN · BUGÜNKÜ KURLA",960,690,55,GOLD,1.8)),GOLDV,"sikke_kulce"),
+ VID("Tahminlerin ortası bugünkü",C(Y("TAHMİNLERİN ORTASI",960,300,52,GOLD,0.1),N(0,7900,960,470,220," TL",0.5,1.8,W_),Y("GRAM ALTIN · BUGÜNKÜ KURLA",960,690,55,GOLD,1.8)),GOLDV,"sikke_kulce"),
  VID("En kötümser yaklaşık",C(T("EN KÖTÜMSER",560,320,RED,0.1,1.4),N(0,7000,560,480,150," TL",0.4,1.4,W_)),GOLDV,"sikke_kulce"),
  VID("en iyimser yaklaşık",C(T("EN KÖTÜMSER",560,320,RED,0.0,1.4),Y("7.000 TL",560,480,110,W_,0.0),T("EN İYİMSER",1360,320,GRN,0.1,1.4),N(0,8900,1360,480,150," TL",0.4,1.4,W_)),GOLDV,"sikke_kulce"),
- VID("Ama hemen hepsi şunu",C(O("takvim",560,430,1.6,0.1),T("2027 İKİNCİ YARI",560,650,BLU,0.3,1.3),O("saat",1260,430,1.5,0.9),Y("TOPARLANMA GEÇ GELEBİLİR",960,690,65,GOLD,1.4)),BORSA,"fed_dusus"),
- IMG("Çünkü Goldman'a göre",C(O("kisi",420,440,1.3,0.1,duygu="normal"),T("BATILI YATIRIMCI",420,650,GOLD,0.3,1.1),A(600,430,900,430,0.8,16,GOLD),O("banka",1040,430,1.4,1.0),T("FED İNDİRİM",1040,650,BLU,1.2,1.2),A(1200,430,1500,430,1.6,16,GOLD),O("altin",1560,430,1.2,1.9)),"fed_bina"),
+ VID("Ama hemen hepsi şunu",C(O("takvim",560,430,1.6,0.1),Y("2027 İKİNCİ YARI",560,650,52,BLU,0.3),O("saat",1260,430,1.5,0.9),Y("TOPARLANMA GEÇ GELEBİLİR",960,690,65,GOLD,1.4)),BORSA,"fed_dusus"),
+ IMG("Çünkü Goldman'a göre",C(O("kisi",420,440,1.3,0.1,duygu="normal"),Y("BATILI YATIRIMCI",420,650,52,GOLD,0.3),A(600,430,900,430,0.8,16,GOLD),O("banka",1040,430,1.4,1.0),T("FED İNDİRİM",1040,650,BLU,1.2,1.2),A(1200,430,1500,430,1.6,16,GOLD),O("altin",1560,430,1.2,1.9)),"fed_bina"),
  IMG("Fed ise şu an faiz",C(O("banka",620,430,1.6,0.1),O("grafik_yukari",1260,430,1.5,0.7,dg=None),Y("FED ŞU AN FAİZ ARTIRIYOR",960,690,70,RED,1.0)),"fed_bina"),
  VID("Bir de kur etkisi var",C(O("banknot",960,400,1.9,0.1),Y("KUR ETKİSİ",960,690,110,GOLD,0.7)),DOVIZ,"sikke_kulce"),
  VID("Piyasa dolarda 12 ay",C(O("takvim",560,430,1.5,0.1),T("12 AY SONRASI",560,650,BLU,0.3,1.3),O("banknot",1260,430,1.4,0.9),Y("DOLAR ≈ %20 YUKARI",1260,650,60,GRN,1.4)),DOVIZ,"sikke_kulce"),
@@ -306,9 +306,9 @@ SEC("10 · KAPANIŞ",[
  "Başkaları açgözlü olduğunda korkulu, başkaları korktuğunda açgözlü ol."],[
  VID(None,C(O("altin",960,400,1.9,0.1),Y("TOPARLAYALIM",960,690,110,GOLD,0.7)),GOLDV,"sikke_kulce"),
  GR("Altın Ocak'ta aşırı",(0,1),GX+("bugun",),(),None),
- VID("Merkez bankaları alıyor",C(O("banka",560,430,1.5,0.1),A(760,430,1060,430,0.6,18,GRN),O("altin",1250,430,1.4,0.9),T("6.000 KRİTİK ÇİZGİ",960,660,GOLD,1.6,1.3)),GOLDV,"merkez_kasa"),
+ VID("Merkez bankaları alıyor",C(O("banka",560,430,1.5,0.1),A(760,430,1060,430,0.6,18,GRN),O("altin",1250,430,1.4,0.9),Y("6.000 KRİTİK ÇİZGİ",960,660,52,GOLD,1.6)),GOLDV,"merkez_kasa"),
  IMG("Peki bütün bunlar sana",C(O("kisi",560,440,1.6,0.1,duygu="dusunceli"),O("konusma",1260,340,1.5,0.7,metin="BANA NE ANLATIYOR?")),"sikke_kulce"),
- VID("Altını olanlar Önce",C(O("kisi",420,440,1.3,0.1,duygu="normal"),T("ALTINI OLANLAR",420,650,GOLD,0.3,1.2),O("hedef",960,430,1.4,0.9),Y("AMACINI HATIRLA",960,690,50,W_,1.2),O("takvim",1500,430,1.3,1.6)),GOLDV,"sikke_kulce"),
+ VID("Altını olanlar Önce",C(O("kisi",420,440,1.3,0.1,duygu="normal"),Y("ALTINI OLANLAR",420,650,52,GOLD,0.3),O("hedef",960,430,1.4,0.9),Y("AMACINI HATIRLA",960,690,50,W_,1.2),O("takvim",1500,430,1.3,1.6)),GOLDV,"sikke_kulce"),
  VID("Almayı düşünenler Tek",C(O("altin",640,430,1.0,0.1),O("altin",900,430,1.0,0.5),O("altin",1160,430,1.0,0.9),Y("PARÇA PARÇA",960,650,80,GOLD,1.2),Y("ÖNCE ACİL DURUM BİRİKİMİ",960,720,45,W_,1.8)),COINV,"sikke_kulce"),
  VID("Herkes için Panikle",C(O("carpi",480,430,1.3,0.1),Y("PANİK SATIŞ",480,650,55,RED,0.4),O("carpi",960,430,1.3,0.9),Y("HEPSİNİ TEK SEFERDE",960,650,45,RED,1.0),O("carpi",1440,430,1.3,1.5),Y("BORÇLA ALMAK",1440,650,50,RED,2.0)),BORSA,"fed_dusus"),
  VID("Kısa vadede kullanacağın parayı",C(O("saat",560,430,1.5,0.1),O("carpi",560,430,1.0,0.8),O("banka",1260,430,1.5,1.2),O("carpi",1260,430,1.0,2.0),Y("TEK RAKAMA KİLİTLENME",960,690,65,RED,2.4)),GOLDV,"sikke_kulce"),
