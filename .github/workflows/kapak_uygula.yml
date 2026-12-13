@@ -1,0 +1,36 @@
+name: Kapak uygula
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        default: "uzun_altin.mp4"
+      kapak:
+        default: "kapak_aday/uzun_altin_kapak.jpg"
+permissions:
+  contents: write
+jobs:
+  uygula:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kurulum
+        run: pip install -q requests google-api-python-client google-auth-oauthlib cryptography
+      - name: Anahtarlar
+        env:
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_IZIN_FINANS: ${{ secrets.YT_IZIN_FINANS }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: |
+          printf '%s' "$YT_CLIENT_SECRET" > client_secret.json
+          printf '%s' "$YT_IZIN_FINANS" > youtube_izin_finans.json
+          python yt_kasa.py coz || true
+      - name: Uygula
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: python kapak_uygula.py "${{ github.event.inputs.video }}" "${{ github.event.inputs.kapak }}"
