@@ -1,0 +1,5656 @@
+{
+ "id": "altin",
+ "kanal": "finans",
+ "foto_on": "altin_",
+ "foto_zoom": 0.05,
+ "baslik": "Altını Olan Mutlaka İzlesin! Altında Son Durum Ne? 2027'de Altın Ne Olacak?",
+ "aciklama": "Altın Ocak'ta rekor kırdı, sonra düştü. Peki bugün neredeyiz? Gram altın ve ons altın bu yıl neler yaşadı, Dünya Altın Konseyi verileri ne söylüyor, büyük bankalar 2027 için ne bekliyor, grafik ne anlatıyor ve hangi durumda alım ya da satım mantıklı olabilir? Ev ya da araba için altın biriktirenler için de bir bölüm var.\n\nBu video yatırım tavsiyesi değildir. Fiyatlar 11 Aralık 2026 Cuma kapanışına göredir; tahminler garanti değildir. Grafik: günlük kapanış verisi (ons altın x dolar/lira kuru ÷ 31,1035), Yahoo Finance. Kaynaklar: Dünya Altın Konseyi, TÜİK, TCMB Piyasa Katılımcıları Anketi, Goldman Sachs, UBS, JPMorgan, Bank of America, Wells Fargo tahminleri. Görsellerin bir kısmı yapay zekâ ile üretilmiştir.",
+ "etiketler": [
+  "altın",
+  "gram altın",
+  "ons altın",
+  "2027 altın tahmini",
+  "altın yorum",
+  "altın düştü mü",
+  "altın alınır mı",
+  "altın analiz",
+  "altın fiyatları",
+  "fed faiz",
+  "enflasyon",
+  "altın grafiği"
+ ],
+ "muzik": "merak",
+ "sahne_bosluk": 0.3,
+ "cumle_bosluk": 0.16,
+ "soru_bosluk": 0.08,
+ "whoosh": 0.0,
+ "etiket_goster": false,
+ "ilerleme_cubugu": false,
+ "ses_kilit": true,
+ "outro_sn": 8,
+ "abone": false,
+ "kapak": "kapak_aday/uzun_altin_kapak.jpg",
+ "sahneler": [
+  {
+   "etiket": "01 · AÇILIŞ",
+   "satirlar": [
+    "Altını olan mutlaka izlesin.",
+    "Ocak'ta altın tarihi rekor kırdı. Herkes altın uçuyor diyordu. Bugün ise o zirveden uzakta.",
+    "Ve herkes aynı soruları soruyor.",
+    "Çok çıkmıştı, şimdi neden düşüyor? Hazır bu kadar düşükken alsam mı? Ama alırsam daha da düşer mi? Çok düştü, buradan alırsam tekrar o yüksek rakamları görür mü?",
+    "Ev ya da araba almak için altın biriktirenlerin de kafası karışık: bozdurayım mı, bekleyeyim mi?",
+    "Bu videoyu tam bunun için hazırladık. Altının bu yıl başına neler geldiğini, büyük bankaların ne beklediğini, grafiğin ne anlattığını ve hangi durumda ne mantıklı olabileceğini sade bir dille konuşacağız.",
+    "Amacımız al ya da sat demek değil. Altınla ilgili bir işlem yapacaksan net fikirlerle hareket etmen. Baştan söyleyeyim: Bu video yatırım tavsiyesi değildir."
+   ],
+   "plan": [
+    {
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "ALTINI OLAN",
+        "x": 960,
+        "y": 250,
+        "boyut": 150,
+        "bas": 0.1,
+        "giris": "pop",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "MUTLAKA İZLESİN!",
+        "x": 960,
+        "y": 440,
+        "boyut": 150,
+        "bas": 0.5,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "altin",
+        "x": 960,
+        "y": 658.25,
+        "b": 0.6407894736842105,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "pulse"
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Ocak'ta altın tarihi rekor",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 470,
+        "y": 400,
+        "b": 1.1726315789473682,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "OCAK",
+        "x": 470,
+        "y": 720,
+        "b": 1.3,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 1000,
+        "y": 400,
+        "b": 1.3789473684210527,
+        "bas": 0.6,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "TARİHİ REKOR",
+        "x": 1450,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.45,
+     "h": "zi"
+    },
+    {
+     "an": "Herkes altın uçuyor",
+     "hv": [
+      "gold coins",
+      "coins stack"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 440,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "mutlu"
+       },
+       {
+        "n": "konusma",
+        "x": 1260,
+        "y": 330,
+        "b": 1.5,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "ALTIN UÇUYOR!"
+       },
+       {
+        "n": "roket",
+        "x": 1500,
+        "y": 560,
+        "b": 1.0,
+        "bas": 1.3,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Bugün ise o zirveden",
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "grafik_asagi",
+        "x": 620,
+        "y": 420,
+        "b": 1.8,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "ZİRVEDEN UZAK",
+        "x": 1300,
+        "y": 420,
+        "boyut": 90,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "fed_dusus",
+     "karart": 0.5
+    },
+    {
+     "an": "Ve herkes aynı soruları",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "soru",
+        "x": 960,
+        "y": 380,
+        "b": 1.368421052631579,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "AYNI SORULAR",
+        "x": 960,
+        "y": 720,
+        "boyut": 120,
+        "bas": 0.6,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.45,
+     "h": "zi"
+    },
+    {
+     "an": "Çok çıkmıştı şimdi neden",
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 440,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "konusma",
+        "x": 1260,
+        "y": 340,
+        "b": 1.5,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "NEDEN DÜŞÜYOR?"
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 1500,
+        "y": 580,
+        "b": 0.9,
+        "bas": 1.2,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "fed_dusus",
+     "karart": 0.5
+    },
+    {
+     "an": "Hazır bu kadar düşükken",
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 440,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "konusma",
+        "x": 1260,
+        "y": 340,
+        "b": 1.5,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "ALSAM MI?"
+       },
+       {
+        "n": "altin",
+        "x": 1500,
+        "y": 590,
+        "b": 0.9,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Ama alırsam daha da",
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "altin",
+        "x": 560,
+        "y": 430,
+        "b": 1.2210526315789474,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 1260,
+        "y": 420,
+        "b": 1.2736842105263158,
+        "bas": 0.6,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "DAHA DA DÜŞER Mİ?",
+        "x": 1000,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "fed_dusus",
+     "karart": 0.5
+    },
+    {
+     "an": "Çok düştü buradan alırsam",
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "altin",
+        "x": 560,
+        "y": 430,
+        "b": 1.2210526315789474,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 1260,
+        "y": 420,
+        "b": 1.2736842105263158,
+        "bas": 0.6,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "TEKRAR YÜKSELİR Mİ?",
+        "x": 1000,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Ev ya da araba almak",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "ev",
+        "x": 520,
+        "y": 420,
+        "b": 1.3026315789473686,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "araba",
+        "x": 1400,
+        "y": 440,
+        "b": 1.1973684210526314,
+        "bas": 0.5,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "altin",
+        "x": 960,
+        "y": 430,
+        "b": 1.1,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "BOZDURAYIM MI, BEKLEYEYİM Mİ?",
+        "x": 960,
+        "y": 720,
+        "boyut": 70,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.45,
+     "h": "zi"
+    },
+    {
+     "an": "Bu videoyu tam bunun",
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "altin",
+        "x": 420,
+        "y": 420,
+        "b": 1.3,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "banka",
+        "x": 960,
+        "y": 420,
+        "b": 1.3,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "grafik",
+        "x": 1500,
+        "y": 420,
+        "b": 1.3,
+        "bas": 1.7,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "ALTIN · BANKALAR · GRAFİK",
+        "x": 960,
+        "y": 719.5,
+        "boyut": 70,
+        "bas": 2.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Amacımız al ya da",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "terazi",
+        "x": 960,
+        "y": 400,
+        "b": 1.3789473684210527,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "AL YA DA SAT DEMEK DEĞİL",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.45,
+     "h": "zi"
+    },
+    {
+     "an": "Baştan söyleyeyim",
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "uyari",
+        "x": 960,
+        "y": 400,
+        "b": 1.3789473684210527,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "YATIRIM TAVSİYESİ DEĞİLDİR",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    }
+   ],
+   "bolum": "Açılış"
+  },
+  {
+   "etiket": "02 · BU YIL ALTINA NE OLDU",
+   "satirlar": [
+    "Hikâyeyi baştan alalım.",
+    "Ocak'ta altın rekor üstüne rekor kırdı. Gram altın 7 bin 811 liraya kadar çıktı.",
+    "Ama yükseliş o kadar hızlıydı ki, rekordan sadece bir gün sonra altın yüzde 9 düştü. Yatırımcılar başka yerlerdeki kayıpları kapatmak için nakit ihtiyacıyla altını sattı.",
+    "Sonra Mart'ta ikinci dalga geldi. Savaş korkusu petrolü yükseltti, petrol enflasyon korkusunu büyüttü. Fed de faiz indirmeyeceğini, hatta artırabileceğini söyledi.",
+    "Altın Mart'ta yüzde 12 düştü. Bu, 17 yılın en sert aylık düşüşüydü.",
+    "Üçüncü darbe Aralık'ta geldi: Fed faizi gerçekten artırdı. Ertesi gün altın bir günde yaklaşık yüzde 4 düştü.",
+    "Mantık basit. Altın faiz ödemez. Faiz yükselince insanlar parayı mevduata ya da tahvile koyar, altın geride kalır."
+   ],
+   "plan": [
+    {
+     "fgraf": {
+      "arka": "sikke_kulce",
+      "ciz": [
+       0,
+       0.15444015444015444
+      ],
+      "goster": [],
+      "yeni": []
+     }
+    },
+    {
+     "an": "Ocak'ta altın rekor",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 7811,
+        "son_ek": " TL",
+        "x": 1250,
+        "y": 330,
+        "boyut": 150,
+        "sayma": 1.8,
+        "bas": 0.8,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "GRAM ALTIN REKORU",
+        "x": 1250,
+        "y": 450,
+        "boyut": 50,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "sikke_kulce",
+      "ciz": [
+       0.15444015444015444,
+       0.15444015444015444
+      ],
+      "goster": [],
+      "yeni": [
+       [
+        "zirve",
+        0.4
+       ]
+      ]
+     }
+    },
+    {
+     "an": "Ama yükseliş o kadar",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "-%9",
+        "x": 1500,
+        "y": 360,
+        "boyut": 190,
+        "bas": 2.4,
+        "giris": "pop",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "sikke_kulce",
+      "ciz": [
+       0.15444015444015444,
+       0.16602316602316602
+      ],
+      "goster": [
+       "zirve"
+      ],
+      "yeni": []
+     }
+    },
+    {
+     "an": "Yatırımcılar başka yerlerdeki",
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 440,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "korkmus"
+       },
+       {
+        "n": "altin",
+        "x": 1000,
+        "y": 430,
+        "b": 1.1,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 1130,
+        "y": 430,
+        "x2": 1480,
+        "y2": 430,
+        "bas": 1.1,
+        "kalinlik": 18,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "para",
+        "x": 1560,
+        "y": 430,
+        "b": 1.2,
+        "bas": 1.4,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "NAKİT İHTİYACI",
+        "x": 1060,
+        "y": 697.0,
+        "boyut": 80,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "fed_dusus",
+     "karart": 0.5
+    },
+    {
+     "an": "Sonra Mart'ta ikinci",
+     "fgraf": {
+      "arka": "sikke_kulce",
+      "ciz": [
+       0.16602316602316602,
+       0.3166023166023166
+      ],
+      "goster": [
+       "zirve"
+      ],
+      "yeni": [
+       [
+        "mart",
+        1.6
+       ]
+      ]
+     }
+    },
+    {
+     "an": "Savaş korkusu petrolü",
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "fabrika",
+        "x": 520,
+        "y": 430,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 700,
+        "y": 430,
+        "x2": 1000,
+        "y2": 430,
+        "bas": 0.7,
+        "kalinlik": 18,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "etiket",
+        "metin": "PETROL ↑",
+        "x": 1250,
+        "y": 420,
+        "b": 1.8,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 1.0,
+        "giris": "pop"
+       },
+       {
+        "n": "unlem",
+        "x": 1500,
+        "y": 664.6,
+        "b": 0.6073684210526314,
+        "bas": 1.4,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "fed_dusus",
+     "karart": 0.5
+    },
+    {
+     "an": "Fed de faiz",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "banka",
+        "x": 560,
+        "y": 430,
+        "b": 1.014736842105263,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "FED",
+        "x": 560,
+        "y": 720,
+        "b": 1.3,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "ok",
+        "x": 1060,
+        "y": 430,
+        "b": 1.0,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "FAİZ İNDİRMEZ",
+        "x": 1380,
+        "y": 330,
+        "boyut": 70,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "HATTA ARTIRABİLİR",
+        "x": 1380,
+        "y": 450,
+        "boyut": 70,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "fed_bina",
+     "karart": 0.45,
+     "h": "zi"
+    },
+    {
+     "an": "Altın Mart'ta yüzde 12",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "-%12",
+        "x": 1500,
+        "y": 360,
+        "boyut": 190,
+        "bas": 0.5,
+        "giris": "pop",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "sikke_kulce",
+      "ciz": [
+       0.3166023166023166,
+       0.3166023166023166
+      ],
+      "goster": [
+       "zirve",
+       "mart"
+      ],
+      "yeni": []
+     }
+    },
+    {
+     "an": "Bu 17 yılın en sert",
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 560,
+        "y": 430,
+        "b": 0.9473684210526315,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "17 YIL",
+        "x": 560,
+        "y": 720,
+        "b": 1.5,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.4,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "EN SERT AYLIK DÜŞÜŞ",
+        "x": 1250,
+        "y": 430,
+        "boyut": 80,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "fed_dusus",
+     "karart": 0.5
+    },
+    {
+     "an": "Üçüncü darbe Aralık'ta",
+     "fgraf": {
+      "arka": "sikke_kulce",
+      "ciz": [
+       0.3166023166023166,
+       1.0
+      ],
+      "goster": [
+       "zirve",
+       "mart"
+      ],
+      "yeni": [
+       [
+        "bugun",
+        1.9
+       ]
+      ]
+     }
+    },
+    {
+     "an": "Fed faizi gerçekten artırdı",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "banka",
+        "x": 560,
+        "y": 430,
+        "b": 1.6,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 1160,
+        "y": 420,
+        "b": 1.0,
+        "bas": 0.8,
+        "giris": "pop"
+       },
+       {
+        "n": "etiket",
+        "metin": "FAİZ ARTTI",
+        "x": 1160,
+        "y": 720,
+        "b": 1.5,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 1.2,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "fed_bina",
+     "karart": 0.45,
+     "h": "zi"
+    },
+    {
+     "an": "Ertesi gün altın bir",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "altin",
+        "x": 560,
+        "y": 430,
+        "b": 1.6,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 760,
+        "y": 430,
+        "x2": 1120,
+        "y2": 430,
+        "bas": 0.7,
+        "kalinlik": 20,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "-%4",
+        "x": 1380,
+        "y": 420,
+        "boyut": 200,
+        "bas": 1.0,
+        "giris": "pop",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "BİR GÜNDE",
+        "x": 1380,
+        "y": 600,
+        "boyut": 60,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "fed_dusus",
+     "karart": 0.45,
+     "h": "zi"
+    },
+    {
+     "an": "Mantık basit",
+     "hv": [
+      "bank interior",
+      "bank building"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "terazi",
+        "x": 960,
+        "y": 400,
+        "b": 1.3210526315789473,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "FAİZ ÖDEMEZ",
+        "x": 960,
+        "y": 720,
+        "boyut": 100,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "merkez_kasa",
+     "karart": 0.5
+    },
+    {
+     "an": "Faiz yükselince insanlar",
+     "hv": [
+      "bank interior",
+      "bank building"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 420,
+        "y": 430,
+        "b": 1.3,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "normal"
+       },
+       {
+        "n": "ok",
+        "x": 560,
+        "y": 430,
+        "x2": 820,
+        "y2": 430,
+        "bas": 0.7,
+        "kalinlik": 16,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "banka",
+        "x": 960,
+        "y": 430,
+        "b": 1.0484210526315791,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "MEVDUAT · TAHVİL",
+        "x": 960,
+        "y": 720,
+        "b": 1.2,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 1.2,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "merkez_kasa",
+     "karart": 0.5
+    },
+    {
+     "an": "altın geride kalır",
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "altin",
+        "x": 760,
+        "y": 430,
+        "b": 1.25,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 1260,
+        "y": 430,
+        "b": 1.25,
+        "bas": 0.7,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "ALTIN GERİDE KALIR",
+        "x": 1000,
+        "y": 720,
+        "boyut": 70,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    }
+   ],
+   "bolum": "Bu yıl altına ne oldu"
+  },
+  {
+   "etiket": "03 · BUGÜN NEREDEYİZ",
+   "satirlar": [
+    "Peki bugün neredeyiz?",
+    "Cuma kapanışına göre gram altın yaklaşık 6 bin 150 lira. Zirveden yaklaşık beşte bir kadar aşağıda.",
+    "Ama ilginç bir şey var. Yıl başında gram altın yaklaşık 6 bin 50 liraydı. Yani yıl başına göre neredeyse aynı yerde. Dünya altını bu kadar düşmüşken gram nasıl yerinde kaldı?",
+    "Cevap dolar kuru. Gram altın, hem dünyadaki altın fiyatına hem de dolar kuruna bağlı. Dünyada altın düştü, ama dolar lira karşısında yükseldi. İkisi birbirini götürdü.",
+    "Ve kimsenin söylemediği kısım: Aynı sürede fiyatlar yaklaşık yüzde 29 arttı. Yani gram altın liradan yerinde saydı ama marketteki fiyatlar arttı. Altın bu yıl enflasyonun gerisinde kaldı."
+   ],
+   "plan": [
+    {
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 440,
+        "b": 1.0560975609756098,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "soru",
+        "x": 1260,
+        "y": 400,
+        "b": 1.35,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "BUGÜN NEREDEYİZ?",
+        "x": 960,
+        "y": 720,
+        "boyut": 90,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Cuma kapanışına göre gram",
+     "hv": [
+      "dollar bills",
+      "us dollar"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "GRAM ALTIN",
+        "x": 960,
+        "y": 300,
+        "b": 1.5,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 6150,
+        "son_ek": " TL",
+        "x": 960,
+        "y": 470,
+        "boyut": 230,
+        "sayma": 1.8,
+        "bas": 0.4,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "11 ARALIK CUMA KAPANIŞI",
+        "x": 960,
+        "y": 690,
+        "boyut": 60,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Zirveden yaklaşık beşte",
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "grafik_asagi",
+        "x": 620,
+        "y": 430,
+        "b": 1.7,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "ZİRVEDEN %20 AŞAĞIDA",
+        "x": 1280,
+        "y": 430,
+        "boyut": 80,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "fed_dusus",
+     "karart": 0.5
+    },
+    {
+     "an": "Ama ilginç bir şey",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 470,
+        "y": 420,
+        "b": 1.0673684210526313,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "YIL BAŞI",
+        "x": 470,
+        "y": 720,
+        "b": 1.3,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 6050,
+        "son_ek": " TL",
+        "x": 1100,
+        "y": 420,
+        "boyut": 190,
+        "sayma": 1.4,
+        "bas": 0.6,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "unlem",
+        "x": 1560,
+        "y": 659.25,
+        "b": 0.6355263157894737,
+        "bas": 1.3,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.45,
+     "h": "zi"
+    },
+    {
+     "an": "Yani yıl başına göre",
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "altin",
+        "x": 620,
+        "y": 430,
+        "b": 1.2210526315789474,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "=",
+        "x": 960,
+        "y": 420,
+        "boyut": 200,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "altin",
+        "x": 1300,
+        "y": 430,
+        "b": 1.2210526315789474,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "NEREDEYSE AYNI YER",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Dünya altını bu kadar",
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "dunya",
+        "x": 560,
+        "y": 430,
+        "b": 1.25,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 1060,
+        "y": 430,
+        "b": 1.25,
+        "bas": 0.7,
+        "giris": "pop"
+       },
+       {
+        "n": "soru",
+        "x": 1450,
+        "y": 430,
+        "b": 1.25,
+        "bas": 1.3,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "GRAM NASIL YERİNDE KALDI?",
+        "x": 960,
+        "y": 720,
+        "boyut": 70,
+        "bas": 1.9,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "fed_dusus",
+     "karart": 0.5
+    },
+    {
+     "an": "Cevap dolar kuru",
+     "hv": [
+      "dollar bills",
+      "us dollar"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "banknot",
+        "x": 960,
+        "y": 400,
+        "b": 1.263157894736842,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "DOLAR KURU",
+        "x": 960,
+        "y": 720,
+        "boyut": 120,
+        "bas": 0.7,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Gram altın hem dünyadaki",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "dunya",
+        "x": 470,
+        "y": 430,
+        "b": 1.014736842105263,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "ONS ALTIN",
+        "x": 470,
+        "y": 720,
+        "b": 1.3,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.4,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "+",
+        "x": 800,
+        "y": 420,
+        "boyut": 160,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "banknot",
+        "x": 1130,
+        "y": 430,
+        "b": 1.014736842105263,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "DOLAR KURU",
+        "x": 1130,
+        "y": 720,
+        "b": 1.3,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 1.6,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "=",
+        "x": 1450,
+        "y": 420,
+        "boyut": 160,
+        "bas": 2.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "altin",
+        "x": 1620,
+        "y": 805.3,
+        "b": 0.3394736842105263,
+        "bas": 2.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "GRAM",
+        "x": 1620,
+        "y": 650,
+        "b": 1.2,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 2.5,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.45,
+     "h": "zi"
+    },
+    {
+     "an": "Dünyada altın düştü",
+     "hv": [
+      "dollar bills",
+      "us dollar"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "grafik_asagi",
+        "x": 520,
+        "y": 430,
+        "b": 1.014736842105263,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "etiket",
+        "metin": "DÜNYA ALTINI ↓",
+        "x": 520,
+        "y": 720,
+        "b": 1.3,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 0.4,
+        "giris": "pop"
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 1400,
+        "y": 430,
+        "b": 1.014736842105263,
+        "bas": 1.3,
+        "giris": "pop"
+       },
+       {
+        "n": "etiket",
+        "metin": "DOLAR ↑",
+        "x": 1400,
+        "y": 720,
+        "b": 1.3,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 1.6,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "İkisi birbirini götürdü",
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "terazi",
+        "x": 960,
+        "y": 400,
+        "b": 1.3789473684210527,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "İKİSİ BİRBİRİNİ GÖTÜRDÜ",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Ve kimsenin söylemediği",
+     "hv": [
+      "supermarket shopping",
+      "price tags"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "unlem",
+        "x": 960,
+        "y": 400,
+        "b": 1.3789473684210525,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "KİMSENİN SÖYLEMEDİĞİ KISIM",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5
+    },
+    {
+     "an": "Aynı sürede fiyatlar",
+     "hv": [
+      "supermarket shopping",
+      "price tags"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "market",
+        "x": 560,
+        "y": 430,
+        "b": 1.7,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 1160,
+        "y": 420,
+        "b": 0.9842105263157895,
+        "bas": 0.7,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 29,
+        "son_ek": "%",
+        "x": 1480,
+        "y": 720,
+        "boyut": 180,
+        "sayma": 1.4,
+        "bas": 0.8,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5
+    },
+    {
+     "an": "Yani gram altın liradan",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "altin",
+        "x": 560,
+        "y": 430,
+        "b": 1.25,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "YERİNDE",
+        "x": 560,
+        "y": 720,
+        "boyut": 70,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "market",
+        "x": 1360,
+        "y": 430,
+        "b": 1.25,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "%29 PAHALANDI",
+        "x": 1360,
+        "y": 720,
+        "boyut": 70,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.45,
+     "h": "zi"
+    },
+    {
+     "an": "Altın bu yıl enflasyonun",
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "terazi",
+        "x": 960,
+        "y": 400,
+        "b": 1.393421052631579,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ALTIN ENFLASYONUN GERİSİNDE",
+        "x": 960,
+        "y": 720,
+        "boyut": 75,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    }
+   ],
+   "bolum": "Bugün neredeyiz"
+  },
+  {
+   "etiket": "04 · KİM ALIYOR, KİM SATIYOR",
+   "satirlar": [
+    "Altını şu an kim alıyor, kim satıyor?",
+    "Dünya Altın Konseyi'nin verilerine göre bir ayrışma var.",
+    "Merkez bankaları ve büyük kurumlar düşüşü fırsat gördü. Merkez bankalarının altın alımı üçüncü çeyrekte geçen yıla göre yüzde 42 arttı.",
+    "Küçük yatırımcı ise geri çekildi. Külçe, sikke ve mücevher talebi geriledi. Türkiye'de de aynı: zirveden altın alanlar temkinli, bir daha yanmayayım havasında.",
+    "Ama dikkat: Merkez bankası desteği her zaman garanti değil. Yılın ilk çeyreğinde alımlar beklenenden çok daha az kalmıştı."
+   ],
+   "plan": [
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 420,
+        "y": 440,
+        "b": 1.4,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "normal"
+       },
+       {
+        "n": "banka",
+        "x": 960,
+        "y": 430,
+        "b": 1.2355263157894736,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "altin",
+        "x": 1500,
+        "y": 430,
+        "b": 1.2355263157894736,
+        "bas": 1.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "KİM ALIYOR? KİM SATIYOR?",
+        "x": 960,
+        "y": 720,
+        "boyut": 75,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "merkez_kasa",
+     "karart": 0.4,
+     "h": "zi"
+    },
+    {
+     "an": "Dünya Altın Konseyi'nin verilerine",
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "dunya",
+        "x": 560,
+        "y": 430,
+        "b": 1.6,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "altin",
+        "x": 1000,
+        "y": 578.5,
+        "b": 1.0605263157894738,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "DÜNYA ALTIN KONSEYİ",
+        "x": 1260,
+        "y": 330,
+        "boyut": 60,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "belge",
+        "x": 1400,
+        "y": 578.5,
+        "b": 1.0605263157894738,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "merkez_kasa",
+     "karart": 0.5
+    },
+    {
+     "an": "Merkez bankaları ve büyük",
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "banka",
+        "x": 560,
+        "y": 430,
+        "b": 0.9810526315789472,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 760,
+        "y": 430,
+        "x2": 1110,
+        "y2": 430,
+        "bas": 0.7,
+        "kalinlik": 20,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "altin",
+        "x": 1300,
+        "y": 430,
+        "b": 0.9810526315789473,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "DÜŞÜŞÜ FIRSAT GÖRDÜ",
+        "x": 960,
+        "y": 720,
+        "b": 1.4,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 1.3,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "merkez_kasa",
+     "karart": 0.5
+    },
+    {
+     "an": "Merkez bankalarının altın alımı",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "banka",
+        "x": 560,
+        "y": 430,
+        "b": 1.293421052631579,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 1000,
+        "y": 677.0,
+        "b": 0.04375,
+        "bas": 0.7,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 42,
+        "son_ek": "%",
+        "x": 1400,
+        "y": 420,
+        "boyut": 200,
+        "sayma": 1.4,
+        "bas": 0.9,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "3. ÇEYREK, GEÇEN YILA GÖRE",
+        "x": 960,
+        "y": 720,
+        "boyut": 55,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "merkez_kasa",
+     "karart": 0.45,
+     "h": "zi"
+    },
+    {
+     "an": "Küçük yatırımcı ise",
+     "hv": [
+      "gold coins",
+      "coins stack"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 520,
+        "y": 440,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "korkmus"
+       },
+       {
+        "n": "ok",
+        "x": 720,
+        "y": 430,
+        "x2": 420,
+        "y2": 430,
+        "bas": 0.7,
+        "kalinlik": 16,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "etiket",
+        "metin": "GERİ ÇEKİLDİ",
+        "x": 960,
+        "y": 420,
+        "b": 1.6,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 0.9,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Külçe sikke ve mücevher",
+     "hv": [
+      "gold coins",
+      "coins stack"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "altin",
+        "x": 470,
+        "y": 430,
+        "b": 1.3,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "coin",
+        "x": 960,
+        "y": 430,
+        "b": 1.2210526315789474,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "elmas",
+        "x": 1450,
+        "y": 430,
+        "b": 1.3,
+        "bas": 1.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "TALEP GERİLEDİ",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.9,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Türkiye'de de aynı",
+     "hv": [
+      "gold coins",
+      "coins stack"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "bayrak",
+        "x": 560,
+        "y": 430,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "ulke": "tr"
+       },
+       {
+        "n": "kisi",
+        "x": 1160,
+        "y": 440,
+        "b": 1.4,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "konusma",
+        "x": 1500,
+        "y": 330,
+        "b": 1.1,
+        "bas": 1.3,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "BİR DAHA YANMAYAYIM"
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Ama dikkat Merkez bankası",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "uyari",
+        "x": 960,
+        "y": 400,
+        "b": 1.3644736842105263,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "DESTEK GARANTİ DEĞİL",
+        "x": 960,
+        "y": 720,
+        "boyut": 85,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "merkez_kasa",
+     "karart": 0.45,
+     "h": "zi"
+    },
+    {
+     "an": "Yılın ilk çeyreğinde alımlar",
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 560,
+        "y": 430,
+        "b": 1.014736842105263,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "İLK ÇEYREK",
+        "x": 560,
+        "y": 720,
+        "b": 1.3,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 1260,
+        "y": 430,
+        "b": 1.25,
+        "bas": 0.9,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "BEKLENENDEN AZ",
+        "x": 1260,
+        "y": 720,
+        "boyut": 70,
+        "bas": 1.3,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "merkez_kasa",
+     "karart": 0.5
+    }
+   ],
+   "bolum": "Kim alıyor, kim satıyor"
+  },
+  {
+   "etiket": "05 · GRAFİK NE SÖYLÜYOR",
+   "satirlar": [
+    "Grafik ne söylüyor? Teknik analizi tahmin gibi değil, piyasa nereye bakıyor diye okuyalım.",
+    "Gram altında en önemli çizgi, 6 bin lira civarı. Bu seviye hem psikolojik hem teknik destek olarak izleniyor.",
+    "Dünya altınında karşılığı, onsta yaklaşık 3 bin 650 dolar.",
+    "Bu çizginin altında kalınırsa analistler bir sonraki durak olarak gramda yaklaşık 5 bin 750 civarına bakıyor.",
+    "Yukarıda ise ilk büyük engel, gramda yaklaşık 6 bin 350 ile 6 bin 600 arası. Dünya altınında bu, 3 bin 850 ile 4 bin dolar arası.",
+    "Bir analize göre ons altın 3 bin 650 ile 3 bin 690 bandının üzerinde kaldığı sürece 3 bin 830 ile 3 bin 850 dolar bölgesine doğru yükseliş bekleniyor.",
+    "Altın bu bölgeyi kalıcı olarak aşarsa, bazı analistler bunu trend dönüyor diye okuyor. Aşamazsa, yatay seyir devam edebilir.",
+    "Yani özet: 6 bin altında risk, 6 bin 600 üstünde umut. Arada bekleme bölgesi."
+   ],
+   "plan": [
+    {
+     "fgraf": {
+      "arka": "sikke_kulce",
+      "ciz": [
+       0,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "mart"
+      ],
+      "yeni": [
+       [
+        "bugun",
+        2.6
+       ]
+      ]
+     }
+    },
+    {
+     "an": "Gram altında en önemli",
+     "fgraf": {
+      "arka": "sikke_kulce",
+      "ciz": [
+       1,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "mart",
+       "bugun"
+      ],
+      "yeni": [
+       [
+        "destek",
+        0.5
+       ]
+      ]
+     }
+    },
+    {
+     "an": "Dünya altınında karşılığı",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "ONS ≈ 3.650 $",
+        "x": 1080,
+        "y": 330,
+        "boyut": 58,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "sikke_kulce",
+      "ciz": [
+       1,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "mart",
+       "bugun",
+       "destek"
+      ],
+      "yeni": []
+     }
+    },
+    {
+     "an": "Bu çizginin altında kalınırsa",
+     "fgraf": {
+      "arka": "sikke_kulce",
+      "ciz": [
+       1,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "mart",
+       "bugun",
+       "destek"
+      ],
+      "yeni": [
+       [
+        "derin",
+        0.6
+       ]
+      ]
+     }
+    },
+    {
+     "an": "Yukarıda ise ilk büyük",
+     "fgraf": {
+      "arka": "sikke_kulce",
+      "ciz": [
+       1,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "mart",
+       "bugun",
+       "destek",
+       "derin"
+      ],
+      "yeni": [
+       [
+        "direnc",
+        0.6
+       ]
+      ]
+     }
+    },
+    {
+     "an": "Dünya altınında bu",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "ONS ≈ 3.850-4.000 $",
+        "x": 1080,
+        "y": 330,
+        "boyut": 58,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "sikke_kulce",
+      "ciz": [
+       1,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "mart",
+       "bugun",
+       "destek",
+       "derin",
+       "direnc"
+      ],
+      "yeni": []
+     }
+    },
+    {
+     "an": "Bir analize göre ons",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "ONS 3.650-3.690 ÜSTÜ",
+        "x": 1080,
+        "y": 330,
+        "boyut": 58,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "sikke_kulce",
+      "ciz": [
+       1,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "mart",
+       "bugun",
+       "destek",
+       "derin",
+       "direnc"
+      ],
+      "yeni": []
+     }
+    },
+    {
+     "an": "Altın bu bölgeyi kalıcı",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "KALICI AŞARSA: TREND DÖNÜYOR",
+        "x": 1080,
+        "y": 330,
+        "boyut": 58,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "sikke_kulce",
+      "ciz": [
+       1,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "mart",
+       "bugun",
+       "destek",
+       "derin",
+       "direnc"
+      ],
+      "yeni": []
+     }
+    },
+    {
+     "an": "Aşamazsa yatay seyir",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "AŞAMAZSA: YATAY SEYİR",
+        "x": 1080,
+        "y": 330,
+        "boyut": 58,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         96,
+         140,
+         230
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "sikke_kulce",
+      "ciz": [
+       1,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "mart",
+       "bugun",
+       "destek",
+       "derin",
+       "direnc"
+      ],
+      "yeni": []
+     }
+    },
+    {
+     "an": "Yani özet",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "6 BİN ALTINDA RİSK",
+        "x": 1080,
+        "y": 330,
+        "boyut": 58,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "6.600 ÜSTÜNDE UMUT",
+        "x": 1080,
+        "y": 420,
+        "boyut": 58,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "sikke_kulce",
+      "ciz": [
+       1,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "mart",
+       "bugun",
+       "destek",
+       "derin",
+       "direnc"
+      ],
+      "yeni": []
+     }
+    }
+   ],
+   "bolum": "Grafik ne söylüyor"
+  },
+  {
+   "etiket": "06 · BÜYÜK BANKALAR NE BEKLİYOR",
+   "satirlar": [
+    "Büyük bankalar ne bekliyor?",
+    "Önce dürüst bir not: Bu yıl bankaların tahminleri çok yanıldı. Goldman Sachs Ocak'ta yıl sonu için 5 bin 400 dolar diyordu. Bugün altın o rakamın çok altında.",
+    "Şimdiki beklentiye bakalım. Bankaların çoğu 2027 sonu için altının bugünkünden yukarıda olacağını söylüyor. Tahminlerin ortası, bugünkü kurla gram altında yaklaşık 7 bin 900 liraya denk geliyor. En kötümser yaklaşık 7 bin, en iyimser yaklaşık 8 bin 900.",
+    "Ama hemen hepsi şunu da ekliyor: Toparlanma 2027'nin ikinci yarısına kalabilir. Çünkü Goldman'a göre Batılı yatırımcılar ancak Fed faiz indirmeye başlayınca altına geri döner. Fed ise şu an faiz artırıyor.",
+    "Bir de kur etkisi var. Piyasa, dolarda 12 ay sonrası için bugünkünden yaklaşık beşte bir yüksek bir seviye bekliyor. Bu gerçekleşirse, dünyada altın hiç yükselmese bile gram altın liradan yükselir. Ama enflasyon da arttığı için kazancın alım gücüne yansıması sınırlı olur."
+   ],
+   "plan": [
+    {
+     "hv": [
+      "bank interior",
+      "bank building"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "banka",
+        "x": 420,
+        "y": 430,
+        "b": 1.25,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "banka",
+        "x": 960,
+        "y": 430,
+        "b": 1.25,
+        "bas": 0.5,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "banka",
+        "x": 1500,
+        "y": 430,
+        "b": 1.25,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "BÜYÜK BANKALAR NE BEKLİYOR?",
+        "x": 960,
+        "y": 720,
+        "boyut": 70,
+        "bas": 1.5,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "fed_bina",
+     "karart": 0.5
+    },
+    {
+     "an": "Önce dürüst bir not",
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "uyari",
+        "x": 960,
+        "y": 400,
+        "b": 1.35,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "BANKALAR DA YANILDI",
+        "x": 960,
+        "y": 720,
+        "boyut": 90,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "fed_dusus",
+     "karart": 0.5
+    },
+    {
+     "an": "Goldman Sachs Ocak'ta yıl",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "banka",
+        "x": 560,
+        "y": 430,
+        "b": 1.014736842105263,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "GOLDMAN SACHS",
+        "x": 560,
+        "y": 720,
+        "b": 1.3,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "hedef",
+        "x": 1260,
+        "y": 430,
+        "b": 1.2789473684210526,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "OCAK TAHMİNİ: 5.400 $",
+        "x": 1260,
+        "y": 720,
+        "boyut": 60,
+        "bas": 1.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "fed_bina",
+     "karart": 0.45,
+     "h": "zi"
+    },
+    {
+     "an": "Bugün altın o rakamın",
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "hedef",
+        "x": 620,
+        "y": 430,
+        "b": 1.2355263157894738,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 820,
+        "y": 430,
+        "x2": 1120,
+        "y2": 430,
+        "bas": 0.6,
+        "kalinlik": 18,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 1300,
+        "y": 430,
+        "b": 1.2355263157894738,
+        "bas": 1.0,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "TAHMİNİN ÇOK ALTINDA",
+        "x": 960,
+        "y": 720,
+        "boyut": 75,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "fed_dusus",
+     "karart": 0.5
+    },
+    {
+     "an": "Şimdiki beklentiye bakalım",
+     "hv": [
+      "bank interior",
+      "bank building"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "buyutec",
+        "x": 960,
+        "y": 400,
+        "b": 1.3210526315789473,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ŞİMDİKİ BEKLENTİ",
+        "x": 960,
+        "y": 720,
+        "boyut": 100,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "fed_bina",
+     "karart": 0.5
+    },
+    {
+     "an": "Bankaların çoğu 2027",
+     "hv": [
+      "bank interior",
+      "bank building"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 560,
+        "y": 430,
+        "b": 1.014736842105263,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "2027 SONU",
+        "x": 560,
+        "y": 720,
+        "b": 1.3,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 1260,
+        "y": 430,
+        "b": 1.2644736842105264,
+        "bas": 0.9,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "ŞİMDİKİNDEN YUKARI",
+        "x": 1260,
+        "y": 720,
+        "boyut": 65,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "g": "fed_bina",
+     "karart": 0.5
+    },
+    {
+     "an": "Tahminlerin ortası bugünkü",
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "TAHMİNLERİN ORTASI",
+        "x": 960,
+        "y": 300,
+        "b": 1.4,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 7900,
+        "son_ek": " TL",
+        "x": 960,
+        "y": 470,
+        "boyut": 220,
+        "sayma": 1.8,
+        "bas": 0.5,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "GRAM ALTIN · BUGÜNKÜ KURLA",
+        "x": 960,
+        "y": 690,
+        "boyut": 55,
+        "bas": 1.8,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "En kötümser yaklaşık",
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "EN KÖTÜMSER",
+        "x": 560,
+        "y": 320,
+        "b": 1.4,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 7000,
+        "son_ek": " TL",
+        "x": 560,
+        "y": 480,
+        "boyut": 150,
+        "sayma": 1.4,
+        "bas": 0.4,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "en iyimser yaklaşık",
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "EN KÖTÜMSER",
+        "x": 560,
+        "y": 320,
+        "b": 1.4,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 0.0,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "7.000 TL",
+        "x": 560,
+        "y": 480,
+        "boyut": 110,
+        "bas": 0.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "etiket",
+        "metin": "EN İYİMSER",
+        "x": 1360,
+        "y": 320,
+        "b": 1.4,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 8900,
+        "son_ek": " TL",
+        "x": 1360,
+        "y": 480,
+        "boyut": 150,
+        "sayma": 1.4,
+        "bas": 0.4,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Ama hemen hepsi şunu",
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 560,
+        "y": 430,
+        "b": 0.8019425207756231,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "2027 İKİNCİ YARI",
+        "x": 560,
+        "y": 720,
+        "b": 1.3,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "saat",
+        "x": 1260,
+        "y": 430,
+        "b": 1.2644736842105262,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "TOPARLANMA GEÇ GELEBİLİR",
+        "x": 960,
+        "y": 720,
+        "boyut": 65,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "fed_dusus",
+     "karart": 0.5
+    },
+    {
+     "an": "Çünkü Goldman'a göre",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 420,
+        "y": 440,
+        "b": 0.9541463414634148,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "normal"
+       },
+       {
+        "n": "etiket",
+        "metin": "BATILI YATIRIMCI",
+        "x": 420,
+        "y": 720,
+        "b": 1.1,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "ok",
+        "x": 600,
+        "y": 430,
+        "x2": 900,
+        "y2": 430,
+        "bas": 0.8,
+        "kalinlik": 16,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "banka",
+        "x": 1040,
+        "y": 430,
+        "b": 1.0484210526315791,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "FED İNDİRİM",
+        "x": 1040,
+        "y": 720,
+        "b": 1.2,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 1.2,
+        "giris": "pop"
+       },
+       {
+        "n": "ok",
+        "x": 1200,
+        "y": 430,
+        "x2": 1500,
+        "y2": 430,
+        "bas": 1.6,
+        "kalinlik": 16,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "altin",
+        "x": 1560,
+        "y": 430,
+        "b": 1.2,
+        "bas": 1.9,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "fed_bina",
+     "karart": 0.45,
+     "h": "zi"
+    },
+    {
+     "an": "Fed ise şu an faiz",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "banka",
+        "x": 620,
+        "y": 430,
+        "b": 1.25,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 1260,
+        "y": 430,
+        "b": 1.25,
+        "bas": 0.7,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "FED ŞU AN FAİZ ARTIRIYOR",
+        "x": 960,
+        "y": 720,
+        "boyut": 70,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "fed_bina",
+     "karart": 0.45,
+     "h": "zi"
+    },
+    {
+     "an": "Bir de kur etkisi var",
+     "hv": [
+      "dollar bills",
+      "us dollar"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "banknot",
+        "x": 960,
+        "y": 400,
+        "b": 1.2921052631578946,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "KUR ETKİSİ",
+        "x": 960,
+        "y": 720,
+        "boyut": 110,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Piyasa dolarda 12 ay",
+     "hv": [
+      "dollar bills",
+      "us dollar"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 560,
+        "y": 430,
+        "b": 1.014736842105263,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "12 AY SONRASI",
+        "x": 560,
+        "y": 720,
+        "b": 1.3,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "banknot",
+        "x": 1260,
+        "y": 430,
+        "b": 1.2789473684210526,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "DOLAR ≈ %20 YUKARI",
+        "x": 1260,
+        "y": 720,
+        "boyut": 60,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Bu gerçekleşirse dünyada altın",
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "altin",
+        "x": 470,
+        "y": 430,
+        "b": 1.25,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "YATAY",
+        "x": 470,
+        "y": 720,
+        "boyut": 70,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "ok",
+        "x": 960,
+        "y": 430,
+        "b": 1.0,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "altin",
+        "x": 1450,
+        "y": 430,
+        "b": 1.25,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "GRAM YÜKSELİR",
+        "x": 1450,
+        "y": 720,
+        "boyut": 70,
+        "bas": 1.5,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Ama enflasyon da arttığı",
+     "hv": [
+      "supermarket shopping",
+      "price tags"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "market",
+        "x": 560,
+        "y": 430,
+        "b": 1.2644736842105264,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "terazi",
+        "x": 1260,
+        "y": 430,
+        "b": 1.2644736842105264,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "KAZANCIN ALIM GÜCÜ SINIRLI",
+        "x": 960,
+        "y": 720,
+        "boyut": 65,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5
+    }
+   ],
+   "bolum": "Büyük bankalar"
+  },
+  {
+   "etiket": "07 · HANGİ DURUMDA MANTIKLI",
+   "satirlar": [
+    "Peki hangi durumda alım ya da satım mantıklı olabilir?",
+    "Sana al ya da sat diyemem. Ama profesyonellerin nelere baktığını söyleyebilirim.",
+    "Almayı düşünenler için analistlerin baktığı üç koşul var.",
+    "Bir: Fed'in faiz artırımını bitirdiğine dair sinyal.",
+    "İki: Altının yukarıda konuştuğumuz direnç bölgesini kalıcı olarak geçmesi.",
+    "Üç: Tek seferde değil, parça parça alım. Çünkü dibi kimse bilmiyor.",
+    "Altını olanlar için ise: Ne kadara aldığın kararını belirlememeli. Önemli olan, bugünden sonra altının senin hedefine yetip yetmediği.",
+    "Vaden uzunsa düşüş geçici olabilir. Parayı yakında kullanacaksan, bu yıl altının bir ayda yüzde 12 düşebildiğini gördük."
+   ],
+   "plan": [
+    {
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "terazi",
+        "x": 960,
+        "y": 400,
+        "b": 1.3210526315789473,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "NE ZAMAN MANTIKLI?",
+        "x": 960,
+        "y": 720,
+        "boyut": 100,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Sana al ya da",
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 440,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "normal"
+       },
+       {
+        "n": "konusma",
+        "x": 1260,
+        "y": 340,
+        "b": 1.5,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "NEYE BAKIYORLAR?"
+       }
+      ]
+     },
+     "g": "fed_dusus",
+     "karart": 0.5
+    },
+    {
+     "an": "Almayı düşünenler için",
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "buyutec",
+        "x": 560,
+        "y": 430,
+        "b": 1.6,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ALMAYI DÜŞÜNENLER",
+        "x": 1260,
+        "y": 380,
+        "boyut": 80,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "etiket",
+        "metin": "3 KOŞUL",
+        "x": 1260,
+        "y": 520,
+        "b": 1.6,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 1.0,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Bir Fed'in faiz",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "1",
+        "x": 420,
+        "y": 430,
+        "boyut": 260,
+        "bas": 0.1,
+        "giris": "pop",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "banka",
+        "x": 900,
+        "y": 430,
+        "b": 1.2644736842105264,
+        "bas": 0.5,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "tik",
+        "x": 1330,
+        "y": 430,
+        "b": 1.1,
+        "bas": 1.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "FED FAİZ ARTIRIMINI BİTİRDİ",
+        "x": 960,
+        "y": 720,
+        "boyut": 65,
+        "bas": 1.1,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "fed_bina",
+     "karart": 0.45,
+     "h": "zi"
+    },
+    {
+     "an": "İki Altının yukarıda",
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "2",
+        "x": 420,
+        "y": 430,
+        "boyut": 260,
+        "bas": 0.1,
+        "giris": "pop",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "altin",
+        "x": 900,
+        "y": 430,
+        "b": 1.2644736842105262,
+        "bas": 0.5,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 1330,
+        "y": 430,
+        "b": 1.2644736842105264,
+        "bas": 1.1,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "DİRENCİ KALICI GEÇMESİ",
+        "x": 960,
+        "y": 720,
+        "boyut": 65,
+        "bas": 1.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Üç Tek seferde değil",
+     "hv": [
+      "gold coins",
+      "coins stack"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "3",
+        "x": 420,
+        "y": 430,
+        "boyut": 260,
+        "bas": 0.1,
+        "giris": "pop",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "altin",
+        "x": 800,
+        "y": 430,
+        "b": 1.0,
+        "bas": 0.5,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "altin",
+        "x": 1020,
+        "y": 430,
+        "b": 1.0,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "altin",
+        "x": 1240,
+        "y": 430,
+        "b": 1.0,
+        "bas": 1.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "PARÇA PARÇA ALIM",
+        "x": 960,
+        "y": 690,
+        "boyut": 80,
+        "bas": 1.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Çünkü dibi kimse",
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "buyutec",
+        "x": 960,
+        "y": 400,
+        "b": 1.3644736842105263,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "soru",
+        "x": 1330,
+        "y": 380,
+        "b": 1.2,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "DİBİ KİMSE BİLMİYOR",
+        "x": 960,
+        "y": 720,
+        "boyut": 85,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "fed_dusus",
+     "karart": 0.5
+    },
+    {
+     "an": "Altını olanlar için ise",
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 520,
+        "y": 440,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "normal"
+       },
+       {
+        "n": "altin",
+        "x": 1060,
+        "y": 430,
+        "b": 1.25,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ALTINI OLANLAR",
+        "x": 1060,
+        "y": 720,
+        "boyut": 70,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Ne kadara aldığın kararını",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "x": 560,
+        "y": 717.2,
+        "b": 1.3,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "NE KADARA ALDIN"
+       },
+       {
+        "n": "carpi",
+        "x": 560,
+        "y": 430,
+        "b": 1.0,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "hedef",
+        "x": 1260,
+        "y": 430,
+        "b": 1.2644736842105262,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ASIL SORU: HEDEFİNE YETİYOR MU?",
+        "x": 960,
+        "y": 720,
+        "boyut": 65,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.45,
+     "h": "zi"
+    },
+    {
+     "an": "Vaden uzunsa düşüş",
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 560,
+        "y": 430,
+        "b": 1.2644736842105264,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 1260,
+        "y": 430,
+        "b": 1.2644736842105262,
+        "bas": 0.8,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "VADE UZUNSA GEÇİCİ OLABİLİR",
+        "x": 960,
+        "y": 720,
+        "boyut": 65,
+        "bas": 1.1,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Parayı yakında kullanacaksan",
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "saat",
+        "x": 560,
+        "y": 430,
+        "b": 1.6,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 1260,
+        "y": 430,
+        "b": 1.1342105263157896,
+        "bas": 0.8,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 12,
+        "son_ek": "% / 1 AY",
+        "x": 1260,
+        "y": 720,
+        "boyut": 110,
+        "sayma": 1.2,
+        "bas": 1.2,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "fed_dusus",
+     "karart": 0.5
+    }
+   ],
+   "bolum": "Hangi durumda mantıklı"
+  },
+  {
+   "etiket": "08 · EV VE ARABA ALACAKLARA",
+   "satirlar": [
+    "Ev ve araba alacaklara özel bir not.",
+    "Şu soruyu sor: Bu parayı kaç ay sonra kullanacağım?",
+    "Hedefin bir iki yıl içindeyse altının oynaklığı planını bozabilir. Hedefin uzaksa zamanın var.",
+    "Parayı kısmen bozdurup kalanını beklemek de bir yöntem. Çünkü amaç doğru tahmin etmek değil, hedefe ulaşmak."
+   ],
+   "plan": [
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "ev",
+        "x": 520,
+        "y": 430,
+        "b": 1.2355263157894738,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "araba",
+        "x": 1400,
+        "y": 450,
+        "b": 1.1302631578947369,
+        "bas": 0.5,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "altin",
+        "x": 960,
+        "y": 430,
+        "b": 1.1,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "EV VE ARABA ALACAKLARA",
+        "x": 960,
+        "y": 720,
+        "boyut": 75,
+        "bas": 1.3,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.45,
+     "h": "zi"
+    },
+    {
+     "an": "Şu soruyu sor",
+     "hv": [
+      "gold coins",
+      "coins stack"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 560,
+        "y": 430,
+        "b": 1.25,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "soru",
+        "x": 1260,
+        "y": 430,
+        "b": 1.25,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "KAÇ AY SONRA KULLANACAĞIM?",
+        "x": 960,
+        "y": 720,
+        "boyut": 70,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Hedefin bir iki yıl",
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 420,
+        "y": 430,
+        "b": 1.1,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "grafik",
+        "x": 960,
+        "y": 430,
+        "b": 1.2789473684210526,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ev",
+        "x": 1500,
+        "y": 430,
+        "b": 1.2,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "sarsinti"
+       },
+       {
+        "n": "yazi",
+        "metin": "YAKIN HEDEF: OYNAKLIK PLANI BOZAR",
+        "x": 960,
+        "y": 720,
+        "boyut": 60,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "fed_dusus",
+     "karart": 0.5
+    },
+    {
+     "an": "Hedefin uzaksa zamanın",
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 420,
+        "y": 430,
+        "b": 1.2644736842105264,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 960,
+        "y": 430,
+        "b": 1.2644736842105262,
+        "bas": 0.7,
+        "giris": "pop"
+       },
+       {
+        "n": "ev",
+        "x": 1500,
+        "y": 430,
+        "b": 1.2,
+        "bas": 1.3,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "UZAK HEDEF: ZAMANIN VAR",
+        "x": 960,
+        "y": 720,
+        "boyut": 65,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Parayı kısmen bozdurup",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "altin",
+        "x": 520,
+        "y": 430,
+        "b": 1.0484210526315791,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 720,
+        "y": 430,
+        "x2": 1060,
+        "y2": 430,
+        "bas": 0.7,
+        "kalinlik": 18,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "para",
+        "x": 1220,
+        "y": 430,
+        "b": 1.0484210526315791,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ev",
+        "x": 1500,
+        "y": 330,
+        "b": 0.8,
+        "bas": 1.4,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "araba",
+        "x": 1500,
+        "y": 560,
+        "b": 0.8,
+        "bas": 1.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "BİR KISMI",
+        "x": 900,
+        "y": 720,
+        "b": 1.2,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 1.1,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.45,
+     "h": "zi"
+    },
+    {
+     "an": "Çünkü amaç doğru tahmin",
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "hedef",
+        "x": 960,
+        "y": 400,
+        "b": 1.3644736842105263,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "AMAÇ HEDEFE ULAŞMAK",
+        "x": 960,
+        "y": 720,
+        "boyut": 85,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    }
+   ],
+   "bolum": "Ev ve araba"
+  },
+  {
+   "etiket": "09 · KENDİNE SORACAĞIN 5 SORU",
+   "satirlar": [
+    "Kendine soracağın beş soru.",
+    "Bir: Altını ne için tutuyorum? Korunmak için mi, kazanmak için mi?",
+    "İki: Birikimimin ne kadarı altında? Hepsi tek yerde mi?",
+    "Üç: Bu parayı ne zaman kullanacağım?",
+    "Dört: Alış ve satış arasındaki farkı hesapladım mı?",
+    "Beş: Planım var mı, yoksa sadece haberleri mi izliyorum?"
+   ],
+   "plan": [
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "soru",
+        "x": 960,
+        "y": 380,
+        "b": 1.2526315789473683,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "5 SORU",
+        "x": 960,
+        "y": 720,
+        "boyut": 160,
+        "bas": 0.6,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.55,
+     "h": "zi"
+    },
+    {
+     "an": "Bir Altını ne için",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "1",
+        "x": 360,
+        "y": 420,
+        "boyut": 260,
+        "bas": 0.1,
+        "giris": "pop",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "NE İÇİN TUTUYORUM?",
+        "x": 1060,
+        "y": 330,
+        "boyut": 80,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "kalkan",
+        "x": 780,
+        "y": 600,
+        "b": 0.4276315789473684,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "KORUNMAK",
+        "x": 780,
+        "y": 720,
+        "boyut": 45,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 1300,
+        "y": 600,
+        "b": 0.4276315789473684,
+        "bas": 1.8,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "KAZANMAK",
+        "x": 1300,
+        "y": 720,
+        "boyut": 45,
+        "bas": 2.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.55,
+     "h": "zi"
+    },
+    {
+     "an": "İki Birikimimin ne kadarı",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "2",
+        "x": 360,
+        "y": 420,
+        "boyut": 260,
+        "bas": 0.1,
+        "giris": "pop",
+        "renk": [
+         96,
+         140,
+         230
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "NE KADARI ALTINDA?",
+        "x": 1060,
+        "y": 330,
+        "boyut": 80,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "pasta",
+        "x": 1060,
+        "y": 584.0,
+        "b": 1.031578947368421,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "HEPSİ TEK YERDE Mİ?",
+        "x": 1500,
+        "y": 640,
+        "boyut": 50,
+        "bas": 2.2,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.55,
+     "h": "zi"
+    },
+    {
+     "an": "Üç Bu parayı ne",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "3",
+        "x": 360,
+        "y": 420,
+        "boyut": 260,
+        "bas": 0.1,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "NE ZAMAN KULLANACAĞIM?",
+        "x": 1060,
+        "y": 330,
+        "boyut": 80,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "takvim",
+        "x": 880,
+        "y": 584.0,
+        "b": 1.031578947368421,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "saat",
+        "x": 1240,
+        "y": 584.0,
+        "b": 1.031578947368421,
+        "bas": 1.6,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.55,
+     "h": "zi"
+    },
+    {
+     "an": "Dört Alış ve satış",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "4",
+        "x": 360,
+        "y": 420,
+        "boyut": 260,
+        "bas": 0.1,
+        "giris": "pop",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "ALIŞ-SATIŞ FARKI",
+        "x": 1060,
+        "y": 330,
+        "boyut": 80,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "terazi",
+        "x": 1060,
+        "y": 584.0,
+        "b": 1.0315789473684212,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.55,
+     "h": "zi"
+    },
+    {
+     "an": "Beş Planım var mı",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "5",
+        "x": 360,
+        "y": 420,
+        "boyut": 260,
+        "bas": 0.1,
+        "giris": "pop",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "PLANIM VAR MI?",
+        "x": 1060,
+        "y": 330,
+        "boyut": 80,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "belge",
+        "x": 880,
+        "y": 584.0,
+        "b": 1.031578947368421,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "tik",
+        "x": 1240,
+        "y": 600,
+        "b": 1.0,
+        "bas": 1.6,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.55,
+     "h": "zi"
+    },
+    {
+     "an": "yoksa sadece haberleri",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 440,
+        "b": 1.0829268292682928,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "telefon",
+        "x": 1280,
+        "y": 430,
+        "b": 1.2210526315789476,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "SADECE HABER Mİ?",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.55,
+     "h": "zi"
+    }
+   ],
+   "bolum": "Kendine soracağın 5 soru"
+  },
+  {
+   "etiket": "10 · KAPANIŞ",
+   "satirlar": [
+    "Toparlayalım.",
+    "Altın Ocak'ta aşırı ısındı, sonra faiz, güçlü dolar ve enflasyon korkusuyla düştü. Gram altın, dolar sayesinde yıl başında kaldı ama enflasyon kadar kazandırmadı. Merkez bankaları alıyor, küçük yatırımcı temkinli. Gramda 6 bin lira kritik çizgi. Bankalar 2027 için yukarı yönlü ama temkinli, ve bu yıl onlar da yanıldı.",
+    "Peki bütün bunlar sana ne anlatıyor? Sana şunu yap demeden genel bir çerçeve çizeyim.",
+    "Altını olanlar: Önce altının ne için durduğunu hatırla. Hedefin uzaksa kısa vadeli dalgalanma seni korkutmasın. Hedefin yakınsa, paranın bir kısmını güvene almayı düşünebilirsin.",
+    "Almayı düşünenler: Tek seferde değil, parça parça düşün. Önce acil durum birikimin, sonra altın.",
+    "Herkes için: Panikle satma. Çok düştü, artık yükselir diye hepsini tek seferde alma. Borç alıp altın alma. Kısa vadede kullanacağın parayı altına koyma. Bir bankanın tek rakamına kilitlenme.",
+    "Ocak'ta herkes açgözlüydü, altın uçuyor diyordu. Bugün herkes korkuyor, daha çok düşer mi diye soruyor. Dünyanın en ünlü yatırımcılarından Warren Buffett bu hâli bir cümleyle özetlemişti:",
+    "Başkaları açgözlü olduğunda korkulu, başkaları korktuğunda açgözlü ol."
+   ],
+   "plan": [
+    {
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "altin",
+        "x": 960,
+        "y": 400,
+        "b": 1.2921052631578946,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "TOPARLAYALIM",
+        "x": 960,
+        "y": 720,
+        "boyut": 110,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Altın Ocak'ta aşırı",
+     "fgraf": {
+      "arka": "sikke_kulce",
+      "ciz": [
+       0,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "mart",
+       "bugun"
+      ],
+      "yeni": []
+     }
+    },
+    {
+     "an": "Merkez bankaları alıyor",
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "banka",
+        "x": 560,
+        "y": 430,
+        "b": 1.014736842105263,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 760,
+        "y": 430,
+        "x2": 1060,
+        "y2": 430,
+        "bas": 0.6,
+        "kalinlik": 18,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "altin",
+        "x": 1250,
+        "y": 430,
+        "b": 1.014736842105263,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "6.000 KRİTİK ÇİZGİ",
+        "x": 960,
+        "y": 720,
+        "b": 1.3,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 1.6,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "merkez_kasa",
+     "karart": 0.5
+    },
+    {
+     "an": "Peki bütün bunlar sana",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 440,
+        "b": 1.6,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "konusma",
+        "x": 1260,
+        "y": 340,
+        "b": 1.5,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "BANA NE ANLATIYOR?"
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.45,
+     "h": "zi"
+    },
+    {
+     "an": "Altını olanlar Önce",
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 420,
+        "y": 440,
+        "b": 0.922926829268293,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "normal"
+       },
+       {
+        "n": "etiket",
+        "metin": "ALTINI OLANLAR",
+        "x": 420,
+        "y": 720,
+        "b": 1.2,
+        "renk": [
+         255,
+         196,
+         46
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "hedef",
+        "x": 960,
+        "y": 430,
+        "b": 1.3078947368421052,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "AMACINI HATIRLA",
+        "x": 960,
+        "y": 720,
+        "boyut": 50,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "takvim",
+        "x": 1500,
+        "y": 430,
+        "b": 1.3,
+        "bas": 1.6,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Almayı düşünenler Tek",
+     "hv": [
+      "gold coins",
+      "coins stack"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "altin",
+        "x": 640,
+        "y": 430,
+        "b": 1.0,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "altin",
+        "x": 900,
+        "y": 430,
+        "b": 1.0,
+        "bas": 0.5,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "altin",
+        "x": 1160,
+        "y": 430,
+        "b": 1.0,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "PARÇA PARÇA",
+        "x": 960,
+        "y": 678.0,
+        "boyut": 80,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "ÖNCE ACİL DURUM BİRİKİMİ",
+        "x": 960,
+        "y": 720,
+        "boyut": 45,
+        "bas": 1.8,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Herkes için Panikle",
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "carpi",
+        "x": 480,
+        "y": 430,
+        "b": 1.293421052631579,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "PANİK SATIŞ",
+        "x": 480,
+        "y": 720,
+        "boyut": 55,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "carpi",
+        "x": 960,
+        "y": 430,
+        "b": 1.3,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "HEPSİNİ TEK SEFERDE",
+        "x": 960,
+        "y": 715.75,
+        "boyut": 45,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "carpi",
+        "x": 1440,
+        "y": 430,
+        "b": 1.3,
+        "bas": 1.5,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "BORÇLA ALMAK",
+        "x": 1440,
+        "y": 718.5,
+        "boyut": 50,
+        "bas": 2.0,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "fed_dusus",
+     "karart": 0.5
+    },
+    {
+     "an": "Kısa vadede kullanacağın parayı",
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "saat",
+        "x": 560,
+        "y": 430,
+        "b": 1.2644736842105262,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "carpi",
+        "x": 560,
+        "y": 430,
+        "b": 1.0,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "banka",
+        "x": 1260,
+        "y": 430,
+        "b": 1.2644736842105262,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "carpi",
+        "x": 1260,
+        "y": 430,
+        "b": 1.0,
+        "bas": 2.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "TEK RAKAMA KİLİTLENME",
+        "x": 960,
+        "y": 720,
+        "boyut": 65,
+        "bas": 2.4,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Ocak'ta herkes açgözlüydü",
+     "hv": [
+      "gold coins",
+      "coins stack"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 440,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "mutlu"
+       },
+       {
+        "n": "konusma",
+        "x": 1260,
+        "y": 340,
+        "b": 1.5,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "ALTIN UÇUYOR!"
+       },
+       {
+        "n": "etiket",
+        "metin": "OCAK: AÇGÖZLÜ",
+        "x": 960,
+        "y": 715.8,
+        "b": 1.2,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 1.2,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5
+    },
+    {
+     "an": "Bugün herkes korkuyor",
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 440,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "korkmus"
+       },
+       {
+        "n": "konusma",
+        "x": 1260,
+        "y": 340,
+        "b": 1.4884210526315786,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "DAHA ÇOK DÜŞER Mİ?"
+       },
+       {
+        "n": "etiket",
+        "metin": "BUGÜN: KORKU",
+        "x": 960,
+        "y": 720,
+        "b": 1.3,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 1.2,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "fed_dusus",
+     "karart": 0.5
+    },
+    {
+     "an": "Dünyanın en ünlü yatırımcılarından",
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "WARREN BUFFETT",
+        "x": 1130,
+        "y": 330,
+        "boyut": 100,
+        "bas": 0.4,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "BU HÂLİ BİR CÜMLEYLE ÖZETLEMİŞTİ",
+        "x": 1130,
+        "y": 480,
+        "boyut": 50,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.5,
+     "kart": {
+      "g": "buffett",
+      "yuk": 520,
+      "yan": "sol",
+      "x": 420,
+      "y": 470
+     }
+    },
+    {
+     "an": "Başkaları açgözlü olduğunda",
+     "hv": [
+      "gold bars",
+      "gold bullion"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "BAŞKALARI AÇGÖZLÜ",
+        "x": 1130,
+        "y": 300,
+        "boyut": 100,
+        "bas": 0.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "OLDUĞUNDA KORKULU,",
+        "x": 1130,
+        "y": 420,
+        "boyut": 100,
+        "bas": 1.5,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "BAŞKALARI KORKTUĞUNDA",
+        "x": 1130,
+        "y": 540,
+        "boyut": 100,
+        "bas": 2.7,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "AÇGÖZLÜ OL.",
+        "x": 1130,
+        "y": 660,
+        "boyut": 110,
+        "bas": 4.1,
+        "giris": "pop",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "g": "sikke_kulce",
+     "karart": 0.55,
+     "kart": {
+      "g": "buffett",
+      "yuk": 520,
+      "yan": "sol",
+      "x": 420,
+      "y": 470
+     }
+    }
+   ],
+   "bolum": "Son"
+  }
+ ],
+ "yorum": "Senin altınla hikâyen ne? Ne zaman aldın, hâlâ tutuyor musun? Yorumlarda yaz, birlikte bakalım."
+}

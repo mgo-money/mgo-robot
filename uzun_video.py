@@ -355,6 +355,9 @@ def zaman_cizelgesi(plan, kelimeler, sahne_baslari, ses_bitis, toplam):
 
 # ---------------------------------------------------------------- GORSEL KAYNAKLARI
 
+GORSEL_ZOOM = 0.14
+
+
 class Gorsel:
     """Fotograf: 16:9'u kaplayan tabana cevrilir, kare basina kayan/yakinlasan pencere kesilir."""
     _onb = {}
@@ -370,14 +373,15 @@ class Gorsel:
 
     def kare(self, p, hareket="zi", odak=(0.5, 0.5)):
         bw, bh = self.im.size
-        z0, z1, c0, c1 = 1.0, 1.14, list(odak), list(odak)
+        Z = GORSEL_ZOOM
+        z0, z1, c0, c1 = 1.0, 1.0 + Z, list(odak), list(odak)
         if hareket == "zo":
-            z0, z1 = 1.14, 1.0
+            z0, z1 = 1.0 + Z, 1.0
         elif hareket == "sol":
-            z0 = z1 = 1.12
+            z0 = z1 = 1.0 + Z * 0.86
             c0, c1 = [0.62, odak[1]], [0.38, odak[1]]
         elif hareket == "sag":
-            z0 = z1 = 1.12
+            z0 = z1 = 1.0 + Z * 0.86
             c0, c1 = [0.38, odak[1]], [0.62, odak[1]]
         e = ease(p)
         z = lerp(z0, z1, e)
@@ -723,7 +727,7 @@ def planla_gorseller(plan, cizelge, sahte, hv_kayit):
             else:
                 mesaj(f"   klip bulunamadi {sh['hv']}, yedek gorsel kullaniliyor")
         ad = sh.get("g") or sh.get("yedek")
-        if sh.get("pano") or sh.get("tam") or (plan.get("pano_arka") and sh.get("cizim") and not (sh.get("g") or sh.get("hv"))):
+        if sh.get("pano") or sh.get("tam") or sh.get("fgraf") or (plan.get("pano_arka") and sh.get("cizim") and not (sh.get("g") or sh.get("hv"))):
             c["foto"] = None
             continue
         if sh.get("cizim") and not (sh.get("g") or sh.get("hv")):
@@ -867,6 +871,17 @@ def render(plan, kelimeler, cizelge, ses, toplam, sahne_baslari, cikis_mp4, bas_
         p = E.sinir((t - c["bas"]) / max(0.5, c["bit"] + CROSS - c["bas"]))
         sh = c["spec"]
         cz = sh.get("cizim")
+        if sh.get("fgraf"):
+            import altin_grafik as _AG
+            tl = max(0.0, t - c["bas"])
+            fr = _AG.kare(sh["fgraf"], tl)
+            if cz:
+                import cizim_lib as _CL
+                lay = _CL.cizim_katman_yatay(cz, tl, c["bit"] + CROSS - c["bas"])
+                fr = fr.convert("RGBA")
+                fr.alpha_composite(lay)
+                fr = fr.convert("RGB")
+            return fr
         if sh.get("pano") or sh.get("tam") or (plan.get("pano_arka") and cz and not c["klip"] and not c["foto"]):
             import uzun_pano as _PN
             tl = max(0.0, t - c["bas"])
@@ -1049,6 +1064,8 @@ def ana():
     a = ap.parse_args()
     with open(os.path.join(KLASOR, a.plan), encoding="utf-8") as f:
         plan = json.load(f)
+    global GORSEL_ZOOM
+    GORSEL_ZOOM = float(plan.get("foto_zoom", GORSEL_ZOOM))
     import robot as R
     kanal = R.KANALLAR[plan.get("kanal", "finans")]
     plan["kanal_ad"] = kanal["ad"]
