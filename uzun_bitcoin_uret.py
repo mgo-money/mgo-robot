@@ -292,6 +292,19 @@ BOL("KAPANIŞ","09 · KAPANIŞ",[
 
 # --- senin gorsellerin: bu sahnelerde yalniz gorsel (hareketli klip yok), digerlerinde klip varsa klip, yoksa yedek gorsel
 ONLY={(0,1):"adam",(0,5):"telefon",(3,2):"kapak_bg",(5,0):"iki",(5,12):"iki",(6,12):"iki",(7,0):"telefon",(7,12):"iki",(7,14):"telefon",(7,18):"kapak_bg",(7,20):"coin",(8,4):"adam",(8,8):"coin"}
+# grafik sahnelerinde grafigin ustune binen yazi etiketlerini kaldir (grafik zaten kendi etiketlerini cizer)
+for sec in sahneler:
+    for sc in sec["plan"]:
+        if sc.get("fgraf") and sc.get("cizim"):
+            sc["cizim"]["ogeler"]=[o for o in sc["cizim"]["ogeler"] if o.get("n")!="yazi"]
+# daha cok kullanici gorseli: sahne tipi 'dusus' stok klibi olanlardan her 2.sini kullanici gorseliyle degistir
+_uimgs=["coin","adam","telefon","iki","kapak_bg"]; _k=0; _n=0
+for si,sec in enumerate(sahneler):
+    for pi,sc in enumerate(sec["plan"]):
+        if sc.get("hv") and pi>0 and (si,pi) not in ONLY:
+            _n+=1
+            if _n%3==0:
+                sc.pop("hv",None); sc["g"]=_uimgs[_k%5]; sc["karart"]=0.5; _k+=1
 _cyc=["kapak_bg","coin","adam","telefon","iki"]; _ci=0
 for si,sec in enumerate(sahneler):
     for pi,sc in enumerate(sec["plan"]):
