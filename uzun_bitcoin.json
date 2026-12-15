@@ -141,16 +141,6 @@
      "karart": 0.5
     },
     {
-     "hv": [
-      "bitcoin",
-      "bitcoin coin",
-      "cryptocurrency",
-      "crypto trading",
-      "bitcoin mining",
-      "blockchain",
-      "crypto",
-      "digital currency"
-     ],
      "cizim": {
       "ogeler": [
        {
@@ -210,9 +200,10 @@
        }
       ]
      },
-     "g": "zirve",
-     "karart": 0.5,
-     "an": "Ekimde 126 bin doları"
+     "g": "adam",
+     "karart": 0.55,
+     "an": "Ekimde 126 bin doları",
+     "h": "zi"
     },
     {
      "hv": [
@@ -403,21 +394,11 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "coin",
      "karart": 0.5,
      "an": "Peki dip görüldü mü?"
     },
     {
-     "hv": [
-      "bitcoin",
-      "bitcoin coin",
-      "cryptocurrency",
-      "crypto trading",
-      "bitcoin mining",
-      "blockchain",
-      "crypto",
-      "digital currency"
-     ],
      "cizim": {
       "ogeler": [
        {
@@ -477,9 +458,10 @@
        }
       ]
      },
-     "g": "kapak_bg",
-     "karart": 0.5,
-     "an": "2027'de ne olur? Ve"
+     "g": "telefon",
+     "karart": 0.55,
+     "an": "2027'de ne olur? Ve",
+     "h": "zi"
     },
     {
      "hv": [
@@ -537,7 +519,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "adam",
      "karart": 0.5,
      "an": "Ben piyasalarda aktif olarak"
     },
@@ -579,7 +561,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "telefon",
      "karart": 0.5,
      "an": "Sana al ya da"
     },
@@ -630,7 +612,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "iki",
      "karart": 0.5,
      "an": "Amacım, kafanda sağlam bir"
     },
@@ -1483,7 +1465,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "coin",
      "karart": 0.5,
      "an": "Peki bu düşüş şaşırtıcı"
     },
@@ -1542,7 +1524,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "adam",
      "karart": 0.5,
      "an": "Çünkü Bitcoin'in tahmin edilebilir"
     }
@@ -1976,7 +1958,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "telefon",
      "karart": 0.5,
      "an": "Bu deseni bu seferki"
     },
@@ -2083,7 +2065,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "iki",
      "karart": 0.5,
      "an": "Yani 2027 tarihsel olarak"
     },
@@ -2190,7 +2172,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "coin",
      "karart": 0.5,
      "an": "Bu desen dört kez"
     },
@@ -2313,7 +2295,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "adam",
      "karart": 0.5,
      "an": "Yani döngü bu sefer"
     }
@@ -2448,21 +2430,11 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "telefon",
      "karart": 0.5,
      "an": "Dikkat, çünkü bu tahminlerin"
     },
     {
-     "hv": [
-      "bitcoin",
-      "bitcoin coin",
-      "cryptocurrency",
-      "crypto trading",
-      "bitcoin mining",
-      "blockchain",
-      "crypto",
-      "digital currency"
-     ],
      "cizim": {
       "ogeler": [
        {
@@ -2540,8 +2512,9 @@
       ]
      },
      "g": "kapak_bg",
-     "karart": 0.5,
-     "an": "Bir kripto borsası olan"
+     "karart": 0.55,
+     "an": "Bir kripto borsası olan",
+     "h": "zi"
     },
     {
      "hv": [
@@ -2752,7 +2725,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "iki",
      "karart": 0.5,
      "an": "Dünyanın büyük bankalarından Standard"
     },
@@ -2997,7 +2970,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "coin",
      "karart": 0.5,
      "an": "Bir tarafta 20 bin,"
     },
@@ -3053,7 +3026,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "adam",
      "karart": 0.5,
      "an": "Aradaki fark beş kat."
     },
@@ -3095,7 +3068,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "telefon",
      "karart": 0.5,
      "an": "Her tahmin bir senaryodur,"
     },
@@ -3826,16 +3799,6 @@
    ],
    "plan": [
     {
-     "hv": [
-      "bitcoin",
-      "bitcoin coin",
-      "cryptocurrency",
-      "crypto trading",
-      "bitcoin mining",
-      "blockchain",
-      "crypto",
-      "digital currency"
-     ],
      "cizim": {
       "ogeler": [
        {
@@ -3873,8 +3836,9 @@
        }
       ]
      },
-     "g": "kapak_bg",
-     "karart": 0.5
+     "g": "iki",
+     "karart": 0.55,
+     "h": "zi"
     },
     {
      "hv": [
@@ -3919,7 +3883,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "iki",
      "karart": 0.5,
      "an": "Ben üç tane görüyorum."
     },
@@ -4466,16 +4430,6 @@
      "an": "40 bin doların altı"
     },
     {
-     "hv": [
-      "bitcoin",
-      "bitcoin coin",
-      "cryptocurrency",
-      "crypto trading",
-      "bitcoin mining",
-      "blockchain",
-      "crypto",
-      "digital currency"
-     ],
      "cizim": {
       "ogeler": [
        {
@@ -4522,9 +4476,10 @@
        }
       ]
      },
-     "g": "kapak_bg",
-     "karart": 0.5,
-     "an": "Hangisi olacağını ben de"
+     "g": "iki",
+     "karart": 0.55,
+     "an": "Hangisi olacağını ben de",
+     "h": "zi"
     }
    ],
    "bolum": "Senaryo"
@@ -4597,7 +4552,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "coin",
      "karart": 0.5
     },
     {
@@ -4675,7 +4630,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "adam",
      "karart": 0.5,
      "an": "Bir yıl önce Bitcoin"
     },
@@ -5329,21 +5284,11 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "telefon",
      "karart": 0.5,
      "an": "Özetle son bir yılda:"
     },
     {
-     "hv": [
-      "bitcoin",
-      "bitcoin coin",
-      "cryptocurrency",
-      "crypto trading",
-      "bitcoin mining",
-      "blockchain",
-      "crypto",
-      "digital currency"
-     ],
      "cizim": {
       "ogeler": [
        {
@@ -5385,9 +5330,10 @@
        }
       ]
      },
-     "g": "kapak_bg",
-     "karart": 0.5,
-     "an": "Bu şu demek: Bitcoin"
+     "g": "iki",
+     "karart": 0.55,
+     "an": "Bu şu demek: Bitcoin",
+     "h": "zi"
     },
     {
      "hv": [
@@ -5466,7 +5412,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "iki",
      "karart": 0.5,
      "an": "Bitcoin ise rüzgâra göre"
     },
@@ -5554,16 +5500,6 @@
    ],
    "plan": [
     {
-     "hv": [
-      "bitcoin",
-      "bitcoin coin",
-      "cryptocurrency",
-      "crypto trading",
-      "bitcoin mining",
-      "blockchain",
-      "crypto",
-      "digital currency"
-     ],
      "cizim": {
       "ogeler": [
        {
@@ -5591,8 +5527,9 @@
        }
       ]
      },
-     "g": "kapak_bg",
-     "karart": 0.5
+     "g": "telefon",
+     "karart": 0.55,
+     "h": "zi"
     },
     {
      "hv": [
@@ -5766,7 +5703,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "coin",
      "karart": 0.5,
      "an": "Ama sana bir tavsiye"
     },
@@ -5818,7 +5755,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "adam",
      "karart": 0.5,
      "an": "Bu soruların cevabı, bu"
     },
@@ -5874,7 +5811,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "telefon",
      "karart": 0.5,
      "an": "Birinci soru: Kaybetmeyi göze"
     },
@@ -6010,7 +5947,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "iki",
      "karart": 0.5,
      "an": "Kira fatura acil"
     },
@@ -6145,7 +6082,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "coin",
      "karart": 0.5,
      "an": "Bir ay mı yoksa"
     },
@@ -6266,16 +6203,6 @@
      "an": "Üçüncü soru: Fiyat yüzde"
     },
     {
-     "hv": [
-      "bitcoin",
-      "bitcoin coin",
-      "cryptocurrency",
-      "crypto trading",
-      "bitcoin mining",
-      "blockchain",
-      "crypto",
-      "digital currency"
-     ],
      "cizim": {
       "ogeler": [
        {
@@ -6341,9 +6268,10 @@
        }
       ]
      },
-     "g": "kapak_bg",
-     "karart": 0.5,
-     "an": "Panikle satar mıyım, yoksa"
+     "g": "iki",
+     "karart": 0.55,
+     "an": "Panikle satar mıyım, yoksa",
+     "h": "zi"
     },
     {
      "hv": [
@@ -6397,21 +6325,11 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "adam",
      "karart": 0.5,
      "an": "Bu soruya dürüstçe cevap"
     },
     {
-     "hv": [
-      "bitcoin",
-      "bitcoin coin",
-      "cryptocurrency",
-      "crypto trading",
-      "bitcoin mining",
-      "blockchain",
-      "crypto",
-      "digital currency"
-     ],
      "cizim": {
       "ogeler": [
        {
@@ -6480,9 +6398,10 @@
        }
       ]
      },
-     "g": "kapak_bg",
-     "karart": 0.5,
-     "an": "Birçok insan hepsini tek"
+     "g": "telefon",
+     "karart": 0.55,
+     "an": "Birçok insan hepsini tek",
+     "h": "zi"
     },
     {
      "hv": [
@@ -6536,7 +6455,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "telefon",
      "karart": 0.5,
      "an": "Her ay aynı tutarı"
     },
@@ -6591,7 +6510,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "iki",
      "karart": 0.5,
      "an": "Dibi tutturamazsın ama en"
     },
@@ -6652,16 +6571,6 @@
      "an": "Bu bir tavsiye değil,"
     },
     {
-     "hv": [
-      "bitcoin",
-      "bitcoin coin",
-      "cryptocurrency",
-      "crypto trading",
-      "bitcoin mining",
-      "blockchain",
-      "crypto",
-      "digital currency"
-     ],
      "cizim": {
       "ogeler": [
        {
@@ -6717,8 +6626,9 @@
       ]
      },
      "g": "kapak_bg",
-     "karart": 0.5,
-     "an": "Bir de diğer kriptolar"
+     "karart": 0.55,
+     "an": "Bir de diğer kriptolar",
+     "h": "zi"
     },
     {
      "hv": [
@@ -6779,16 +6689,6 @@
      "an": "Bitcoin düşünce çoğu"
     },
     {
-     "hv": [
-      "bitcoin",
-      "bitcoin coin",
-      "cryptocurrency",
-      "crypto trading",
-      "bitcoin mining",
-      "blockchain",
-      "crypto",
-      "digital currency"
-     ],
      "cizim": {
       "ogeler": [
        {
@@ -6825,9 +6725,10 @@
        }
       ]
      },
-     "g": "kapak_bg",
-     "karart": 0.5,
-     "an": "Kripto dünyasının en büyüğü"
+     "g": "coin",
+     "karart": 0.55,
+     "an": "Kripto dünyasının en büyüğü",
+     "h": "zi"
     },
     {
      "hv": [
@@ -6867,7 +6768,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "coin",
      "karart": 0.5,
      "an": "Diğerleri daha da"
     }
@@ -7038,7 +6939,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "adam",
      "karart": 0.5,
      "an": "Tarih dibe yakın olabileceğimizi"
     },
@@ -7121,21 +7022,11 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "telefon",
      "karart": 0.5,
      "an": "2027 için tahminler 20"
     },
     {
-     "hv": [
-      "bitcoin",
-      "bitcoin coin",
-      "cryptocurrency",
-      "crypto trading",
-      "bitcoin mining",
-      "blockchain",
-      "crypto",
-      "digital currency"
-     ],
      "cizim": {
       "ogeler": [
        {
@@ -7191,9 +7082,10 @@
        }
       ]
      },
-     "g": "kapak_bg",
-     "karart": 0.5,
-     "an": "Doğru soru fiyat ne"
+     "g": "adam",
+     "karart": 0.55,
+     "an": "Doğru soru fiyat ne",
+     "h": "zi"
     },
     {
      "hv": [
@@ -7242,7 +7134,7 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "iki",
      "karart": 0.5,
      "an": "Kendi araştırmanı yap ve"
     },
@@ -7413,21 +7305,11 @@
        }
       ]
      },
-     "g": "kapak_bg",
+     "g": "coin",
      "karart": 0.5,
      "an": "Yatırım yaptığın araçların, yani"
     },
     {
-     "hv": [
-      "bitcoin",
-      "bitcoin coin",
-      "cryptocurrency",
-      "crypto trading",
-      "bitcoin mining",
-      "blockchain",
-      "crypto",
-      "digital currency"
-     ],
      "cizim": {
       "ogeler": [
        {
@@ -7456,9 +7338,10 @@
        }
       ]
      },
-     "g": "kapak_bg",
-     "karart": 0.5,
-     "an": "En çok istenen analizi"
+     "g": "coin",
+     "karart": 0.55,
+     "an": "En çok istenen analizi",
+     "h": "zi"
     }
    ],
    "bolum": "Son"

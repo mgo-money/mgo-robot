@@ -289,6 +289,16 @@ BOL("KAPANIŞ","09 · KAPANIŞ",[
  VID("",C(O("konusma",960,380,2.0,0.1,metin="YORUMLARA YAZ!"),Y("EN ÇOK İSTENEN ANALİZ VİDEOYA",960,690,60,GOLD,1.0)),BTCV,BG),
 ],"Son")
 
+
+# --- senin gorsellerin: bu sahnelerde yalniz gorsel (hareketli klip yok), digerlerinde klip varsa klip, yoksa yedek gorsel
+ONLY={(0,1):"adam",(0,5):"telefon",(3,2):"kapak_bg",(5,0):"iki",(5,12):"iki",(6,12):"iki",(7,0):"telefon",(7,12):"iki",(7,14):"telefon",(7,18):"kapak_bg",(7,20):"coin",(8,4):"adam",(8,8):"coin"}
+_cyc=["kapak_bg","coin","adam","telefon","iki"]; _ci=0
+for si,sec in enumerate(sahneler):
+    for pi,sc in enumerate(sec["plan"]):
+        if (si,pi) in ONLY:
+            sc.pop("hv",None); sc["g"]=ONLY[(si,pi)]; sc["karart"]=0.55; sc["h"]="zi"
+        elif sc.get("hv") and sc.get("g")=="kapak_bg":
+            sc["g"]=_cyc[_ci%len(_cyc)]; _ci+=1
 plan={"id":"bitcoin","kanal":"finans","foto_on":"btc_","foto_zoom":0.05,"grafik_modul":"btc_grafik",
  "baslik":"2027 Bitcoin Tahmini: Kriptolar Ne Olacak? Bitcoin Almanın Tam Zamanı mı?",
  "aciklama":"Bitcoin 126 bin dolardan 45 bin dolara düştü. Dip görüldü mü? 2027'de Bitcoin ne olur? Kriptolar ne olacak ve Bitcoin almanın tam zamanı mı? Bu videoda zirveden bugüne ne yaşandığını, dört yıllık döngüyü, büyük kurumların 2027 tahminlerini, grafikteki destek, direnç ve kırılım seviyelerini, üç senaryoyu ve Türk yatırımcı için Bitcoin, altın ve doların son bir yıllık TL karşılaştırmasını anlatıyorum.\n\nBu video yatırım tavsiyesi değildir; fiyatlar ve seviyeler 15 Aralık 2026'ya göredir, tahminler garanti değildir. Grafik: günlük kapanış verisi (BTC/USD), Yahoo Finance. Kaynaklar: Bitfinex 2027 görünüm raporu, Standard Chartered, CoinEx, Farside Investors (ETF akışları), Bloomberg HT (gram altın), hisse.net (kur). Görsellerin bir kısmı yapay zekâ ile üretilmiştir.",

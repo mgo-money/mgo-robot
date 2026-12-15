@@ -5,8 +5,8 @@ im=Image.open("ozel/btc_kapak_bg.jpg").convert("RGB")
 o=max(W/im.width,H/im.height); im=im.resize((int(im.width*o)+1,int(im.height*o)+1),Image.LANCZOS)
 im=im.crop((0,(im.height-H)//2,W,(im.height-H)//2+H))
 ov=Image.new("RGBA",(W,H),(0,0,0,0)); d=ImageDraw.Draw(ov)
-for y in range(0,760):
-    a=int(190*(1-abs(y-380)/380)**0.5)
+for y in range(0,1080):
+    a=int(185*(1-abs(y-430)/430)**0.6) if y<860 else 0
     d.line([(0,y),(W,y)],fill=(2,4,12,max(0,a)))
 im=Image.alpha_composite(im.convert("RGBA"),ov)
 d=ImageDraw.Draw(im)
