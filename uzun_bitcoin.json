@@ -1,0 +1,7468 @@
+{
+ "id": "bitcoin",
+ "kanal": "finans",
+ "foto_on": "btc_",
+ "foto_zoom": 0.05,
+ "grafik_modul": "btc_grafik",
+ "baslik": "2027 Bitcoin Tahmini: Kriptolar Ne Olacak? Bitcoin Almanın Tam Zamanı mı?",
+ "aciklama": "Bitcoin 126 bin dolardan 45 bin dolara düştü. Dip görüldü mü? 2027'de Bitcoin ne olur? Kriptolar ne olacak ve Bitcoin almanın tam zamanı mı? Bu videoda zirveden bugüne ne yaşandığını, dört yıllık döngüyü, büyük kurumların 2027 tahminlerini, grafikteki destek, direnç ve kırılım seviyelerini, üç senaryoyu ve Türk yatırımcı için Bitcoin, altın ve doların son bir yıllık TL karşılaştırmasını anlatıyorum.\n\nBu video yatırım tavsiyesi değildir; fiyatlar ve seviyeler 15 Aralık 2026'ya göredir, tahminler garanti değildir. Grafik: günlük kapanış verisi (BTC/USD), Yahoo Finance. Kaynaklar: Bitfinex 2027 görünüm raporu, Standard Chartered, CoinEx, Farside Investors (ETF akışları), Bloomberg HT (gram altın), hisse.net (kur). Görsellerin bir kısmı yapay zekâ ile üretilmiştir.",
+ "etiketler": [
+  "bitcoin",
+  "2027 bitcoin tahmini",
+  "bitcoin ne olacak",
+  "bitcoin alınır mı",
+  "kripto para",
+  "bitcoin yorum",
+  "bitcoin analiz",
+  "bitcoin düşüş",
+  "bitcoin destek direnç",
+  "bitcoin halving",
+  "kripto 2027",
+  "bitcoin grafik"
+ ],
+ "muzik": "merak",
+ "sahne_bosluk": 0.3,
+ "cumle_bosluk": 0.16,
+ "soru_bosluk": 0.08,
+ "whoosh": 0.0,
+ "etiket_goster": false,
+ "ilerleme_cubugu": false,
+ "ses_kilit": false,
+ "outro_sn": 8,
+ "abone": false,
+ "kapak": "kapak_aday/uzun_bitcoin_kapak.jpg",
+ "sahneler": [
+  {
+   "etiket": "01 · GİRİŞ",
+   "satirlar": [
+    "Bir yıl önce 1 Bitcoin yaklaşık 86 bin dolardı.",
+    "Ekimde 126 bin doları gördü ve herkes \"100 bin geçti, artık durmaz\" diyordu.",
+    "Bugün ise 45 bin dolar civarında.",
+    "Yani zirveden yüzde 65 aşağıda, geçen yıla göre neredeyse yarı yarıya ucuz.",
+    "Peki dip görüldü mü? Yoksa daha yeni mi başlıyoruz?",
+    "2027'de ne olur? Ve en çok sorulan soru: Bitcoin almanın tam zamanı mı?",
+    "Ben piyasalarda aktif olarak işlem yapan ve trade eden biri olarak, genel araştırmalar ve kendi değerlendirmelerim ışığında bu soruları yanıtlayacağım.",
+    "Sana \"al\" ya da \"sat\" demeyeceğim.",
+    "Amacım, kafanda sağlam bir fikir oluşması için elimizdeki gerçekleri sade bir dille anlatmak.",
+    "Ama önce şunu söyleyeyim: videonun ortasında bir rakam var, Türk yatırımcı için bütün tabloyu değiştiriyor. Onu birazdan göstereceğim. Başlıyoruz."
+   ],
+   "plan": [
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "BİTCOİN ALINIR MI?",
+        "x": 960,
+        "y": 400,
+        "boyut": 130,
+        "bas": 0.1,
+        "giris": "pop",
+        "renk": [
+         247,
+         147,
+         26
+        ],
+        "son": 2.2
+       },
+       {
+        "n": "btc",
+        "x": 960,
+        "y": 656.5,
+        "b": 0.65,
+        "bas": 0.4,
+        "giris": "pop",
+        "dongu": "pulse",
+        "son": 2.2
+       },
+       {
+        "n": "takvim",
+        "x": 470,
+        "y": 800.825,
+        "b": 0.3875,
+        "bas": 2.4,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "1 YIL ÖNCE",
+        "x": 470,
+        "y": 630,
+        "b": 1.3,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 2.6,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 86,
+        "son_ek": " BİN $",
+        "x": 1180,
+        "y": 420,
+        "boyut": 180,
+        "sayma": 1.2,
+        "bas": 2.8,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "btc",
+        "x": 1620,
+        "y": 656.5,
+        "b": 0.65,
+        "bas": 3.2,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "btc",
+        "x": 520,
+        "y": 430,
+        "b": 1.4,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 720,
+        "y": 430,
+        "x2": 1000,
+        "y2": 430,
+        "bas": 0.6,
+        "kalinlik": 18,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 126,
+        "son_ek": " BİN $",
+        "x": 1330,
+        "y": 420,
+        "boyut": 180,
+        "sayma": 1.6,
+        "bas": 0.9,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "EKİM REKORU",
+        "x": 1330,
+        "y": 640,
+        "boyut": 60,
+        "bas": 1.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "zirve",
+     "karart": 0.5,
+     "an": "Ekimde 126 bin doları"
+    },
+    {
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "btc",
+        "x": 560,
+        "y": 430,
+        "b": 1.3,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 1000,
+        "y": 666.0,
+        "b": 0.7,
+        "bas": 0.7,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 45,
+        "son_ek": " BİN $",
+        "x": 1450,
+        "y": 420,
+        "boyut": 180,
+        "sayma": 1.4,
+        "bas": 0.9,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "BUGÜN",
+        "x": 1450,
+        "y": 600,
+        "boyut": 60,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5,
+     "an": "Bugün ise 45 bin"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 65,
+        "son_ek": "%",
+        "x": 620,
+        "y": 420,
+        "boyut": 210,
+        "sayma": 1.4,
+        "bas": 0.1,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "ZİRVEDEN AŞAĞIDA",
+        "x": 620,
+        "y": 620,
+        "boyut": 55,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "takvim",
+        "x": 1330,
+        "y": 420,
+        "b": 1.2,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "GEÇEN YILIN YARISI",
+        "x": 1330,
+        "y": 690.6,
+        "boyut": 52,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5,
+     "an": "Yani zirveden yüzde 65"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 440,
+        "b": 1.0560975609756098,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "soru",
+        "x": 1260,
+        "y": 400,
+        "b": 1.35,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "DİP GÖRÜLDÜ MÜ?",
+        "x": 960,
+        "y": 720,
+        "boyut": 90,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Peki dip görüldü mü?"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 470,
+        "y": 420,
+        "b": 0.9617926394934705,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "2027",
+        "x": 470,
+        "y": 720,
+        "b": 1.4,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "soru",
+        "x": 960,
+        "y": 420,
+        "b": 1.3026315789473684,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "terazi",
+        "x": 1450,
+        "y": 430,
+        "b": 1.25,
+        "bas": 2.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ALMANIN TAM ZAMANI MI?",
+        "x": 960,
+        "y": 720,
+        "boyut": 70,
+        "bas": 3.0,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "2027'de ne olur? Ve"
+    },
+    {
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 440,
+        "b": 1.1365853658536584,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "normal"
+       },
+       {
+        "n": "laptop",
+        "x": 1160,
+        "y": 440,
+        "b": 1.2263157894736842,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "AKTİF İŞLEM YAPAN TRADER",
+        "x": 1000,
+        "y": 720,
+        "boyut": 60,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "belge",
+        "x": 1560,
+        "y": 430,
+        "b": 1.0,
+        "bas": 2.4,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Ben piyasalarda aktif olarak"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "terazi",
+        "x": 960,
+        "y": 400,
+        "b": 1.3789473684210525,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "AL YA DA SAT DEMEYECEĞİM",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Sana al ya da"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "beyin",
+        "x": 560,
+        "y": 430,
+        "b": 1.2210526315789474,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "belge",
+        "x": 1100,
+        "y": 430,
+        "b": 1.2210526315789472,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "SADE DİLLE GERÇEKLER",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Amacım, kafanda sağlam bir"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "unlem",
+        "x": 960,
+        "y": 390,
+        "b": 1.4894736842105263,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "TÜRK YATIRIMCI İÇİN TABLOYU DEĞİŞTİREN RAKAM",
+        "x": 960,
+        "y": 720,
+        "boyut": 60,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "bayrak",
+        "x": 1500,
+        "y": 430,
+        "b": 1.0,
+        "bas": 1.5,
+        "giris": "pop",
+        "dongu": "bob",
+        "ulke": "tr"
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Ama önce şunu söyleyeyim:"
+    }
+   ],
+   "bolum": "Giriş"
+  },
+  {
+   "etiket": "02 · NE OLDU",
+   "satirlar": [
+    "Önce neler yaşandığına bakalım, çünkü bu düşüş birden gelmedi.",
+    "6 Ekim 2025'te Bitcoin 126 bin dolarla rekor kırdı.",
+    "Sadece birkaç gün sonra, 10 Ekim'de kripto piyasasının gördüğü en büyük tasfiye yaşandı.",
+    "Kaldıraçla işlem yapan insanların on milyarlarca dolarlık pozisyonu aynı anda kapandı.",
+    "Kaldıraç şu demek: elindeki paradan çok daha büyük bahis oynamak.",
+    "Fiyat biraz ters gidince pozisyon otomatik kapanıyor ve bu sırayla herkesi aşağı çekiyor.",
+    "Peki ondan sonra ne oldu? Büyük kurumların kullandığı Bitcoin ETF'lerinden para çıkmaya başladı.",
+    "Sadece kasımda milyarlarca dolar çıktı. ETF dediğimiz şey, insanların Bitcoin'i doğrudan almadan borsada alıp satabildiği fon.",
+    "Yani büyük para sahipleri satınca fiyat baskı altında kaldı.",
+    "Sonuç şu: Bitcoin 2025'i zaten eksiyle kapattı.",
+    "2026'da da düşüş sürdü ve aralıkta yaklaşık 41 bin dolara kadar indi.",
+    "Bitcoin tarihinde ilk kez üst üste iki yıl düşüş yaşıyoruz.",
+    "Peki bu düşüş şaşırtıcı mı? Aslında hayır.",
+    "Çünkü Bitcoin'in tahmin edilebilir bir ritmi var."
+   ],
+   "plan": [
+    {
+     "fgraf": {
+      "arka": "kapak_bg",
+      "ciz": [
+       0,
+       0.07446808510638298
+      ],
+      "goster": [],
+      "yeni": []
+     }
+    },
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 126,
+        "son_ek": " BİN $",
+        "x": 1250,
+        "y": 330,
+        "boyut": 150,
+        "sayma": 1.8,
+        "bas": 0.8,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "6 EKİM 2025 REKORU",
+        "x": 1250,
+        "y": 450,
+        "boyut": 50,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kapak_bg",
+      "ciz": [
+       0.07446808510638298,
+       0.07446808510638298
+      ],
+      "goster": [],
+      "yeni": [
+       [
+        "zirve",
+        0.4
+       ]
+      ]
+     },
+     "an": "6 Ekim 2025'te Bitcoin"
+    },
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "10 EKİM",
+        "x": 1450,
+        "y": 340,
+        "boyut": 120,
+        "bas": 0.5,
+        "giris": "pop",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "EN BÜYÜK TASFİYE",
+        "x": 1450,
+        "y": 450,
+        "boyut": 50,
+        "bas": 1.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kapak_bg",
+      "ciz": [
+       0.07446808510638298,
+       0.08723404255319149
+      ],
+      "goster": [
+       "zirve"
+      ],
+      "yeni": [
+       [
+        "tasfiye",
+        0.8
+       ]
+      ]
+     },
+     "an": "Sadece birkaç gün sonra,"
+    },
+    {
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 520,
+        "y": 440,
+        "b": 1.1500000000000001,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "korkmus"
+       },
+       {
+        "n": "para",
+        "x": 1000,
+        "y": 430,
+        "b": 1.2,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "carpi",
+        "x": 1000,
+        "y": 430,
+        "b": 1.0,
+        "bas": 1.5,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "KALDIRAÇLI POZİSYONLAR KAPANDI",
+        "x": 960,
+        "y": 720,
+        "boyut": 55,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 10,
+        "son_ek": " MİLYAR $+",
+        "x": 1500,
+        "y": 420,
+        "boyut": 150,
+        "sayma": 1.5,
+        "bas": 1.0,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5,
+     "an": "Kaldıraçla işlem yapan insanların"
+    },
+    {
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 420,
+        "y": 440,
+        "b": 1.2,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "normal"
+       },
+       {
+        "n": "ok",
+        "x": 560,
+        "y": 430,
+        "x2": 860,
+        "y2": 430,
+        "bas": 0.7,
+        "kalinlik": 16,
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "para",
+        "x": 1060,
+        "y": 574.5,
+        "b": 0.5328947368421053,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "x10",
+        "x": 1060,
+        "y": 300,
+        "boyut": 100,
+        "bas": 1.6,
+        "giris": "pop",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "ÖDÜNÇ GÜÇLE BÜYÜK BAHİS",
+        "x": 960,
+        "y": 720,
+        "boyut": 55,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5,
+     "an": "Kaldıraç şu demek: elindeki"
+    },
+    {
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "grafik_asagi",
+        "x": 520,
+        "y": 430,
+        "b": 1.1398337950138504,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "ok",
+        "x": 740,
+        "y": 430,
+        "x2": 1040,
+        "y2": 430,
+        "bas": 0.8,
+        "kalinlik": 16,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "carpi",
+        "x": 1180,
+        "y": 430,
+        "b": 1.2,
+        "bas": 1.4,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "POZİSYON OTOMATİK KAPANIR",
+        "x": 960,
+        "y": 720,
+        "boyut": 60,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "HERKES AŞAĞI ÇEKİLİR",
+        "x": 960,
+        "y": 720,
+        "boyut": 40,
+        "bas": 2.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5,
+     "an": "Fiyat biraz ters gidince"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "banka",
+        "x": 560,
+        "y": 430,
+        "b": 0.9810526315789473,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 760,
+        "y": 430,
+        "x2": 1070,
+        "y2": 430,
+        "bas": 0.7,
+        "kalinlik": 18,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "btc",
+        "x": 1260,
+        "y": 430,
+        "b": 0.9810526315789472,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "ETF'LERDEN ÇIKIŞ",
+        "x": 960,
+        "y": 720,
+        "b": 1.4,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 1.4,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "etf",
+     "karart": 0.5,
+     "an": "Peki ondan sonra ne"
+    },
+    {
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sutun",
+        "x": 560,
+        "y": 430,
+        "b": 1.6,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "veri": [
+         0.4,
+         0.5,
+         0.62,
+         0.85,
+         0.5,
+         0.25
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "KASIM: MİLYARLARCA $ ÇIKTI",
+        "x": 1250,
+        "y": 380,
+        "boyut": 52,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "belge",
+        "x": 1250,
+        "y": 601.3,
+        "b": 0.4121052631578951,
+        "bas": 1.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ETF = BORSADA BİTCOİN",
+        "x": 1250,
+        "y": 720,
+        "boyut": 48,
+        "bas": 2.6,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "etf",
+     "karart": 0.5,
+     "an": "Sadece kasımda milyarlarca dolar"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 520,
+        "y": 440,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "korkmus"
+       },
+       {
+        "n": "ok",
+        "x": 720,
+        "y": 430,
+        "x2": 1040,
+        "y2": 430,
+        "bas": 0.7,
+        "kalinlik": 18,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "btc",
+        "x": 1220,
+        "y": 430,
+        "b": 1.2,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 1560,
+        "y": 440,
+        "b": 0.9,
+        "bas": 1.6,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "SATIŞ BASKISI",
+        "x": 960,
+        "y": 716.0,
+        "boyut": 80,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5,
+     "an": "Yani büyük para sahipleri"
+    },
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "2025: EKSİ KAPANIŞ",
+        "x": 1100,
+        "y": 300,
+        "boyut": 70,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kapak_bg",
+      "ciz": [
+       0.08723404255319149,
+       0.2574468085106383
+      ],
+      "goster": [
+       "zirve",
+       "tasfiye"
+      ],
+      "yeni": []
+     },
+     "an": "Sonuç şu: Bitcoin 2025'i"
+    },
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 41,
+        "son_ek": " BİN $",
+        "x": 1100,
+        "y": 330,
+        "boyut": 150,
+        "sayma": 1.4,
+        "bas": 0.6,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "ARALIK DİBİ",
+        "x": 1100,
+        "y": 450,
+        "boyut": 50,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kapak_bg",
+      "ciz": [
+       0.2574468085106383,
+       1.0
+      ],
+      "goster": [
+       "zirve",
+       "tasfiye"
+      ],
+      "yeni": [
+       [
+        "dip",
+        1.4
+       ]
+      ]
+     },
+     "an": "2026'da da düşüş sürdü"
+    },
+    {
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 520,
+        "y": 430,
+        "b": 1.25,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "2025 ↓",
+        "x": 520,
+        "y": 720,
+        "boyut": 70,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "takvim",
+        "x": 1180,
+        "y": 566.0446428571429,
+        "b": 0.5339755639097743,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "2026 ↓",
+        "x": 1180,
+        "y": 720,
+        "boyut": 70,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "İLK KEZ",
+        "x": 960,
+        "y": 330,
+        "boyut": 90,
+        "bas": 2.0,
+        "giris": "pop",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5,
+     "an": "Bitcoin tarihinde ilk kez"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 440,
+        "b": 1.0695121951219513,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "soru",
+        "x": 1160,
+        "y": 420,
+        "b": 1.2592105263157893,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "ŞAŞIRTICI MI? HAYIR.",
+        "x": 960,
+        "y": 720,
+        "boyut": 85,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Peki bu düşüş şaşırtıcı"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "grafik",
+        "x": 520,
+        "y": 430,
+        "b": 1.2355263157894738,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "saat",
+        "x": 1000,
+        "y": 430,
+        "b": 1.2355263157894736,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "RİTMİ OLAN BİR PİYASA",
+        "x": 960,
+        "y": 720,
+        "boyut": 75,
+        "bas": 1.3,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "tik",
+        "x": 1500,
+        "y": 430,
+        "b": 0.9,
+        "bas": 2.0,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Çünkü Bitcoin'in tahmin edilebilir"
+    }
+   ],
+   "bolum": "Ne oldu"
+  },
+  {
+   "etiket": "03 · DÖNGÜ",
+   "satirlar": [
+    "Bitcoin'in meşhur \"dört yıllık döngüsü\". Yaklaşık dört yılda bir \"halving\" denen olay yaşanıyor.",
+    "Yeni üretilen Bitcoin miktarı yarıya iniyor.",
+    "Yani arz azalıyor. Geçmişe bakalım. Zirveler halving'den yaklaşık 18 ay sonra gelmiş: Aralık 2017, Kasım 2021 ve Ekim 2025.",
+    "Her zirveden sonra da 12 ile 14 ay süren bir ayı piyasası yaşanmış.",
+    "Bu deseni bu seferki zirveye uygularsan, dip 2026'nın sonu ile 2027'nin başı arasında çıkıyor.",
+    "Bir sonraki halving ise Nisan 2028'de.",
+    "Yani 2027 tarihsel olarak \"toparlanma ve birikim yılı\".",
+    "Ama burada çok önemli bir uyarı var.",
+    "Bu desen dört kez tuttu, beşinci kez de tutacak diye bir kural yok.",
+    "Üstelik bu seferki zirve tarihte ilk kez bir halving sonrası yılı eksi bitirdi.",
+    "Yani döngü bu sefer eskisi gibi çalışmıyor olabilir. Bunu aklında tut."
+   ],
+   "plan": [
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 470,
+        "y": 430,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "4 YILLIK DÖNGÜ",
+        "x": 1250,
+        "y": 340,
+        "boyut": 90,
+        "bas": 0.4,
+        "giris": "pop",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "btc",
+        "x": 1400,
+        "y": 574.5,
+        "b": 0.9,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "halving",
+     "karart": 0.5
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "btc",
+        "x": 560,
+        "y": 430,
+        "b": 1.4,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "HALVING",
+        "x": 1250,
+        "y": 360,
+        "boyut": 110,
+        "bas": 0.3,
+        "giris": "pop",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "saat",
+        "x": 1250,
+        "y": 605.5,
+        "b": 0.9,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "halving",
+     "karart": 0.5,
+     "an": "Yaklaşık dört yılda bir"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "btc",
+        "x": 420,
+        "y": 430,
+        "b": 1.2789473684210526,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "÷2",
+        "x": 960,
+        "y": 430,
+        "boyut": 220,
+        "bas": 0.7,
+        "giris": "pop",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "btc",
+        "x": 1500,
+        "y": 430,
+        "b": 0.9,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "YENİ ÜRETİM YARIYA İNER",
+        "x": 960,
+        "y": 720,
+        "boyut": 60,
+        "bas": 1.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "halving",
+     "karart": 0.5,
+     "an": "Yeni üretilen Bitcoin miktarı"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "terazi",
+        "x": 560,
+        "y": 430,
+        "b": 1.6,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ARZ AZALIR",
+        "x": 1260,
+        "y": 430,
+        "boyut": 90,
+        "bas": 0.7,
+        "giris": "pop",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "g": "halving",
+     "karart": 0.5,
+     "an": "Yani arz azalıyor. Geçmişe"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "zaman",
+        "x": 960,
+        "y": 572.5,
+        "gen": 1500,
+        "olaylar": [
+         {
+          "t": "ARALIK 2017",
+          "m": "ZİRVE",
+          "bas": 0.4
+         },
+         {
+          "t": "KASIM 2021",
+          "m": "ZİRVE",
+          "bas": 1.2
+         },
+         {
+          "t": "EKİM 2025",
+          "m": "ZİRVE",
+          "bas": 2.0
+         }
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "HALVING'DEN ~18 AY SONRA",
+        "x": 960,
+        "y": 330,
+        "boyut": 70,
+        "bas": 0.2,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "zirve",
+     "karart": 0.5,
+     "an": "Zirveler halving'den"
+    },
+    {
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 520,
+        "y": 660.5,
+        "b": 0.7,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 14,
+        "son_ek": " AY",
+        "x": 1000,
+        "y": 420,
+        "boyut": 170,
+        "sayma": 1.2,
+        "bas": 0.7,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "SONRA AYI PİYASASI",
+        "x": 1300,
+        "y": 655.25,
+        "boyut": 55,
+        "bas": 1.1,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 1620,
+        "y": 440,
+        "b": 0.9,
+        "bas": 1.5,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5,
+     "an": "Her zirveden sonra da"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 520,
+        "y": 430,
+        "b": 1.3021052631578944,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "2026 SONU",
+        "x": 520,
+        "y": 720,
+        "boyut": 52,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         96,
+         140,
+         230
+        ]
+       },
+       {
+        "n": "ok",
+        "x": 720,
+        "y": 430,
+        "x2": 1020,
+        "y2": 430,
+        "bas": 0.8,
+        "kalinlik": 16,
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "2027 BAŞI",
+        "x": 1330,
+        "y": 430,
+        "boyut": 80,
+        "bas": 1.1,
+        "giris": "pop",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "DİP BÖLGESİ",
+        "x": 1330,
+        "y": 560,
+        "boyut": 52,
+        "bas": 1.7,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Bu deseni bu seferki"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 560,
+        "y": 430,
+        "b": 0.8463157894736839,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "NİSAN 2028",
+        "x": 1000,
+        "y": 720,
+        "b": 1.8,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.6,
+        "giris": "pop"
+       },
+       {
+        "n": "btc",
+        "x": 1500,
+        "y": 430,
+        "b": 1.0,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "halving",
+     "karart": 0.5,
+     "an": "Bir sonraki halving ise"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "bitki",
+        "x": 560,
+        "y": 430,
+        "b": 1.3078947368421052,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "2027",
+        "x": 1060,
+        "y": 330,
+        "boyut": 150,
+        "bas": 0.5,
+        "giris": "pop",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "TOPARLANMA VE BİRİKİM YILI",
+        "x": 1060,
+        "y": 720,
+        "boyut": 50,
+        "bas": 1.3,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Yani 2027 tarihsel olarak"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "uyari",
+        "x": 960,
+        "y": 390,
+        "b": 1.4026315789473685,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ÖNEMLİ BİR UYARI",
+        "x": 960,
+        "y": 720,
+        "boyut": 90,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Ama burada çok önemli"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "4 KEZ TUTTU",
+        "x": 620,
+        "y": 380,
+        "boyut": 95,
+        "bas": 0.2,
+        "giris": "pop",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "tik",
+        "x": 620,
+        "y": 613.125,
+        "b": 0.8782894736842105,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "5.'DE?",
+        "x": 1350,
+        "y": 380,
+        "boyut": 130,
+        "bas": 1.6,
+        "giris": "pop",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "soru",
+        "x": 1350,
+        "y": 622.75,
+        "b": 0.8276315789473684,
+        "bas": 2.0,
+        "giris": "pop",
+        "dongu": "pulse"
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Bu desen dört kez"
+    },
+    {
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 520,
+        "y": 430,
+        "b": 1.1683616937079542,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "2025",
+        "x": 520,
+        "y": 720,
+        "boyut": 60,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "btc",
+        "x": 1000,
+        "y": 430,
+        "b": 1.2,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 1450,
+        "y": 430,
+        "b": 1.2789473684210526,
+        "bas": 1.5,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "İLK KEZ EKSİ BİTTİ",
+        "x": 960,
+        "y": 720,
+        "boyut": 60,
+        "bas": 2.0,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5,
+     "an": "Üstelik bu seferki zirve"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "saat",
+        "x": 560,
+        "y": 430,
+        "b": 1.3021052631578947,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "uyari",
+        "x": 1160,
+        "y": 430,
+        "b": 1.3021052631578944,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "DÖNGÜ ESKİSİ GİBİ ÇALIŞMIYOR OLABİLİR",
+        "x": 960,
+        "y": 720,
+        "boyut": 52,
+        "bas": 1.3,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Yani döngü bu sefer"
+    }
+   ],
+   "bolum": "Döngü"
+  },
+  {
+   "etiket": "04 · UZMANLAR",
+   "satirlar": [
+    "Şimdi 2027 için büyük kurumların tahminlerine bakalım.",
+    "Dikkat, çünkü bu tahminlerin birbirinden ne kadar farklı olduğu başlı başına bir ders.",
+    "Bir kripto borsası olan Bitfinex, 2027 sonu için 60 ile 85 bin dolar arasını öngörüyor.",
+    "Ama dip riskini de saklamıyor. 39 bin dolara kadar bir inişin mümkün olduğunu söylüyor ve yeni rekor için 2028'i bekliyor.",
+    "Dünyanın büyük bankalarından Standard Chartered, bu ay 2027 sonu hedefini tam yarıya, 200 binden 100 bin dolara indirdi.",
+    "Yani iyimser ama eskisi kadar değil.",
+    "Öte yandan çok daha kötümser sesler de var.",
+    "Bir borsa kurucusu, 2027'nin üçüncü çeyreğinde 20 ile 30 bin dolar bölgesinin görülebileceğini söylüyor.",
+    "Bir tarafta 20 bin, öbür tarafta 100 bin.",
+    "Aradaki fark beş kat. Bu bize tek bir şey söylüyor: kimse bilmiyor.",
+    "Her tahmin bir senaryodur, bir söz değildir.",
+    "Birine inanıp tüm paranı ona bağlamak, bu piyasanın en çok yapılan hatası."
+   ],
+   "plan": [
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "banka",
+        "x": 420,
+        "y": 430,
+        "b": 1.2210526315789474,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "banka",
+        "x": 960,
+        "y": 430,
+        "b": 1.2210526315789474,
+        "bas": 0.5,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "banka",
+        "x": 1500,
+        "y": 430,
+        "b": 1.2210526315789474,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "2027 İÇİN TAHMİNLER",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "kasa",
+     "karart": 0.5
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "buyutec",
+        "x": 560,
+        "y": 430,
+        "b": 1.6,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "BİRBİRİNDEN FARKLI",
+        "x": 1260,
+        "y": 380,
+        "boyut": 80,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "BAŞLI BAŞINA BİR DERS",
+        "x": 1260,
+        "y": 520,
+        "boyut": 48,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Dikkat, çünkü bu tahminlerin"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "BİTFİNEX",
+        "x": 560,
+        "y": 320,
+        "b": 1.6,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "2027 SONU",
+        "x": 560,
+        "y": 470,
+        "boyut": 50,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 60,
+        "son_ek": " - ",
+        "x": 1200,
+        "y": 330,
+        "boyut": 140,
+        "sayma": 1.2,
+        "bas": 0.5,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 85,
+        "son_ek": " BİN $",
+        "x": 1500,
+        "y": 330,
+        "boyut": 140,
+        "sayma": 1.4,
+        "bas": 0.9,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 1240,
+        "y": 600.5,
+        "b": 0.9447368421052631,
+        "bas": 1.4,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Bir kripto borsası olan"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "uyari",
+        "x": 620,
+        "y": 420,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "DİP RİSKİ DE VAR",
+        "x": 1260,
+        "y": 330,
+        "boyut": 70,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "etiket",
+        "x": 1260,
+        "y": 500,
+        "b": 0.7,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "39 BİN $"
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5,
+     "an": "Ama dip riskini de"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "39 BİN $",
+        "x": 620,
+        "y": 330,
+        "b": 1.7,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 620,
+        "y": 616.4,
+        "b": 0.8610526315789474,
+        "bas": 0.5,
+        "giris": "pop"
+       },
+       {
+        "n": "etiket",
+        "metin": "YENİ REKOR: 2028",
+        "x": 1330,
+        "y": 420,
+        "b": 1.6,
+        "renk": [
+         247,
+         147,
+         26
+        ],
+        "bas": 1.0,
+        "giris": "pop"
+       },
+       {
+        "n": "takvim",
+        "x": 1330,
+        "y": 658.2,
+        "b": 0.6410526315789474,
+        "bas": 1.6,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5,
+     "an": "39 bin dolara kadar"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "STANDARD CHARTERED",
+        "x": 960,
+        "y": 310,
+        "b": 1.5,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 200,
+        "son_ek": " BİN $",
+        "x": 620,
+        "y": 480,
+        "boyut": 160,
+        "sayma": 1.2,
+        "bas": 0.5,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "ok",
+        "x": 820,
+        "y": 480,
+        "x2": 1120,
+        "y2": 480,
+        "bas": 1.4,
+        "kalinlik": 18,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 100,
+        "son_ek": " BİN $",
+        "x": 1400,
+        "y": 480,
+        "boyut": 160,
+        "sayma": 1.2,
+        "bas": 1.8,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "2027 SONU HEDEFİ: YARIYA İNDİ",
+        "x": 960,
+        "y": 700,
+        "boyut": 52,
+        "bas": 3.0,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Dünyanın büyük bankalarından Standard"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "grafik_yukari",
+        "x": 560,
+        "y": 430,
+        "b": 1.2644736842105262,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "etiket",
+        "x": 1160,
+        "y": 430,
+        "b": 0.9,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "ESKİSİ KADAR DEĞİL"
+       },
+       {
+        "n": "yazi",
+        "metin": "İYİMSER AMA...",
+        "x": 960,
+        "y": 720,
+        "boyut": 65,
+        "bas": 1.3,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Yani iyimser ama eskisi"
+    },
+    {
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 520,
+        "y": 440,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "korkmus"
+       },
+       {
+        "n": "konusma",
+        "x": 1260,
+        "y": 340,
+        "b": 1.5,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "ÇOK DAHA KÖTÜMSER!"
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5,
+     "an": "Öte yandan çok daha"
+    },
+    {
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "BİR BORSA KURUCUSU",
+        "x": 960,
+        "y": 310,
+        "b": 1.5,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "takvim",
+        "x": 520,
+        "y": 600.0,
+        "b": 0.4276315789473684,
+        "bas": 0.5,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "2027 3. ÇEYREK",
+        "x": 520,
+        "y": 720,
+        "boyut": 45,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 20,
+        "son_ek": " ile 30",
+        "x": 1150,
+        "y": 470,
+        "boyut": 150,
+        "sayma": 1.0,
+        "bas": 1.2,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "BİN $ BÖLGESİ",
+        "x": 1250,
+        "y": 640,
+        "boyut": 55,
+        "bas": 1.8,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5,
+     "an": "Bir borsa kurucusu, 2027'nin"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 20,
+        "son_ek": " BİN",
+        "x": 620,
+        "y": 430,
+        "boyut": 200,
+        "sayma": 1.0,
+        "bas": 0.1,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "↔",
+        "x": 960,
+        "y": 430,
+        "boyut": 160,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 100,
+        "son_ek": " BİN",
+        "x": 1330,
+        "y": 430,
+        "boyut": 200,
+        "sayma": 1.4,
+        "bas": 0.8,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Bir tarafta 20 bin,"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "5 KAT FARK",
+        "x": 960,
+        "y": 330,
+        "boyut": 150,
+        "bas": 0.2,
+        "giris": "pop",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "soru",
+        "x": 960,
+        "y": 603.25,
+        "b": 0.30921052631578944,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "KİMSE BİLMİYOR",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.7,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Aradaki fark beş kat."
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "terazi",
+        "x": 960,
+        "y": 400,
+        "b": 1.3644736842105263,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "HER TAHMİN BİR SENARYO",
+        "x": 960,
+        "y": 720,
+        "boyut": 85,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Her tahmin bir senaryodur,"
+    },
+    {
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 520,
+        "y": 440,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "korkmus"
+       },
+       {
+        "n": "ok",
+        "x": 720,
+        "y": 430,
+        "x2": 1040,
+        "y2": 430,
+        "bas": 0.8,
+        "kalinlik": 18,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "para",
+        "x": 1230,
+        "y": 430,
+        "b": 1.181284626038781,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "TEK TAHMİNE BAĞLANMAK",
+        "x": 960,
+        "y": 720,
+        "boyut": 65,
+        "bas": 1.3,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "EN ÇOK YAPILAN HATA",
+        "x": 960,
+        "y": 720,
+        "boyut": 50,
+        "bas": 2.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5,
+     "an": "Birine inanıp tüm paranı"
+    }
+   ],
+   "bolum": "Uzmanlar"
+  },
+  {
+   "etiket": "05 · GRAFİK",
+   "satirlar": [
+    "Şimdi grafiğe bakalım. Teknik analizi tahmin gibi değil, piyasa nereye bakıyor diye okuyalım.",
+    "Önce aşağıdan başlayalım. Aralık dibi yaklaşık 41 bin dolar.",
+    "Burası ilk destek olarak izleniyor. Bu çizginin altında kalınırsa analistlerin baktığı bir sonraki durak, 38 ile 39 bin dolar arası.",
+    "Bitfinex'in dip tahmini de burada. Yukarıda ise ilk büyük engel yaklaşık 51 bin dolar.",
+    "Burası, yatırımcıların ortalama maliyetine yakın bir seviye.",
+    "Fiyat buraya gelince zararda olanlar çıkış fırsatı gördüğü için satış gelebiliyor.",
+    "O yüzden direnç sayılıyor. Daha yukarıda, yaklaşık 60 bin dolar var.",
+    "Bu bölge bu yıl uzun süre tutunduğu yerdi, Kasım'da aşağı kırıldı.",
+    "Şimdi tersine, direnç olarak çalışabilir. Fiyat 60 bini kalıcı olarak geri alırsa analistler bunu kırılım olarak okur ve toparlanma güçlenir.",
+    "Yani özet: 41 binin altı risk, 51 bin ilk engel, 60 bin üstü umut."
+   ],
+   "plan": [
+    {
+     "fgraf": {
+      "arka": "kapak_bg",
+      "ciz": [
+       0,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "tasfiye",
+       "dip"
+      ],
+      "yeni": [
+       [
+        "bugun",
+        2.4
+       ]
+      ]
+     }
+    },
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "ARALIK DİBİ ≈ 41 BİN $",
+        "x": 1100,
+        "y": 330,
+        "boyut": 56,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kapak_bg",
+      "ciz": [
+       1,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "tasfiye",
+       "dip",
+       "bugun"
+      ],
+      "yeni": [
+       [
+        "destek",
+        0.6
+       ]
+      ]
+     },
+     "an": "Önce aşağıdan başlayalım. Aralık"
+    },
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "İLK DESTEK",
+        "x": 1100,
+        "y": 330,
+        "boyut": 60,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kapak_bg",
+      "ciz": [
+       1,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "tasfiye",
+       "dip",
+       "bugun",
+       "destek"
+      ],
+      "yeni": []
+     },
+     "an": "Burası ilk destek olarak"
+    },
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "SONRAKİ DURAK: 38-39 BİN $",
+        "x": 1050,
+        "y": 330,
+        "boyut": 52,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         96,
+         140,
+         230
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kapak_bg",
+      "ciz": [
+       1,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "tasfiye",
+       "dip",
+       "bugun",
+       "destek"
+      ],
+      "yeni": [
+       [
+        "derin",
+        0.5
+       ]
+      ]
+     },
+     "an": "Bu çizginin altında kalınırsa"
+    },
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "BİTFİNEX DİP TAHMİNİ BURADA",
+        "x": 1050,
+        "y": 330,
+        "boyut": 50,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         96,
+         140,
+         230
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kapak_bg",
+      "ciz": [
+       1,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "tasfiye",
+       "dip",
+       "bugun",
+       "destek",
+       "derin"
+      ],
+      "yeni": []
+     },
+     "an": "Bitfinex'in dip tahmini de"
+    },
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "İLK BÜYÜK ENGEL ≈ 51 BİN $",
+        "x": 1050,
+        "y": 330,
+        "boyut": 52,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kapak_bg",
+      "ciz": [
+       1,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "tasfiye",
+       "dip",
+       "bugun",
+       "destek",
+       "derin"
+      ],
+      "yeni": [
+       [
+        "direnc",
+        0.5
+       ]
+      ]
+     },
+     "an": "Yukarıda ise ilk büyük"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 420,
+        "y": 440,
+        "b": 1.3,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "normal"
+       },
+       {
+        "n": "para",
+        "x": 960,
+        "y": 430,
+        "b": 1.3021052631578944,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "YATIRIMCILARIN ORTALAMA MALİYETİ",
+        "x": 960,
+        "y": 720,
+        "boyut": 52,
+        "bas": 1.3,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "hedef",
+        "x": 1500,
+        "y": 430,
+        "b": 1.2,
+        "bas": 1.8,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "coin",
+     "karart": 0.5,
+     "an": "Burası, yatırımcıların ortalama maliyetine"
+    },
+    {
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 420,
+        "y": 440,
+        "b": 1.3,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "korkmus"
+       },
+       {
+        "n": "ok",
+        "x": 560,
+        "y": 430,
+        "x2": 880,
+        "y2": 430,
+        "bas": 0.7,
+        "kalinlik": 16,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "para",
+        "x": 1060,
+        "y": 430,
+        "b": 1.3,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ZARARDAKİLER ÇIKIŞ FIRSATI GÖRÜR",
+        "x": 960,
+        "y": 719.6,
+        "boyut": 52,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5,
+     "an": "Fiyat buraya gelince zararda"
+    },
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "O YÜZDEN DİRENÇ",
+        "x": 1100,
+        "y": 330,
+        "boyut": 60,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kapak_bg",
+      "ciz": [
+       1,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "tasfiye",
+       "dip",
+       "bugun",
+       "destek",
+       "derin",
+       "direnc"
+      ],
+      "yeni": []
+     },
+     "an": "O yüzden direnç sayılıyor."
+    },
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "DAHA YUKARIDA ≈ 60 BİN $",
+        "x": 1050,
+        "y": 330,
+        "boyut": 52,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kapak_bg",
+      "ciz": [
+       1,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "tasfiye",
+       "dip",
+       "bugun",
+       "destek",
+       "derin",
+       "direnc"
+      ],
+      "yeni": [
+       [
+        "kirilim",
+        0.5
+       ]
+      ]
+     },
+     "an": "Daha yukarıda yaklaşık 60"
+    },
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "BU YIL TUTUNDUĞU YER",
+        "x": 1050,
+        "y": 320,
+        "boyut": 52,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "KASIM'DA AŞAĞI KIRILDI",
+        "x": 1050,
+        "y": 410,
+        "boyut": 52,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kapak_bg",
+      "ciz": [
+       1,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "tasfiye",
+       "dip",
+       "bugun",
+       "destek",
+       "derin",
+       "direnc",
+       "kirilim"
+      ],
+      "yeni": []
+     },
+     "an": "Bu bölge bu yıl"
+    },
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "ŞİMDİ TERSİNE: DİRENÇ",
+        "x": 1050,
+        "y": 320,
+        "boyut": 52,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "60 BİN KALICI GERİ ALINIRSA = KIRILIM",
+        "x": 1050,
+        "y": 410,
+        "boyut": 44,
+        "bas": 1.8,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "TOPARLANMA GÜÇLENİR",
+        "x": 1050,
+        "y": 490,
+        "boyut": 52,
+        "bas": 3.2,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kapak_bg",
+      "ciz": [
+       1,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "tasfiye",
+       "dip",
+       "bugun",
+       "destek",
+       "derin",
+       "direnc",
+       "kirilim"
+      ],
+      "yeni": []
+     },
+     "an": "Şimdi tersine, direnç olarak"
+    },
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "41 BİN ALTI: RİSK",
+        "x": 1050,
+        "y": 320,
+        "boyut": 52,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "51 BİN: İLK ENGEL",
+        "x": 1050,
+        "y": 400,
+        "boyut": 52,
+        "bas": 1.8,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "60 BİN ÜSTÜ: UMUT",
+        "x": 1050,
+        "y": 480,
+        "boyut": 52,
+        "bas": 3.2,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kapak_bg",
+      "ciz": [
+       1,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "tasfiye",
+       "dip",
+       "bugun",
+       "destek",
+       "derin",
+       "direnc",
+       "kirilim"
+      ],
+      "yeni": []
+     },
+     "an": "Yani özet: 41 binin"
+    }
+   ],
+   "bolum": "Grafik"
+  },
+  {
+   "etiket": "06 · SENARYO",
+   "satirlar": [
+    "O zaman tahmin etmek yerine senaryolara bakalım.",
+    "Ben üç tane görüyorum. Birincisi, temel senaryo: Yatay piyasa.",
+    "Bitcoin dip bölgesi ile üstteki dirençler arasında aylarca sıkışır.",
+    "Sıkıcı bir dönem. Ne büyük yükseliş ne büyük çöküş.",
+    "Yıl içinde yavaş yavaş toparlanır. Bitfinex'in tahmini daha çok bu tarafta.",
+    "İkincisi, iyimser senaryo: ETF'lere para girişi geri döner, faizler gevşer, halving yaklaşırken yatırımcılar birikim yapmaya başlar.",
+    "O zaman 2027'nin ikinci yarısında güçlü bir toparlanma görebiliriz.",
+    "Üçüncüsü, kötümser senaryo: Dip henüz görülmedi.",
+    "Kaldıraç hâlâ yüksek, ETF çıkışları sürüyor.",
+    "40 bin doların altı kırılır ve fiyat aşağı yönlü yeni bir düşüş yaşar.",
+    "Hangisi olacağını ben de bilmiyorum, sen de bilmiyorsun, kimse bilmiyor. Ama hazırlıklı olmak mümkün."
+   ],
+   "plan": [
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 440,
+        "b": 1.096341463414634,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "buyutec",
+        "x": 1160,
+        "y": 430,
+        "b": 1.2355263157894738,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "TAHMİN DEĞİL SENARYO",
+        "x": 960,
+        "y": 720,
+        "boyut": 75,
+        "bas": 1.1,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "3",
+        "x": 960,
+        "y": 380,
+        "boyut": 300,
+        "bas": 0.2,
+        "giris": "pop",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "SENARYO",
+        "x": 960,
+        "y": 640,
+        "boyut": 100,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Ben üç tane görüyorum."
+    },
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "1 · TEMEL: YATAY",
+        "x": 1000,
+        "y": 320,
+        "boyut": 60,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         96,
+         140,
+         230
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kapak_bg",
+      "ciz": [
+       1,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "tasfiye",
+       "dip",
+       "bugun",
+       "destek",
+       "derin",
+       "direnc",
+       "kirilim"
+      ],
+      "yeni": [
+       [
+        "s_yatay",
+        0.4
+       ]
+      ]
+     },
+     "an": "Birincisi temel senaryo"
+    },
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "DİP İLE DİRENÇ ARASI",
+        "x": 1000,
+        "y": 320,
+        "boyut": 60,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         96,
+         140,
+         230
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "AYLARCA SIKIŞIR",
+        "x": 1000,
+        "y": 410,
+        "boyut": 52,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kapak_bg",
+      "ciz": [
+       1,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "tasfiye",
+       "dip",
+       "bugun",
+       "destek",
+       "derin",
+       "direnc",
+       "kirilim",
+       "s_yatay"
+      ],
+      "yeni": []
+     },
+     "an": "Bitcoin dip bölgesi ile"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "saat",
+        "x": 520,
+        "y": 430,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "SIKICI DÖNEM",
+        "x": 1180,
+        "y": 360,
+        "boyut": 80,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "NE BÜYÜK YÜKSELİŞ NE ÇÖKÜŞ",
+        "x": 1180,
+        "y": 500,
+        "boyut": 45,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Sıkıcı bir dönem. Ne"
+    },
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "YAVAŞ YAVAŞ TOPARLANIR",
+        "x": 1000,
+        "y": 320,
+        "boyut": 60,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         96,
+         140,
+         230
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "BİTFİNEX: DAHA ÇOK BU TARAF",
+        "x": 1000,
+        "y": 410,
+        "boyut": 46,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kapak_bg",
+      "ciz": [
+       1,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "tasfiye",
+       "dip",
+       "bugun",
+       "destek",
+       "derin",
+       "direnc",
+       "kirilim",
+       "s_yatay"
+      ],
+      "yeni": []
+     },
+     "an": "Yıl içinde yavaş yavaş"
+    },
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "2 · İYİMSER",
+        "x": 1000,
+        "y": 320,
+        "boyut": 60,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kapak_bg",
+      "ciz": [
+       1,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "tasfiye",
+       "dip",
+       "bugun",
+       "destek",
+       "derin",
+       "direnc",
+       "kirilim",
+       "s_yatay"
+      ],
+      "yeni": [
+       [
+        "s_iyi",
+        0.6
+       ]
+      ]
+     },
+     "an": "İkincisi, iyimser senaryo: ETF'lere"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "banka",
+        "x": 420,
+        "y": 430,
+        "b": 1.3,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 560,
+        "y": 430,
+        "x2": 820,
+        "y2": 430,
+        "bas": 0.6,
+        "kalinlik": 16,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "btc",
+        "x": 960,
+        "y": 430,
+        "b": 1.1,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 1440,
+        "y": 430,
+        "b": 1.1,
+        "bas": 1.6,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "ETF GİRİŞİ · FAİZ GEVŞER · HALVING YAKLAŞIR",
+        "x": 960,
+        "y": 716.3,
+        "boyut": 46,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "g": "etf",
+     "karart": 0.5,
+     "an": "ETF'lere para girişi"
+    },
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "2027 2. YARI: GÜÇLÜ TOPARLANMA",
+        "x": 1000,
+        "y": 320,
+        "boyut": 52,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kapak_bg",
+      "ciz": [
+       1,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "tasfiye",
+       "dip",
+       "bugun",
+       "destek",
+       "derin",
+       "direnc",
+       "kirilim",
+       "s_yatay",
+       "s_iyi"
+      ],
+      "yeni": []
+     },
+     "an": "O zaman 2027'nin ikinci"
+    },
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "3 · KÖTÜMSER",
+        "x": 1000,
+        "y": 320,
+        "boyut": 60,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "DİP HENÜZ GÖRÜLMEDİ",
+        "x": 1000,
+        "y": 410,
+        "boyut": 52,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kapak_bg",
+      "ciz": [
+       1,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "tasfiye",
+       "dip",
+       "bugun",
+       "destek",
+       "derin",
+       "direnc",
+       "kirilim",
+       "s_yatay",
+       "s_iyi"
+      ],
+      "yeni": [
+       [
+        "s_kotu",
+        0.6
+       ]
+      ]
+     },
+     "an": "Üçüncüsü, kötümser senaryo: Dip"
+    },
+    {
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kasa",
+        "x": 560,
+        "y": 430,
+        "b": 1.3136842105263158,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "carpi",
+        "x": 560,
+        "y": 430,
+        "b": 1.0,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "banka",
+        "x": 1250,
+        "y": 430,
+        "b": 1.3136842105263158,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "KALDIRAÇ YÜKSEK · ETF ÇIKIŞI SÜRÜYOR",
+        "x": 960,
+        "y": 720,
+        "boyut": 48,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5,
+     "an": "Kaldıraç hâlâ yüksek, ETF"
+    },
+    {
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "40 BİN ALTI KIRILIRSA",
+        "x": 1000,
+        "y": 320,
+        "boyut": 52,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "YENİ DÜŞÜŞ",
+        "x": 1000,
+        "y": 410,
+        "boyut": 70,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kapak_bg",
+      "ciz": [
+       1,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "tasfiye",
+       "dip",
+       "bugun",
+       "destek",
+       "derin",
+       "direnc",
+       "kirilim",
+       "s_yatay",
+       "s_iyi",
+       "s_kotu"
+      ],
+      "yeni": []
+     },
+     "an": "40 bin doların altı"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 440,
+        "b": 1.096341463414634,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "soru",
+        "x": 1160,
+        "y": 420,
+        "b": 1.2881578947368422,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "HANGİSİ? KİMSE BİLMİYOR",
+        "x": 960,
+        "y": 720,
+        "boyut": 75,
+        "bas": 1.1,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "kalkan",
+        "x": 1560,
+        "y": 430,
+        "b": 0.9,
+        "bas": 2.6,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Hangisi olacağını ben de"
+    }
+   ],
+   "bolum": "Senaryo"
+  },
+  {
+   "etiket": "07 · TL",
+   "satirlar": [
+    "Şimdi söz verdiğim rakama geliyoruz. Türk yatırımcı için bu çok önemli.",
+    "Bir yıl önce Bitcoin yaklaşık 86 bin dolardı, bugün yaklaşık 45 bin.",
+    "Dolar bazında yüzde 48 civarı kayıp.",
+    "Ama biz Türk lirasıyla yaşıyoruz. Dolar bir yılda 43 liradan 51 liraya çıktı, yaklaşık yüzde 19 yükseldi.",
+    "Bu da Bitcoin'in TL bazındaki kaybını yüzde 38 civarına getiriyor.",
+    "Yani dolar yükseldiği için kayıp biraz hafifledi, ama yine de çok büyük.",
+    "Peki aynı sürede altın ne yaptı?",
+    "Gram altın, bir yılda 5 bin 744 liradan 6 bin 181 liraya çıktı, yaklaşık yüzde 8 yükseldi.",
+    "Çok yüksek değil ama eksi de değil.",
+    "Dolar yaklaşık yüzde 19 yükseldi. Ama bu da enflasyonun altında kaldı, yani doları tutan kişi gerçek anlamda kazanç elde edemedi.",
+    "Özetle son bir yılda: dolar yaklaşık yüzde 19, altın yaklaşık yüzde 8 arttı, Bitcoin ise TL ile bile yüzde 38 civarı düştü.",
+    "Bu şu demek: Bitcoin hem en yüksek getiri ihtimalini hem de en büyük düşüşü aynı anda taşıyor.",
+    "Altın ve dolar daha sakin gidiyor.",
+    "Bitcoin ise rüzgâra göre bir uçtan bir uca savruluyor.",
+    "Altın ve doların 2027'de ne olacağını daha önce ayrı videolarda anlattım, kanalda bulabilirsin."
+   ],
+   "plan": [
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "unlem",
+        "x": 960,
+        "y": 390,
+        "b": 1.4171052631578946,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "SÖZ VERDİĞİM RAKAM",
+        "x": 960,
+        "y": 720,
+        "boyut": 85,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "bayrak",
+        "x": 1500,
+        "y": 430,
+        "b": 1.0,
+        "bas": 1.4,
+        "giris": "pop",
+        "dongu": "bob",
+        "ulke": "tr"
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 470,
+        "y": 430,
+        "b": 1.2789473684210526,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "86 BİN $",
+        "x": 470,
+        "y": 720,
+        "boyut": 60,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "ok",
+        "x": 640,
+        "y": 430,
+        "x2": 940,
+        "y2": 430,
+        "bas": 0.8,
+        "kalinlik": 16,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "45 BİN $",
+        "x": 1330,
+        "y": 632.0,
+        "boyut": 100,
+        "bas": 1.2,
+        "giris": "pop",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "btc",
+        "x": 1620,
+        "y": 430,
+        "b": 0.7,
+        "bas": 1.6,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Bir yıl önce Bitcoin"
+    },
+    {
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 48,
+        "son_ek": "%",
+        "x": 960,
+        "y": 420,
+        "boyut": 260,
+        "sayma": 1.6,
+        "bas": 0.2,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "DOLAR BAZINDA KAYIP",
+        "x": 960,
+        "y": 700,
+        "boyut": 75,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5,
+     "an": "Dolar bazında yüzde 48"
+    },
+    {
+     "hv": [
+      "dollar bills",
+      "us dollar",
+      "dollar",
+      "banknotes",
+      "money",
+      "currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "bayrak",
+        "x": 470,
+        "y": 420,
+        "b": 1.3,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "ulke": "tr"
+       },
+       {
+        "n": "yazi",
+        "metin": "43 TL",
+        "x": 900,
+        "y": 370,
+        "boyut": 100,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "ok",
+        "x": 1060,
+        "y": 420,
+        "x2": 1260,
+        "y2": 420,
+        "bas": 1.3,
+        "kalinlik": 16,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "51 TL",
+        "x": 1480,
+        "y": 370,
+        "boyut": 100,
+        "bas": 1.7,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 19,
+        "son_ek": "%",
+        "x": 1200,
+        "y": 630,
+        "boyut": 150,
+        "sayma": 1.2,
+        "bas": 2.2,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "DOLAR 1 YILDA",
+        "x": 1200,
+        "y": 720,
+        "boyut": 45,
+        "bas": 2.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "kasa",
+     "karart": 0.5,
+     "an": "Ama biz Türk lirasıyla"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "TL İLE KAYIP",
+        "x": 600,
+        "y": 330,
+        "boyut": 70,
+        "bas": 0.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 38,
+        "son_ek": "%",
+        "x": 960,
+        "y": 500,
+        "boyut": 300,
+        "sayma": 1.6,
+        "bas": 0.5,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "BİTCOİN / TL",
+        "x": 1360,
+        "y": 330,
+        "boyut": 60,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5,
+     "an": "Bu da Bitcoin'in TL"
+    },
+    {
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "terazi",
+        "x": 560,
+        "y": 430,
+        "b": 1.6,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "DOLAR KAYBI HAFİFLETTİ",
+        "x": 1260,
+        "y": 370,
+        "boyut": 65,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "AMA YİNE DE ÇOK BÜYÜK",
+        "x": 1260,
+        "y": 520,
+        "boyut": 50,
+        "bas": 1.7,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5,
+     "an": "Yani dolar yükseldiği için"
+    },
+    {
+     "hv": [
+      "gold bars",
+      "gold bullion",
+      "gold bar",
+      "gold coins",
+      "gold"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 520,
+        "y": 440,
+        "b": 1.0829268292682928,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "altin",
+        "x": 1160,
+        "y": 430,
+        "b": 1.2210526315789472,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "PEKİ ALTIN NE YAPTI?",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "kasa",
+     "karart": 0.5,
+     "an": "Peki aynı sürede altın"
+    },
+    {
+     "hv": [
+      "gold bars",
+      "gold bullion",
+      "gold bar",
+      "gold coins",
+      "gold"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "GRAM ALTIN",
+        "x": 700,
+        "y": 320,
+        "b": 1.5,
+        "renk": [
+         247,
+         147,
+         26
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 5744,
+        "son_ek": " TL",
+        "x": 560,
+        "y": 480,
+        "boyut": 120,
+        "sayma": 1.2,
+        "bas": 0.4,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "ok",
+        "x": 820,
+        "y": 480,
+        "x2": 1060,
+        "y2": 480,
+        "bas": 1.2,
+        "kalinlik": 16,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 6181,
+        "son_ek": " TL",
+        "x": 1400,
+        "y": 480,
+        "boyut": 120,
+        "sayma": 1.2,
+        "bas": 1.6,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "1 YILDA ~%8",
+        "x": 960,
+        "y": 700,
+        "boyut": 70,
+        "bas": 2.8,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "g": "kasa",
+     "karart": 0.5,
+     "an": "Gram altın, bir yılda"
+    },
+    {
+     "hv": [
+      "gold bars",
+      "gold bullion",
+      "gold bar",
+      "gold coins",
+      "gold"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "altin",
+        "x": 520,
+        "y": 430,
+        "b": 1.4,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ÇOK YÜKSEK DEĞİL",
+        "x": 1200,
+        "y": 370,
+        "boyut": 65,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "AMA EKSİ DE DEĞİL",
+        "x": 1200,
+        "y": 520,
+        "boyut": 65,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "g": "kasa",
+     "karart": 0.5,
+     "an": "Çok yüksek değil ama"
+    },
+    {
+     "hv": [
+      "dollar bills",
+      "us dollar",
+      "dollar",
+      "banknotes",
+      "money",
+      "currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "banknot",
+        "x": 520,
+        "y": 671.5,
+        "b": 0.7,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 19,
+        "son_ek": "%",
+        "x": 1000,
+        "y": 420,
+        "boyut": 190,
+        "sayma": 1.2,
+        "bas": 0.5,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "DOLAR",
+        "x": 1000,
+        "y": 620,
+        "boyut": 50,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "kasa",
+     "karart": 0.5,
+     "an": "Dolar yaklaşık yüzde 19"
+    },
+    {
+     "hv": [
+      "dollar bills",
+      "us dollar",
+      "dollar",
+      "banknotes",
+      "money",
+      "currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sepet",
+        "x": 520,
+        "y": 430,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ENFLASYONUN ALTINDA",
+        "x": 1250,
+        "y": 380,
+        "boyut": 60,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "DOLARI TUTAN GERÇEK KAZANÇ SAĞLAMADI",
+        "x": 1250,
+        "y": 520,
+        "boyut": 40,
+        "bas": 1.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "kasa",
+     "karart": 0.5,
+     "an": "Ama bu da enflasyonun"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sutun",
+        "x": 960,
+        "y": 420,
+        "b": 0.2875,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "veri": [
+         0.19,
+         0.08,
+         0.38
+        ]
+       },
+       {
+        "n": "etiket",
+        "metin": "DOLAR +%19",
+        "x": 470,
+        "y": 720,
+        "b": 1.2,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 0.8,
+        "giris": "pop"
+       },
+       {
+        "n": "etiket",
+        "metin": "ALTIN +%8",
+        "x": 960,
+        "y": 720,
+        "b": 1.2,
+        "renk": [
+         247,
+         147,
+         26
+        ],
+        "bas": 1.2,
+        "giris": "pop"
+       },
+       {
+        "n": "etiket",
+        "metin": "BİTCOİN -%38",
+        "x": 1450,
+        "y": 720,
+        "b": 1.2,
+        "renk": [
+         226,
+         72,
+         61
+        ],
+        "bas": 1.6,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Özetle son bir yılda:"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "terazi",
+        "x": 960,
+        "y": 400,
+        "b": 1.1469529085872576,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "EN YÜKSEK GETİRİ İHTİMALİ",
+        "x": 960,
+        "y": 720,
+        "boyut": 60,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "EN BÜYÜK DÜŞÜŞ",
+        "x": 960,
+        "y": 720,
+        "boyut": 60,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Bu şu demek: Bitcoin"
+    },
+    {
+     "hv": [
+      "gold bars",
+      "gold bullion",
+      "gold bar",
+      "gold coins",
+      "gold"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kalkan",
+        "x": 560,
+        "y": 430,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ALTIN VE DOLAR: SAKİN",
+        "x": 1260,
+        "y": 430,
+        "boyut": 65,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         96,
+         140,
+         230
+        ]
+       }
+      ]
+     },
+     "g": "kasa",
+     "karart": 0.5,
+     "an": "Altın ve dolar daha"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "btc",
+        "x": 560,
+        "y": 430,
+        "b": 1.4,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "sarsinti"
+       },
+       {
+        "n": "yazi",
+        "metin": "BİTCOİN: UÇTAN UCA SAVRULUYOR",
+        "x": 1260,
+        "y": 430,
+        "boyut": 55,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Bitcoin ise rüzgâra göre"
+    },
+    {
+     "hv": [
+      "gold bars",
+      "gold bullion",
+      "gold bar",
+      "gold coins",
+      "gold"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "altin",
+        "x": 470,
+        "y": 430,
+        "b": 1.2,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "banknot",
+        "x": 960,
+        "y": 430,
+        "b": 1.2,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "telefon",
+        "x": 1450,
+        "y": 430,
+        "b": 1.3,
+        "bas": 1.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ALTIN VE DOLAR VİDEOLARI KANALDA",
+        "x": 960,
+        "y": 719.6,
+        "boyut": 52,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "kasa",
+     "karart": 0.5,
+     "an": "Altın ve doların 2027'de"
+    }
+   ],
+   "bolum": "TL"
+  },
+  {
+   "etiket": "08 · TAM ZAMAN",
+   "satirlar": [
+    "Gelelim asıl soruya: Bitcoin almanın tam zamanı mı?",
+    "Dürüst cevap şu: \"tam zaman\" diye bir şey yok.",
+    "Dibi bilen yok. Profesyonel fon yöneticileri bile dibi tam tutturamıyor.",
+    "Ama sana bir tavsiye yerine üç soru bırakayım.",
+    "Bu soruların cevabı, bu işin senin için uygun olup olmadığını gösterir.",
+    "Birinci soru: Kaybetmeyi göze alabileceğim para mı bu?",
+    "Bitcoin zirveden yüzde 65 düştü. Kira, fatura, acil durum parası, evlilik birikimi bu işe girmemeli.",
+    "İkinci soru: Ne kadar bekleyebilirim? Bir ay mı, yoksa dört yıl mı?",
+    "Çünkü dört yıl önce, çok daha düşük fiyattan alanlar bugün hâlâ kârda, ama geçen yıl alanlar yaklaşık yarı yarıya zararda.",
+    "Üçüncü soru: Fiyat yüzde 30 daha düşerse ne yaparım?",
+    "Panikle satar mıyım, yoksa planıma sadık kalır mıyım?",
+    "Bu soruya dürüstçe cevap veremiyorsan, o parayı Bitcoin'e koymamak daha doğru olabilir.",
+    "Birçok insan hepsini tek seferde almak yerine parçalara bölüyor.",
+    "Her ay aynı tutarı alıyor, buna ortalama maliyetlendirme deniyor.",
+    "Dibi tutturamazsın ama en tepeden de hepsini almış olmazsın.",
+    "Bu bir tavsiye değil, sadece yaygın bir yöntem.",
+    "Bir de diğer kriptolar meselesi. Bitcoin düşünce çoğu altcoin çok daha sert düşer.",
+    "Kripto dünyasının en büyüğü ve en köklüsü Bitcoin. Diğerleri daha da riskli."
+   ],
+   "plan": [
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "terazi",
+        "x": 960,
+        "y": 380,
+        "b": 1.4697368421052632,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ALMANIN TAM ZAMANI MI?",
+        "x": 960,
+        "y": 720,
+        "boyut": 85,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "\"TAM ZAMAN\"",
+        "x": 960,
+        "y": 380,
+        "boyut": 140,
+        "bas": 0.2,
+        "giris": "pop",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "carpi",
+        "x": 960,
+        "y": 625.5,
+        "b": 0.19210526315789472,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "DİYE BİR ŞEY YOK",
+        "x": 960,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Dürüst cevap şu: tam"
+    },
+    {
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "buyutec",
+        "x": 560,
+        "y": 430,
+        "b": 1.6,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "carpi",
+        "x": 560,
+        "y": 430,
+        "b": 1.0,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "DİBİ BİLEN YOK",
+        "x": 1260,
+        "y": 380,
+        "boyut": 80,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "FON YÖNETİCİLERİ BİLE",
+        "x": 1260,
+        "y": 520,
+        "boyut": 50,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5,
+     "an": "Dibi bilen yok. Profesyonel"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "belge",
+        "x": 560,
+        "y": 430,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "TAVSİYE DEĞİL",
+        "x": 1260,
+        "y": 360,
+        "boyut": 75,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "3 SORU",
+        "x": 1260,
+        "y": 500,
+        "boyut": 100,
+        "bas": 1.4,
+        "giris": "pop",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Ama sana bir tavsiye"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 440,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "normal"
+       },
+       {
+        "n": "tik",
+        "x": 1160,
+        "y": 430,
+        "b": 1.2,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "SENİN İÇİN UYGUN MU?",
+        "x": 1060,
+        "y": 710.5,
+        "boyut": 70,
+        "bas": 1.3,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Bu soruların cevabı, bu"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "1",
+        "x": 420,
+        "y": 430,
+        "boyut": 260,
+        "bas": 0.1,
+        "giris": "pop",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "KAYBEDEBİLECEĞİM PARA MI?",
+        "x": 1160,
+        "y": 350,
+        "boyut": 55,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "kasa",
+        "x": 1160,
+        "y": 584.25,
+        "b": 1.0,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Birinci soru: Kaybetmeyi göze"
+    },
+    {
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 65,
+        "son_ek": "%",
+        "x": 620,
+        "y": 430,
+        "boyut": 220,
+        "sayma": 1.4,
+        "bas": 0.1,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "ZİRVEDEN DÜŞÜŞ",
+        "x": 620,
+        "y": 640,
+        "boyut": 55,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 1400,
+        "y": 430,
+        "b": 1.4,
+        "bas": 1.2,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5,
+     "an": "Bitcoin zirveden yüzde 65"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "ev",
+        "x": 420,
+        "y": 430,
+        "b": 1.2,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "sepet",
+        "x": 780,
+        "y": 430,
+        "b": 1.2,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "kasa",
+        "x": 1140,
+        "y": 430,
+        "b": 1.2,
+        "bas": 1.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "kalp",
+        "x": 1500,
+        "y": 430,
+        "b": 1.2,
+        "bas": 1.6,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "carpi",
+        "x": 960,
+        "y": 430,
+        "b": 1.25,
+        "bas": 2.4,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "BU İŞE GİRMEMELİ",
+        "x": 960,
+        "y": 720,
+        "boyut": 70,
+        "bas": 2.6,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Kira fatura acil"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "2",
+        "x": 420,
+        "y": 430,
+        "boyut": 260,
+        "bas": 0.1,
+        "giris": "pop",
+        "renk": [
+         96,
+         140,
+         230
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "NE KADAR BEKLEYEBİLİRİM?",
+        "x": 1160,
+        "y": 350,
+        "boyut": 55,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "saat",
+        "x": 1160,
+        "y": 584.25,
+        "b": 1.0,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "İkinci soru: Ne kadar"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 520,
+        "y": 430,
+        "b": 1.2789473684210526,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "1 AY",
+        "x": 520,
+        "y": 720,
+        "boyut": 60,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "mı",
+        "x": 960,
+        "y": 430,
+        "boyut": 100,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "takvim",
+        "x": 1400,
+        "y": 430,
+        "b": 1.2789473684210526,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "4 YIL",
+        "x": 1400,
+        "y": 720,
+        "boyut": 60,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Bir ay mı yoksa"
+    },
+    {
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "grafik_yukari",
+        "x": 520,
+        "y": 430,
+        "b": 1.3223684210526314,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "4 YIL ÖNCE ALAN: KÂRDA",
+        "x": 520,
+        "y": 720,
+        "boyut": 45,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 1400,
+        "y": 430,
+        "b": 1.3368421052631578,
+        "bas": 1.4,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "GEÇEN YIL ALAN: ~YARI YARIYA ZARARDA",
+        "x": 1400,
+        "y": 720,
+        "boyut": 40,
+        "bas": 2.2,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5,
+     "an": "Çünkü dört yıl önce,"
+    },
+    {
+     "hv": [
+      "stock market chart",
+      "trading screen",
+      "candlestick chart",
+      "stock exchange",
+      "stock chart",
+      "trader monitors",
+      "stock market"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "3",
+        "x": 420,
+        "y": 430,
+        "boyut": 260,
+        "bas": 0.1,
+        "giris": "pop",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "%30 DAHA DÜŞERSE?",
+        "x": 1160,
+        "y": 350,
+        "boyut": 60,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 1160,
+        "y": 587.0,
+        "b": 1.0,
+        "bas": 1.2,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5,
+     "an": "Üçüncü soru: Fiyat yüzde"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 420,
+        "y": 440,
+        "b": 1.1634146341463416,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "korkmus"
+       },
+       {
+        "n": "yazi",
+        "metin": "PANİK SATIŞ?",
+        "x": 420,
+        "y": 720,
+        "boyut": 50,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "mı",
+        "x": 960,
+        "y": 430,
+        "boyut": 100,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "hedef",
+        "x": 1500,
+        "y": 430,
+        "b": 1.3078947368421052,
+        "bas": 1.4,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "PLANA SADIK MI?",
+        "x": 1500,
+        "y": 720,
+        "boyut": 50,
+        "bas": 1.8,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Panikle satar mıyım, yoksa"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "uyari",
+        "x": 560,
+        "y": 430,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "DÜRÜSTÇE CEVAP VEREMİYORSAN",
+        "x": 1260,
+        "y": 360,
+        "boyut": 50,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "O PARAYI KOYMAMAK DAHA DOĞRU",
+        "x": 1260,
+        "y": 480,
+        "boyut": 48,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Bu soruya dürüstçe cevap"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "para",
+        "x": 520,
+        "y": 430,
+        "b": 1.2355263157894736,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 720,
+        "y": 430,
+        "x2": 860,
+        "y2": 430,
+        "bas": 0.7,
+        "kalinlik": 14,
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "btc",
+        "x": 1000,
+        "y": 300,
+        "b": 0.7,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "btc",
+        "x": 1000,
+        "y": 560,
+        "b": 0.5513157894736842,
+        "bas": 1.4,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "btc",
+        "x": 1300,
+        "y": 430,
+        "b": 0.7,
+        "bas": 1.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "PARÇALARA BÖL",
+        "x": 960,
+        "y": 720,
+        "boyut": 75,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Birçok insan hepsini tek"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 520,
+        "y": 430,
+        "b": 1.4,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "HER AY AYNI TUTAR",
+        "x": 1260,
+        "y": 360,
+        "boyut": 65,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "ORTALAMA MALİYETLENDİRME",
+        "x": 1260,
+        "y": 500,
+        "boyut": 48,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Her ay aynı tutarı"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "grafik",
+        "x": 520,
+        "y": 430,
+        "b": 1.4,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "DİBİ TUTTURAMAZSIN",
+        "x": 1250,
+        "y": 350,
+        "boyut": 60,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "TEPEDEN DE HEPSİNİ ALMAZSIN",
+        "x": 1250,
+        "y": 480,
+        "boyut": 52,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Dibi tutturamazsın ama en"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "uyari",
+        "x": 960,
+        "y": 390,
+        "b": 1.2575916571614798,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "TAVSİYE DEĞİL",
+        "x": 960,
+        "y": 720,
+        "boyut": 90,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "SADECE YAYGIN BİR YÖNTEM",
+        "x": 960,
+        "y": 720,
+        "boyut": 48,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Bu bir tavsiye değil,"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "btc",
+        "x": 520,
+        "y": 430,
+        "b": 1.25,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "btc",
+        "x": 760,
+        "y": 430,
+        "b": 0.8,
+        "bas": 0.5,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "btc",
+        "x": 960,
+        "y": 430,
+        "b": 0.8,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "btc",
+        "x": 1160,
+        "y": 430,
+        "b": 0.8,
+        "bas": 1.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "DİĞER KRİPTOLAR",
+        "x": 960,
+        "y": 720,
+        "boyut": 70,
+        "bas": 1.3,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Bir de diğer kriptolar"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "btc",
+        "x": 560,
+        "y": 430,
+        "b": 1.2,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 560,
+        "y": 430,
+        "b": 0.4,
+        "bas": 0.2,
+        "giris": "pop"
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 1180,
+        "y": 430,
+        "b": 1.2789473684210526,
+        "bas": 1.2,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "ALTCOİNLER DAHA SERT DÜŞER",
+        "x": 960,
+        "y": 720,
+        "boyut": 60,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5,
+     "an": "Bitcoin düşünce çoğu"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "btc",
+        "x": 560,
+        "y": 430,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "EN BÜYÜK · EN KÖKLÜ",
+        "x": 1260,
+        "y": 400,
+        "boyut": 65,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "tik",
+        "x": 1560,
+        "y": 601.75,
+        "b": 0.8,
+        "bas": 1.4,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Kripto dünyasının en büyüğü"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "uyari",
+        "x": 960,
+        "y": 400,
+        "b": 1.393421052631579,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "DİĞERLERİ DAHA DA RİSKLİ",
+        "x": 960,
+        "y": 720,
+        "boyut": 75,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Diğerleri daha da"
+    }
+   ],
+   "bolum": "Tam zaman"
+  },
+  {
+   "etiket": "09 · KAPANIŞ",
+   "satirlar": [
+    "Toparlayalım. Bitcoin zirveden yüzde 65 düştü, TL ile bile bir yılda yüzde 38 civarı kaybettirdi.",
+    "Tarih dibe yakın olabileceğimizi söylüyor ama garanti vermiyor.",
+    "2027 için tahminler 20 bin ile 100 bin dolar arasında değişiyor.",
+    "Doğru soru \"fiyat ne olacak?\" değil, \"benim planım ne?\" Bu video yatırım tavsiyesi değildir.",
+    "Kendi araştırmanı yap ve sadece kaybetmeyi göze alabileceğin parayla ilgilen.",
+    "Videoyu beğendiysen beğeni atmayı ve kanala abone olmayı unutma, çünkü her hafta bu tarz sade ve gerçek verili videolar çıkıyor.",
+    "Yatırım yaptığın araçların, yani altın, dolar, Bitcoin, euro, gümüş gibi varlıkların teknik analizini de istersen, yorumlara hangi varlığın teknik analizini istediğini yazmayı sakın unutma.",
+    "En çok istenen analizi videoya alacağım. Bir sonraki videoda görüşmek üzere."
+   ],
+   "plan": [
+    {
+     "fgraf": {
+      "arka": "kapak_bg",
+      "ciz": [
+       0,
+       1
+      ],
+      "goster": [
+       "zirve",
+       "tasfiye",
+       "dip",
+       "bugun"
+      ],
+      "yeni": []
+     }
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 65,
+        "son_ek": "%",
+        "x": 620,
+        "y": 420,
+        "boyut": 220,
+        "sayma": 1.4,
+        "bas": 0.1,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "ZİRVEDEN",
+        "x": 620,
+        "y": 620,
+        "boyut": 55,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 38,
+        "son_ek": "%",
+        "x": 1330,
+        "y": 420,
+        "boyut": 220,
+        "sayma": 1.4,
+        "bas": 1.2,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "TL İLE 1 YILDA",
+        "x": 1330,
+        "y": 620,
+        "boyut": 55,
+        "bas": 2.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "dusus",
+     "karart": 0.5,
+     "an": "Bitcoin zirveden yüzde"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "saat",
+        "x": 560,
+        "y": 430,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "DİBE YAKIN OLABİLİRİZ",
+        "x": 1260,
+        "y": 380,
+        "boyut": 60,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "GARANTİ YOK",
+        "x": 1260,
+        "y": 520,
+        "boyut": 70,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Tarih dibe yakın olabileceğimizi"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 20,
+        "son_ek": " BİN",
+        "x": 620,
+        "y": 420,
+        "boyut": 200,
+        "sayma": 1.0,
+        "bas": 0.1,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "↔",
+        "x": 960,
+        "y": 420,
+        "boyut": 150,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 100,
+        "son_ek": " BİN",
+        "x": 1330,
+        "y": 420,
+        "boyut": 200,
+        "sayma": 1.4,
+        "bas": 0.8,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "2027 TAHMİNLERİ",
+        "x": 960,
+        "y": 690,
+        "boyut": 60,
+        "bas": 1.8,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "2027 için tahminler 20"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "FİYAT NE OLACAK?",
+        "x": 960,
+        "y": 320,
+        "boyut": 90,
+        "bas": 0.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "carpi",
+        "x": 960,
+        "y": 573.5,
+        "b": 0.2734210526315789,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "BENİM PLANIM NE?",
+        "x": 960,
+        "y": 720,
+        "boyut": 100,
+        "bas": 1.4,
+        "giris": "pop",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "YATIRIM TAVSİYESİ DEĞİLDİR",
+        "x": 960,
+        "y": 720,
+        "boyut": 52,
+        "bas": 2.6,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Doğru soru fiyat ne"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "belge",
+        "x": 560,
+        "y": 430,
+        "b": 1.3136842105263158,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "kasa",
+        "x": 1160,
+        "y": 430,
+        "b": 1.3,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "KENDİ ARAŞTIRMAN · KAYBEDEBİLECEĞİN PARA",
+        "x": 960,
+        "y": 720,
+        "boyut": 48,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Kendi araştırmanı yap ve"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kalp",
+        "x": 520,
+        "y": 430,
+        "b": 1.3078947368421052,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "BEĞEN",
+        "x": 520,
+        "y": 720,
+        "boyut": 50,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "bayrak",
+        "x": 960,
+        "y": 430,
+        "b": 1.2,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob",
+        "ulke": "tr"
+       },
+       {
+        "n": "yazi",
+        "metin": "ABONE OL",
+        "x": 960,
+        "y": 699.5,
+        "boyut": 50,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yildiz",
+        "x": 1400,
+        "y": 430,
+        "b": 1.3078947368421052,
+        "bas": 1.5,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "TAKİP ET",
+        "x": 1400,
+        "y": 720,
+        "boyut": 50,
+        "bas": 1.8,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Videoyu beğendiysen beğeni atmayı"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "btc",
+        "x": 420,
+        "y": 430,
+        "b": 1.0,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "altin",
+        "x": 780,
+        "y": 430,
+        "b": 1.0,
+        "bas": 0.5,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "banknot",
+        "x": 1140,
+        "y": 430,
+        "b": 1.0,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "grafik",
+        "x": 1500,
+        "y": 430,
+        "b": 1.0,
+        "bas": 1.3,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "HANGİ VARLIĞIN TEKNİK ANALİZİ?",
+        "x": 960,
+        "y": 700,
+        "boyut": 55,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "ALTIN · DOLAR · BİTCOİN · EURO · GÜMÜŞ",
+        "x": 960,
+        "y": 720,
+        "boyut": 38,
+        "bas": 2.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "Yatırım yaptığın araçların, yani"
+    },
+    {
+     "hv": [
+      "bitcoin",
+      "bitcoin coin",
+      "cryptocurrency",
+      "crypto trading",
+      "bitcoin mining",
+      "blockchain",
+      "crypto",
+      "digital currency"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "konusma",
+        "x": 960,
+        "y": 380,
+        "b": 1.5421052631578946,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "YORUMLARA YAZ!"
+       },
+       {
+        "n": "yazi",
+        "metin": "EN ÇOK İSTENEN ANALİZ VİDEOYA",
+        "x": 960,
+        "y": 720,
+        "boyut": 60,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         247,
+         147,
+         26
+        ]
+       }
+      ]
+     },
+     "g": "kapak_bg",
+     "karart": 0.5,
+     "an": "En çok istenen analizi"
+    }
+   ],
+   "bolum": "Son"
+  }
+ ],
+ "yorum": "Hangi varlığın teknik analizini istiyorsun? Altın, dolar, Bitcoin, euro, gümüş: yorumlara yaz, en çok istenen analizi videoya alacağım."
+}

@@ -884,7 +884,8 @@ def render(plan, kelimeler, cizelge, ses, toplam, sahne_baslari, cikis_mp4, bas_
         sh = c["spec"]
         cz = sh.get("cizim")
         if sh.get("fgraf"):
-            import altin_grafik as _AG
+            import importlib as _IL
+            _AG = _IL.import_module(plan.get('grafik_modul', 'altin_grafik'))
             tl = max(0.0, t - c["bas"])
             fr = _AG.kare(sh["fgraf"], tl)
             if cz:
