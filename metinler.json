@@ -18150,7 +18150,7 @@
     ]
    },
    {
-    "konusma": "Yani tahmin bir senaryodur, garanti değildir. Videoyu beğendiysen, kanalımdaki altın videosuna mutlaka bak. Altının grafiğini, destek ve direnç seviyelerini, bankaların 2027 tahminlerini ve kendine soracağın beş soruyu orada anlattım. Sen bankalara güveniyor musun? Yoruma yaz.",
+    "konusma": "Yani tahmin bir senaryodur, garanti değildir. Videoyu beğendiysen, kanalımdaki altın videosuna mutlaka bak. Altının grafiğini, destek ve direnç seviyelerini, bankaların 2027 tahminlerini ve kendine soracağın beş soruyu orada anlattım. Sen bankaların tahminlerine güveniyor musun? Yoruma yaz.",
     "cizim": {
      "ogeler": [
       {
@@ -18200,10 +18200,10 @@
       },
       {
        "n": "yazi",
-       "metin": "BANKALARA GÜVENİYOR MUSUN?",
+       "metin": "BANKALARIN TAHMİNLERİNE GÜVENİYOR MUSUN?",
        "x": 540,
        "y": 910,
-       "boyut": 46,
+       "boyut": 38,
        "renk": [
         226,
         72,
