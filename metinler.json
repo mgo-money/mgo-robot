@@ -17861,6 +17861,354 @@
   ]
  },
  {
+  "id": "altin_banka",
+  "kanal": "finans",
+  "format": "v2",
+  "muzik": "merak",
+  "baslik": "Goldman Sachs Altına 5.400 Dolar Dedi, Altın Bugün Çok Altında: Bankalar da Yanıldı | Piyasa Okulu #8 #shorts",
+  "aciklama": "Goldman Sachs Ocak'ta altın için yıl sonu hedefini 5.400 dolar koymuştu; altın bugün o rakamın çok altında. Peki büyük bankalar 2027 için ne bekliyor? Tahminlerin ortası bugünkü kurla gram altında yaklaşık 7.900 lira, toparlanma 2027'nin ikinci yarısına kalabilir. Tamamı altın videomuzda: https://www.youtube.com/watch?v=-3v26SKoCH8\n\nBu video yatırım tavsiyesi değildir; tahminler garanti değildir. Rakamlar Aralık 2026 verilerine göredir.",
+  "etiketler": [
+   "altın",
+   "goldman sachs altın tahmini",
+   "2027 altın tahmini",
+   "gram altın",
+   "ons altın",
+   "altın yorum",
+   "altın ne olacak",
+   "banka tahminleri"
+  ],
+  "kaynaklar": [
+   "MGO Finans altın videosu, 'Büyük bankalar ne bekliyor' bölümü (Aralık 2026); Goldman Sachs, UBS, JPMorgan, Bank of America, Wells Fargo tahminleri; fiyatlar 11 Aralık 2026 kapanışına göredir"
+  ],
+  "kapak": {
+   "satirlar": [
+    "GOLDMAN SACHS",
+    "ALTINA 5.400 $ DEDİ",
+    "BUGÜN ÇOK ALTINDA!",
+    "BANKALAR DA YANILDI"
+   ],
+   "foto": {
+    "pb": [
+     "gold bars",
+     "stock market",
+     "finance"
+    ]
+   },
+   "karisim": 0.0,
+   "yazi_merkez": 1010,
+   "karartma": 175
+  },
+  "seri": "PİYASA OKULU #8",
+  "sahneler": [
+   {
+    "konusma": "Goldman Sachs dünyanın en büyük yatırım bankalarından biri. Ocak'ta altın için yıl sonu hedefi koydu: 5 bin 400 dolar.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "banka",
+       "x": 300,
+       "y": 430,
+       "b": 1.3,
+       "bas": 0.3,
+       "giris": "pop"
+      },
+      {
+       "n": "hedef",
+       "x": 790,
+       "y": 430,
+       "b": 1.3,
+       "bas": 1.0,
+       "giris": "pop"
+      },
+      {
+       "n": "yazi",
+       "metin": "GOLDMAN SACHS: 5.400 $",
+       "x": 540,
+       "y": 800,
+       "boyut": 60,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 1.2,
+       "giris": "fade"
+      }
+     ]
+    },
+    "zemin_ara": [
+     "bank building",
+     "gold bars"
+    ]
+   },
+   {
+    "konusma": "Bugün altın o rakamın çok altında. Yani koskoca bankalar bile bu yıl yanıldı.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "hedef",
+       "x": 260,
+       "y": 430,
+       "b": 1.2,
+       "bas": 0.3,
+       "giris": "pop"
+      },
+      {
+       "n": "ok",
+       "x": 400,
+       "y": 430,
+       "x2": 620,
+       "y2": 430,
+       "bas": 0.9,
+       "kalinlik": 16,
+       "renk": [
+        226,
+        72,
+        61
+       ]
+      },
+      {
+       "n": "grafik_asagi",
+       "x": 820,
+       "y": 430,
+       "b": 1.2,
+       "bas": 1.3,
+       "giris": "sol"
+      },
+      {
+       "n": "yazi",
+       "metin": "TAHMİNİN ÇOK ALTINDA",
+       "x": 540,
+       "y": 800,
+       "boyut": 60,
+       "renk": [
+        226,
+        72,
+        61
+       ],
+       "bas": 1.4,
+       "giris": "fade"
+      }
+     ]
+    },
+    "zemin_ara": [
+     "stock market",
+     "gold bars"
+    ]
+   },
+   {
+    "konusma": "Peki şimdi bankalar 2027 için ne diyor? Çoğu, 2027 sonunda altının bugünkünden yukarıda olacağını söylüyor.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "banka",
+       "x": 270,
+       "y": 430,
+       "b": 1.1,
+       "bas": 0.3,
+       "giris": "pop"
+      },
+      {
+       "n": "takvim",
+       "x": 540,
+       "y": 430,
+       "b": 1.1,
+       "bas": 0.9,
+       "giris": "pop"
+      },
+      {
+       "n": "grafik_yukari",
+       "x": 810,
+       "y": 430,
+       "b": 1.1,
+       "bas": 1.5,
+       "giris": "sol"
+      },
+      {
+       "n": "yazi",
+       "metin": "2027 BEKLENTİSİ: YUKARI",
+       "x": 540,
+       "y": 800,
+       "boyut": 60,
+       "renk": [
+        64,
+        160,
+        100
+       ],
+       "bas": 1.2,
+       "giris": "fade"
+      }
+     ]
+    },
+    "zemin_ara": [
+     "gold coins",
+     "calendar"
+    ]
+   },
+   {
+    "konusma": "Tahminlerin ortası, bugünkü kurla gram altında yaklaşık 7 bin 900 lira. En kötümser yaklaşık 7 bin, en iyimser yaklaşık 8 bin 900.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "altin",
+       "x": 540,
+       "y": 380,
+       "b": 1.1,
+       "bas": 0.3,
+       "giris": "pop"
+      },
+      {
+       "n": "yazi",
+       "metin": "ORTA: ~7.900 TL",
+       "x": 540,
+       "y": 720,
+       "boyut": 70,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 0.8,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "EN KÖTÜMSER ~7.000  ·  EN İYİMSER ~8.900",
+       "x": 540,
+       "y": 830,
+       "boyut": 44,
+       "renk": [
+        255,
+        255,
+        255
+       ],
+       "bas": 2.4,
+       "giris": "fade"
+      }
+     ]
+    },
+    "zemin_ara": [
+     "gold bars",
+     "gold coins"
+    ]
+   },
+   {
+    "konusma": "Ama hemen hepsi şunu ekliyor: Toparlanma 2027'nin ikinci yarısına kalabilir. Goldman'a göre Batılı yatırımcılar ancak Fed faiz indirmeye başlayınca altına döner.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "takvim",
+       "x": 300,
+       "y": 430,
+       "b": 1.2,
+       "bas": 0.3,
+       "giris": "pop"
+      },
+      {
+       "n": "kisi",
+       "x": 790,
+       "y": 430,
+       "b": 1.0,
+       "bas": 1.2,
+       "giris": "sag",
+       "dongu": "bob",
+       "duygu": "dusunceli"
+      },
+      {
+       "n": "yazi",
+       "metin": "TOPARLANMA: 2027'NİN 2. YARISI",
+       "x": 540,
+       "y": 800,
+       "boyut": 50,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 1.0,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "FED FAİZ İNDİRİNCE",
+       "x": 540,
+       "y": 900,
+       "boyut": 52,
+       "renk": [
+        64,
+        160,
+        100
+       ],
+       "bas": 4.5,
+       "giris": "fade"
+      }
+     ]
+    },
+    "zemin_ara": [
+     "stock market",
+     "calendar"
+    ]
+   },
+   {
+    "konusma": "Yani tahmin bir senaryodur, garanti değildir. Tamamı kanalımdaki altın videosunda. Sen bankaların tahminlerine güveniyor musun? Yoruma yaz.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "altin",
+       "x": 300,
+       "y": 430,
+       "b": 1.1,
+       "bas": 0.3,
+       "giris": "pop",
+       "dongu": "pulse"
+      },
+      {
+       "n": "soru",
+       "x": 790,
+       "y": 430,
+       "b": 1.2,
+       "bas": 1.0,
+       "giris": "pop",
+       "dongu": "pulse"
+      },
+      {
+       "n": "yazi",
+       "metin": "TAMAMI ALTIN VİDEOSUNDA",
+       "x": 540,
+       "y": 800,
+       "boyut": 60,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 0.8,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "BANKALARA GÜVENİYOR MUSUN?",
+       "x": 540,
+       "y": 900,
+       "boyut": 48,
+       "renk": [
+        226,
+        72,
+        61
+       ],
+       "bas": 5.0,
+       "giris": "fade"
+      }
+     ]
+    },
+    "zemin_ara": [
+     "gold bars",
+     "gold coins"
+    ]
+   }
+  ]
+ },
+ {
   "id": "altin_ev",
   "kanal": "finans",
   "format": "v2",
