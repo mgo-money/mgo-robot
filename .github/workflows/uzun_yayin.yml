@@ -45,7 +45,9 @@ jobs:
           h=dt.datetime.fromisoformat(g["saat"])
           bekle=(h-dt.datetime.now(dt.timezone.utc)).total_seconds()
           print("bekleme sn:",bekle)
-          if 0<bekle<20000: time.sleep(bekle)
+          if bekle>20000:
+              print('HATA: yayin saati cok uzak, yukleme YAPILMADI'); raise SystemExit(1)
+          if bekle>0: time.sleep(bekle)
           open("tetik_id.txt","w").write(g["id"])
           PY
       - name: Dosyalari indir ve yukle
