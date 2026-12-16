@@ -18150,7 +18150,7 @@
     ]
    },
    {
-    "konusma": "Yani tahmin bir senaryodur, garanti değildir. Tamamı kanalımdaki altın videosunda. Sen bankaların tahminlerine güveniyor musun? Yoruma yaz.",
+    "konusma": "Yani tahmin bir senaryodur, garanti değildir. Videoyu beğendiysen, kanalımdaki altın videosuna mutlaka bak. Altının grafiğini, destek ve direnç seviyelerini, bankaların 2027 tahminlerini ve kendine soracağın beş soruyu orada anlattım. Sen bankalara güveniyor musun? Yoruma yaz.",
     "cizim": {
      "ogeler": [
       {
@@ -18163,20 +18163,19 @@
        "dongu": "pulse"
       },
       {
-       "n": "soru",
+       "n": "grafik_yukari",
        "x": 790,
        "y": 430,
-       "b": 1.2,
+       "b": 1.1,
        "bas": 1.0,
-       "giris": "pop",
-       "dongu": "pulse"
+       "giris": "sol"
       },
       {
        "n": "yazi",
-       "metin": "TAMAMI ALTIN VİDEOSUNDA",
+       "metin": "ALTIN VİDEOSUNDA:",
        "x": 540,
-       "y": 800,
-       "boyut": 60,
+       "y": 720,
+       "boyut": 52,
        "renk": [
         227,
         179,
@@ -18187,16 +18186,30 @@
       },
       {
        "n": "yazi",
+       "metin": "GRAFİK · SEVİYELER · 2027 TAHMİNLERİ",
+       "x": 540,
+       "y": 810,
+       "boyut": 40,
+       "renk": [
+        255,
+        255,
+        255
+       ],
+       "bas": 3.0,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
        "metin": "BANKALARA GÜVENİYOR MUSUN?",
        "x": 540,
-       "y": 900,
-       "boyut": 48,
+       "y": 910,
+       "boyut": 46,
        "renk": [
         226,
         72,
         61
        ],
-       "bas": 5.0,
+       "bas": 9.0,
        "giris": "fade"
       }
      ]
