@@ -65,14 +65,14 @@ jobs:
           gh release download uzun-$ID -D uzun_indir
           python youtube_yukle.py uzun uzun_indir/uzun_$ID.mp4 uzun_indir/uzun_${ID}_youtube.json uzun_indir/uzun_${ID}_kapak.jpg "$YAYIN"
       - name: Kayit
-        if: always()
+        if: always() && hashFiles('atla.txt') == ''
         run: |
           git config user.name "MGO Robot"
           git config user.email "robot@users.noreply.github.com"
           git add yuklenenler.json
           git diff --cached --quiet || (git commit -m "uzun video yuklendi" && git pull --rebase -X theirs && git push)
       - name: Telegram
-        if: always()
+        if: always() && hashFiles('atla.txt') == ''
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
-        run: python -c "import telegram; telegram.gonder('Uzun video YouTube a yuklendi (planli yayin 18:30). Studio da kontrol et, yapay icerik kutusunu isaretle, yorumu sabitle.' if '${{ job.status }}'=='success' else 'Uzun video yukleme HATA verdi, bana yaz.')"
+        run: python -c "import telegram; telegram.gonder('Uzun video YouTube a yuklendi ve yayinlandi. Studio da kontrol et, yapay icerik kutusunu isaretle, yorumu sabitle.' if '${{ job.status }}'=='success' else 'Uzun video yukleme HATA verdi, bana yaz.')"
