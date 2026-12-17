@@ -3172,8 +3172,7 @@
        "bas": 4.4,
        "giris": "fade"
       }
-     ],
-     "genis": true
+     ]
     },
     "zemin_ara": [
      "stock market",
@@ -3243,9 +3242,10 @@
      "genis": true
     },
     "zemin_ara": [
-     "trader",
-     "stock market",
-     "trading"
+     "sad trader",
+     "stressed trader",
+     "worried businessman",
+     "stock chart"
     ]
    },
    {
@@ -3310,9 +3310,10 @@
      "genis": true
     },
     "zemin_ara": [
-     "trader",
-     "stock chart",
-     "investment"
+     "businessman stock",
+     "businessman trader",
+     "investor",
+     "stock chart"
     ]
    },
    {

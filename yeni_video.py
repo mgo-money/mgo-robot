@@ -32,6 +32,7 @@ UA = {"User-Agent": "MGOFinans/1.0 (https://github.com/mgo-money/mgo-robot)"}
 YASAK_KELIME = re.compile(r"person|people|woman|women|man\b|men\b|girl|boy|portrait|selfie|crowd|queue|customer|"
                           r"visitor|ceo|model\b|child|family|lady|guy|jobs|cook|wozniak|musk|huang|buffett", re.I)
 LISANSLAR = []
+BANLI_KLIP = set()      # metinde "yasak_klip": [id,...] ile bu videoda kullanilmayacak Pixabay klipleri
 
 
 def mesaj(x):
@@ -185,7 +186,7 @@ def serbest_video(R, aramalar, bu_videoda, genis=False):
         kayit = {}
     for q in aramalar:
         hl = [h for h in R._pixabay_ara("video", q, anahtar)
-              if R.etiket_uyar(q, h.get("tags", "")) and h["id"] not in R._KOTU_VIDEOLAR and h["id"] not in bu_videoda
+              if R.etiket_uyar(q, h.get("tags", "")) and h["id"] not in R._KOTU_VIDEOLAR and h["id"] not in bu_videoda and h["id"] not in BANLI_KLIP
               and not ({t.strip() for t in h.get("tags", "").lower().replace(",", " ").split()} & yasak)]
         if genis:
             hl = [h for h in hl if (lambda t, ilk: not (t & _ALAKASIZ_UZUN) and bool(ilk & _PARA_UZUN))({w for e in h.get("tags", "").lower().split(",") for w in e.split()}, {w for e in h.get("tags", "").lower().split(",")[:4] for w in e.split()})]   # klip etiketinde para/finans/alisveris kelimesi sart; yoksa yedek zemin
@@ -210,6 +211,7 @@ def serbest_video(R, aramalar, bu_videoda, genis=False):
                     R._KOTU_VIDEOLAR.add(h["id"])
                     continue
                 bu_videoda.add(h["id"])
+                R.mesaj(f"   zemin klip: {q!r} -> id {h['id']} | {h.get('tags', '')[:100]}")
                 kayit[str(h["id"])] = kayit.get(str(h["id"]), 0) + 1
                 try:
                     json.dump(kayit, open(kayit_yol, "w"))
@@ -603,6 +605,8 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
     gecici = R.GECICI_KLASOR
     os.makedirs(gecici, exist_ok=True)
     LISANSLAR.clear()
+    BANLI_KLIP.clear()
+    BANLI_KLIP.update(int(x) for x in metin.get("yasak_klip", []))
     sahneler = metin["sahneler"]
     toplam = R.ses_suresi(ses_yolu) + 0.9
     baslar, bitisler, parcalar = R.zamanlamayi_hesapla(sahneler, hiza, toplam)
