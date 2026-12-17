@@ -3071,5 +3071,385 @@
     }
    }
   ]
+ },
+ {
+  "id": "avci_test",
+  "kanal": "finans",
+  "format": "v2",
+  "muzik": "merak",
+  "baslik": "Avcılar Fırsatı Nasıl Yakalar? Yatırımcılar da Aynısını Yapıyor | Piyasa Okulu #9 #shorts",
+  "aciklama": "Avcı avı ayağına geldiği anda fırsatı kapar. Yatırım dünyasında da fırsatlar korku ve düşüş anlarında ortaya çıkar; ama herkes avcı değildir. Söylentiyle alıp satanlar, her küçük düşüşü fırsat sananlar çoğu zaman avlanır. Plan, sabır ve kademeli davranış avcıyı av olmaktan ayırır.\n\nAltın videomuzun tamamı: https://www.youtube.com/watch?v=-3v26SKoCH8\n\nBu video bilgilendirme amaçlıdır, yatırım tavsiyesi değildir.",
+  "etiketler": [
+   "yatırım",
+   "yatırımcı psikolojisi",
+   "borsa",
+   "fırsat",
+   "piyasa okulu",
+   "yatırım dünyası",
+   "yatırımcılar nasıl davranır",
+   "finansal okuryazarlık",
+   "avcı",
+   "korku ve açgözlülük"
+  ],
+  "kaynaklar": [
+   "Genel finansal davranış anlatımı; rakam veya tahmin içermez"
+  ],
+  "kapak": {
+   "satirlar": [
+    "AVCILAR",
+    "FIRSATI",
+    "KAÇIRMAZ!",
+    "SEN KAÇIRIYOR MUSUN?"
+   ],
+   "foto": "ozel/avci_kapak.jpg",
+   "karisim": 0.0,
+   "yazi_merkez": 1010,
+   "karartma": 175
+  },
+  "seri": "PİYASA OKULU #9",
+  "sahneler": [
+   {
+    "konusma": "Bu sahnede izlediğiniz avcı, av ayağına geldiği anda fırsatı kapıyor. Biz finansçılar yatırım dünyasını da buna benzetiriz. Av ayağına geldiğinde asıl aslanlar, kurtlar, yani işi bilen avcılar ortaya çıkar. Ve fırsatları asla kaçırmazlar.",
+    "ozel": [
+     "ozel/avci_klip.mp4"
+    ]
+   },
+   {
+    "konusma": "Piyasalar da bir av sahası gibidir. Fiyatlar sert düştüğünde ortalığı korku sarar. Çoğu kişi paniğe kapılıp satar. İşte o anda sakin kalanlar, nakdini ve planını hazır tutanlar sahneye çıkar.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "grafik_asagi",
+       "x": 260,
+       "y": 430,
+       "b": 1.2,
+       "bas": 0.3,
+       "giris": "sol"
+      },
+      {
+       "n": "kisi",
+       "duygu": "korkmus",
+       "x": 540,
+       "y": 430,
+       "b": 1.2,
+       "bas": 1.2,
+       "giris": "pop",
+       "dongu": "sarsinti"
+      },
+      {
+       "n": "kasa",
+       "x": 820,
+       "y": 430,
+       "b": 1.2,
+       "bas": 4.2,
+       "giris": "pop"
+      },
+      {
+       "n": "yazi",
+       "metin": "DÜŞÜŞTE HERKES KORKAR",
+       "x": 540,
+       "y": 780,
+       "boyut": 54,
+       "renk": [
+        226,
+        72,
+        61
+       ],
+       "bas": 0.8,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "HAZIRLIKLI OLAN SAKİN KALIR",
+       "x": 540,
+       "y": 890,
+       "boyut": 46,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 4.4,
+       "giris": "fade"
+      }
+     ],
+     "genis": true
+    },
+    "zemin_ara": [
+     "stock market",
+     "stock chart",
+     "trading"
+    ]
+   },
+   {
+    "konusma": "Ama sahada herkes avcı değildir. Bir de bilmeden duyduklarıyla, arkadaşının tavsiyesiyle, sosyal medyadaki bir söylentiyle alıp satanlar vardır. Onlar çoğu zaman avcı olduğunu sanır, ama aslında avlanır.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "telefon",
+       "x": 260,
+       "y": 430,
+       "b": 1.2,
+       "bas": 0.4,
+       "giris": "pop",
+       "dongu": "bob"
+      },
+      {
+       "n": "konusma",
+       "x": 540,
+       "y": 430,
+       "b": 1.2,
+       "bas": 2.0,
+       "giris": "pop"
+      },
+      {
+       "n": "kisi",
+       "duygu": "sasirmis",
+       "x": 820,
+       "y": 430,
+       "b": 1.2,
+       "bas": 3.8,
+       "giris": "pop"
+      },
+      {
+       "n": "yazi",
+       "metin": "DUYDUM, ALDIM!",
+       "x": 540,
+       "y": 780,
+       "boyut": 58,
+       "renk": [
+        226,
+        72,
+        61
+       ],
+       "bas": 2.2,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "AVCI SANIR, AVLANIR",
+       "x": 540,
+       "y": 890,
+       "boyut": 50,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 5.2,
+       "giris": "fade"
+      }
+     ],
+     "genis": true
+    },
+    "zemin_ara": [
+     "trader",
+     "stock market",
+     "trading"
+    ]
+   },
+   {
+    "konusma": "Bir de her küçük düşüşü büyük fırsat sanan küçük yatırımcılar vardır. Fiyat biraz düşer, hemen alırlar. Ama düşüş devam eder. Büyük oyuncular bunu bilir ve küçük avcıları avlar.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "kisi",
+       "duygu": "mutlu",
+       "x": 260,
+       "y": 430,
+       "b": 1.2,
+       "bas": 0.4,
+       "giris": "pop"
+      },
+      {
+       "n": "grafik_asagi",
+       "x": 540,
+       "y": 430,
+       "b": 1.2,
+       "bas": 2.8,
+       "giris": "sol"
+      },
+      {
+       "n": "tuzak",
+       "x": 820,
+       "y": 430,
+       "b": 1.2,
+       "bas": 4.6,
+       "giris": "pop",
+       "dongu": "sarsinti"
+      },
+      {
+       "n": "yazi",
+       "metin": "KÜÇÜK DÜŞÜŞ = FIRSAT SANDI",
+       "x": 540,
+       "y": 780,
+       "boyut": 46,
+       "renk": [
+        255,
+        255,
+        255
+       ],
+       "bas": 1.0,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "BÜYÜK OYUNCU AVLAR",
+       "x": 540,
+       "y": 890,
+       "boyut": 54,
+       "renk": [
+        226,
+        72,
+        61
+       ],
+       "bas": 5.0,
+       "giris": "fade"
+      }
+     ],
+     "genis": true
+    },
+    "zemin_ara": [
+     "trader",
+     "stock chart",
+     "investment"
+    ]
+   },
+   {
+    "konusma": "Gerçek avcı acele etmez. Planı vardır, parasını parçalara böler, korkuyla ya da heyecanla değil, sabırla hareket eder.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "saat",
+       "x": 260,
+       "y": 430,
+       "b": 1.2,
+       "bas": 0.4,
+       "giris": "pop"
+      },
+      {
+       "n": "pasta",
+       "x": 540,
+       "y": 430,
+       "b": 1.2,
+       "bas": 2.4,
+       "giris": "pop",
+       "veri": [
+        40,
+        30,
+        30
+       ]
+      },
+      {
+       "n": "kalkan",
+       "x": 820,
+       "y": 430,
+       "b": 1.2,
+       "bas": 4.6,
+       "giris": "pop"
+      },
+      {
+       "n": "yazi",
+       "metin": "PLAN · SABIR · PARÇA PARÇA",
+       "x": 540,
+       "y": 780,
+       "boyut": 48,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 1.0,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "KORKUYLA DEĞİL, PLANLA",
+       "x": 540,
+       "y": 890,
+       "boyut": 48,
+       "renk": [
+        255,
+        255,
+        255
+       ],
+       "bas": 4.8,
+       "giris": "fade"
+      }
+     ]
+    },
+    "zemin_ara": [
+     "money",
+     "savings",
+     "coins"
+    ]
+   },
+   {
+    "konusma": "Yatırım dünyası nedir? Yatırımcılar nasıl davranır? Piyasalar bize ne söylüyor? Daha fazlasını bilmek istiyorsan aramıza katılmalısın. Abone ol, avcılar arasında yerini al.",
+    "cizim": {
+     "ogeler": [
+      {
+       "n": "soru",
+       "x": 260,
+       "y": 430,
+       "b": 1.2,
+       "bas": 0.4,
+       "giris": "pop",
+       "dongu": "pulse"
+      },
+      {
+       "n": "grafik_yukari",
+       "x": 540,
+       "y": 430,
+       "b": 1.2,
+       "bas": 2.6,
+       "giris": "sol"
+      },
+      {
+       "n": "yildiz",
+       "x": 820,
+       "y": 430,
+       "b": 1.2,
+       "bas": 5.4,
+       "giris": "pop",
+       "dongu": "pulse"
+      },
+      {
+       "n": "yazi",
+       "metin": "YATIRIM DÜNYASI NEDİR?",
+       "x": 540,
+       "y": 780,
+       "boyut": 52,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 0.8,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "ARAMIZA KATIL!",
+       "x": 540,
+       "y": 890,
+       "boyut": 56,
+       "renk": [
+        255,
+        255,
+        255
+       ],
+       "bas": 5.6,
+       "giris": "fade"
+      }
+     ]
+    },
+    "zemin_ara": [
+     "stock market",
+     "stock chart",
+     "trading"
+    ]
+   }
+  ]
  }
 ]

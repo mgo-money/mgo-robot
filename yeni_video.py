@@ -688,7 +688,7 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
                 except Exception as ex:
                     R.mesaj(f"   UYARI: pano zemini yapilamadi: {str(ex)[:120]}")
             elif s["cizim"].get("zemin", metin.get("zemin", "para")) != "duz" and s["cizim"].get("sablon") != "hucum":
-                kp = serbest_video(R, s["cizim"].get("zemin_ara") or s.get("zemin_ara") or metin.get("zemin_ara") or ["money", "cash", "banknotes", "coins"], bu_videoda)   # konuya gore secilir
+                kp = serbest_video(R, s["cizim"].get("zemin_ara") or s.get("zemin_ara") or metin.get("zemin_ara") or ["money", "cash", "banknotes", "coins"], bu_videoda, genis=bool(s["cizim"].get("genis")))   # konuya gore secilir (genis: insan klibi serbest)
             if kp:
                 seffaf_sahneler.add(i)
             parca_yollari.append(kp)
