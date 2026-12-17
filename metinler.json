@@ -18460,8 +18460,8 @@
     },
     "zemin_ara": [
      "stock exchange",
-     "trading floor",
      "business district",
+     "bank",
      "stock chart"
     ]
    },
@@ -18595,16 +18595,19 @@
      ]
     },
     "zemin_ara": [
-     "stock market",
-     "stock chart",
-     "trading"
+     "trading",
+     "finance",
+     "investment",
+     "stock chart"
     ]
    }
   ],
   "yasak_klip": [
    349088,
-   40818
-  ]
+   40818,
+   226505
+  ],
+  "en_az_parlaklik": 85
  },
  {
   "id": "altin_ev",

@@ -32,6 +32,7 @@ UA = {"User-Agent": "MGOFinans/1.0 (https://github.com/mgo-money/mgo-robot)"}
 YASAK_KELIME = re.compile(r"person|people|woman|women|man\b|men\b|girl|boy|portrait|selfie|crowd|queue|customer|"
                           r"visitor|ceo|model\b|child|family|lady|guy|jobs|cook|wozniak|musk|huang|buffett", re.I)
 LISANSLAR = []
+MIN_PARLAK = [0]        # metinde "en_az_parlaklik": N -> bu videoda N altindaki (karanlik) zemin klipleri elenir
 BANLI_KLIP = set()      # metinde "yasak_klip": [id,...] ile bu videoda kullanilmayacak Pixabay klipleri
 
 
@@ -207,7 +208,7 @@ def serbest_video(R, aramalar, bu_videoda, genis=False):
                 if not R._indir(secim["url"], yol):
                     continue
                 pk = R.video_parlakligi(yol)
-                if pk is not None and pk < R.EN_AZ_PARLAKLIK:
+                if pk is not None and pk < max(R.EN_AZ_PARLAKLIK, MIN_PARLAK[0]):
                     R._KOTU_VIDEOLAR.add(h["id"])
                     continue
                 bu_videoda.add(h["id"])
@@ -606,6 +607,7 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
     os.makedirs(gecici, exist_ok=True)
     LISANSLAR.clear()
     BANLI_KLIP.clear()
+    MIN_PARLAK[0] = int(metin.get("en_az_parlaklik", 0))
     BANLI_KLIP.update(int(x) for x in metin.get("yasak_klip", []))
     sahneler = metin["sahneler"]
     toplam = R.ses_suresi(ses_yolu) + 0.9
