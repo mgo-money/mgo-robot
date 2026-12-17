@@ -3238,13 +3238,12 @@
        "bas": 5.2,
        "giris": "fade"
       }
-     ],
-     "genis": true
+     ]
     },
     "zemin_ara": [
-     "sad trader",
-     "stressed trader",
-     "worried businessman",
+     "forex",
+     "candlestick chart",
+     "bitcoin",
      "stock chart"
     ]
    },
@@ -3310,9 +3309,9 @@
      "genis": true
     },
     "zemin_ara": [
-     "businessman stock",
-     "businessman trader",
-     "investor",
+     "stock exchange",
+     "trading floor",
+     "business district",
      "stock chart"
     ]
    },
@@ -3451,6 +3450,10 @@
      "trading"
     ]
    }
+  ],
+  "yasak_klip": [
+   349088,
+   40818
   ]
  }
 ]
