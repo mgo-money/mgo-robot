@@ -1,7 +1,10 @@
 {
-  "tarih": "2026-12-18",
+  "tarih": "2026-12-19",
   "youtube": {
     "finans": "tamam"
   },
-  "kontrol": {}
+  "kontrol": {
+    "tarih": "2026-12-19",
+    "finans": "red (kullanici istegi: bugun uzun video yayinlanacak)"
+  }
 }
