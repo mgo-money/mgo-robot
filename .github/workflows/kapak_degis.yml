@@ -1,0 +1,38 @@
+name: Release kapak ve baslik degistir
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        default: "ulker"
+permissions:
+  contents: write
+jobs:
+  degis:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Degistir
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: |
+          set -e
+          ID=${{ inputs.id }}
+          mkdir r && cd r
+          gh release download uzun-$ID -p "uzun_${ID}_youtube.json"
+          cd ..
+          pip install requests -q
+          python - <<PY
+          import json
+          p=json.load(open("uzun_$ID.json",encoding="utf-8"))
+          b=json.load(open("r/uzun_${ID}_youtube.json",encoding="utf-8"))
+          for k in ("baslik","aciklama","etiketler"):
+              if k in p: b[k]=p[k]
+          json.dump(b,open("r/uzun_${ID}_youtube.json","w",encoding="utf-8"),ensure_ascii=False,indent=1)
+          print(b["baslik"])
+          PY
+          cp "$(python -c "import json;print(json.load(open('uzun_$ID.json'))['kapak'])")" r/uzun_${ID}_kapak.jpg
+          gh release upload uzun-$ID r/uzun_${ID}_kapak.jpg r/uzun_${ID}_youtube.json --clobber
+          python -c "import telegram;telegram.gonder('Yeni kapak ve baslik:', 'r/uzun_${ID}_kapak.jpg')"
