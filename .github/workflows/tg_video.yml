@@ -1,0 +1,25 @@
+name: Telegrama video gonder
+on:
+  workflow_dispatch:
+    inputs:
+      dosya:
+        description: "efekt-test dalindaki mp4"
+        default: "uzun_ulker.mp4"
+jobs:
+  gonder:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Dosyayi al ve gonder
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: |
+          set -e
+          git fetch origin efekt-test --depth=1
+          git show origin/efekt-test:${{ inputs.dosya }} > v.mp4
+          python - <<'PY'
+          import telegram
+          telegram.gonder_video("Ulker onizleme (720p, 9,7 dk)", "v.mp4", 1280, 720)
+          PY
