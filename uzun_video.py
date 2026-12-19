@@ -629,6 +629,19 @@ def etiket_katmani(metin_s):
     return k
 
 
+def ad_etiketi(metin_s):
+    """Kisi/yer adi etiketi (sol alt): koyu seritli, ince altin cizgili."""
+    f = E.anton(40)
+    tmp = Image.new("RGBA", (10, 10))
+    gen = int(ImageDraw.Draw(tmp).textlength(metin_s, font=f)) + 64
+    k = Image.new("RGBA", (gen, 76), (0, 0, 0, 0))
+    d = ImageDraw.Draw(k)
+    d.rectangle([0, 0, gen - 1, 75], fill=(9, 17, 38, 215))
+    d.rectangle([0, 0, 8, 75], fill=ALTIN + (255,))
+    d.text((34, 40), metin_s, font=f, fill=(244, 241, 232), anchor="lm")
+    return k
+
+
 def abone_katmani(y, tikla=1.8):
     k = Image.new("RGBA", (520, 150), (0, 0, 0, 0))
     d = ImageDraw.Draw(k)
@@ -731,6 +744,14 @@ def planla_gorseller(plan, cizelge, sahte, hv_kayit):
         sh = c["spec"]
         c["klip"] = None
         c["foto"] = None
+        if sh.get("klip_dosya"):
+            c["klip"] = os.path.join(KLASOR, sh["klip_dosya"])
+            if not os.path.exists(c["klip"]):
+                raise SystemExit(f"klip yok: {c['klip']}")
+            continue
+        if sh.get("yat"):
+            c["foto"] = None
+            continue
         if sh.get("hv") and not sahte:
             yol = klip_bul(sh["hv"], kullanilan)
             if yol:
@@ -879,6 +900,19 @@ def render(plan, kelimeler, cizelge, ses, toplam, sahne_baslari, cikis_mp4, bas_
         return [i for i, c in enumerate(cizelge) if c["bas"] - 0.001 <= t < c["bit"] + CROSS]
 
     def shot_kare(i, t):
+        fr = _shot_kare_ic(i, t)
+        et = cizelge[i]["spec"].get("ad_etiket")
+        if et:
+            tl = t - cizelge[i]["bas"]
+            a = E.sinir(tl / 0.5) * E.sinir((cizelge[i]["bit"] + CROSS - t) / 0.4)
+            if a > 0.02:
+                k = ad_etiketi(et)
+                k = E.alfa_uygula(k, a)
+                fr = fr.copy()
+                fr.paste(k, (64 + int((1 - a) * -40), 690), k)
+        return fr
+
+    def _shot_kare_ic(i, t):
         c = cizelge[i]
         p = E.sinir((t - c["bas"]) / max(0.5, c["bit"] + CROSS - c["bas"]))
         sh = c["spec"]
@@ -895,11 +929,16 @@ def render(plan, kelimeler, cizelge, ses, toplam, sahne_baslari, cikis_mp4, bas_
                 fr.alpha_composite(lay)
                 fr = fr.convert("RGB")
             return fr
-        if sh.get("pano") or sh.get("tam") or (plan.get("pano_arka") and cz and not c["klip"] and not c["foto"]):
+        if sh.get("pano") or sh.get("tam") or sh.get("yat") or (plan.get("pano_arka") and cz and not c["klip"] and not c["foto"]):
             import uzun_pano as _PN
             tl = max(0.0, t - c["bas"])
             if sh.get("tam"):
                 fr = _PN.tam_kare(sh["tam"], p, plan)
+            elif sh.get("yat"):
+                fr = _PN.yat_kare(sh["yat"], p, plan, sh.get("h", "zi"))
+                kr = float(sh.get("karart", 0.30 if cz else 0.0))
+                if kr > 0:
+                    fr = Image.blend(fr, Image.new("RGB", (W, H), (0, 0, 0)), kr)
             else:
                 fr = _PN.pano_kare(sh, tl, p, plan)
             if cz:

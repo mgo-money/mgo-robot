@@ -332,3 +332,49 @@ def tam_kare(ad, p, plan):
     else:
         fr.paste(on, ((W - on.width) // 2, 0))
     return fr
+
+
+_YAT = {}
+
+
+def yat_kare(ad, p, plan, hareket="zi"):
+    """Tam ekran fotograf. 16:9'a yakinsa ekrani doldurur; degilse oraniyla ortada durur, arkasi ayni gorselin bulanik hali.
+    Yavas yakinlasma (zi) ya da uzaklasma (zo)."""
+    p = float(p)
+    anah = (plan.get("foto_on", ""), ad)
+    if anah not in _YAT:
+        im = Image.open(_yol(plan, ad)).convert("RGB")
+        oran = im.width / im.height
+        if abs(oran - W / H) < 0.16:
+            o = max(W / im.width, H / im.height)
+            kapla = im.resize((int(math.ceil(im.width * o)) + 2, int(math.ceil(im.height * o)) + 2), Image.LANCZOS)
+            _YAT[anah] = ("kapla", kapla, None, None)
+        else:
+            o = max(W / im.width, H / im.height)
+            bg = im.resize((int(im.width * o) + 2, int(im.height * o) + 2), Image.BILINEAR)
+            bx, by = (bg.width - W) // 2, (bg.height - H) // 2
+            bg = bg.crop((bx, by, bx + W, by + H)).filter(ImageFilter.GaussianBlur(40))
+            bg = Image.blend(bg, Image.new("RGB", (W, H), (0, 0, 0)), 0.5)
+            s = min(W * 0.90 / im.width, H * 0.86 / im.height)
+            on = im.resize((max(2, int(im.width * s)), max(2, int(im.height * s))), Image.LANCZOS)
+            if s > 1.15:
+                on = on.filter(ImageFilter.UnsharpMask(radius=2, percent=60, threshold=2))
+            gol = Image.new("L", (on.width + 120, on.height + 120), 0)
+            gol.paste(255, (60, 60, 60 + on.width, 60 + on.height))
+            gol = gol.filter(ImageFilter.GaussianBlur(26)).point(lambda v: int(v * 0.65))
+            _YAT[anah] = ("kutu", bg, on, gol)
+    tur, a, b, c = _YAT[anah]
+    e = ease(p)
+    z = (1.0 + 0.07 * e) if hareket == "zi" else (1.07 - 0.07 * e)
+    if tur == "kapla":
+        ww, hh = W / z, H / z
+        x0, y0 = (a.width - ww) / 2, (a.height - hh) / 2
+        return a.resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + ww, y0 + hh))
+    fr = a.copy()
+    zz = 1.0 + (z - 1.0) * 0.6
+    w2, h2 = int(b.width * zz), int(b.height * zz)
+    on2 = b.resize((w2, h2), Image.BILINEAR)
+    gx, gy = (W - w2) // 2, (H - h2) // 2 - 10
+    fr.paste((0, 0, 0), (gx - 60, gy - 60 + 14), c.resize((w2 + 120, h2 + 120)))
+    fr.paste(on2, (gx, gy))
+    return fr
