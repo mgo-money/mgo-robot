@@ -61,6 +61,8 @@ jobs:
           ID="${{ github.event.inputs.id || 'zengin' }}"
           [ -f tetik_id.txt ] && ID="$(cat tetik_id.txt)"
           YAYIN="${{ github.event.inputs.yayin || '2026-11-15T18:30:00+03:00' }}"
+          # tetik yolu: planli yayin YOK, tam saatinde dogrudan herkese acik yukle
+          [ -f tetik_id.txt ] && YAYIN=""
           mkdir -p uzun_indir
           gh release download uzun-$ID -D uzun_indir
           python youtube_yukle.py uzun uzun_indir/uzun_$ID.mp4 uzun_indir/uzun_${ID}_youtube.json uzun_indir/uzun_${ID}_kapak.jpg "$YAYIN"
