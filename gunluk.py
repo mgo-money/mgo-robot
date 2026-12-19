@@ -394,6 +394,11 @@ def yayinla(kanallar=KANALLAR):
             mesaj(f"{kanal}: gece calismasi, yukleme yapilmiyor (yayin saati disinda)")
             durum["youtube"][kanal] = "tamam"
             continue
+        if str(onay.get(kanal, "")).startswith("atla"):
+            # "atla" = bugun bu kanal icin hicbir Short yapilmaz/yuklenmez (Mustafa, 19 Aralik; "red" ise yeni video uretir)
+            mesaj(f"{kanal}: bugun atlandi (Mustafa istegi), video hazirlanmiyor/yuklenmiyor")
+            durum["youtube"][kanal] = "tamam"
+            continue
         if h.get("tarih") != tarih.isoformat() or not h.get("video") or str(onay.get(kanal, "")).startswith("red"):
             # Her gun video sart: hazir degilse simdi yap
             mesaj(f"{kanal}: bugun icin onayli video yok, simdi hazirlaniyor")
