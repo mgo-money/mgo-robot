@@ -222,8 +222,8 @@
         "son_ek": "+",
         "on": "",
         "x": 470,
-        "y": 380,
-        "boyut": 210,
+        "y": 330,
+        "boyut": 200,
         "sayma": 1.6,
         "bas": 0.3,
         "giris": "fade",
@@ -238,8 +238,8 @@
         "n": "yazi",
         "metin": "ÜLKEYE İHRAÇ",
         "x": 470,
-        "y": 590,
-        "boyut": 70,
+        "y": 500,
+        "boyut": 60,
         "bas": 1.2,
         "giris": "fade",
         "renk": [
@@ -686,12 +686,12 @@
     },
     {
      "an": "Artık bu sadece",
-     "yat": "fabrika_hava",
+     "yat": "fabrika_yeni",
      "h": "zo"
     },
     {
      "an": "Bir Türkiye markası",
-     "yat": "logo"
+     "yat": "fabrika_hava"
     }
    ]
   },
@@ -808,7 +808,7 @@
     },
     {
      "an": "Sabri Ülker bu cevaba",
-     "yat": "sabri_yasli",
+     "yat": "sabri",
      "h": "zo"
     },
     {
@@ -1008,8 +1008,7 @@
    ],
    "plan": [
     {
-     "yat": "sabri",
-     "h": "zo"
+     "yat": "fabrika_yeni"
     },
     {
      "an": "Yağ fabrikasını kurduğunda",
@@ -1044,7 +1043,8 @@
     },
     {
      "an": "Ama on yıl sonra",
-     "yat": "fabrika_hava"
+     "yat": "fabrika_yeni",
+     "h": "zo"
     },
     {
      "an": "Büyük düşünen",
@@ -1156,7 +1156,7 @@
     },
     {
      "an": "Geride onlarca fabrika",
-     "yat": "fabrika_hava",
+     "yat": "fabrika_yeni",
      "h": "zo",
      "cizim": {
       "ogeler": [
@@ -1232,7 +1232,7 @@
     },
     {
      "an": "1984’te Ülker Grubu’na",
-     "yat": "murat_yildiz",
+     "yat": "murat_yakin",
      "ad_etiket": "MURAT ÜLKER"
     },
     {
@@ -1250,8 +1250,16 @@
     },
     {
      "an": "2008’de lüks",
-     "yat": "murat_godiva",
-     "ad_etiket": "2008 · GODIVA"
+     "pano": [
+      {
+       "g": "murat_godiva",
+       "an": "2008’de lüks"
+      },
+      {
+       "g": "godiva_etkinlik",
+       "an": "Godiva satın alınıyor"
+      }
+     ]
     },
     {
      "an": "2014’ün başında Amerikalı",
@@ -1272,7 +1280,7 @@
     },
     {
      "an": "Bu satın alma, bir",
-     "yat": "fabrika_hava",
+     "yat": "yildiz_bina",
      "cizim": {
       "ogeler": [
        {
@@ -1399,7 +1407,7 @@
     },
     {
      "an": "Kulüp sonradan Fenerbahçe",
-     "yat": "fb_ulker"
+     "yat": "basket_ulker"
     },
     {
      "an": "yıllar içinde dört kez",
@@ -1458,12 +1466,12 @@
         "n": "sayi",
         "bas_deger": 0,
         "bit": 9,
-        "son_ek": " MİLYON $",
+        "son_ek": "",
         "on": "",
-        "x": 640,
-        "y": 300,
-        "boyut": 150,
-        "sayma": 1.8,
+        "x": 520,
+        "y": 250,
+        "boyut": 170,
+        "sayma": 0.8,
         "bas": 0.3,
         "giris": "fade",
         "ondalik": 0,
@@ -1475,10 +1483,10 @@
        },
        {
         "n": "yazi",
-        "metin": "BİR SEZON",
-        "x": 640,
-        "y": 470,
-        "boyut": 62,
+        "metin": "MİLYON $ · BİR SEZON",
+        "x": 520,
+        "y": 400,
+        "boyut": 52,
         "bas": 0.8,
         "giris": "fade",
         "renk": [
@@ -1491,12 +1499,12 @@
         "n": "sayi",
         "bas_deger": 0,
         "bit": 90,
-        "son_ek": " MİLYON $",
+        "son_ek": "",
         "on": "",
-        "x": 1290,
-        "y": 300,
-        "boyut": 150,
-        "sayma": 1.8,
+        "x": 1400,
+        "y": 250,
+        "boyut": 170,
+        "sayma": 1.0,
         "bas": 2.4,
         "giris": "fade",
         "ondalik": 0,
@@ -1508,10 +1516,10 @@
        },
        {
         "n": "yazi",
-        "metin": "TOPLAM",
-        "x": 1290,
-        "y": 470,
-        "boyut": 62,
+        "metin": "MİLYON $ · TOPLAM",
+        "x": 1400,
+        "y": 400,
+        "boyut": 52,
         "bas": 3.0,
         "giris": "fade",
         "renk": [
@@ -1530,23 +1538,31 @@
     },
     {
      "an": "Basketbol takımlarının oynadığı",
-     "yat": "salon",
-     "ad_etiket": "ÜLKER SPOR VE ETKİNLİK SALONU"
+     "pano": [
+      {
+       "g": "salon",
+       "an": "Basketbol takımlarının oynadığı"
+      },
+      {
+       "g": "arena",
+       "an": "Murat Ülker yaptırıp"
+      }
+     ]
     },
     {
      "an": "Bir programda, Fenerbahçe’ye",
-     "yat": "murat_fb",
+     "yat": "murat_fener",
      "cizim": {
       "ogeler": [
        {
         "n": "sayi",
         "bas_deger": 0,
         "bit": 500,
-        "son_ek": " MİLYON $",
+        "son_ek": "",
         "on": "",
-        "x": 1400,
-        "y": 330,
-        "boyut": 150,
+        "x": 1440,
+        "y": 250,
+        "boyut": 170,
         "sayma": 1.6,
         "bas": 0.3,
         "giris": "fade",
@@ -1555,6 +1571,20 @@
          255,
          196,
          46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "MİLYON $",
+        "x": 1440,
+        "y": 400,
+        "boyut": 60,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
         ]
        }
       ],
@@ -1579,12 +1609,12 @@
         "n": "sayi",
         "bas_deger": 0,
         "bit": 10,
-        "son_ek": " MİLYON €",
+        "son_ek": "",
         "on": "",
-        "x": 640,
-        "y": 300,
-        "boyut": 150,
-        "sayma": 1.8,
+        "x": 520,
+        "y": 250,
+        "boyut": 170,
+        "sayma": 0.8,
         "bas": 0.3,
         "giris": "fade",
         "ondalik": 0,
@@ -1596,10 +1626,10 @@
        },
        {
         "n": "yazi",
-        "metin": "STADYUM İSMİ",
-        "x": 640,
-        "y": 470,
-        "boyut": 58,
+        "metin": "MİLYON € · STADYUM İSMİ",
+        "x": 520,
+        "y": 400,
+        "boyut": 48,
         "bas": 0.8,
         "giris": "fade",
         "renk": [
@@ -1612,12 +1642,12 @@
         "n": "sayi",
         "bas_deger": 0,
         "bit": 4,
-        "son_ek": " MİLYON €",
+        "son_ek": "",
         "on": "",
-        "x": 1290,
-        "y": 300,
-        "boyut": 150,
-        "sayma": 1.8,
+        "x": 1400,
+        "y": 250,
+        "boyut": 170,
+        "sayma": 0.6,
         "bas": 2.0,
         "giris": "fade",
         "ondalik": 0,
@@ -1629,10 +1659,10 @@
        },
        {
         "n": "yazi",
-        "metin": "AVRUPA FORMA GÖĞSÜ",
-        "x": 1290,
-        "y": 470,
-        "boyut": 58,
+        "metin": "MİLYON € · AVRUPA FORMASI",
+        "x": 1400,
+        "y": 400,
+        "boyut": 48,
         "bas": 2.6,
         "giris": "fade",
         "renk": [
@@ -1651,7 +1681,7 @@
     },
     {
      "an": "Murat Ülker devir teslimin",
-     "yat": "murat_fb",
+     "yat": "murat_fener",
      "h": "zo",
      "cizim": {
       "ogeler": [
@@ -1694,7 +1724,7 @@
      "an": "Yani bir bisküvi",
      "pano": [
       {
-       "g": "fb_ulker",
+       "g": "basket_ulker",
        "an": "Yani bir bisküvi"
       },
       {
@@ -1810,8 +1840,16 @@
     },
     {
      "an": "Hem gökyüzüne hem",
-     "yat": "murat_pladis",
-     "ad_etiket": "pladis"
+     "pano": [
+      {
+       "g": "murat_pladis",
+       "an": "Hem gökyüzüne hem"
+      },
+      {
+       "g": "pladis",
+       "an": "grubun en bilinen markasına"
+      }
+     ]
     },
     {
      "an": "Birleşme sırasında rakamlar",
@@ -1820,18 +1858,13 @@
      "cizim": {
       "ogeler": [
        {
-        "n": "sayi",
-        "bas_deger": 0,
-        "bit": 5.2,
-        "son_ek": " MİLYAR $",
-        "on": "",
-        "x": 480,
-        "y": 330,
-        "boyut": 150,
-        "sayma": 1.4,
-        "bas": 0.3,
-        "giris": "fade",
-        "ondalik": 1,
+        "n": "yazi",
+        "metin": "5,2",
+        "x": 400,
+        "y": 300,
+        "boyut": 190,
+        "bas": 0.4,
+        "giris": "pop",
         "renk": [
          255,
          196,
@@ -1840,11 +1873,11 @@
        },
        {
         "n": "yazi",
-        "metin": "YILLIK CİRO",
-        "x": 480,
-        "y": 500,
-        "boyut": 56,
-        "bas": 1.0,
+        "metin": "MİLYAR $ · YILLIK CİRO",
+        "x": 400,
+        "y": 450,
+        "boyut": 46,
+        "bas": 0.8,
         "giris": "fade",
         "renk": [
          244,
@@ -1856,12 +1889,12 @@
         "n": "sayi",
         "bas_deger": 0,
         "bit": 14,
-        "son_ek": " ÜLKE",
+        "son_ek": "",
         "on": "",
         "x": 960,
-        "y": 330,
-        "boyut": 150,
-        "sayma": 1.2,
+        "y": 300,
+        "boyut": 190,
+        "sayma": 1.0,
         "bas": 2.6,
         "giris": "fade",
         "ondalik": 0,
@@ -1873,10 +1906,10 @@
        },
        {
         "n": "yazi",
-        "metin": "ÜRETİM",
+        "metin": "ÜLKEDE ÜRETİM",
         "x": 960,
-        "y": 500,
-        "boyut": 56,
+        "y": 450,
+        "boyut": 46,
         "bas": 3.0,
         "giris": "fade",
         "renk": [
@@ -1891,10 +1924,10 @@
         "bit": 300,
         "son_ek": "+",
         "on": "",
-        "x": 1440,
-        "y": 330,
-        "boyut": 150,
-        "sayma": 1.4,
+        "x": 1520,
+        "y": 300,
+        "boyut": 190,
+        "sayma": 1.2,
         "bas": 4.6,
         "giris": "fade",
         "ondalik": 0,
@@ -1907,9 +1940,9 @@
        {
         "n": "yazi",
         "metin": "MARKA",
-        "x": 1440,
-        "y": 500,
-        "boyut": 56,
+        "x": 1520,
+        "y": 450,
+        "boyut": 46,
         "bas": 5.0,
         "giris": "fade",
         "renk": [
@@ -2024,7 +2057,7 @@
     },
     {
      "an": "Bu videoda taraf",
-     "yat": "logo",
+     "yat": "yildiz_logo",
      "cizim": {
       "ogeler": [
        {
@@ -2126,7 +2159,7 @@
     },
     {
      "an": "Murat Ülker durumu şöyle",
-     "yat": "murat_yildiz",
+     "yat": "murat_fener",
      "ad_etiket": "MURAT ÜLKER"
     },
     {
@@ -2136,11 +2169,11 @@
     },
     {
      "an": "Ülker’in açıklamasına göre",
-     "yat": "yildiz_bina"
+     "yat": "fabrika_yeni"
     },
     {
      "an": "2025 Mart",
-     "yat": "mutluluk_fab",
+     "yat": "yildiz_bina",
      "h": "zo",
      "cizim": {
       "ogeler": [
@@ -2182,7 +2215,7 @@
     },
     {
      "an": "Ülker’in adı paylaşılan",
-     "yat": "mutluluk_fab",
+     "yat": "fabrika_hava",
      "cizim": {
       "ogeler": [
        {
@@ -2223,7 +2256,7 @@
     },
     {
      "an": "Murat Ülker bu süreçte",
-     "yat": "murat_yildiz",
+     "yat": "murat_yakin",
      "ad_etiket": "MURAT ÜLKER",
      "cizim": {
       "ogeler": [
@@ -2287,7 +2320,7 @@
     },
     {
      "an": "Bu hikâye bize büyük",
-     "yat": "sabri",
+     "yat": "sabri_ogullar",
      "h": "zo"
     },
     {
