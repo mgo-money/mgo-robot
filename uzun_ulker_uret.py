@@ -433,11 +433,11 @@ plan = {
     "id": "ulker",
     "kanal": "finans",
     "foto_on": "ulker_",
-    "baslik": "Ülker Nasıl Kuruldu? Bir Handa Başlayan Bisküvi İmparatorluğu | Sabri Ülker",
-    "aciklama": ("Ülker nasıl kuruldu? 1944’te Eminönü’ndeki Nohutçu Han’da iki kardeşin küçük bir atölyesiyle başlayan Ülker’in hikâyesi: Sabri Ülker’in Kırım’dan İstanbul’a yolu, "
+    "baslik": "Ülker Fırtınası: Adını Bir Romandan Alan, İsmi Boykotlara Karışan Ama Yıkılmayan Türk Devi",
+    "aciklama": ("Ülker Fırtınası: Ülker nasıl kuruldu? 1944’te Eminönü’ndeki Nohutçu Han’da iki kardeşin küçük bir atölyesiyle başlayan Ülker’in hikâyesi: Sabri Ülker’in Kırım’dan İstanbul’a yolu, "
                  "ismin bir romandan gelmesi rivayeti, Mersin’e giden kurucu, Yıldız Holding, Godiva ve United Biscuits satın almaları, pladis, Fenerbahçe ile bağı ve boykot tartışmaları.\n\n"
                  "Bölümler:\n0:00 Açılış\n\n"
-                 "Bu video Ülker, Yıldız Holding ya da pladis ile bağlantılı değildir; bilgilendirme amaçlıdır. Bazı görseller arşiv, ürün ya da temsili görsellerdir. "
+                 "Bu video Ülker, Yıldız Holding ya da pladis ile bağlantılı değildir; bilgilendirme amaçlıdır. Bazı görseller arşiv, ürün ya da temsili görsellerdir; kapak görseli temsilidir. "
                  "Bazı ayrıntılar (ismin romandan gelmesi gibi) kaynaklarda rivayet olarak geçer. Video yatırım tavsiyesi içermez.\n\n"
                  "Kaynaklar: Yıldız Holding ve pladis kurumsal sayfaları, Forbes Türkiye, Capital, Hürriyet Daily News, dönemin basın haberleri."),
     "etiketler": ["ülker", "ülker hikayesi", "sabri ülker", "murat ülker", "ülker nasıl kuruldu", "yıldız holding", "pladis", "godiva", "marka hikayeleri",
