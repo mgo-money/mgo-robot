@@ -738,6 +738,8 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
     muzik_yolu = os.path.join(gecici, "muzik_v2.wav")
     if metin.get("muzik") == "trap":
         muzik = muzik_uret.trap_uret(muzik_yolu, int(toplam) + 3)
+    elif metin.get("muzik") == "hareketli":      # kodla uretilen, telifsiz, orta tempolu (116 bpm) ritimli muzik
+        muzik = muzik_uret.muzik_uret(muzik_yolu, int(toplam) + 3)
     else:
         # Once hazir (gercek, telifsiz) muzik kutuphanesi: muzik/<hava>/ klasoru; bos ise kodla uretilen muzige dus
         muzik = R.muzik_sec(metin.get("muzik") or R.VARSAYILAN_MUZIK.get(kanal_kodu, "merak"))
@@ -835,7 +837,7 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
         return img
 
     ses_f = ("[2:a]loudnorm=I=-16:TP=-2:LRA=7,aresample=44100,aformat=sample_rates=44100:channel_layouts=stereo,apad,asplit=2[ses][yan];"
-             f"[3:a]aformat=sample_rates=44100:channel_layouts=stereo,volume={R.MUZIK_SESI},afade=t=in:d=0.8,"
+             f"[3:a]aformat=sample_rates=44100:channel_layouts=stereo,volume={R.MUZIK_SESI * float(metin.get('muzik_carpan', 1.0))},afade=t=in:d=0.8,"
              f"afade=t=out:st={max(0, toplam - 1.6):.2f}:d=1.6[m0];"
              "[m0][yan]sidechaincompress=threshold=0.02:ratio=6:attack=10:release=450[muzik];"
              "[4:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=0.9[sfx];"

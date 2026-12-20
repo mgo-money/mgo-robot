@@ -21,7 +21,7 @@ def _tahta():
     d = np.sqrt(((xx - G / 2) / (G / 2)) ** 2 + ((yy - Y / 2) / (Y / 2)) ** 2)
     v = 1 - 0.28 * np.clip(d, 0, 1.4)
     taban = np.zeros((Y, G, 3), np.float32)
-    taban[...] = (52, 72, 112)
+    taban[...] = (20, 34, 78)
     n = Image.fromarray(np.clip(128 + rng.normal(0, 46, (Y // 3, G // 3)), 0, 255).astype(np.uint8)).resize((G, Y), Image.BILINEAR)
     n = np.asarray(n, np.float32)[..., None] - 128
     ince = rng.normal(0, 4, (Y, G, 1)).astype(np.float32)
@@ -116,7 +116,7 @@ def pano_klip(yol_listesi_bilgi, sure, cikis, ffmpeg="ffmpeg"):
     oranlar = [w / h for w, h in resimler]
     duzenler = {k: _duzen(k, oranlar[:k]) for k in range(1, n + 1)}
     # her gorselin tam boyutlu karti: en buyuk hucre (kendi tek basina duzeni) ile uretilir
-    pinler = [(210, 40, 45, 255), (232, 178, 56, 255), (210, 40, 45, 255)]
+    pinler = [(214, 36, 42, 255)] * 3
     kartlar = []
     for i, o in enumerate(ogeler):
         kw, kh = 990, 1010
