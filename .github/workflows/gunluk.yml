@@ -119,6 +119,19 @@ jobs:
           git config user.email "robot@users.noreply.github.com"
           git add kontrol/deneme
           git diff --cached --quiet || (git commit -m "deneme kontrol $TARIH" && git pull --rebase --autostash -X theirs && git push)
+      - name: Deneme videosunu dala yukle
+        if: always() && env.DENEME == '1' && env.MOD == 'hazirla' && hashFiles('cikti/finans/*.mp4') != ''
+        run: |
+          git config user.name "MGO Robot"
+          git config user.email "robot@users.noreply.github.com"
+          mkdir -p /tmp/dv && cp cikti/finans/*.mp4 /tmp/dv/
+          git checkout --orphan deneme-video
+          git rm -rf -q --cached . >/dev/null 2>&1 || true
+          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} + 
+          cp /tmp/dv/*.mp4 .
+          git add -f *.mp4
+          git commit -q -m "deneme video $TARIH"
+          git push -f origin deneme-video
       - name: Video sakla (money)
         if: always() && (env.MOD == 'hazirla' || env.MOD == 'yayinla') && hashFiles('cikti/money/*.mp4') != ''
         uses: actions/upload-artifact@v4

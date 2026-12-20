@@ -18997,7 +18997,7 @@
         "SKANDALA RAĞMEN",
         "BÜYÜYOR!"
       ],
-      "foto": "ozel/kofteci_sube_dis.jpg",
+      "foto": "ozel/kofteci_sube_cephe.jpg",
       "karisim": 0.0,
       "yazi_merkez": 1030,
       "karartma": 120
@@ -19135,8 +19135,8 @@
               "n": "yazi",
               "metin": "ARALIK 2026",
               "x": 540,
-              "y": 720,
-              "boyut": 52,
+              "y": 130,
+              "boyut": 60,
               "renk": [
                 255,
                 255,
