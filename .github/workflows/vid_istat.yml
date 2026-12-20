@@ -22,4 +22,4 @@ jobs:
           printf '%s' "$YT_CLIENT_SECRET" > client_secret.json
           printf '%s' "$YT_IZIN_FINANS" > youtube_izin_finans.json
           python yt_kasa.py coz || true
-      - run: python vid_istat.py Qkmp_khyY0A SH8sxsVjiAU -3v26SKoCH8 HbSuFLUSOco
+      - run: python vid_istat.py Qkmp_khyY0A SH8sxsVjiAU -3v26SKoCH8 HbSuFLUSOco pGCh6Z4y8P0 LueWyM4k3J4 z-ij0WjxOyo
