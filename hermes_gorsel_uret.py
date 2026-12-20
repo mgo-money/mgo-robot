@@ -11,13 +11,13 @@ def dikey(im, ad, yuk=None):
     z = im.resize((int(im.width * o) + 1, int(im.height * o) + 1), Image.LANCZOS)
     x0, y0 = (z.width - W) // 2, (z.height - H) // 2
     z = z.crop((x0, y0, x0 + W, y0 + H)).filter(ImageFilter.GaussianBlur(40))
-    z = ImageEnhance.Brightness(z).enhance(0.55)
+    z = ImageEnhance.Brightness(z).enhance(0.7)
     fw = W
     fh = int(im.height * fw / im.width)
-    if fh > 1500:
-        fh = 1500; fw = int(im.width * fh / im.height)
+    if fh > 1170:
+        fh = 1170; fw = int(im.width * fh / im.height)
     on = im.resize((fw, fh), Image.LANCZOS)
-    z.paste(on, ((W - fw) // 2, (H - fh) // 2 - 40))
+    z.paste(on, ((W - fw) // 2, 1385 - fh))
     z.save(os.path.join(O, ad), quality=95)
     print(ad, (fw, fh))
 

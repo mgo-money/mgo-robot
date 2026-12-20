@@ -19722,7 +19722,7 @@
        "giris": "fade"
       }
      ],
-     "karart": 70
+     "karart": 0
     }
    },
    {
@@ -19781,7 +19781,7 @@
        "giris": "fade"
       }
      ],
-     "karart": 125
+     "karart": 60
     }
    },
    {
@@ -19823,7 +19823,7 @@
        "metin": "TÜKENDİ"
       }
      ],
-     "karart": 135
+     "karart": 85
     }
    },
    {
@@ -19903,7 +19903,8 @@
        "bas": 7.2,
        "giris": "fade"
       }
-     ]
+     ],
+     "karart": 40
     }
    },
    {
@@ -19942,7 +19943,7 @@
        "giris": "fade"
       }
      ],
-     "karart": 150
+     "karart": 95
     }
    },
    {
@@ -19989,7 +19990,7 @@
        "giris": "fade"
       }
      ],
-     "karart": 135
+     "karart": 65
     }
    },
    {
@@ -20036,7 +20037,7 @@
        "giris": "fade"
       }
      ],
-     "karart": 135
+     "karart": 65
     }
    },
    {
@@ -20100,7 +20101,7 @@
        "giris": "pop"
       }
      ],
-     "karart": 150
+     "karart": 90
     }
    },
    {
@@ -20167,7 +20168,7 @@
        "giris": "fade"
       }
      ],
-     "karart": 150
+     "karart": 90
     }
    },
    {
@@ -20242,7 +20243,7 @@
        "giris": "fade"
       }
      ],
-     "karart": 150
+     "karart": 95
     }
    },
    {
@@ -20303,7 +20304,7 @@
        "giris": "fade"
       }
      ],
-     "karart": 135
+     "karart": 75
     }
    },
    {
@@ -20365,7 +20366,7 @@
        "son": 6.6
       }
      ],
-     "karart": 150
+     "karart": 140
     }
    }
   ]
