@@ -19198,9 +19198,11 @@
               "giris": "fade"
             }
           ],
-          "zemin": "pano",
-          "acik": true
-        }
+          "karart": 135
+        },
+        "ozel": [
+          "ozel/kofteci_dikey_ici_kalabalik.jpg"
+        ]
       },
       {
         "konusma": "2027 hedefi ise 25 ila 30 yeni şube açmak ve cirosunu ikiye katlamak.",
@@ -19271,9 +19273,11 @@
               "giris": "fade"
             }
           ],
-          "acik": true,
-          "zemin": "pano"
-        }
+          "karart": 135
+        },
+        "ozel": [
+          "ozel/kofteci_dikey_sube_dis.jpg"
+        ]
       },
       {
         "konusma": "Peki bu nasıl mümkün oldu? Akkaş'ın açıklaması fiyat:",
@@ -19340,9 +19344,11 @@
               "metin": "UYGUN FİYAT"
             }
           ],
-          "acik": true,
-          "zemin": "pano"
-        }
+          "karart": 150
+        },
+        "ozel": [
+          "ozel/kofteci_dikey_garson.jpg"
+        ]
       },
       {
         "konusma": "Ekonomide buna fiyat duyarlılığı denir. Enflasyon yükselince tüketici markaya değil, cüzdana bakar.",
@@ -19393,9 +19399,11 @@
               ]
             }
           ],
-          "acik": true,
-          "zemin": "pano"
-        }
+          "karart": 135
+        },
+        "ozel": [
+          "ozel/kofteci_dikey_izgara.jpg"
+        ]
       },
       {
         "konusma": "Güven sarsılsa bile ucuz seçenek daha cazip kalırsa, müşteri geri döner.",
@@ -19441,9 +19449,11 @@
               "giris": "pop"
             }
           ],
-          "acik": true,
-          "zemin": "pano"
-        }
+          "karart": 135
+        },
+        "ozel": [
+          "ozel/kofteci_dikey_tepsi.jpg"
+        ]
       },
       {
         "konusma": "İkinci etken ölçek. Zincirin Bursa'daki fabrikasında 700'ü aşkın kişi çalışıyor.",
@@ -19507,9 +19517,11 @@
               "metin": "DÜŞÜK FİYAT"
             }
           ],
-          "acik": true,
-          "zemin": "pano"
-        }
+          "karart": 135
+        },
+        "ozel": [
+          "ozel/kofteci_dikey_fabrika_ust.jpg"
+        ]
       },
       {
         "konusma": "Üçüncüsü yaygınlık. 320 şubeyle neredeyse her şehirde karşınıza çıkıyor.",
@@ -19565,9 +19577,11 @@
               "giris": "fade"
             }
           ],
-          "acik": true,
-          "zemin": "pano"
-        }
+          "karart": 135
+        },
+        "ozel": [
+          "ozel/kofteci_dikey_sube_cephe.jpg"
+        ]
       },
       {
         "konusma": "Bir şubenin günlük cirosunun tahminen 700-800 bin lira olduğu konuşuluyor. Bu resmî bir rakam değil.",
@@ -19616,9 +19630,11 @@
               "giris": "fade"
             }
           ],
-          "acik": true,
-          "zemin": "pano"
-        }
+          "karart": 135
+        },
+        "ozel": [
+          "ozel/kofteci_dikey_ici_kalabalik.jpg"
+        ]
       },
       {
         "konusma": "Peki sizce Köfteci Yusuf başarılı mı? Bu büyümeyi hak ediyor mu? Yorumlara yazın.",
@@ -19636,9 +19652,11 @@
         ],
         "cizim": {
           "ogeler": [],
-          "acik": true,
-          "zemin": "pano"
-        }
+          "karart": 150
+        },
+        "ozel": [
+          "ozel/kofteci_dikey_tepsi.jpg"
+        ]
       }
     ]
   }
