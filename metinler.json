@@ -20434,13 +20434,12 @@
      {
       "tip": "yazi",
       "satirlar": [
-       "ZARAR",
-       "EDİYOR!"
+       "ZARAR EDİYOR!"
       ],
       "an": "zarar",
       "ofs": 0.0,
-      "y": 1050,
-      "boyut": 150
+      "y": 1000,
+      "boyut": 120
      }
     ]
    },
@@ -20839,7 +20838,7 @@
        "metin": "CEO",
        "x": 540,
        "y": 110,
-       "boyut": 70,
+       "boyut": 80,
        "renk": [
         120,
         190,
@@ -20849,19 +20848,39 @@
        "giris": "fade"
       },
       {
-       "n": "konusma",
+       "n": "yazi",
+       "metin": "\"YAPTIĞIMIZ HER ŞEY İÇİN",
        "x": 540,
-       "y": 430,
-       "b": 1.5,
-       "bas": 0.8,
-       "giris": "pop"
+       "y": 330,
+       "boyut": 66,
+       "renk": [
+        255,
+        255,
+        255
+       ],
+       "bas": 0.9,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "BİR",
+       "x": 540,
+       "y": 450,
+       "boyut": 80,
+       "renk": [
+        255,
+        255,
+        255
+       ],
+       "bas": 2.2,
+       "giris": "fade"
       },
       {
        "n": "yazi",
        "metin": "PAZARLAMA",
        "x": 540,
-       "y": 760,
-       "boyut": 100,
+       "y": 600,
+       "boyut": 120,
        "renk": [
         227,
         179,
@@ -20872,14 +20891,14 @@
       },
       {
        "n": "yazi",
-       "metin": "YATIRIMI",
+       "metin": "YATIRIMI\"",
        "x": 540,
-       "y": 890,
-       "boyut": 100,
+       "y": 750,
+       "boyut": 120,
        "renk": [
-        255,
-        255,
-        255
+        227,
+        179,
+        65
        ],
        "bas": 4.2,
        "giris": "fade"
@@ -20984,66 +21003,81 @@
       ],
       "an": "başarılı",
       "ofs": -0.1,
-      "y": 780
+      "y": 900
      }
     ],
     "cizim": {
-     "sablon": "karsilastir",
      "zemin": "pano",
-     "sol": {
-      "n": "elmas",
-      "son": 4.6
-     },
-     "sag": {
-      "n": "sepet",
-      "son": 4.6
-     },
-     "orta": " ",
      "ogeler": [
       {
        "n": "yazi",
-       "metin": "BAŞARILI",
-       "x": 270,
-       "y": 640,
-       "boyut": 52,
-       "renk": [
-        227,
-        179,
-        65
-       ],
-       "bas": 0.8,
-       "giris": "fade",
-       "son": 4.6
-      },
-      {
-       "n": "yazi",
-       "metin": "DEĞİL",
-       "x": 810,
-       "y": 640,
-       "boyut": 52,
+       "metin": "SİZCE",
+       "x": 540,
+       "y": 130,
+       "boyut": 100,
        "renk": [
         255,
         255,
         255
        ],
-       "bas": 1.6,
-       "giris": "fade",
-       "son": 4.6
+       "bas": 0.2,
+       "giris": "fade"
       },
       {
        "n": "yazi",
-       "metin": "VS",
+       "metin": "MRBEAST",
        "x": 540,
-       "y": 430,
-       "boyut": 80,
+       "y": 290,
+       "boyut": 150,
        "renk": [
         227,
         179,
         65
        ],
        "bas": 0.5,
-       "giris": "fade",
-       "son": 4.6
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "BAŞARILI",
+       "x": 270,
+       "y": 830,
+       "boyut": 64,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 3.4,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "BAŞARISIZ",
+       "x": 810,
+       "y": 830,
+       "boyut": 64,
+       "renk": [
+        226,
+        72,
+        61
+       ],
+       "bas": 4.0,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "VS",
+       "x": 540,
+       "y": 830,
+       "boyut": 70,
+       "renk": [
+        255,
+        255,
+        255
+       ],
+       "bas": 3.0,
+       "giris": "fade"
       }
      ]
     }
