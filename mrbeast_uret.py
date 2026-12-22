@@ -12,6 +12,8 @@ KAY = {
  "mrbeast_bloomberg": "47d1018e-image.png"}
 for ad, dosya in KAY.items():
     im = Image.open(U + dosya).convert("RGB")
+    if ad == "mrbeast_tweet":
+        im = im.crop((0, 125, im.width, 525))
     if ad == "mrbeast_bloomberg":      # once kirp (tam cozunurluk)
         import cv2, numpy as np
         im = im.crop((0, 342, im.width, 1169))
@@ -22,8 +24,6 @@ for ad, dosya in KAY.items():
         o = 1600 / im.height; im = im.resize((int(im.width * o), 1600), Image.LANCZOS)
     if im.width < 700:
         im = im.resize((im.width * 2, im.height * 2), Image.LANCZOS)
-    if ad == "mrbeast_tweet":
-        im = im.crop((0, 125, im.width, 525))
     im.save(f"ozel/{ad}.jpg", quality=95)
 # kapak: bulanik arka plan + keskin foto altta, baslik ustte
 G, Y = 1080, 1920
@@ -71,19 +71,18 @@ S.append({"konusma": "MrBeast'in videoları süt, çikolata ise kâr.",
                                T("ÇİKOLATA = KÂR", 810, 640, 46, A, 2.2), T("ASIL GELİR", 810, 710, 50, A, 2.6),
                                T("VS", 540, 430, 80, A, 0.6)]}})
 S.append({"konusma": "Şirketin CEO'su da medyayı yaptığımız her şey için bir pazarlama yatırımı diye tanımlıyor.", "pano": [P("ceo")],
-          "fx": [{"tip": "yazi", "satirlar": ["PAZARLAMA YATIRIMI"], "an": "pazarlama", "ofs": 0.0, "y": 1100, "boyut": 100}]})
+          "fx": [{"tip": "yazi", "satirlar": ["PAZARLAMA YATIRIMI"], "an": "pazarlama", "ofs": 0.0, "y": 930, "boyut": 100}]})
 S.append({"konusma": "Mayıs 2026'da attığı bir tweette, 24 saat içinde tam 1 beğeni alırsa o kişiye 1 milyon dolar vaat etti. Sen eğlenmek için izlerken, aslında dev bir reklamın içindesin.",
           "pano": [P("tweet")]})
 S.append({"konusma": "Milyonlarca izleyici, bir çikolata markasının müşterisine dönüşüyor.",
           "cizim": {"zemin": "pano", "ogeler": [
               T("İZLEYİCİ", 540, 200, 110, B, 0.2), T("↓", 540, 380, 130, A, 1.0), T("MÜŞTERİ", 540, 600, 130, A, 1.6)]}})
 S.append({"konusma": "Kendisi ise ocak 2026'daki röportajlarda şu an eksi param var diyor. Çünkü servet nakit değil, şirketin değeri.", "pano": [P("complex")],
-          "fx": [{"tip": "yazi", "satirlar": ["SERVET ≠ NAKİT"], "an": "servet", "ofs": 0.0, "y": 1100, "boyut": 110}]})
+          "fx": [{"tip": "yazi", "satirlar": ["SERVET ≠ NAKİT"], "an": "servet", "ofs": 0.0, "y": 880, "boyut": 110}]})
 S.append({"konusma": "Peki sizce MrBeast başarılı mı? Yorumlarda buluşalım!",
-          "fx": [{"tip": "yorum", "satirlar": ["BAŞARILI MI?"], "an": "başarılı", "ofs": -0.1, "y": 900}],
+          "fx": [{"tip": "yorum", "satirlar": ["BAŞARILI MI?"], "an": "başarılı", "ofs": -0.1, "y": 1000}],
           "cizim": {"zemin": "pano", "ogeler": [
-              T("SİZCE", 540, 130, 100, B, 0.2), T("MRBEAST", 540, 290, 150, A, 0.5),
-              T("BAŞARILI", 270, 830, 64, A, 3.4), T("BAŞARISIZ", 810, 830, 64, K, 4.0), T("VS", 540, 830, 70, B, 3.0)]}})
+              T("SİZCE", 540, 120, 100, B, 0.2), T("MRBEAST", 540, 270, 150, A, 0.5)]}})
 d = json.load(open("metinler.json", encoding="utf-8"))
 d = [v for v in d if v.get("id") != "mrbeast"]
 d.append({"id": "mrbeast", "kanal": "finans", "format": "v2", "muzik": "hareketli", "muzik_carpan": 2.0, "yapildi": False, "uyari_kabul": True,
