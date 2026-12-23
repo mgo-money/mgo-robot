@@ -86,11 +86,12 @@ S.append({"etiket": "03 · ZAM MI, ENFLASYON MU", "bolum": "Zam mı, enflasyon m
     "Yani cebinize giren para büyüdü ama fiyatlar da aynı oranda büyüdü. Alım gücü yerinde sayıyor.",
     "Peki dolar bugün kaç lira? Hemen bakalım. Dolar 51 lira 49 kuruş. Asgari ücretin dolar karşılığı yaklaşık 709 dolar. Geçen yıl 655 dolardı."],
     "plan": [
+    YAT("tl2", karart=0.55, cizim=cz(o("buyutec", 960, 360, b=1.5, bas=0.3, giris="pop", dongu="bob"), yz("GERÇEKTEN ARTIŞ MI?", 960, 640, 84, GOLD, 0.7, "pop"))),
     ZOOM("tufe", [HD("yıllık enflasyon yüzde 30,08", [0.09, 0.17, 0.74, 0.225])], an="TÜİK'in açıkladığı", etiket="TÜİK · KASIM 2026"),
     YAT("tl1", an="Yani cebinize giren para", karart=0.55, cizim=cz(
-        o("terazi", 960, 430, b=1.5, bas=0.2, giris="pop", dongu="bob"),
-        o("etiket", 430, 300, metin="ZAM %30,08", b=0.85, bas=0.5, giris="pop", renk=GOLD),
-        o("etiket", 1470, 300, metin="ENFLASYON %30,08", b=0.8, bas=0.9, giris="pop", renk=MAVI),
+        o("terazi", 960, 470, b=1.35, bas=0.2, giris="pop", dongu="bob"),
+        o("etiket", 430, 230, metin="ZAM", b=1.0, bas=0.5, giris="pop", renk=GOLD), yz("%30,08", 430, 360, 100, GOLD, 0.8, "pop"),
+        o("etiket", 1490, 230, metin="ENFLASYON", b=1.0, bas=0.9, giris="pop", renk=MAVI), yz("%30,08", 1490, 360, 100, MAVI, 1.2, "pop"),
         yz("ALIM GÜCÜ YERİNDE SAYIYOR", 960, 700, 66, KREM, 1.5))),
     {"arama": {"sorgu": "dolar kaç tl", "sonuc": "dolar", "hedefler": [HD("51 lira 49 kuruş", [0.03, 0.12, 0.80, 0.27])]}, "an": "Peki dolar bugün kaç lira"},
     ZOOM("tablo10", [HD("yaklaşık 709 dolar", [0.08, 0.958, 0.96, 1.0]), HD("655 dolardı", [0.08, 0.905, 0.96, 0.953])], an="Asgari ücretin dolar karşılığı")]})
@@ -122,6 +123,7 @@ S.append({"etiket": "05 · MARKET", "bolum": "Market", "satirlar": [
     "Üstelik raflarda yeni bir dönem başlıyor. Haberlere göre elektronik fiyat etiketleri yaygınlaşıyor ve fiyatlar anında, tek bir tuşla değişebiliyor.",
     "Sonuç şu: Maaş yılda bir kez güncelleniyor, raf fiyatı ise her gün."],
     "plan": [
+    YAT("tl2", karart=0.55, cizim=cz(o("sepet", 960, 380, b=1.6, bas=0.3, giris="pop", dongu="bob"), yz("EN ÇOK MARKETTE HİSSEDİLİYOR", 960, 650, 66, GOLD, 0.7))),
     ZOOM("pahalandi", [HD("gıda fiyatları yüzde 31,5", [0.06, 0.64, 0.95, 0.78]), HD("Genel enflasyon yüzde 30,08", [0.06, 0.82, 0.95, 0.96])], an="TÜİK'e göre son bir yılda"),
     YAT("market", an="Üstelik raflarda yeni bir dönem", karart=0.3, cizim=cz(
         o("saat", 300, 440, b=1.2, bas=0.4, giris="pop", dongu="bob"),
@@ -157,6 +159,7 @@ S.append({"etiket": "07 · OCAK ZAMLARI", "bolum": "Ocak ayı zamları", "satirl
     "Elektrikte ise destekten yararlanma sınırı, yıllık 4 bin kilovatsaatten 3 bin kilovatsaate düşüyor. Daha fazla tüketen hane, fatura tarafında daha az destek görecek.",
 ],
     "plan": [
+    YAT("tl1", karart=0.55, cizim=cz(o("takvim", 960, 380, b=1.5, bas=0.3, giris="pop", dongu="bob"), yz("OCAK 2027: ZAMLAR GELİYOR", 960, 650, 70, GOLD, 0.7))),
     ZOOM("kopru", [], an="Köprü, otoyol ve hızlı tren", cizim=cz(
         o("araba", 300, 440, b=1.2, bas=0.4, giris="pop", dongu="bob"), yz("+%21", 1620, 440, 150, KIRMIZI, 0.8, "pop"))),
     ZOOM("degerleme_kart", [HD("yüzde 27,83", [0.05, 0.28, 0.76, 0.66])], an="Vergi, harç ve cezalarda"),
@@ -202,6 +205,7 @@ S.append({"etiket": "09 · TEHLİKE 2", "bolum": "Tehlike 2: İşveren ve işsiz
     "Son olarak ara zam meselesi var. Ekonomist Muhammet Bayram, 2027'nin temmuz ayında yeniden bir ara zam yapılma ihtimalini yüksek görüyor. Ama 2026'da yıl ortasında ara zam yapılmadı.",
     "Ara zam gelirse kayıp kısmen telafi edilir. Ama bunun garantisi yok."],
     "plan": [
+    YAT("tl3", karart=0.55, cizim=cz(o("dukkan", 960, 380, b=1.5, bas=0.3, giris="pop", dongu="bob"), yz("İŞVEREN TARAFI", 960, 650, 90, GOLD, 0.7, "pop"))),
     YAT("kepenk", an="Asgari ücret yükselince her işveren", karart=0.35, cizim=cz(
         o("dukkan", 480, 380, b=1.1, bas=0.4, giris="pop", dongu="bob"), yz("KÜÇÜK ESNAF", 480, 580, 56, GOLD, 0.8))),
     ZOOM("destek", [HD("prim borcu olmayan", [0.05, 0.62, 0.97, 0.96])], an="Devlet desteği artırdı"),

@@ -331,6 +331,38 @@
    ],
    "plan": [
     {
+     "yat": "tl2",
+     "h": "zi",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "buyutec",
+        "x": 960,
+        "y": 360,
+        "b": 1.5,
+        "bas": 0.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "GERÇEKTEN ARTIŞ MI?",
+        "x": 960,
+        "y": 640,
+        "boyut": 84,
+        "bas": 0.7,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "karart": 0.55
+    },
+    {
      "zoom": {
       "g": "tufe",
       "hedefler": [
@@ -358,8 +390,8 @@
        {
         "n": "terazi",
         "x": 960,
-        "y": 430,
-        "b": 1.5,
+        "y": 470,
+        "b": 1.35,
         "bas": 0.2,
         "giris": "pop",
         "dongu": "bob"
@@ -367,9 +399,9 @@
        {
         "n": "etiket",
         "x": 430,
-        "y": 300,
-        "metin": "ZAM %30,08",
-        "b": 0.85,
+        "y": 230,
+        "metin": "ZAM",
+        "b": 1.0,
         "bas": 0.5,
         "giris": "pop",
         "renk": [
@@ -379,12 +411,40 @@
         ]
        },
        {
+        "n": "yazi",
+        "metin": "%30,08",
+        "x": 430,
+        "y": 360,
+        "boyut": 100,
+        "bas": 0.8,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
         "n": "etiket",
-        "x": 1470,
-        "y": 300,
-        "metin": "ENFLASYON %30,08",
-        "b": 0.8,
+        "x": 1490,
+        "y": 230,
+        "metin": "ENFLASYON",
+        "b": 1.0,
         "bas": 0.9,
+        "giris": "pop",
+        "renk": [
+         96,
+         140,
+         230
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "%30,08",
+        "x": 1490,
+        "y": 360,
+        "boyut": 100,
+        "bas": 1.2,
         "giris": "pop",
         "renk": [
          96,
@@ -623,6 +683,38 @@
     "Sonuç şu: Maaş yılda bir kez güncelleniyor, raf fiyatı ise her gün."
    ],
    "plan": [
+    {
+     "yat": "tl2",
+     "h": "zi",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sepet",
+        "x": 960,
+        "y": 380,
+        "b": 1.6,
+        "bas": 0.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "EN ÇOK MARKETTE HİSSEDİLİYOR",
+        "x": 960,
+        "y": 650,
+        "boyut": 66,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "karart": 0.55
+    },
     {
      "zoom": {
       "g": "pahalandi",
@@ -895,6 +987,38 @@
     "Elektrikte ise destekten yararlanma sınırı, yıllık 4 bin kilovatsaatten 3 bin kilovatsaate düşüyor. Daha fazla tüketen hane, fatura tarafında daha az destek görecek."
    ],
    "plan": [
+    {
+     "yat": "tl1",
+     "h": "zi",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 960,
+        "y": 380,
+        "b": 1.5,
+        "bas": 0.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "OCAK 2027: ZAMLAR GELİYOR",
+        "x": 960,
+        "y": 650,
+        "boyut": 70,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "karart": 0.55
+    },
     {
      "zoom": {
       "g": "kopru",
@@ -1366,6 +1490,38 @@
     "Ara zam gelirse kayıp kısmen telafi edilir. Ama bunun garantisi yok."
    ],
    "plan": [
+    {
+     "yat": "tl3",
+     "h": "zi",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "dukkan",
+        "x": 960,
+        "y": 380,
+        "b": 1.5,
+        "bas": 0.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "İŞVEREN TARAFI",
+        "x": 960,
+        "y": 650,
+        "boyut": 90,
+        "bas": 0.7,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "karart": 0.55
+    },
     {
      "yat": "kepenk",
      "h": "zi",
