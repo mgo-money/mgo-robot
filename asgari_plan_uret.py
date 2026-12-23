@@ -64,9 +64,8 @@ S.append({"etiket": "01 · AÇILIŞ", "bolum": "Açılış", "satirlar": [
 
 # 2 ONCE NE ACIKLANDI -------------------------------------------------------------------------------------
 S.append({"etiket": "02 · NE AÇIKLANDI", "bolum": "Önce ne açıklandı?", "satirlar": [
-    "Önce açıklananları kısaca hatırlayalım.",
     "Çalışma Bakanı Işıkhan, yeni yılın asgari ücretini duyurdu. Net asgari ücret 36 bin 521 lira oldu. Brüt ücret yaklaşık 42 bin 966 lira. Artış oranı yüzde 30,08.",
-    "Bu rakam 1 Ocak 2027'de yürürlüğe giriyor. Şu an net 28 bin 75 lira alan bir çalışanın eline geçen para, aylık yaklaşık 8 bin 450 lira artıyor.",
+    "Bu rakam 1 Ocak 2027'de yürürlüğe giriyor. Eline geçen para, aylık yaklaşık 8 bin 450 lira artıyor.",
     "İşverenler için de bir düzenleme var. Asgari ücret desteği 1.270 liradan 2.270 liraya çıkarıldı. Bu tutar çalışana ödenmiyor, işverenin sigorta prim borcundan düşülüyor."],
     "plan": [
     {"klip_dosya": "ozel/asgari_isikhan.mp4", "ad_etiket": "ÇALIŞMA BAKANI VEDAT IŞIKHAN"},
@@ -84,14 +83,14 @@ S.append({"etiket": "02 · NE AÇIKLANDI", "bolum": "Önce ne açıklandı?", "s
 S.append({"etiket": "03 · ZAM MI, ENFLASYON MU", "bolum": "Zam mı, enflasyon mu?", "satirlar": [
     "Peki bu yüzde 30'luk artış gerçekten bir artış mı? Bunu anlamak için enflasyona bakmak lazım.",
     "TÜİK'in açıkladığı Kasım verisine göre yıllık enflasyon yüzde 30,08. Evet, aynı rakam. Asgari ücrete yapılan zam ile bir yıllık fiyat artışı birbirine eşit çıktı.",
-    "Yani cebinize giren para büyüdü ama fiyatlar da aynı oranda büyüdü. Alım gücü yerinde sayıyor. Üstelik yeni yılın ilk gününden sonra fiyatlar artmaya devam edecek.",
-    "Peki dolar bugün kaç lira? Hemen bakalım. Dolar 51 lira 49 kuruş. Asgari ücretin dolar karşılığı yaklaşık 709 dolar. Geçen yıl 655 dolardı. Aradaki fark yaklaşık yüzde 8."],
+    "Yani cebinize giren para büyüdü ama fiyatlar da aynı oranda büyüdü. Alım gücü yerinde sayıyor.",
+    "Peki dolar bugün kaç lira? Hemen bakalım. Dolar 51 lira 49 kuruş. Asgari ücretin dolar karşılığı yaklaşık 709 dolar. Geçen yıl 655 dolardı."],
     "plan": [
     ZOOM("tufe", [HD("yıllık enflasyon yüzde 30,08", [0.09, 0.17, 0.74, 0.225])], an="TÜİK'in açıkladığı", etiket="TÜİK · KASIM 2026"),
     YAT("tl1", an="Yani cebinize giren para", karart=0.55, cizim=cz(
         o("terazi", 960, 430, b=1.5, bas=0.2, giris="pop", dongu="bob"),
-        o("etiket", 400, 300, metin="ZAM %30,08", b=1.1, bas=0.5, giris="pop", renk=GOLD),
-        o("etiket", 1520, 300, metin="ENFLASYON %30,08", b=1.1, bas=0.9, giris="pop", renk=MAVI),
+        o("etiket", 430, 300, metin="ZAM %30,08", b=0.85, bas=0.5, giris="pop", renk=GOLD),
+        o("etiket", 1470, 300, metin="ENFLASYON %30,08", b=0.8, bas=0.9, giris="pop", renk=MAVI),
         yz("ALIM GÜCÜ YERİNDE SAYIYOR", 960, 700, 66, KREM, 1.5))),
     {"arama": {"sorgu": "dolar kaç tl", "sonuc": "dolar", "hedefler": [HD("51 lira 49 kuruş", [0.03, 0.12, 0.80, 0.27])]}, "an": "Peki dolar bugün kaç lira"},
     ZOOM("tablo10", [HD("yaklaşık 709 dolar", [0.08, 0.958, 0.96, 1.0]), HD("655 dolardı", [0.08, 0.905, 0.96, 0.953])], an="Asgari ücretin dolar karşılığı")]})
@@ -102,7 +101,7 @@ S.append({"etiket": "04 · AÇLIK SINIRI", "bolum": "Açlık sınırı ve yaşam
     "Türk-İş'in Kasım ayı araştırmasına göre dört kişilik bir ailenin sadece mutfak masrafı, yani açlık sınırı, 39 bin 508 lira. Yeni asgari ücret bunun yaklaşık 3 bin lira altında.",
     "Gıdayla birlikte kira, ulaşım ve fatura gibi bütün temel harcamaları sayarsanız, yoksulluk sınırı 128 bin 690 lira.",
     "Bekâr bir çalışanın tek başına aylık yaşama maliyeti bile 50 bin 999 lira. Net asgari ücretle arasında yaklaşık 14 bin 500 liralık fark var.",
-    "Bunu dolara çevirirsek, aradaki fark aylık yaklaşık 280 dolar. Yani asgari ücretle çalışan bir bekâr, ay sonunu getirmek için her ay bu boşluğu bir yerden kapatmak zorunda.",
+    "Bunu dolara çevirirsek, aradaki fark aylık yaklaşık 280 dolar.",
     "Mutfak enflasyonu da rahat bırakmıyor. Kasım ayında aylık yüzde 3,90, son on iki ayda ise yüzde 32,45 oldu."],
     "plan": [
     YAT("tl2", karart=0.55, cizim=cz(
@@ -119,7 +118,7 @@ S.append({"etiket": "04 · AÇLIK SINIRI", "bolum": "Açlık sınırı ve yaşam
 # 5 MARKET -------------------------------------------------------------------------------------------------
 S.append({"etiket": "05 · MARKET", "bolum": "Market", "satirlar": [
     "Bu rakamlar en çok markette hissediliyor.",
-    "TÜİK'e göre son bir yılda gıda fiyatları yüzde 31,5 arttı. Genel enflasyon yüzde 30,08. Yani sofraya giren her şey, ortalamanın da üzerinde zamlandı.",
+    "TÜİK'e göre son bir yılda gıda fiyatları yüzde 31,5 arttı. Genel enflasyon yüzde 30,08.",
     "Üstelik raflarda yeni bir dönem başlıyor. Haberlere göre elektronik fiyat etiketleri yaygınlaşıyor ve fiyatlar anında, tek bir tuşla değişebiliyor.",
     "Sonuç şu: Maaş yılda bir kez güncelleniyor, raf fiyatı ise her gün."],
     "plan": [
@@ -136,9 +135,9 @@ S.append({"etiket": "05 · MARKET", "bolum": "Market", "satirlar": [
 S.append({"etiket": "06 · KİRA", "bolum": "Kira", "satirlar": [
     "Gelelim kiraya.",
     "Aralık ayı için kira artış tavanı yüzde 31,13 olarak uygulanıyor. Yani 30 bin lira kira ödeyen biri, yeni dönemde yaklaşık 39 bin 300 lira ödemeye başlıyor.",
-    "Konut, su, elektrik ve gazı kapsayan grupta yıllık artış yüzde 39,82. Yani enflasyon sepetinde en hızlı artan kalemlerden biri.",
+    "Konut, su, elektrik ve gazı kapsayan grupta yıllık artış yüzde 39,82.",
     "İstanbul'a bakınca tablo daha da ağır. Paylaşılan verilere göre İstanbul'da 100 metrekarelik bir dairenin ortalama kirası yaklaşık 40 bin 453 lira. Bu, yeni net asgari ücretin üstünde bir rakam.",
-    "Türkiye genelinde bu ortalama 24 bin 179 lira. Yani asgari ücretle çalışan biri, ortalama bir evin kirası için maaşının üçte ikisine yakınını ayırmak zorunda."],
+    "Türkiye genelinde bu ortalama 24 bin 179 lira. Yani ortalama bir evin kirası, asgari ücretin üçte ikisine yakın."],
     "plan": [
     YAT("kiralik", an="Gelelim kiraya"),
     YAT("kira31", an="Aralık ayı için kira artış tavanı"),
@@ -146,7 +145,7 @@ S.append({"etiket": "06 · KİRA", "bolum": "Kira", "satirlar": [
     YAT("haberturk", an="İstanbul'a bakınca tablo", etiket="HABERTÜRK · KİRA VERİLERİ"),
     ZOOM("kira40453", [HD("40 bin 453 lira", [0.02, 0.12, 0.98, 0.58])], an="Paylaşılan verilere göre"),
     ZOOM("kira100", [HD("24 bin 179 lira", [0.0, 0.06, 1.0, 0.118])], an="Türkiye genelinde bu ortalama"),
-    YAT("salon", an="Yani asgari ücretle çalışan biri", karart=0.55, cizim=cz(
+    YAT("salon", an="Yani ortalama bir evin kirası", karart=0.55, cizim=cz(
         yz("KİRA ≈ MAAŞIN 2/3'Ü", 960, 330, 84, GOLD, 0.5, "pop"),
         o("ev", 960, 560, b=1.0, bas=1.0, giris="pop", dongu="bob")))]})
 
@@ -156,7 +155,7 @@ S.append({"etiket": "07 · OCAK ZAMLARI", "bolum": "Ocak ayı zamları", "satirl
     "Köprü, otoyol ve hızlı tren ücretlerinde 2027 için yaklaşık yüzde 21'lik zam bekleniyor. Haberlere göre Ankara İstanbul hızlı tren bileti 990 liradan yaklaşık 1.200 liraya çıkabilir.",
     "Vergi, harç ve cezalarda uygulanacak yeniden değerleme oranı yüzde 27,83 olarak belli oldu. Yani pek çok resmi ücret ve ceza yüzde 27,83 artacak.",
     "Elektrikte ise destekten yararlanma sınırı, yıllık 4 bin kilovatsaatten 3 bin kilovatsaate düşüyor. Daha fazla tüketen hane, fatura tarafında daha az destek görecek.",
-    "Bunların hepsi yeni yılın ilk faturalarında ve ilk harcamalarında karşımıza çıkacak."],
+],
     "plan": [
     YAT("kopru", an="Köprü, otoyol ve hızlı tren", karart=0.0, cizim=cz(
         o("araba", 300, 440, b=1.2, bas=0.4, giris="pop", dongu="bob"), yz("+%21", 1620, 440, 150, KIRMIZI, 0.8, "pop"))),
@@ -171,10 +170,10 @@ S.append({"etiket": "07 · OCAK ZAMLARI", "bolum": "Ocak ayı zamları", "satirl
 S.append({"etiket": "08 · TEHLİKE 1", "bolum": "Tehlike 1: Tahminler kayıyor", "satirlar": [
     "Şimdi asıl tehlikeli kısma geliyoruz.",
     "Merkez Bankası, 12 Kasım'da yayımladığı Enflasyon Raporu'nda 2026 yıl sonu enflasyon tahminini yüzde 29,5'e yükseltti. Oysa yıl için ara hedef yüzde 24'tü. Yani hedefle tahmin arasında yaklaşık 5 puanlık sapma var.",
-    "2027 için ara hedef yüzde 21, 2028 için yüzde 13,5. Bu hedefler tutarsa fiyat artışı belirgin biçimde yavaşlar. Ama bu yıl hedef kaçırıldıysa, gelecek yıl için de aynı risk sürüyor.",
+    "2027 için ara hedef yüzde 21, 2028 için yüzde 13,5. Ama bu yıl hedef kaçırıldıysa, gelecek yıl için de aynı risk sürüyor.",
     "Merkez Bankası'nın kendisi de risklere dikkat çekiyor: petrol fiyatları, savaşın emtia fiyatlarına etkisi ve küresel gıda fiyatları.",
-    "İkinci bir tehlike ise ücret fiyat sarmalı. Maaşlar artınca işverenin maliyeti artıyor, maliyet fiyatlara yansıyor, fiyatlar artınca yeni bir ücret talebi doğuyor.",
-    "Ekonomistler asgari ücret artışının enflasyona doğrudan etkisinin sınırlı olduğunu söylüyor. Asıl mesele, zam beklentisi. Beklenti yüksek kaldıkça fiyatlar da yüksek kalıyor."],
+    "İkinci bir tehlike ise ücret fiyat sarmalı. Maaşlar artınca maliyet artıyor, maliyet fiyatlara yansıyor, fiyat artınca yeni talep doğuyor.",
+    "Ekonomistler asgari ücret artışının enflasyona doğrudan etkisinin sınırlı olduğunu söylüyor. Asıl mesele, zam beklentisi."],
     "plan": [
     YAT("tl1", karart=0.55, cizim=cz(
         o("uyari", 960, 330, b=1.7, bas=0.2, giris="pop", dongu="bob"), yz("ASIL TEHLİKE", 960, 650, 120, GOLD, 0.6, "pop"))),
@@ -197,15 +196,15 @@ S.append({"etiket": "08 · TEHLİKE 1", "bolum": "Tehlike 1: Tahminler kayıyor"
 S.append({"etiket": "09 · TEHLİKE 2", "bolum": "Tehlike 2: İşveren ve işsizlik", "satirlar": [
     "İkinci büyük tehlike, işveren tarafında.",
     "Asgari ücret yükselince her işveren bu yükü aynı rahatlıkla taşıyamıyor. Özellikle küçük esnaf ve düşük kârla çalışan işletmeler için personel maliyeti ciddi bir yük.",
-    "Devlet bu yüzden desteği artırdı ama destek, ancak prim borcu olmayan ve belgelerini zamanında veren işverene uygulanıyor.",
+    "Devlet desteği artırdı ama destek, yalnızca prim borcu olmayan işverene uygulanıyor.",
     "Bu arada işgücü piyasasında zayıflama işaretleri var. TÜİK'e göre Temmuz Eylül döneminde işsizlik oranı yüzde 8,1'e çıktı. Hizmet üretim endeksi de Ekim ayında bir önceki aya göre yüzde 1,3 geriledi.",
-    "Talep zayıflarsa işletmeler işe alımı yavaşlatabilir ya da çalışanı kayıt dışına itebilir. O zaman asgari ücret yüzde 30 artmış olsa bile, o ücreti alabilecek iş sayısı azalabilir.",
+    "Talep zayıflarsa işletmeler işe alımı yavaşlatabilir ya da çalışanı kayıt dışına itebilir. O zaman yüzde 30 artan ücreti alabilecek iş sayısı azalabilir.",
     "Son olarak ara zam meselesi var. Ekonomist Muhammet Bayram, 2027'nin temmuz ayında yeniden bir ara zam yapılma ihtimalini yüksek görüyor. Ama 2026'da yıl ortasında ara zam yapılmadı.",
     "Ara zam gelirse kayıp kısmen telafi edilir. Ama bunun garantisi yok."],
     "plan": [
     YAT("kepenk", an="Asgari ücret yükselince her işveren", karart=0.35, cizim=cz(
         o("dukkan", 480, 380, b=1.1, bas=0.4, giris="pop", dongu="bob"), yz("KÜÇÜK ESNAF", 480, 580, 56, GOLD, 0.8))),
-    ZOOM("destek", [HD("prim borcu olmayan", [0.05, 0.62, 0.97, 0.96])], an="Devlet bu yüzden desteği"),
+    ZOOM("destek", [HD("prim borcu olmayan", [0.05, 0.62, 0.97, 0.96])], an="Devlet desteği artırdı"),
     ZOOM("issizlik", [HD("yüzde 8,1'e çıktı", [0.55, 0.28, 0.85, 0.50])], an="Bu arada işgücü piyasasında", etiket="TÜİK · TEMMUZ-EYLÜL 2026"),
     ZOOM("hizmet", [HD("yüzde 1,3 geriledi", [0.05, 0.805, 0.60, 0.845])], an="Hizmet üretim endeksi de"),
     YAT("tl2", an="Talep zayıflarsa işletmeler", karart=0.55, cizim=cz(
@@ -219,7 +218,7 @@ S.append({"etiket": "09 · TEHLİKE 2", "bolum": "Tehlike 2: İşveren ve işsiz
 # 10 SENARYOLAR --------------------------------------------------------------------------------------------
 S.append({"etiket": "10 · SENARYOLAR", "bolum": "Üç senaryo", "satirlar": [
     "Peki 2027'de bizi neler bekleyebilir? Üç ihtimale bakalım.",
-    "Birinci ihtimal: Merkez Bankası hedefine yaklaşır. Enflasyon yıl boyunca yavaşlar ve ücretin erime hızı da düşer. Ama bu senaryoda bile ilk aylarda kira, fatura ve ulaşım zamları cüzdanı sıkıştırmaya devam eder.",
+    "Birinci ihtimal: Merkez Bankası hedefine yaklaşır. Enflasyon yıl boyunca yavaşlar ve ücretin erime hızı da düşer.",
     "İkinci ihtimal: Enflasyon tahminlerin üzerinde kalır. O zaman yıl ortasına doğru asgari ücretin alım gücü hızla düşer ve ara zam talebi güçlenir.",
     "Üçüncü ihtimal: Ara zam gelir ama fiyatlar da yeni zamma göre ayarlanır. Bu durumda kazanç kısa sürede kaybolur.",
     "Hangisi olursa olsun ortak nokta şu: Net 36 bin 521 lira, bugünkü fiyatlarla bile açlık sınırının altında."],
@@ -246,8 +245,8 @@ S.append({"etiket": "10 · SENARYOLAR", "bolum": "Üç senaryo", "satirlar": [
 # 11 FINAL -------------------------------------------------------------------------------------------------
 S.append({"etiket": "11 · SON", "bolum": "Son", "satirlar": [
     "Toparlarsak: Asgari ücret yüzde 30,08 artarak net 36 bin 521 lira oldu.",
-    "Bu artış enflasyona eşit, açlık sınırının altında ve kira, market, fatura zamlarıyla yarışmak zorunda.",
-    "Asıl tehlike, rakamın kendisinden çok, fiyatların bu rakamı ne kadar hızlı eritebileceği.",
+    "Bu artış enflasyona eşit ve açlık sınırının altında.",
+    "Asıl tehlike, fiyatların bu rakamı ne kadar hızlı eritebileceği.",
     "Peki sizce bu yüzde 30'luk zam yeterli mi? Sizin şehrinizde kira ve market bütçesi nasıl? Yorumlarda buluşalım!",
     "MGO Finans'a abone olmayı unutmayın."],
     "plan": [
@@ -294,7 +293,7 @@ PLAN = {
  "etiketler": ["asgari ücret", "asgari ücret 2027", "asgari ücret zammı", "açlık sınırı", "enflasyon", "kira artışı", "ara zam", "dolar karşılığı asgari ücret", "2027 beklentileri", "yaşam maliyeti"],
  "muzik": "merak", "sahne_bosluk": 0.3, "cumle_bosluk": 0.16, "soru_bosluk": 0.08, "whoosh": 0.0,
  "etiket_goster": False, "ilerleme_cubugu": False, "ses_kilit": False, "outro_sn": 8, "abone": True, "abone_ifadesi": "MGO Finans'a abone",
- "min_plan": 2.0, "etiket_stil": "mavi",
+ "min_plan": 2.0, "etiket_stil": "mavi", "abone_ilk": False,
  "kapak": "kapak_aday/uzun_asgari_kapak.jpg",
  "yorum": "Sizce bu yüzde 30'luk zam yeterli mi? Sizin şehrinizde kira ve market bütçesi nasıl? Yorumlara yazın.",
  "sahneler": S}

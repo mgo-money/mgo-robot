@@ -934,12 +934,15 @@ def render(plan, kelimeler, cizelge, ses, toplam, sahne_baslari, cikis_mp4, bas_
         et = cizelge[i]["spec"].get("ad_etiket")
         if et:
             tl = t - cizelge[i]["bas"]
-            a = E.sinir(tl / 0.5) * E.sinir((cizelge[i]["bit"] + CROSS - t) / 0.4)
+            sp = cizelge[i]["spec"]
+            ust = bool(sp.get("zoom") or sp.get("arama"))
+            sure = 3.6 if ust else 1e9
+            a = E.sinir(tl / 0.5) * E.sinir((cizelge[i]["bit"] + CROSS - t) / 0.4) * E.sinir((sure - tl) / 0.4)
             if a > 0.02:
                 k = ad_etiketi(et)
                 k = E.alfa_uygula(k, a)
                 fr = fr.copy()
-                fr.paste(k, (64 + int((1 - a) * -40), 690), k)
+                fr.paste(k, (64 + int((1 - a) * -40), 22 if ust else 690), k)
         return fr
 
     def _shot_kare_ic(i, t):
@@ -1174,7 +1177,7 @@ def ana():
     for u in uyarilar:
         mesaj("UYARI: " + u)
     # abone animasyonlari: ilk ~1 dk sonrasi + sondaki cumle
-    ab = [60.0] if plan.get("abone", True) else []
+    ab = [60.0] if (plan.get("abone", True) and plan.get("abone_ilk", True)) else []
     son_ab = an_bul(kelimeler, plan.get("abone_ifadesi", "MGO Finans’a abone"), 0.0) if plan.get("abone", True) else None
     if son_ab:
         ab.append(son_ab)

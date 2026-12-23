@@ -14,6 +14,8 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 import efektler as E
 
 W, H = 1920, 1080
+VH = 800                  # gorunum yuksekligi; altinda altyazi seridi (yazilar gorselin ustune binmesin)
+BANT = (10, 16, 36)
 R = 2                     # tuval cozunurlugu katsayisi (netlik)
 KLASOR = os.path.dirname(os.path.abspath(__file__))
 _ONB = {}
@@ -37,42 +39,53 @@ def _tuval(plan, ad):
     if anah in _ONB:
         return _ONB[anah]
     im = Image.open(_yol(plan, ad)).convert("RGB")
-    o = max(W / im.width, H / im.height)
-    bg = im.resize((int(im.width * o) + 2, int(im.height * o) + 2), Image.BILINEAR)
-    bx, by = (bg.width - W) // 2, (bg.height - H) // 2
-    bg = bg.crop((bx, by, bx + W, by + H)).filter(ImageFilter.GaussianBlur(44))
-    bg = Image.blend(bg, Image.new("RGB", (W, H), (6, 10, 24)), 0.62)
-    s = min(W * 0.86 / im.width, H * 0.80 / im.height)
+    o = max(W / im.width, VH / im.height)
+    bg0 = im.resize((int(im.width * o) + 2, int(im.height * o) + 2), Image.BILINEAR)
+    bx, by = (bg0.width - W) // 2, (bg0.height - VH) // 2
+    bg = bg0.crop((bx, by, bx + W, by + VH)).filter(ImageFilter.GaussianBlur(44))
+    bg = Image.blend(bg, Image.new("RGB", (W, VH), BANT), 0.66)
+    s = min(W * 0.86 / im.width, 640 / im.height)
     sw, sh_ = max(2, int(im.width * s)), max(2, int(im.height * s))
-    gx, gy = (W - sw) // 2, int(H * 0.42 - sh_ / 2)
-    gy = max(24, gy)
-    tuval = bg.resize((W * R, H * R), Image.BILINEAR)
+    gx, gy = (W - sw) // 2, 128 + (640 - sh_) // 2
+    tuval = bg.resize((W * R, VH * R), Image.BILINEAR)
     on = im.resize((sw * R, sh_ * R), Image.LANCZOS)
     gol = Image.new("L", (on.width + 160, on.height + 160), 0)
     gol.paste(255, (80, 80, 80 + on.width, 80 + on.height))
     gol = gol.filter(ImageFilter.GaussianBlur(34)).point(lambda v: int(v * 0.7))
     tuval.paste((0, 0, 0), (gx * R - 80, gy * R - 80 + 24), gol)
     tuval.paste(on, (gx * R, gy * R))
-    _ONB[anah] = (tuval, (gx, gy, sw, sh_), im.size)
+    _ONB[anah] = (tuval, (gx, gy, sw, sh_), im.size, bg)
     return _ONB[anah]
+
+
+def _cerceve(vp):
+    """VH yuksekligindeki gorunumu 1920x1080 kareye koy; altta koyu altyazi seridi."""
+    fr = Image.new("RGB", (W, H), BANT)
+    fr.paste(vp, (0, 0))
+    g = Image.new("L", (1, 44))
+    for i in range(44):
+        g.putpixel((0, i), int(255 * (i / 43)))
+    g = g.resize((W, 44))
+    fr.paste(Image.new("RGB", (W, 44), BANT), (0, VH - 44), g)
+    return fr
 
 
 def _kamera_durumlari(hedefler, rect, t0):
     """[(t_baslangic, z, cx, cy)] : kamera hedef anlarinda hedef kutuya gider. (ekran=1x koordinat)"""
     gx, gy, sw, sh_ = rect
-    dur = [(0.0, 1.0, W / 2, H / 2, None)]
+    dur = [(0.0, 1.0, W / 2, VH / 2, None)]
     for h in hedefler:
         k = h["kutu"]
         bx0, by0, bx1, by1 = gx + k[0] * sw, gy + k[1] * sh_, gx + k[2] * sw, gy + k[3] * sh_
         bw, bh = max(8, bx1 - bx0), max(8, by1 - by0)
-        z = h.get("z") or min(W * 0.78 / bw, H * 0.40 / bh, 3.6)
+        z = h.get("z") or min(W * 0.78 / bw, VH * 0.42 / bh, 3.6)
         z = max(1.12, z)
         cx, cy = (bx0 + bx1) / 2, (by0 + by1) / 2
         # hedef kutu ekranda (W/2, 0.40H) civarinda dursun
-        ccy = cy + (H * 0.5 - H * 0.40) / z
+        ccy = cy + (VH * 0.5 - VH * 0.44) / z
         ccx = cx
         ccx = min(max(ccx, W / (2 * z)), W - W / (2 * z))
-        ccy = min(max(ccy, H / (2 * z)), H - H / (2 * z))
+        ccy = min(max(ccy, VH / (2 * z)), VH - VH / (2 * z))
         dur.append((max(t0, h["t"]), z, ccx, ccy, (bx0, by0, bx1, by1)))
     return dur
 
@@ -81,7 +94,7 @@ GECIS = 0.95
 
 
 def _kamera(dur, tl):
-    z, cx, cy = 1.0, W / 2, H / 2
+    z, cx, cy = 1.0, W / 2, VH / 2
     # yavas giris yakinlasmasi
     for i in range(1, len(dur)):
         t, z1, x1, y1, _ = dur[i]
@@ -113,7 +126,7 @@ def _vurgu(fr, dur, tl, z, cx, cy, idx, p, hedefler):
         return fr
     bx0, by0, bx1, by1 = dur[idx][4]
     # kamera koordinatindan ekrana
-    ax0, ay0 = (cx - W / (2 * z)), (cy - H / (2 * z))
+    ax0, ay0 = (cx - W / (2 * z)), (cy - VH / (2 * z))
     def ek(x, y):
         return (x - ax0) * z, (y - ay0) * z
     pad = 10 * z
@@ -124,7 +137,7 @@ def _vurgu(fr, dur, tl, z, cx, cy, idx, p, hedefler):
     s = ease((tg - 0.55) / 0.55)          # kamera varinca isaretleyici soldan saga cizilir
     if s <= 0.01:
         return fr
-    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ov = Image.new("RGBA", (W, VH), (0, 0, 0, 0))
     d = ImageDraw.Draw(ov)
     xs = x0 + (x1 - x0) * s
     if tur == "cizgi":
@@ -151,8 +164,8 @@ def _arama_ui(sh, plan, tl, tuval_bilgi):
     te = y0 + len(sorgu) * hiz + 0.45          # enter
     tc = te + 1.75                             # fare tiklamasi
     tz = tc + 0.9                              # genisleme bitisi
-    tuval, (gx, gy, sw, sh_), (iw, ih) = tuval_bilgi
-    fr = Image.new("RGB", (W, H), (12, 20, 44))
+    tuval, (gx, gy, sw, sh_), (iw, ih), bgv = tuval_bilgi
+    fr = Image.new("RGB", (W, H), BANT)
     # hafif yatay ucgen arka isik
     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     od = ImageDraw.Draw(ov)
@@ -180,14 +193,16 @@ def _arama_ui(sh, plan, tl, tuval_bilgi):
     kx, ky, ksw = None, None, None
     if tl > te + 0.35:
         pa = ease((tl - te - 0.35) / 0.45)
-        kh = 560
+        kh = 440
         kw = int(kh * iw / ih)
         kw = min(kw, 1500)
         kh = int(kw * ih / iw)
-        cx0, cy0 = (W - kw) // 2, 290 + int((1 - pa) * 60)
-        kart = tuval.resize((W, H), Image.BILINEAR).crop((gx, gy, gx + sw, gy + sh_)).resize((kw, kh), Image.LANCZOS)
+        cx0, cy0 = (W - kw) // 2, 250 + int((1 - pa) * 60)
+        kart = tuval.resize((W, VH), Image.BILINEAR).crop((gx, gy, gx + sw, gy + sh_)).resize((kw, kh), Image.LANCZOS)
         # genisleme (tiklamadan sonra)
         ge = ease((tl - tc - 0.12) / 0.75)
+        if ge > 0:
+            fr.paste(Image.blend(fr.crop((0, 0, W, VH)), bgv, ge), (0, 0))
         if ge > 0:
             nx0, ny0, nw, nh = gx, gy, sw, sh_
             cx0, cy0 = int(lerp(cx0, nx0, ge)), int(lerp(cy0, ny0, ge))
@@ -215,7 +230,7 @@ def _arama_ui(sh, plan, tl, tuval_bilgi):
         ti = te + 0.7
         if tl >= ti and tl < tz + 0.4:
             hedef = (cx0 + kw // 2 if ge < 0.01 else gx + sw // 2, (cy0 + kh // 3))
-            bas = (W - 360, 760)
+            bas = (W - 360, 640)
             e = ease((tl - ti) / (tc - ti))
             ix, iy = lerp(bas[0], hedef[0], e), lerp(bas[1], hedef[1], e)
             if tl > tc + 0.1:
@@ -249,7 +264,7 @@ def zoom_kare(sh, tl, plan):
     ar = sh.get("arama")
     ad = (ar or {}).get("sonuc") or zs.get("g")
     tuval_bilgi = _tuval(plan, ad)
-    tuval, rect, boy = tuval_bilgi
+    tuval, rect, boy, _bg = tuval_bilgi
     hedefler = list((ar or zs).get("hedefler", []))
     t_intro = 0.0
     if ar:
@@ -263,7 +278,8 @@ def zoom_kare(sh, tl, plan):
     # yavas "nefes" yakinlasmasi: ilk hedefe kadar tam gorsel hafifce yaklasir
     if idx == 0:
         z = 1.0 + 0.025 * ease((tl - t_intro) / 4.0)
-    cw, ch = W / z, H / z
+    cw, ch = W / z, VH / z
     x0, y0 = cx - cw / 2, cy - ch / 2
-    fr = tuval.resize((W, H), Image.BICUBIC, box=(x0 * R, y0 * R, (x0 + cw) * R, (y0 + ch) * R))
-    return _vurgu(fr, dur, tl, z, cx, cy, idx, p, hedefler)
+    fr = tuval.resize((W, VH), Image.BICUBIC, box=(x0 * R, y0 * R, (x0 + cw) * R, (y0 + ch) * R))
+    fr = _vurgu(fr, dur, tl, z, cx, cy, idx, p, hedefler)
+    return _cerceve(fr)
