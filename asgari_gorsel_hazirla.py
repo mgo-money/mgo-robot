@@ -42,6 +42,8 @@ for ad in L:
         bulaniklastir(im, 0.0, 0.84, 0.22, 1.0)     # emlak firmasi logosu
     elif ad == "haberturk":
         im = im[: int(h * 0.885)]
+    elif ad == "ekonomist":
+        im = im[: int(h * 0.615)]
     elif ad == "hizmet":
         im = im[: h - 48]
     elif ad == "tablo10":

@@ -782,8 +782,10 @@
      "an": "Gelelim kiraya"
     },
     {
-     "yat": "kira31",
-     "h": "zi",
+     "zoom": {
+      "g": "kira31",
+      "hedefler": []
+     },
      "an": "Aralık ayı için kira artış tavanı"
     },
     {
@@ -805,8 +807,10 @@
      "an": "Konut, su, elektrik"
     },
     {
-     "yat": "haberturk",
-     "h": "zi",
+     "zoom": {
+      "g": "haberturk",
+      "hedefler": []
+     },
      "an": "İstanbul'a bakınca tablo",
      "ad_etiket": "HABERTÜRK · KİRA VERİLERİ"
     },
@@ -892,8 +896,10 @@
    ],
    "plan": [
     {
-     "yat": "kopru",
-     "h": "zi",
+     "zoom": {
+      "g": "kopru",
+      "hedefler": []
+     },
      "an": "Köprü, otoyol ve hızlı tren",
      "cizim": {
       "ogeler": [
@@ -921,8 +927,7 @@
         ]
        }
       ]
-     },
-     "karart": 0.0
+     }
     },
     {
      "zoom": {
@@ -961,8 +966,10 @@
      "an": "Yani pek çok resmi"
     },
     {
-     "yat": "elektrik",
-     "h": "zi",
+     "zoom": {
+      "g": "elektrik",
+      "hedefler": []
+     },
      "an": "Elektrikte ise destekten",
      "cizim": {
       "ogeler": [
@@ -1008,8 +1015,7 @@
         ]
        }
       ]
-     },
-     "karart": 0.5
+     }
     }
    ]
   },
@@ -1058,8 +1064,10 @@
      "karart": 0.55
     },
     {
-     "yat": "karahan",
-     "h": "zi",
+     "zoom": {
+      "g": "karahan",
+      "hedefler": []
+     },
      "an": "Merkez Bankası, 12 Kasım'da",
      "cizim": {
       "ogeler": [
@@ -1121,7 +1129,6 @@
        }
       ]
      },
-     "karart": 0.0,
      "ad_etiket": "TCMB BAŞKANI FATİH KARAHAN"
     },
     {
@@ -1489,8 +1496,10 @@
      "karart": 0.55
     },
     {
-     "yat": "ekonomist",
-     "h": "zi",
+     "zoom": {
+      "g": "ekonomist",
+      "hedefler": []
+     },
      "an": "Son olarak ara zam meselesi",
      "ad_etiket": "EKONOMİST MUHAMMET BAYRAM"
     },
@@ -1862,8 +1871,10 @@
    ],
    "plan": [
     {
-     "yat": "kart",
-     "h": "zi"
+     "zoom": {
+      "g": "kart",
+      "hedefler": []
+     }
     },
     {
      "yat": "tl3",

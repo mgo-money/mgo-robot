@@ -140,9 +140,9 @@ S.append({"etiket": "06 · KİRA", "bolum": "Kira", "satirlar": [
     "Türkiye genelinde bu ortalama 24 bin 179 lira. Yani ortalama bir evin kirası, asgari ücretin üçte ikisine yakın."],
     "plan": [
     YAT("kiralik", an="Gelelim kiraya"),
-    YAT("kira31", an="Aralık ayı için kira artış tavanı"),
+    ZOOM("kira31", [], an="Aralık ayı için kira artış tavanı"),
     ZOOM("pahalandi", [HD("yüzde 39,82", [0.06, 0.28, 0.95, 0.44])], an="Konut, su, elektrik"),
-    YAT("haberturk", an="İstanbul'a bakınca tablo", etiket="HABERTÜRK · KİRA VERİLERİ"),
+    ZOOM("haberturk", [], an="İstanbul'a bakınca tablo", etiket="HABERTÜRK · KİRA VERİLERİ"),
     ZOOM("kira40453", [HD("40 bin 453 lira", [0.02, 0.12, 0.98, 0.58])], an="Paylaşılan verilere göre"),
     ZOOM("kira100", [HD("24 bin 179 lira", [0.0, 0.06, 1.0, 0.118])], an="Türkiye genelinde bu ortalama"),
     YAT("salon", an="Yani ortalama bir evin kirası", karart=0.55, cizim=cz(
@@ -157,11 +157,11 @@ S.append({"etiket": "07 · OCAK ZAMLARI", "bolum": "Ocak ayı zamları", "satirl
     "Elektrikte ise destekten yararlanma sınırı, yıllık 4 bin kilovatsaatten 3 bin kilovatsaate düşüyor. Daha fazla tüketen hane, fatura tarafında daha az destek görecek.",
 ],
     "plan": [
-    YAT("kopru", an="Köprü, otoyol ve hızlı tren", karart=0.0, cizim=cz(
+    ZOOM("kopru", [], an="Köprü, otoyol ve hızlı tren", cizim=cz(
         o("araba", 300, 440, b=1.2, bas=0.4, giris="pop", dongu="bob"), yz("+%21", 1620, 440, 150, KIRMIZI, 0.8, "pop"))),
     ZOOM("degerleme_kart", [HD("yüzde 27,83", [0.05, 0.28, 0.76, 0.66])], an="Vergi, harç ve cezalarda"),
     ZOOM("degerleme_grafik", [HD("yüzde 27,83 artacak", [0.04, 0.28, 0.54, 0.64])], an="Yani pek çok resmi"),
-    YAT("elektrik", an="Elektrikte ise destekten", karart=0.5, cizim=cz(
+    ZOOM("elektrik", [], an="Elektrikte ise destekten", cizim=cz(
         o("ampul", 520, 300, b=1.1, bas=0.3, giris="pop", dongu="bob"),
         {"n": "sayi", "bas_deger": 4000, "bit": 3000, "son_ek": " kWh", "x": 1250, "y": 300, "boyut": 130, "sayma": 1.6, "bas": 0.6, "giris": "fade", "ondalik": 0, "renk": GOLD},
         yz("DESTEK SINIRI DÜŞÜYOR", 960, 520, 54, KREM, 1.0)))]})
@@ -177,9 +177,9 @@ S.append({"etiket": "08 · TEHLİKE 1", "bolum": "Tehlike 1: Tahminler kayıyor"
     "plan": [
     YAT("tl1", karart=0.55, cizim=cz(
         o("uyari", 960, 330, b=1.7, bas=0.2, giris="pop", dongu="bob"), yz("ASIL TEHLİKE", 960, 650, 120, GOLD, 0.6, "pop"))),
-    YAT("karahan", an="Merkez Bankası, 12 Kasım'da", etiket="TCMB BAŞKANI FATİH KARAHAN", cizim=cz(
+    ZOOM("karahan", [], an="Merkez Bankası, 12 Kasım'da", etiket="TCMB BAŞKANI FATİH KARAHAN", cizim=cz(
         yz("ARA HEDEF", 250, 400, 52, KREM, 0.6), yz("%24", 250, 500, 110, MAVI, 0.9, "pop"),
-        yz("TAHMİN", 1670, 400, 52, KREM, 1.4), yz("%29,5", 1670, 500, 110, KIRMIZI, 1.7, "pop")), karart=0.0),
+        yz("TAHMİN", 1670, 400, 52, KREM, 1.4), yz("%29,5", 1670, 500, 110, KIRMIZI, 1.7, "pop"))),
     ZOOM("karahan_yazi", [HD("yüzde 29,5'e yükseltti", [0.0, 0.40, 0.98, 0.78])], an="Enflasyon Raporu'nda"),
     ZOOM("tcmb", [HD("yıl için ara hedef yüzde 24'tü", [0.06, 0.29, 0.48, 0.43]), HD("Yani hedefle tahmin arasında", [0.52, 0.28, 0.96, 0.43])], an="Oysa yıl için ara hedef"),
     ZOOM("tcmb", [HD("petrol fiyatları", [0.05, 0.45, 0.97, 0.69])], an="Merkez Bankası'nın kendisi de"),
@@ -210,7 +210,7 @@ S.append({"etiket": "09 · TEHLİKE 2", "bolum": "Tehlike 2: İşveren ve işsiz
     YAT("tl2", an="Talep zayıflarsa işletmeler", karart=0.55, cizim=cz(
         o("kisi", 560, 420, b=1.3, bas=0.3, giris="pop", duygu="uzgun"), o("carpi", 1360, 420, b=1.3, bas=1.0, giris="pop"),
         yz("İŞ SAYISI AZALABİLİR", 960, 700, 64, GOLD, 1.3))),
-    YAT("ekonomist", an="Son olarak ara zam meselesi", etiket="EKONOMİST MUHAMMET BAYRAM"),
+    ZOOM("ekonomist", [], an="Son olarak ara zam meselesi", etiket="EKONOMİST MUHAMMET BAYRAM"),
     YAT("tl1", an="Ara zam gelirse kayıp", karart=0.55, cizim=cz(
         o("takvim", 560, 420, b=1.3, bas=0.3, giris="pop", dongu="bob"), yz("TEMMUZ 2027", 560, 640, 56, GOLD, 0.6),
         o("soru", 1360, 420, b=1.4, bas=1.0, giris="pop", dongu="bob"), yz("GARANTİ YOK", 1360, 640, 56, KIRMIZI, 1.3)))]})
@@ -250,7 +250,7 @@ S.append({"etiket": "11 · SON", "bolum": "Son", "satirlar": [
     "Peki sizce bu yüzde 30'luk zam yeterli mi? Sizin şehrinizde kira ve market bütçesi nasıl? Yorumlarda buluşalım!",
     "MGO Finans'a abone olmayı unutmayın."],
     "plan": [
-    YAT("kart", karart=0.0),
+    ZOOM("kart", []),
     YAT("tl3", an="Bu artış enflasyona eşit", karart=0.6, cizim=cz(
         yz("%30,08 = %30,08", 960, 300, 100, GOLD, 0.4, "pop"), yz("AÇLIK SINIRININ ALTINDA", 960, 480, 70, KIRMIZI, 1.2))),
     YAT("tl1", an="Peki sizce bu yüzde 30'luk zam", karart=0.6, cizim=cz(
