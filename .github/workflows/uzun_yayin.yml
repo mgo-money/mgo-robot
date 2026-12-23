@@ -65,6 +65,7 @@ jobs:
           [ -f tetik_id.txt ] && YAYIN=""
           mkdir -p uzun_indir
           gh release download uzun-$ID -D uzun_indir
+          if [ -f uzun_ust_$ID.json ]; then cp uzun_ust_$ID.json uzun_indir/uzun_${ID}_youtube.json; fi
           python youtube_yukle.py uzun uzun_indir/uzun_$ID.mp4 uzun_indir/uzun_${ID}_youtube.json uzun_indir/uzun_${ID}_kapak.jpg "$YAYIN"
       - name: Kayit
         if: always() && hashFiles('atla.txt') == ''
