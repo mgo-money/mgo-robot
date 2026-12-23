@@ -909,6 +909,10 @@ def render(plan, kelimeler, cizelge, ses, toplam, sahne_baslari, cikis_mp4, bas_
     try:
         import robot as _R
         gercek = _R.muzik_sec(plan.get("muzik", "merak"))
+        if plan.get("muzik_dosya"):
+            _md = os.path.join(KLASOR, "muzik", plan["muzik_dosya"])
+            if os.path.exists(_md):
+                gercek = _md
     except Exception:
         gercek = None
     if gercek:

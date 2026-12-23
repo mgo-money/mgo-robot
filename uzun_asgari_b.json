@@ -1,0 +1,2126 @@
+{
+ "id": "asgari_b",
+ "kanal": "finans",
+ "foto_on": "asgari_",
+ "baslik": "Asgari Ücret Açıklandı: Zam mı, Tuzak mı? Market, Kira ve Faturada 2027'de Bizi Neler Bekliyor?",
+ "aciklama": "Asgari ücret açıklandı. Peki bu zam gerçekten bir çözüm mü, yoksa asıl tehlike şimdi mi başlıyor? Net asgari ücreti dolar karşılığı, açlık sınırı, market, kira ve Ocak ayı zamları üzerinden anlatıyorum. Merkez Bankası'nın enflasyon tahminleri, işveren ve işsizlik riski ile üç olası senaryo da videoda.\n\nBölümler:\n0:00 Açılış\n\nBu video yatırım tavsiyesi değildir. Rakamlar belirtilen tarih ve kaynaklara aittir; tahminler garanti değildir. Kapak ve bazı görseller yapay zekâ ile üretilmiş ya da temsilîdir.\n\nKaynaklar:\n- Çalışma ve Sosyal Güvenlik Bakanlığı, 2027 asgari ücret açıklaması (22 Aralık 2026)\n- TÜİK Tüketici Fiyat Endeksi, Kasım 2026\n- Türk-İş Açlık ve Yoksulluk Sınırı, Kasım 2026\n- TCMB Enflasyon Raporu 2026-IV (12 Kasım 2026)\n- TÜİK İşgücü İstatistikleri, Temmuz-Eylül 2026; Hizmet Üretim Endeksi, Ekim 2026\n- Dolar/TL kuru, 23 Aralık 2026",
+ "etiketler": [
+  "asgari ücret",
+  "asgari ücret 2027",
+  "asgari ücret zammı",
+  "açlık sınırı",
+  "enflasyon",
+  "kira artışı",
+  "ara zam",
+  "dolar karşılığı asgari ücret",
+  "2027 beklentileri",
+  "yaşam maliyeti"
+ ],
+ "muzik": "gerilim",
+ "sahne_bosluk": 0.3,
+ "cumle_bosluk": 0.16,
+ "soru_bosluk": 0.08,
+ "whoosh": 0.0,
+ "etiket_goster": false,
+ "ilerleme_cubugu": false,
+ "ses_kilit": false,
+ "outro_sn": 8,
+ "abone": true,
+ "abone_ifadesi": "MGO Finans'a abone",
+ "min_plan": 2.0,
+ "etiket_stil": "mavi",
+ "abone_ilk": false,
+ "kapak": "kapak_aday/uzun_asgari_kapak.jpg",
+ "yorum": "Sizce bu yüzde 30'luk zam yeterli mi? Sizin şehrinizde kira ve market bütçesi nasıl? Yorumlara yazın.",
+ "sahneler": [
+  {
+   "etiket": "01 · AÇILIŞ",
+   "bolum": "Açılış",
+   "satirlar": [
+    "Asgari ücret açıklandı: net 36 bin 521 lira!",
+    "Peki bu parayla 2027'de geçinebilecek miyiz?",
+    "Dolar karşılığı yaklaşık 710 dolar. Geçen yıl asgari ücret yaklaşık 655 dolardı. Yani liradan bakınca yüzde 30 görünen zam, dolarda sadece yüzde 8.",
+    "Türk-İş'e göre dört kişilik bir ailenin sadece yemek masrafı, yani açlık sınırı, 39 bin 508 lira. Yeni asgari ücret bunun bile altında.",
+    "Peki bu zam gerçekten bir çözüm mü, yoksa asıl tehlike şimdi mi başlıyor? Market, kira ve faturaya nasıl yansıyacak? Hepsini anlatıyorum."
+   ],
+   "plan": [
+    {
+     "zoom": {
+      "g": "hesap",
+      "hedefler": [
+       {
+        "an": "net 36 bin 521 lira",
+        "kutu": [
+         0.05,
+         0.3,
+         0.98,
+         0.66
+        ],
+        "vurgu": "yok"
+       }
+      ]
+     }
+    },
+    {
+     "zoom": {
+      "g": "tablo10",
+      "hedefler": [
+       {
+        "an": "yaklaşık 710 dolar",
+        "kutu": [
+         0.08,
+         0.958,
+         0.96,
+         1.0
+        ],
+        "vurgu": "sari"
+       },
+       {
+        "an": "yaklaşık 655 dolardı",
+        "kutu": [
+         0.08,
+         0.905,
+         0.96,
+         0.953
+        ],
+        "vurgu": "sari"
+       }
+      ]
+     },
+     "an": "Dolar karşılığı yaklaşık 710 dolar"
+    },
+    {
+     "zoom": {
+      "g": "turkis",
+      "hedefler": [
+       {
+        "an": "39 bin 508 lira",
+        "kutu": [
+         0.04,
+         0.02,
+         0.92,
+         0.235
+        ],
+        "vurgu": "sari"
+       }
+      ]
+     },
+     "an": "Türk-İş'e göre"
+    },
+    {
+     "yat": "tl1",
+     "h": "zi",
+     "an": "Peki bu zam gerçekten",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "soru",
+        "x": 560,
+        "y": 400,
+        "b": 1.5,
+        "bas": 0.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ÇÖZÜM MÜ?",
+        "x": 560,
+        "y": 650,
+        "boyut": 90,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "uyari",
+        "x": 1360,
+        "y": 400,
+        "b": 1.5,
+        "bas": 1.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "TEHLİKE Mİ?",
+        "x": 1360,
+        "y": 650,
+        "boyut": 90,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         235,
+         64,
+         52
+        ]
+       }
+      ]
+     },
+     "karart": 0.5
+    }
+   ]
+  },
+  {
+   "etiket": "02 · NE AÇIKLANDI",
+   "bolum": "Önce ne açıklandı?",
+   "satirlar": [
+    "Çalışma Bakanı Işıkhan, yeni yılın asgari ücretini duyurdu. Net asgari ücret 36 bin 521 lira oldu. Brüt ücret yaklaşık 42 bin 966 lira. Artış oranı yüzde 30,08.",
+    "Bu rakam 1 Ocak 2027'de yürürlüğe giriyor. Eline geçen para, aylık yaklaşık 8 bin 450 lira artıyor.",
+    "İşverenler için de bir düzenleme var. Asgari ücret desteği 1.270 liradan 2.270 liraya çıkarıldı. Bu tutar çalışana ödenmiyor, işverenin sigorta prim borcundan düşülüyor."
+   ],
+   "plan": [
+    {
+     "klip_dosya": "ozel/asgari_isikhan.mp4",
+     "ad_etiket": "ÇALIŞMA BAKANI VEDAT IŞIKHAN"
+    },
+    {
+     "zoom": {
+      "g": "hesap",
+      "hedefler": [
+       {
+        "an": "Net asgari ücret 36 bin 521 lira oldu",
+        "kutu": [
+         0.05,
+         0.3,
+         0.98,
+         0.66
+        ],
+        "vurgu": "cizgi"
+       },
+       {
+        "an": "Brüt ücret",
+        "kutu": [
+         0.06,
+         0.76,
+         0.42,
+         0.95
+        ],
+        "vurgu": "sari"
+       },
+       {
+        "an": "Artış oranı yüzde 30,08",
+        "kutu": [
+         0.42,
+         0.76,
+         0.75,
+         0.95
+        ],
+        "vurgu": "sari"
+       }
+      ]
+     },
+     "an": "Net asgari ücret 36 bin 521 lira oldu"
+    },
+    {
+     "yat": "tl2",
+     "h": "zi",
+     "an": "Bu rakam 1 Ocak 2027'de",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 520,
+        "y": 400,
+        "b": 1.3,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "1 OCAK 2027",
+        "x": 520,
+        "y": 640,
+        "boyut": 64,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "para_yigini",
+        "x": 1400,
+        "y": 420,
+        "b": 1.2,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 8450,
+        "son_ek": " TL",
+        "x": 1400,
+        "y": 650,
+        "boyut": 84,
+        "sayma": 1.4,
+        "bas": 1.1,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "AYLIK ARTIŞ",
+        "x": 1400,
+        "y": 730,
+        "boyut": 44,
+        "bas": 1.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "karart": 0.5
+    },
+    {
+     "zoom": {
+      "g": "destek",
+      "hedefler": [
+       {
+        "an": "Asgari ücret desteği 1.270 liradan",
+        "kutu": [
+         0.05,
+         0.4,
+         0.97,
+         0.64
+        ],
+        "vurgu": "sari"
+       },
+       {
+        "an": "Bu tutar çalışana ödenmiyor",
+        "kutu": [
+         0.05,
+         0.12,
+         0.97,
+         0.34
+        ],
+        "vurgu": "sari"
+       }
+      ]
+     },
+     "an": "İşverenler için de"
+    }
+   ]
+  },
+  {
+   "etiket": "03 · ZAM MI, ENFLASYON MU",
+   "bolum": "Zam mı, enflasyon mu?",
+   "satirlar": [
+    "Peki bu yüzde 30'luk artış gerçekten bir artış mı? Bunu anlamak için enflasyona bakmak lazım.",
+    "TÜİK'in açıkladığı Kasım verisine göre yıllık enflasyon yüzde 30,08. Evet, aynı rakam. Asgari ücrete yapılan zam ile bir yıllık fiyat artışı birbirine eşit çıktı.",
+    "Yani cebinize giren para büyüdü ama fiyatlar da aynı oranda büyüdü. Alım gücü yerinde sayıyor.",
+    "Peki dolar bugün kaç lira? Hemen bakalım. Dolar 51 lira 49 kuruş. Asgari ücretin dolar karşılığı yaklaşık 709 dolar. Geçen yıl 655 dolardı."
+   ],
+   "plan": [
+    {
+     "yat": "tl2",
+     "h": "zi",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "buyutec",
+        "x": 960,
+        "y": 360,
+        "b": 1.5,
+        "bas": 0.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "GERÇEKTEN ARTIŞ MI?",
+        "x": 960,
+        "y": 640,
+        "boyut": 84,
+        "bas": 0.7,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "karart": 0.55
+    },
+    {
+     "zoom": {
+      "g": "tufe",
+      "hedefler": [
+       {
+        "an": "yıllık enflasyon yüzde 30,08",
+        "kutu": [
+         0.09,
+         0.17,
+         0.74,
+         0.225
+        ],
+        "vurgu": "sari"
+       }
+      ]
+     },
+     "an": "TÜİK'in açıkladığı",
+     "ad_etiket": "TÜİK · KASIM 2026"
+    },
+    {
+     "yat": "tl1",
+     "h": "zi",
+     "an": "Yani cebinize giren para",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "terazi",
+        "x": 960,
+        "y": 470,
+        "b": 1.35,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "x": 430,
+        "y": 230,
+        "metin": "ZAM",
+        "b": 1.0,
+        "bas": 0.5,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "%30,08",
+        "x": 430,
+        "y": 360,
+        "boyut": 100,
+        "bas": 0.8,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "etiket",
+        "x": 1490,
+        "y": 230,
+        "metin": "ENFLASYON",
+        "b": 1.0,
+        "bas": 0.9,
+        "giris": "pop",
+        "renk": [
+         96,
+         140,
+         230
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "%30,08",
+        "x": 1490,
+        "y": 360,
+        "boyut": 100,
+        "bas": 1.2,
+        "giris": "pop",
+        "renk": [
+         96,
+         140,
+         230
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "ALIM GÜCÜ YERİNDE SAYIYOR",
+        "x": 960,
+        "y": 700,
+        "boyut": 66,
+        "bas": 1.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "karart": 0.55
+    },
+    {
+     "arama": {
+      "sorgu": "dolar kaç tl",
+      "sonuc": "dolar",
+      "hedefler": [
+       {
+        "an": "51 lira 49 kuruş",
+        "kutu": [
+         0.03,
+         0.12,
+         0.8,
+         0.27
+        ],
+        "vurgu": "sari"
+       }
+      ]
+     },
+     "an": "Peki dolar bugün kaç lira"
+    },
+    {
+     "zoom": {
+      "g": "tablo10",
+      "hedefler": [
+       {
+        "an": "yaklaşık 709 dolar",
+        "kutu": [
+         0.08,
+         0.958,
+         0.96,
+         1.0
+        ],
+        "vurgu": "sari"
+       },
+       {
+        "an": "655 dolardı",
+        "kutu": [
+         0.08,
+         0.905,
+         0.96,
+         0.953
+        ],
+        "vurgu": "sari"
+       }
+      ]
+     },
+     "an": "Asgari ücretin dolar karşılığı"
+    }
+   ]
+  },
+  {
+   "etiket": "04 · AÇLIK SINIRI",
+   "bolum": "Açlık sınırı ve yaşam maliyeti",
+   "satirlar": [
+    "Şimdi asıl can alıcı kısma gelelim: açlık sınırı.",
+    "Türk-İş'in Kasım ayı araştırmasına göre dört kişilik bir ailenin sadece mutfak masrafı, yani açlık sınırı, 39 bin 508 lira. Yeni asgari ücret bunun yaklaşık 3 bin lira altında.",
+    "Gıdayla birlikte kira, ulaşım ve fatura gibi bütün temel harcamaları sayarsanız, yoksulluk sınırı 128 bin 690 lira.",
+    "Bekâr bir çalışanın tek başına aylık yaşama maliyeti bile 50 bin 999 lira. Net asgari ücretle arasında yaklaşık 14 bin 500 liralık fark var.",
+    "Bunu dolara çevirirsek, aradaki fark aylık yaklaşık 280 dolar.",
+    "Mutfak enflasyonu da rahat bırakmıyor. Kasım ayında aylık yüzde 3,90, son on iki ayda ise yüzde 32,45 oldu."
+   ],
+   "plan": [
+    {
+     "yat": "tl2",
+     "h": "zi",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "uyari",
+        "x": 960,
+        "y": 330,
+        "b": 1.7,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "AÇLIK SINIRI",
+        "x": 960,
+        "y": 650,
+        "boyut": 120,
+        "bas": 0.6,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "karart": 0.55
+    },
+    {
+     "zoom": {
+      "g": "turkis",
+      "hedefler": [
+       {
+        "an": "dört kişilik bir ailenin",
+        "kutu": [
+         0.04,
+         0.02,
+         0.92,
+         0.235
+        ],
+        "vurgu": "sari"
+       },
+       {
+        "an": "yoksulluk sınırı 128 bin 690",
+        "kutu": [
+         0.04,
+         0.3,
+         0.92,
+         0.56
+        ],
+        "vurgu": "sari"
+       },
+       {
+        "an": "Bekâr bir çalışanın tek başına",
+        "kutu": [
+         0.04,
+         0.61,
+         0.92,
+         0.77
+        ],
+        "vurgu": "sari"
+       }
+      ]
+     },
+     "an": "Türk-İş'in Kasım ayı",
+     "ad_etiket": "TÜRK-İŞ"
+    },
+    {
+     "yat": "tl3",
+     "h": "zi",
+     "an": "Bunu dolara çevirirsek",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "terazi",
+        "x": 560,
+        "y": 430,
+        "b": 1.4,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 280,
+        "son_ek": " $",
+        "x": 1400,
+        "y": 430,
+        "boyut": 190,
+        "sayma": 1.5,
+        "bas": 0.5,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "AYLIK AÇIK",
+        "x": 1400,
+        "y": 600,
+        "boyut": 60,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "karart": 0.55
+    },
+    {
+     "zoom": {
+      "g": "turkis",
+      "hedefler": [
+       {
+        "an": "Mutfak enflasyonu da",
+        "kutu": [
+         0.04,
+         0.8,
+         0.97,
+         0.99
+        ],
+        "vurgu": "sari"
+       }
+      ]
+     },
+     "an": "Mutfak enflasyonu da rahat"
+    }
+   ]
+  },
+  {
+   "etiket": "05 · MARKET",
+   "bolum": "Market",
+   "satirlar": [
+    "Bu rakamlar en çok markette hissediliyor.",
+    "TÜİK'e göre son bir yılda gıda fiyatları yüzde 31,5 arttı. Genel enflasyon yüzde 30,08.",
+    "Üstelik raflarda yeni bir dönem başlıyor. Haberlere göre elektronik fiyat etiketleri yaygınlaşıyor ve fiyatlar anında, tek bir tuşla değişebiliyor.",
+    "Sonuç şu: Maaş yılda bir kez güncelleniyor, raf fiyatı ise her gün."
+   ],
+   "plan": [
+    {
+     "yat": "tl2",
+     "h": "zi",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sepet",
+        "x": 960,
+        "y": 380,
+        "b": 1.6,
+        "bas": 0.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "EN ÇOK MARKETTE HİSSEDİLİYOR",
+        "x": 960,
+        "y": 650,
+        "boyut": 66,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "karart": 0.55
+    },
+    {
+     "zoom": {
+      "g": "pahalandi",
+      "hedefler": [
+       {
+        "an": "gıda fiyatları yüzde 31,5",
+        "kutu": [
+         0.06,
+         0.64,
+         0.95,
+         0.78
+        ],
+        "vurgu": "sari"
+       },
+       {
+        "an": "Genel enflasyon yüzde 30,08",
+        "kutu": [
+         0.06,
+         0.82,
+         0.95,
+         0.96
+        ],
+        "vurgu": "sari"
+       }
+      ]
+     },
+     "an": "TÜİK'e göre son bir yılda"
+    },
+    {
+     "yat": "market",
+     "h": "zi",
+     "an": "Üstelik raflarda yeni bir dönem",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "saat",
+        "x": 300,
+        "y": 440,
+        "b": 1.2,
+        "bas": 0.4,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "sepet",
+        "x": 1620,
+        "y": 440,
+        "b": 1.2,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ANINDA",
+        "x": 300,
+        "y": 660,
+        "boyut": 50,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "ZAM",
+        "x": 1620,
+        "y": 660,
+        "boyut": 60,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         235,
+         64,
+         52
+        ]
+       }
+      ]
+     },
+     "karart": 0.3
+    },
+    {
+     "yat": "tl3",
+     "h": "zi",
+     "an": "Maaş yılda bir kez",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 520,
+        "y": 400,
+        "b": 1.3,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "MAAŞ: YILDA BİR",
+        "x": 520,
+        "y": 650,
+        "boyut": 56,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "market",
+        "x": 1400,
+        "y": 400,
+        "b": 1.3,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "RAF FİYATI: HER GÜN",
+        "x": 1400,
+        "y": 650,
+        "boyut": 56,
+        "bas": 1.1,
+        "giris": "fade",
+        "renk": [
+         235,
+         64,
+         52
+        ]
+       }
+      ]
+     },
+     "karart": 0.55
+    }
+   ]
+  },
+  {
+   "etiket": "06 · KİRA",
+   "bolum": "Kira",
+   "satirlar": [
+    "Gelelim kiraya.",
+    "Aralık ayı için kira artış tavanı yüzde 31,13 olarak uygulanıyor. Yani 30 bin lira kira ödeyen biri, yeni dönemde yaklaşık 39 bin 300 lira ödemeye başlıyor.",
+    "Konut, su, elektrik ve gazı kapsayan grupta yıllık artış yüzde 39,82.",
+    "İstanbul'a bakınca tablo daha da ağır. Paylaşılan verilere göre İstanbul'da 100 metrekarelik bir dairenin ortalama kirası yaklaşık 40 bin 453 lira. Bu, yeni net asgari ücretin üstünde bir rakam.",
+    "Türkiye genelinde bu ortalama 24 bin 179 lira. Yani ortalama bir evin kirası, asgari ücretin üçte ikisine yakın."
+   ],
+   "plan": [
+    {
+     "yat": "kiralik",
+     "h": "zi",
+     "an": "Gelelim kiraya"
+    },
+    {
+     "zoom": {
+      "g": "kira31",
+      "hedefler": []
+     },
+     "an": "Aralık ayı için kira artış tavanı"
+    },
+    {
+     "zoom": {
+      "g": "pahalandi",
+      "hedefler": [
+       {
+        "an": "yüzde 39,82",
+        "kutu": [
+         0.06,
+         0.28,
+         0.95,
+         0.44
+        ],
+        "vurgu": "sari"
+       }
+      ]
+     },
+     "an": "Konut, su, elektrik"
+    },
+    {
+     "zoom": {
+      "g": "haberturk",
+      "hedefler": []
+     },
+     "an": "İstanbul'a bakınca tablo",
+     "ad_etiket": "HABERTÜRK · KİRA VERİLERİ"
+    },
+    {
+     "zoom": {
+      "g": "kira40453",
+      "hedefler": [
+       {
+        "an": "40 bin 453 lira",
+        "kutu": [
+         0.02,
+         0.12,
+         0.98,
+         0.58
+        ],
+        "vurgu": "sari"
+       }
+      ]
+     },
+     "an": "Paylaşılan verilere göre"
+    },
+    {
+     "zoom": {
+      "g": "kira100",
+      "hedefler": [
+       {
+        "an": "24 bin 179 lira",
+        "kutu": [
+         0.0,
+         0.06,
+         1.0,
+         0.118
+        ],
+        "vurgu": "sari"
+       }
+      ]
+     },
+     "an": "Türkiye genelinde bu ortalama"
+    },
+    {
+     "yat": "salon",
+     "h": "zi",
+     "an": "Yani ortalama bir evin kirası",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "KİRA ≈ MAAŞIN 2/3'Ü",
+        "x": 960,
+        "y": 330,
+        "boyut": 84,
+        "bas": 0.5,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "ev",
+        "x": 960,
+        "y": 560,
+        "b": 1.0,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "karart": 0.55
+    }
+   ]
+  },
+  {
+   "etiket": "07 · OCAK ZAMLARI",
+   "bolum": "Ocak ayı zamları",
+   "satirlar": [
+    "Ocak ayı sadece asgari ücret zammıyla gelmiyor.",
+    "Köprü, otoyol ve hızlı tren ücretlerinde 2027 için yaklaşık yüzde 21'lik zam bekleniyor. Haberlere göre Ankara İstanbul hızlı tren bileti 990 liradan yaklaşık 1.200 liraya çıkabilir.",
+    "Vergi, harç ve cezalarda uygulanacak yeniden değerleme oranı yüzde 27,83 olarak belli oldu. Yani pek çok resmi ücret ve ceza yüzde 27,83 artacak.",
+    "Elektrikte ise destekten yararlanma sınırı, yıllık 4 bin kilovatsaatten 3 bin kilovatsaate düşüyor. Daha fazla tüketen hane, fatura tarafında daha az destek görecek."
+   ],
+   "plan": [
+    {
+     "yat": "tl1",
+     "h": "zi",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 960,
+        "y": 380,
+        "b": 1.5,
+        "bas": 0.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "OCAK 2027: ZAMLAR GELİYOR",
+        "x": 960,
+        "y": 650,
+        "boyut": 70,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "karart": 0.55
+    },
+    {
+     "zoom": {
+      "g": "kopru",
+      "hedefler": []
+     },
+     "an": "Köprü, otoyol ve hızlı tren",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "araba",
+        "x": 300,
+        "y": 440,
+        "b": 1.2,
+        "bas": 0.4,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "+%21",
+        "x": 1620,
+        "y": 440,
+        "boyut": 150,
+        "bas": 0.8,
+        "giris": "pop",
+        "renk": [
+         235,
+         64,
+         52
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "zoom": {
+      "g": "degerleme_kart",
+      "hedefler": [
+       {
+        "an": "yüzde 27,83",
+        "kutu": [
+         0.05,
+         0.28,
+         0.76,
+         0.66
+        ],
+        "vurgu": "sari"
+       }
+      ]
+     },
+     "an": "Vergi, harç ve cezalarda"
+    },
+    {
+     "zoom": {
+      "g": "degerleme_grafik",
+      "hedefler": [
+       {
+        "an": "yüzde 27,83 artacak",
+        "kutu": [
+         0.04,
+         0.28,
+         0.54,
+         0.64
+        ],
+        "vurgu": "sari"
+       }
+      ]
+     },
+     "an": "Yani pek çok resmi"
+    },
+    {
+     "zoom": {
+      "g": "elektrik",
+      "hedefler": []
+     },
+     "an": "Elektrikte ise destekten",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "ampul",
+        "x": 520,
+        "y": 300,
+        "b": 1.1,
+        "bas": 0.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 4000,
+        "bit": 3000,
+        "son_ek": " kWh",
+        "x": 1250,
+        "y": 300,
+        "boyut": 130,
+        "sayma": 1.6,
+        "bas": 0.6,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "DESTEK SINIRI DÜŞÜYOR",
+        "x": 960,
+        "y": 520,
+        "boyut": 54,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "etiket": "08 · TEHLİKE 1",
+   "bolum": "Tehlike 1: Tahminler kayıyor",
+   "satirlar": [
+    "Şimdi asıl tehlikeli kısma geliyoruz.",
+    "Merkez Bankası, 12 Kasım'da yayımladığı Enflasyon Raporu'nda 2026 yıl sonu enflasyon tahminini yüzde 29,5'e yükseltti. Oysa yıl için ara hedef yüzde 24'tü. Yani hedefle tahmin arasında yaklaşık 5 puanlık sapma var.",
+    "2027 için ara hedef yüzde 21, 2028 için yüzde 13,5. Ama bu yıl hedef kaçırıldıysa, gelecek yıl için de aynı risk sürüyor.",
+    "Merkez Bankası'nın kendisi de risklere dikkat çekiyor: petrol fiyatları, savaşın emtia fiyatlarına etkisi ve küresel gıda fiyatları.",
+    "İkinci bir tehlike ise ücret fiyat sarmalı. Maaşlar artınca maliyet artıyor, maliyet fiyatlara yansıyor, fiyat artınca yeni talep doğuyor.",
+    "Ekonomistler asgari ücret artışının enflasyona doğrudan etkisinin sınırlı olduğunu söylüyor. Asıl mesele, zam beklentisi."
+   ],
+   "plan": [
+    {
+     "yat": "tl1",
+     "h": "zi",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "uyari",
+        "x": 960,
+        "y": 330,
+        "b": 1.7,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ASIL TEHLİKE",
+        "x": 960,
+        "y": 650,
+        "boyut": 120,
+        "bas": 0.6,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "karart": 0.55
+    },
+    {
+     "zoom": {
+      "g": "karahan",
+      "hedefler": []
+     },
+     "an": "Merkez Bankası, 12 Kasım'da",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "ARA HEDEF",
+        "x": 250,
+        "y": 400,
+        "boyut": 52,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "%24",
+        "x": 250,
+        "y": 500,
+        "boyut": 110,
+        "bas": 0.9,
+        "giris": "pop",
+        "renk": [
+         96,
+         140,
+         230
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "TAHMİN",
+        "x": 1670,
+        "y": 400,
+        "boyut": 52,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "%29,5",
+        "x": 1670,
+        "y": 500,
+        "boyut": 110,
+        "bas": 1.7,
+        "giris": "pop",
+        "renk": [
+         235,
+         64,
+         52
+        ]
+       }
+      ]
+     },
+     "ad_etiket": "TCMB BAŞKANI FATİH KARAHAN"
+    },
+    {
+     "zoom": {
+      "g": "karahan_yazi",
+      "hedefler": [
+       {
+        "an": "yüzde 29,5'e yükseltti",
+        "kutu": [
+         0.0,
+         0.4,
+         0.98,
+         0.78
+        ],
+        "vurgu": "sari"
+       }
+      ]
+     },
+     "an": "Enflasyon Raporu'nda"
+    },
+    {
+     "zoom": {
+      "g": "tcmb",
+      "hedefler": [
+       {
+        "an": "yıl için ara hedef yüzde 24'tü",
+        "kutu": [
+         0.06,
+         0.29,
+         0.48,
+         0.43
+        ],
+        "vurgu": "sari"
+       },
+       {
+        "an": "Yani hedefle tahmin arasında",
+        "kutu": [
+         0.52,
+         0.28,
+         0.96,
+         0.43
+        ],
+        "vurgu": "sari"
+       }
+      ]
+     },
+     "an": "Oysa yıl için ara hedef"
+    },
+    {
+     "zoom": {
+      "g": "tcmb",
+      "hedefler": [
+       {
+        "an": "petrol fiyatları",
+        "kutu": [
+         0.05,
+         0.45,
+         0.97,
+         0.69
+        ],
+        "vurgu": "sari"
+       }
+      ]
+     },
+     "an": "Merkez Bankası'nın kendisi de"
+    },
+    {
+     "yat": "tl2",
+     "h": "zi",
+     "an": "İkinci bir tehlike ise",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "para",
+        "x": 300,
+        "y": 420,
+        "b": 1.0,
+        "bas": 0.2,
+        "giris": "pop"
+       },
+       {
+        "n": "ok",
+        "x": 420,
+        "y": 420,
+        "x2": 560,
+        "y2": 420,
+        "bas": 0.5
+       },
+       {
+        "n": "fabrika",
+        "x": 700,
+        "y": 420,
+        "b": 1.0,
+        "bas": 0.9,
+        "giris": "pop"
+       },
+       {
+        "n": "ok",
+        "x": 820,
+        "y": 420,
+        "x2": 960,
+        "y2": 420,
+        "bas": 1.2
+       },
+       {
+        "n": "sepet",
+        "x": 1100,
+        "y": 420,
+        "b": 1.0,
+        "bas": 1.6,
+        "giris": "pop"
+       },
+       {
+        "n": "ok",
+        "x": 1220,
+        "y": 420,
+        "x2": 1360,
+        "y2": 420,
+        "bas": 1.9
+       },
+       {
+        "n": "kisi",
+        "x": 1560,
+        "y": 420,
+        "b": 1.0,
+        "bas": 2.3,
+        "giris": "pop",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "yazi",
+        "metin": "MAAŞ",
+        "x": 300,
+        "y": 620,
+        "boyut": 44,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "MALİYET",
+        "x": 700,
+        "y": 620,
+        "boyut": 44,
+        "bas": 0.9,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "FİYAT",
+        "x": 1100,
+        "y": 620,
+        "boyut": 44,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "YENİ TALEP",
+        "x": 1560,
+        "y": 620,
+        "boyut": 44,
+        "bas": 2.3,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "karart": 0.55
+    },
+    {
+     "yat": "tl3",
+     "h": "zi",
+     "an": "Ekonomistler asgari ücret artışının",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "beyin",
+        "x": 960,
+        "y": 400,
+        "b": 1.4,
+        "bas": 0.3,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "ZAM BEKLENTİSİ",
+        "x": 960,
+        "y": 650,
+        "boyut": 84,
+        "bas": 0.8,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "karart": 0.55
+    }
+   ]
+  },
+  {
+   "etiket": "09 · TEHLİKE 2",
+   "bolum": "Tehlike 2: İşveren ve işsizlik",
+   "satirlar": [
+    "İkinci büyük tehlike, işveren tarafında.",
+    "Asgari ücret yükselince her işveren bu yükü aynı rahatlıkla taşıyamıyor. Özellikle küçük esnaf ve düşük kârla çalışan işletmeler için personel maliyeti ciddi bir yük.",
+    "Devlet desteği artırdı ama destek, yalnızca prim borcu olmayan işverene uygulanıyor.",
+    "Bu arada işgücü piyasasında zayıflama işaretleri var. TÜİK'e göre Temmuz Eylül döneminde işsizlik oranı yüzde 8,1'e çıktı. Hizmet üretim endeksi de Ekim ayında bir önceki aya göre yüzde 1,3 geriledi.",
+    "Talep zayıflarsa işletmeler işe alımı yavaşlatabilir ya da çalışanı kayıt dışına itebilir. O zaman yüzde 30 artan ücreti alabilecek iş sayısı azalabilir.",
+    "Son olarak ara zam meselesi var. Ekonomist Muhammet Bayram, 2027'nin temmuz ayında yeniden bir ara zam yapılma ihtimalini yüksek görüyor. Ama 2026'da yıl ortasında ara zam yapılmadı.",
+    "Ara zam gelirse kayıp kısmen telafi edilir. Ama bunun garantisi yok."
+   ],
+   "plan": [
+    {
+     "yat": "tl3",
+     "h": "zi",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "dukkan",
+        "x": 960,
+        "y": 380,
+        "b": 1.5,
+        "bas": 0.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "İŞVEREN TARAFI",
+        "x": 960,
+        "y": 650,
+        "boyut": 90,
+        "bas": 0.7,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "karart": 0.55
+    },
+    {
+     "yat": "kepenk",
+     "h": "zi",
+     "an": "Asgari ücret yükselince her işveren",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "dukkan",
+        "x": 480,
+        "y": 380,
+        "b": 1.1,
+        "bas": 0.4,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "KÜÇÜK ESNAF",
+        "x": 480,
+        "y": 580,
+        "boyut": 56,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "karart": 0.35
+    },
+    {
+     "zoom": {
+      "g": "destek",
+      "hedefler": [
+       {
+        "an": "prim borcu olmayan",
+        "kutu": [
+         0.05,
+         0.62,
+         0.97,
+         0.96
+        ],
+        "vurgu": "sari"
+       }
+      ]
+     },
+     "an": "Devlet desteği artırdı"
+    },
+    {
+     "zoom": {
+      "g": "issizlik",
+      "hedefler": [
+       {
+        "an": "yüzde 8,1'e çıktı",
+        "kutu": [
+         0.55,
+         0.28,
+         0.85,
+         0.5
+        ],
+        "vurgu": "sari"
+       }
+      ]
+     },
+     "an": "Bu arada işgücü piyasasında",
+     "ad_etiket": "TÜİK · TEMMUZ-EYLÜL 2026"
+    },
+    {
+     "zoom": {
+      "g": "hizmet",
+      "hedefler": [
+       {
+        "an": "yüzde 1,3 geriledi",
+        "kutu": [
+         0.05,
+         0.805,
+         0.6,
+         0.845
+        ],
+        "vurgu": "sari"
+       }
+      ]
+     },
+     "an": "Hizmet üretim endeksi de"
+    },
+    {
+     "yat": "tl2",
+     "h": "zi",
+     "an": "Talep zayıflarsa işletmeler",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 560,
+        "y": 420,
+        "b": 1.3,
+        "bas": 0.3,
+        "giris": "pop",
+        "duygu": "uzgun"
+       },
+       {
+        "n": "carpi",
+        "x": 1360,
+        "y": 420,
+        "b": 1.3,
+        "bas": 1.0,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "İŞ SAYISI AZALABİLİR",
+        "x": 960,
+        "y": 700,
+        "boyut": 64,
+        "bas": 1.3,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "karart": 0.55
+    },
+    {
+     "zoom": {
+      "g": "ekonomist",
+      "hedefler": []
+     },
+     "an": "Son olarak ara zam meselesi",
+     "ad_etiket": "EKONOMİST MUHAMMET BAYRAM"
+    },
+    {
+     "yat": "tl1",
+     "h": "zi",
+     "an": "Ara zam gelirse kayıp",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 560,
+        "y": 420,
+        "b": 1.3,
+        "bas": 0.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "TEMMUZ 2027",
+        "x": 560,
+        "y": 640,
+        "boyut": 56,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "soru",
+        "x": 1360,
+        "y": 420,
+        "b": 1.4,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "GARANTİ YOK",
+        "x": 1360,
+        "y": 640,
+        "boyut": 56,
+        "bas": 1.3,
+        "giris": "fade",
+        "renk": [
+         235,
+         64,
+         52
+        ]
+       }
+      ]
+     },
+     "karart": 0.55
+    }
+   ]
+  },
+  {
+   "etiket": "10 · SENARYOLAR",
+   "bolum": "Üç senaryo",
+   "satirlar": [
+    "Peki 2027'de bizi neler bekleyebilir? Üç ihtimale bakalım.",
+    "Birinci ihtimal: Merkez Bankası hedefine yaklaşır. Enflasyon yıl boyunca yavaşlar ve ücretin erime hızı da düşer.",
+    "İkinci ihtimal: Enflasyon tahminlerin üzerinde kalır. O zaman yıl ortasına doğru asgari ücretin alım gücü hızla düşer ve ara zam talebi güçlenir.",
+    "Üçüncü ihtimal: Ara zam gelir ama fiyatlar da yeni zamma göre ayarlanır. Bu durumda kazanç kısa sürede kaybolur.",
+    "Hangisi olursa olsun ortak nokta şu: Net 36 bin 521 lira, bugünkü fiyatlarla bile açlık sınırının altında."
+   ],
+   "plan": [
+    {
+     "yat": "tl1",
+     "h": "zi",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "hedef",
+        "x": 960,
+        "y": 360,
+        "b": 1.3,
+        "bas": 0.3,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "ÜÇ İHTİMAL",
+        "x": 960,
+        "y": 650,
+        "boyut": 110,
+        "bas": 0.6,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "karart": 0.6
+    },
+    {
+     "yat": "tl2",
+     "h": "zi",
+     "an": "Birinci ihtimal",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "SENARYO 1",
+        "x": 960,
+        "y": 170,
+        "boyut": 70,
+        "bas": 0.2,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "hedef",
+        "x": 520,
+        "y": 430,
+        "b": 1.2,
+        "bas": 0.5,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 1400,
+        "y": 430,
+        "b": 0.8,
+        "bas": 1.0,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "HEDEFE YAKLAŞIR",
+        "x": 960,
+        "y": 700,
+        "boyut": 64,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "karart": 0.6
+    },
+    {
+     "yat": "tl3",
+     "h": "zi",
+     "an": "İkinci ihtimal",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "SENARYO 2",
+        "x": 960,
+        "y": 170,
+        "boyut": 70,
+        "bas": 0.2,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "uyari",
+        "x": 520,
+        "y": 430,
+        "b": 1.3,
+        "bas": 0.5,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 1400,
+        "y": 430,
+        "b": 0.8,
+        "bas": 1.0,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "TAHMİNİN ÜSTÜNDE",
+        "x": 960,
+        "y": 700,
+        "boyut": 64,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "karart": 0.6
+    },
+    {
+     "yat": "tl1",
+     "h": "zi",
+     "an": "Üçüncü ihtimal",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "SENARYO 3",
+        "x": 960,
+        "y": 170,
+        "boyut": 70,
+        "bas": 0.2,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "takvim",
+        "x": 520,
+        "y": 430,
+        "b": 1.3,
+        "bas": 0.5,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "x": 1400,
+        "y": 430,
+        "metin": "ZAM → FİYAT",
+        "b": 1.1,
+        "bas": 1.0,
+        "giris": "pop",
+        "renk": [
+         235,
+         64,
+         52
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "KAZANÇ KISA SÜREDE ERİR",
+        "x": 960,
+        "y": 700,
+        "boyut": 60,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "karart": 0.6
+    },
+    {
+     "yat": "tl2",
+     "h": "zi",
+     "an": "Hangisi olursa olsun",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 36521,
+        "son_ek": " TL",
+        "x": 640,
+        "y": 380,
+        "boyut": 110,
+        "sayma": 1.3,
+        "bas": 0.3,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "NET ASGARİ ÜCRET",
+        "x": 640,
+        "y": 480,
+        "boyut": 40,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 39508,
+        "son_ek": " TL",
+        "x": 1380,
+        "y": 380,
+        "boyut": 110,
+        "sayma": 1.3,
+        "bas": 1.0,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         235,
+         64,
+         52
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "AÇLIK SINIRI",
+        "x": 1380,
+        "y": 480,
+        "boyut": 40,
+        "bas": 1.3,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "ok",
+        "x": 840,
+        "y": 380,
+        "x2": 1020,
+        "y2": 380,
+        "bas": 1.2
+       }
+      ]
+     },
+     "karart": 0.6
+    }
+   ]
+  },
+  {
+   "etiket": "11 · SON",
+   "bolum": "Son",
+   "satirlar": [
+    "Toparlarsak: Asgari ücret yüzde 30,08 artarak net 36 bin 521 lira oldu.",
+    "Bu artış enflasyona eşit ve açlık sınırının altında.",
+    "Asıl tehlike, fiyatların bu rakamı ne kadar hızlı eritebileceği.",
+    "Peki sizce bu yüzde 30'luk zam yeterli mi? Sizin şehrinizde kira ve market bütçesi nasıl? Yorumlarda buluşalım!",
+    "MGO Finans'a abone olmayı unutmayın."
+   ],
+   "plan": [
+    {
+     "zoom": {
+      "g": "kart",
+      "hedefler": []
+     }
+    },
+    {
+     "yat": "tl3",
+     "h": "zi",
+     "an": "Bu artış enflasyona eşit",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "%30,08 = %30,08",
+        "x": 960,
+        "y": 300,
+        "boyut": 100,
+        "bas": 0.4,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "AÇLIK SINIRININ ALTINDA",
+        "x": 960,
+        "y": 480,
+        "boyut": 70,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         235,
+         64,
+         52
+        ]
+       }
+      ]
+     },
+     "karart": 0.6
+    },
+    {
+     "yat": "tl1",
+     "h": "zi",
+     "an": "Peki sizce bu yüzde 30'luk zam",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 620,
+        "y": 420,
+        "b": 1.3,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "konusma",
+        "x": 1300,
+        "y": 330,
+        "b": 1.6,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "YETERLİ Mİ?"
+       },
+       {
+        "n": "yazi",
+        "metin": "YORUMLARDA BULUŞALIM!",
+        "x": 960,
+        "y": 700,
+        "boyut": 70,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "karart": 0.6
+    },
+    {
+     "yat": "tl2",
+     "h": "zi",
+     "an": "MGO Finans'a abone"
+    }
+   ]
+  }
+ ],
+ "muzik_dosya": "gerilim/503450.mp3"
+}
