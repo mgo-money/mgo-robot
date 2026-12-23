@@ -1,0 +1,55 @@
+name: Uzun video parca
+# Planin bir parcasini (bas/sn) gercek sesle uretir, Telegram'a yollar. YouTube'a dokunmaz.
+on:
+  workflow_dispatch:
+    inputs:
+      plan:
+        default: "uzun_asgari.json"
+      bas:
+        default: "60"
+      sn:
+        default: "40"
+permissions:
+  contents: read
+concurrency: uzun-ornek
+jobs:
+  ornek:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ses onbellegi
+        uses: actions/cache/restore@v4
+        with:
+          path: ses_onbellek
+          key: ses-yok
+          restore-keys: ses-
+      - run: |
+          pip install -q requests pillow imageio-ffmpeg numpy
+          sudo apt-get install -y -q fonts-dejavu-core >/dev/null
+      - name: Anahtarlar
+        env:
+          ELEVENLABS_KEY: ${{ secrets.ELEVENLABS_KEY }}
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+        run: |
+          printf '%s' "$ELEVENLABS_KEY" > anahtar.txt
+          printf '%s' "$PIXABAY_KEY" > pixabay.txt
+      - name: Ornek uret ve gonder
+        env:
+          UZUN_KALITE: onizleme
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: |
+          python uzun_video.py ${{ github.event.inputs.plan }} --bas ${{ github.event.inputs.bas }} --sn ${{ github.event.inputs.sn }}
+          ID=$(python -c "import json;print(json.load(open('${{ github.event.inputs.plan }}'))['id'])")
+          python -c "import telegram; print(telegram.gonder_video('Parca onizleme', 'efekt_testi/cikti/uzun_$ID.mp4', 1280, 720))"
+      - name: Yukle (artifact)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: uzun-parca
+          path: efekt_testi/cikti/uzun_asgari*

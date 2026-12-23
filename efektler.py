@@ -581,7 +581,38 @@ def sfx_konfeti():
     return _norm(rng.standard_normal(n) * np.exp(-t * 7) * (1 - np.exp(-t * 200)), 0.55)
 
 
-SFX = {"pop": sfx_pop, "whoosh": sfx_whoosh, "tik": lambda: sfx_tik(True), "tok": lambda: sfx_tik(False),
+def sfx_klavye(i=1):
+    n = int(SR * 0.075)
+    t = np.arange(n) / SR
+    rng = np.random.default_rng(20 + i)
+    ruh = rng.standard_normal(n)
+    f = {1: 1900, 2: 2300, 3: 1600}[i]
+    x = (np.sin(2 * np.pi * f * t) * 0.35 + ruh * 0.65) * np.exp(-t * 95)
+    alt = np.sin(2 * np.pi * 140 * t) * np.exp(-t * 60) * 0.7
+    return _norm(x + alt, 0.5)
+
+
+def sfx_klavye_enter():
+    n = int(SR * 0.14)
+    t = np.arange(n) / SR
+    rng = np.random.default_rng(31)
+    x = (rng.standard_normal(n) * 0.6 + np.sin(2 * np.pi * 1300 * t) * 0.4) * np.exp(-t * 55)
+    x += np.sin(2 * np.pi * 110 * t) * np.exp(-t * 35) * 0.9
+    return _norm(x, 0.65)
+
+
+def sfx_fare():
+    n = int(SR * 0.22)
+    t = np.arange(n) / SR
+    rng = np.random.default_rng(41)
+    k1 = (rng.standard_normal(n) * 0.5 + np.sin(2 * np.pi * 3000 * t) * 0.5) * np.exp(-t * 260)
+    t2 = np.clip(t - 0.09, 0, None)
+    k2 = (rng.standard_normal(n) * 0.5 + np.sin(2 * np.pi * 2400 * t) * 0.5) * np.exp(-t2 * 300) * (t >= 0.09) * 0.7
+    return _norm(k1 + k2, 0.6)
+
+
+SFX = {"klavye1": lambda: sfx_klavye(1), "klavye2": lambda: sfx_klavye(2), "klavye3": lambda: sfx_klavye(3),
+       "klavye_enter": sfx_klavye_enter, "fare": sfx_fare, "pop": sfx_pop, "whoosh": sfx_whoosh, "tik": lambda: sfx_tik(True), "tok": lambda: sfx_tik(False),
        "zil": sfx_zil, "vurus": sfx_vurus, "ding": sfx_ding, "tiktak": lambda: sfx_tiktak(True),
        "taktuk": lambda: sfx_tiktak(False), "konfeti": sfx_konfeti}
 

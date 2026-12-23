@@ -309,9 +309,10 @@ def zaman_cizelgesi(plan, kelimeler, sahne_baslari, ses_bitis, toplam):
             else:
                 j += 1
         for j in range(1, len(shots)):
-            if zamanlar[j] < zamanlar[j - 1] + 1.0:
+            mn = float(plan.get("min_plan", 1.0))
+            if zamanlar[j] < zamanlar[j - 1] + mn:
                 uyarilar.append(f"sahne {si + 1}: plan {j + 1} cok yakin/sirasi bozuk ({zamanlar[j]:.1f} <- {zamanlar[j - 1]:.1f})")
-                zamanlar[j] = zamanlar[j - 1] + 1.0
+                zamanlar[j] = zamanlar[j - 1] + mn
         for j, sh in enumerate(shots):
             bas = zamanlar[j]
             bit = zamanlar[j + 1] if j + 1 < len(shots) else s_bit
@@ -349,6 +350,23 @@ def zaman_cizelgesi(plan, kelimeler, sahne_baslari, ses_bitis, toplam):
                         yeni_liste.append(it)
                     if yeni_liste:
                         sh[anah] = yeni_liste
+            for anah in ("zoom", "arama"):
+                if sh.get(anah) and sh[anah].get("hedefler"):
+                    sh = dict(sh)
+                    zz = dict(sh[anah])
+                    yl = []
+                    for it in zz["hedefler"]:
+                        it = dict(it)
+                        if it.get("an"):
+                            a = an_bul(kelimeler, it["an"], max(ilk_kelime, bas - 1))
+                            if a is None:
+                                uyarilar.append(f"sahne {si + 1}: zoom ifadesi bulunamadi: {it['an']}")
+                                it["t"] = 1.0 + 2.5 * len(yl)
+                            else:
+                                it["t"] = max(0.3, a + it.get("ofs", 0.0) - 0.15 - bas)
+                        yl.append(it)
+                    zz["hedefler"] = yl
+                    sh[anah] = zz
             cizelge.append({"bas": bas, "bit": bit, "spec": sh, "sahne": si, "graf": g})
     return cizelge, uyarilar
 
@@ -629,16 +647,24 @@ def etiket_katmani(metin_s):
     return k
 
 
+_MAVI_ETIKET = [False]
+
+
 def ad_etiketi(metin_s):
-    """Kisi/yer adi etiketi (sol alt): koyu seritli, ince altin cizgili."""
+    """Kisi/yer adi etiketi (sol alt): koyu seritli, ince altin cizgili (plan 'etiket_stil': 'mavi' ise mavi etiket)."""
     f = E.anton(40)
     tmp = Image.new("RGBA", (10, 10))
     gen = int(ImageDraw.Draw(tmp).textlength(metin_s, font=f)) + 64
     k = Image.new("RGBA", (gen, 76), (0, 0, 0, 0))
     d = ImageDraw.Draw(k)
-    d.rectangle([0, 0, gen - 1, 75], fill=(9, 17, 38, 215))
-    d.rectangle([0, 0, 8, 75], fill=ALTIN + (255,))
-    d.text((34, 40), metin_s, font=f, fill=(244, 241, 232), anchor="lm")
+    if _MAVI_ETIKET[0]:
+        d.rounded_rectangle([0, 0, gen - 1, 75], radius=10, fill=(28, 94, 214, 240))
+        d.rounded_rectangle([0, 0, gen - 1, 75], radius=10, outline=(255, 255, 255, 120), width=2)
+        d.text((gen // 2, 40), metin_s, font=f, fill=(255, 255, 255), anchor="mm")
+    else:
+        d.rectangle([0, 0, gen - 1, 75], fill=(9, 17, 38, 215))
+        d.rectangle([0, 0, 8, 75], fill=ALTIN + (255,))
+        d.text((34, 40), metin_s, font=f, fill=(244, 241, 232), anchor="lm")
     return k
 
 
@@ -749,7 +775,7 @@ def planla_gorseller(plan, cizelge, sahte, hv_kayit):
             if not os.path.exists(c["klip"]):
                 raise SystemExit(f"klip yok: {c['klip']}")
             continue
-        if sh.get("yat"):
+        if sh.get("yat") or sh.get("zoom") or sh.get("arama"):
             c["foto"] = None
             continue
         if sh.get("hv") and not sahte:
@@ -866,6 +892,10 @@ def render(plan, kelimeler, cizelge, ses, toplam, sahne_baslari, cikis_mp4, bas_
             if g["tip"] in ("soru", "kavram"):
                 for a in g.get("alt_zamanlar", []):
                     sfx.append((a, "pop", 0.7))
+    import uzun_zoom as _UZ
+    for c in cizelge:
+        if c["spec"].get("arama"):
+            sfx += _UZ.sfx_olaylari(c["spec"], c["bas"])
     for ab in abone_ler:
         sfx += [(ab + 0.2, "pop", 0.6), (ab + 1.8, "zil", 0.9)]
     dizi = E.sfx_izi([x for x in sfx if 0 <= x[0] < toplam], toplam)
@@ -922,6 +952,17 @@ def render(plan, kelimeler, cizelge, ses, toplam, sahne_baslari, cikis_mp4, bas_
             _AG = _IL.import_module(plan.get('grafik_modul', 'altin_grafik'))
             tl = max(0.0, t - c["bas"])
             fr = _AG.kare(sh["fgraf"], tl)
+            if cz:
+                import cizim_lib as _CL
+                lay = _CL.cizim_katman_yatay(cz, tl, c["bit"] + CROSS - c["bas"])
+                fr = fr.convert("RGBA")
+                fr.alpha_composite(lay)
+                fr = fr.convert("RGB")
+            return fr
+        if sh.get("zoom") or sh.get("arama"):
+            import uzun_zoom as _UZ
+            tl = max(0.0, t - c["bas"])
+            fr = _UZ.zoom_kare(sh, tl, plan)
             if cz:
                 import cizim_lib as _CL
                 lay = _CL.cizim_katman_yatay(cz, tl, c["bit"] + CROSS - c["bas"])
@@ -1118,6 +1159,7 @@ def ana():
         plan = json.load(f)
     global GORSEL_ZOOM
     GORSEL_ZOOM = float(plan.get("foto_zoom", GORSEL_ZOOM))
+    _MAVI_ETIKET[0] = plan.get("etiket_stil") == "mavi"
     import robot as R
     kanal = R.KANALLAR[plan.get("kanal", "finans")]
     plan["kanal_ad"] = kanal["ad"]
