@@ -20,20 +20,20 @@ def T(m, x, y, b, r, bas, son=None, g="fade"):
     return d
 B, A, K, Ac = [255, 255, 255], [227, 179, 65], [226, 72, 61], [120, 190, 255]
 P = lambda d, bas=0.1: {"dosya": f"ozel/asgari_{d}.jpg", "bas": bas}
-def FX(satir, an, y=1000, boyut=110, ofs=0.0):
+def FX(satir, an, y=270, boyut=80, ofs=0.0):
     return {"tip": "yazi", "satirlar": [satir] if isinstance(satir, str) else satir, "an": an, "ofs": ofs, "y": y, "boyut": boyut}
 S = []
-S.append({"konusma": "Asgari ücret açıklandı: net 36 bin 521 lira!", "pano": [P("hesap")], "fx": [FX("AÇIKLANDI!", "açıklandı", 1000, 120)]})
+S.append({"konusma": "Asgari ücret açıklandı: net 36 bin 521 lira!", "pano": [P("hesap")], "fx": [FX("AÇIKLANDI!", "açıklandı", 270, 110)]})
 S.append({"konusma": "Ama rakamlara yakından bakınca tablo değişiyor. Zam yüzde 30,08.",
           "cizim": {"zemin": "pano", "ogeler": [
               T("ZAM ORANI", 540, 250, 80, B, 0.3),
               T("%30,08", 540, 560, 230, A, 3.2)]}})
-S.append({"konusma": "Kasım ayı yıllık enflasyon da yüzde 30,08.", "pano": [P("pahalandi")], "fx": [FX("ENFLASYON %30,08", "enflasyon", 1000, 96)]})
+S.append({"konusma": "Kasım ayı yıllık enflasyon da yüzde 30,08.", "pano": [P("pahalandi")], "fx": [FX("ENFLASYON %30,08", "enflasyon", 270, 84)]})
 S.append({"konusma": "Yani zam, fiyat artışına eşit çıktı.",
           "cizim": {"zemin": "pano", "ogeler": [
               T("ZAM", 540, 300, 110, A, 0.2), T("=", 540, 560, 170, B, 1.0), T("ENFLASYON", 540, 840, 110, K, 1.6)]}})
 S.append({"konusma": "Finans dilinde buna reel ücret denir: enflasyondan arındırılmış maaş. Reel ücret yerinde sayıyor.",
-          "pano": [P("tl2")], "fx": [FX("REEL ÜCRET: YERİNDE SAYIYOR", "reel", 1000, 80)]})
+          "pano": [P("tl2")], "fx": [FX("REEL ÜCRET: YERİNDE SAYIYOR", "reel", 270, 64)]})
 S.append({"konusma": "Dolara bakınca daha da kötü. Asgari ücret geçen yıl yaklaşık 655 dolardı, şimdi yaklaşık 709 dolar.",
           "pano": [P("tablo10", 0.1), P("dolar", 4.6)]})
 S.append({"konusma": "Liradan yüzde 30 görünen zam, dolarda yalnızca yüzde 8.",
@@ -41,20 +41,15 @@ S.append({"konusma": "Liradan yüzde 30 görünen zam, dolarda yalnızca yüzde 
               T("LİRADA", 270, 330, 66, B, 0.3), T("%30", 270, 520, 170, A, 0.8),
               T("DOLARDA", 810, 330, 66, B, 2.0), T("%8", 810, 520, 170, K, 2.5)]}})
 S.append({"konusma": "Türk-İş'e göre dört kişilik ailenin sadece yemek masrafı, yani açlık sınırı, 39 bin 508 lira.",
-          "pano": [P("turkis")], "fx": [FX("AÇIKLIK SINIRI".replace("AÇIKLIK", "AÇLIK") + " 39.508 ₺", "açlık", 1000, 90)]})
+          "pano": [P("turkis")], "fx": [FX("AÇLIK SINIRI 39.508 ₺", "açlık", 270, 84)]})
 S.append({"konusma": "Yeni asgari ücret bunun yaklaşık 3 bin lira altında.", "pano": [P("tl1")],
-          "cizim": {"zemin": "pano", "ogeler": [
-              T("AÇLIK SINIRININ", 540, 130, 70, B, 0.3), T("ALTINDA", 540, 250, 110, K, 0.9),
-              {"n": "sayi", "bas_deger": 0, "bit": 3000, "on": "-", "son_ek": " ₺", "x": 540, "y": 520, "boyut": 190, "renk": K, "sayma": 1.2, "bas": 1.4, "giris": "fade"}]}})
+          "fx": [FX(["AÇLIK SINIRININ", "3.000 ₺ ALTINDA"], "yaklaşık", 300, 84)]})
 S.append({"konusma": "Bekâr bir çalışanın yaşama maliyeti ise 50 bin 999 lira. Aradaki fark yaklaşık 14 bin 500 lira.", "pano": [P("isci")],
-          "cizim": {"zemin": "pano", "ogeler": [
-              T("BEKÂR YAŞAM MALİYETİ", 540, 110, 60, B, 0.3), T("50.999 ₺", 540, 250, 130, A, 0.8),
-              T("FARK", 540, 800, 70, B, 3.8),
-              {"n": "sayi", "bas_deger": 0, "bit": 14500, "on": "-", "son_ek": " ₺", "x": 540, "y": 930, "boyut": 140, "renk": K, "sayma": 1.0, "bas": 4.2, "giris": "fade"}]}})
+          "fx": [FX(["BEKÂR YAŞAM: 50.999 ₺"], "bekâr", 270, 76), FX(["FARK: 14.500 ₺"], "fark", 400, 100)]})
 S.append({"konusma": "Daha detaylı ve şaşırtıcı verileri duymak ve detaylı 2027 analizi için",
-          "pano": [P("market", 0.1), P("elektrik", 2.4), P("ekonomist", 4.6)], "fx": [FX("ŞAŞIRTICI VERİLER", "şaşırtıcı", 1000, 100)]})
+          "pano": [P("market", 0.1), P("elektrik", 2.3)], "fx": [FX("ŞAŞIRTICI VERİLER", "şaşırtıcı", 270, 84)]})
 S.append({"konusma": "kanalımdaki uzun videoyu izleyebilirsiniz.",
-          "pano": [{"dosya": "ozel/asgari_short_uzun.jpg", "bas": 0.1}], "fx": [FX("TAM VİDEO KANALIMDA", "uzun", 1000, 100)]})
+          "pano": [{"dosya": "ozel/asgari_short_uzun.jpg", "bas": 0.1}], "fx": [FX("TAM VİDEO KANALIMDA", "uzun", 270, 84)]})
 S.append({"konusma": "Peki sizce bu zam yeterli mi? Yorumlarda buluşalım!",
           "fx": [{"tip": "yorum", "satirlar": ["YETERLİ Mİ?"], "an": "yeterli", "ofs": -0.1, "y": 1000}],
           "cizim": {"zemin": "pano", "ogeler": [

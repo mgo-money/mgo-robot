@@ -20898,8 +20898,8 @@
       ],
       "an": "açıklandı",
       "ofs": 0.0,
-      "y": 1000,
-      "boyut": 120
+      "y": 270,
+      "boyut": 110
      }
     ]
    },
@@ -20955,8 +20955,8 @@
       ],
       "an": "enflasyon",
       "ofs": 0.0,
-      "y": 1000,
-      "boyut": 96
+      "y": 270,
+      "boyut": 84
      }
     ]
    },
@@ -21026,8 +21026,8 @@
       ],
       "an": "reel",
       "ofs": 0.0,
-      "y": 1000,
-      "boyut": 80
+      "y": 270,
+      "boyut": 64
      }
     ]
    },
@@ -21124,8 +21124,8 @@
       ],
       "an": "açlık",
       "ofs": 0.0,
-      "y": 1000,
-      "boyut": 90
+      "y": 270,
+      "boyut": 84
      }
     ]
    },
@@ -21137,57 +21137,19 @@
       "bas": 0.1
      }
     ],
-    "cizim": {
-     "zemin": "pano",
-     "ogeler": [
-      {
-       "n": "yazi",
-       "metin": "AÇLIK SINIRININ",
-       "x": 540,
-       "y": 130,
-       "boyut": 70,
-       "renk": [
-        255,
-        255,
-        255
-       ],
-       "bas": 0.3,
-       "giris": "fade"
-      },
-      {
-       "n": "yazi",
-       "metin": "ALTINDA",
-       "x": 540,
-       "y": 250,
-       "boyut": 110,
-       "renk": [
-        226,
-        72,
-        61
-       ],
-       "bas": 0.9,
-       "giris": "fade"
-      },
-      {
-       "n": "sayi",
-       "bas_deger": 0,
-       "bit": 3000,
-       "on": "-",
-       "son_ek": " ₺",
-       "x": 540,
-       "y": 520,
-       "boyut": 190,
-       "renk": [
-        226,
-        72,
-        61
-       ],
-       "sayma": 1.2,
-       "bas": 1.4,
-       "giris": "fade"
-      }
-     ]
-    }
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "AÇLIK SINIRININ",
+       "3.000 ₺ ALTINDA"
+      ],
+      "an": "yaklaşık",
+      "ofs": 0.0,
+      "y": 300,
+      "boyut": 84
+     }
+    ]
    },
    {
     "konusma": "Bekâr bir çalışanın yaşama maliyeti ise 50 bin 999 lira. Aradaki fark yaklaşık 14 bin 500 lira.",
@@ -21197,71 +21159,28 @@
       "bas": 0.1
      }
     ],
-    "cizim": {
-     "zemin": "pano",
-     "ogeler": [
-      {
-       "n": "yazi",
-       "metin": "BEKÂR YAŞAM MALİYETİ",
-       "x": 540,
-       "y": 110,
-       "boyut": 60,
-       "renk": [
-        255,
-        255,
-        255
-       ],
-       "bas": 0.3,
-       "giris": "fade"
-      },
-      {
-       "n": "yazi",
-       "metin": "50.999 ₺",
-       "x": 540,
-       "y": 250,
-       "boyut": 130,
-       "renk": [
-        227,
-        179,
-        65
-       ],
-       "bas": 0.8,
-       "giris": "fade"
-      },
-      {
-       "n": "yazi",
-       "metin": "FARK",
-       "x": 540,
-       "y": 800,
-       "boyut": 70,
-       "renk": [
-        255,
-        255,
-        255
-       ],
-       "bas": 3.8,
-       "giris": "fade"
-      },
-      {
-       "n": "sayi",
-       "bas_deger": 0,
-       "bit": 14500,
-       "on": "-",
-       "son_ek": " ₺",
-       "x": 540,
-       "y": 930,
-       "boyut": 140,
-       "renk": [
-        226,
-        72,
-        61
-       ],
-       "sayma": 1.0,
-       "bas": 4.2,
-       "giris": "fade"
-      }
-     ]
-    }
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "BEKÂR YAŞAM: 50.999 ₺"
+      ],
+      "an": "bekâr",
+      "ofs": 0.0,
+      "y": 270,
+      "boyut": 76
+     },
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "FARK: 14.500 ₺"
+      ],
+      "an": "fark",
+      "ofs": 0.0,
+      "y": 400,
+      "boyut": 100
+     }
+    ]
    },
    {
     "konusma": "Daha detaylı ve şaşırtıcı verileri duymak ve detaylı 2027 analizi için",
@@ -21272,11 +21191,7 @@
      },
      {
       "dosya": "ozel/asgari_elektrik.jpg",
-      "bas": 2.4
-     },
-     {
-      "dosya": "ozel/asgari_ekonomist.jpg",
-      "bas": 4.6
+      "bas": 2.3
      }
     ],
     "fx": [
@@ -21287,8 +21202,8 @@
       ],
       "an": "şaşırtıcı",
       "ofs": 0.0,
-      "y": 1000,
-      "boyut": 100
+      "y": 270,
+      "boyut": 84
      }
     ]
    },
@@ -21308,8 +21223,8 @@
       ],
       "an": "uzun",
       "ofs": 0.0,
-      "y": 1000,
-      "boyut": 100
+      "y": 270,
+      "boyut": 84
      }
     ]
    },
