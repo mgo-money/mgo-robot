@@ -21264,7 +21264,36 @@
     }
    },
    {
-    "konusma": "Daha detaylı ve şaşırtıcı verileri duymak ve detaylı 2027 analizi için kanalımdaki uzun videoyu izleyebilirsiniz.",
+    "konusma": "Daha detaylı ve şaşırtıcı verileri duymak ve detaylı 2027 analizi için",
+    "pano": [
+     {
+      "dosya": "ozel/asgari_market.jpg",
+      "bas": 0.1
+     },
+     {
+      "dosya": "ozel/asgari_elektrik.jpg",
+      "bas": 2.4
+     },
+     {
+      "dosya": "ozel/asgari_ekonomist.jpg",
+      "bas": 4.6
+     }
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "ŞAŞIRTICI VERİLER"
+      ],
+      "an": "şaşırtıcı",
+      "ofs": 0.0,
+      "y": 1000,
+      "boyut": 100
+     }
+    ]
+   },
+   {
+    "konusma": "kanalımdaki uzun videoyu izleyebilirsiniz.",
     "pano": [
      {
       "dosya": "ozel/asgari_short_uzun.jpg",

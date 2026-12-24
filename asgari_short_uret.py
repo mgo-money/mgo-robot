@@ -51,7 +51,9 @@ S.append({"konusma": "Bekâr bir çalışanın yaşama maliyeti ise 50 bin 999 l
               T("BEKÂR YAŞAM MALİYETİ", 540, 110, 60, B, 0.3), T("50.999 ₺", 540, 250, 130, A, 0.8),
               T("FARK", 540, 800, 70, B, 3.8),
               {"n": "sayi", "bas_deger": 0, "bit": 14500, "on": "-", "son_ek": " ₺", "x": 540, "y": 930, "boyut": 140, "renk": K, "sayma": 1.0, "bas": 4.2, "giris": "fade"}]}})
-S.append({"konusma": "Daha detaylı ve şaşırtıcı verileri duymak ve detaylı 2027 analizi için kanalımdaki uzun videoyu izleyebilirsiniz.",
+S.append({"konusma": "Daha detaylı ve şaşırtıcı verileri duymak ve detaylı 2027 analizi için",
+          "pano": [P("market", 0.1), P("elektrik", 2.4), P("ekonomist", 4.6)], "fx": [FX("ŞAŞIRTICI VERİLER", "şaşırtıcı", 1000, 100)]})
+S.append({"konusma": "kanalımdaki uzun videoyu izleyebilirsiniz.",
           "pano": [{"dosya": "ozel/asgari_short_uzun.jpg", "bas": 0.1}], "fx": [FX("TAM VİDEO KANALIMDA", "uzun", 1000, 100)]})
 S.append({"konusma": "Peki sizce bu zam yeterli mi? Yorumlarda buluşalım!",
           "fx": [{"tip": "yorum", "satirlar": ["YETERLİ Mİ?"], "an": "yeterli", "ofs": -0.1, "y": 1000}],
