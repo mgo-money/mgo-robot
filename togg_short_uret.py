@@ -22,17 +22,17 @@ P = lambda d, bas=0.1: {"dosya": f"ozel/togg_{d}.jpg", "bas": bas}
 def FX(satir, an, y=270, boyut=80, ofs=0.0):
     return {"tip": "yazi", "satirlar": [satir] if isinstance(satir, str) else satir, "an": an, "ofs": ofs, "y": y, "boyut": boyut}
 S = []
-S.append({"konusma": "Togg iflas mı ediyor? Çünkü iki kurucu ortak şirketten çıktı!", "ozel": ["ozel/togg_mavi.jpg"],
+S.append({"konusma": "Yerli Türk markası Togg iflas mı ediyor? Çünkü iki kurucu ortak şirketten çıktı!", "ozel": ["ozel/togg_mavi.jpg"],
           "fx": [FX(["TOGG İFLAS", "Mİ EDİYOR?"], "iflas", 330, 120, 0.0)]})
 S.append({"konusma": "Anadolu Grubu ve Vestel, yüzde 23'lük paylarını", "pano": [P("anadolu")],
           "fx": [FX("ANADOLU GRUBU + VESTEL", "Anadolu", 270, 62)]})
 S.append({"konusma": "184'er milyon euroya sattı.",
           "cizim": {"zemin": "pano", "ogeler": [
-              T("HER BİRİ", 540, 300, 80, B, 0.2), T("184 MİLYON €", 540, 560, 150, A, 0.7),
-              T("%23 PAY", 540, 800, 100, B, 1.4)]}})
+              T("HER BİRİ", 540, 300, 80, B, 0.0), T("184 MİLYON €", 540, 560, 150, A, 0.4),
+              T("%23 PAY", 540, 800, 100, B, 1.0)]}})
 S.append({"konusma": "İkisi de bunu kâr olarak yazdı.",
           "cizim": {"zemin": "pano", "ogeler": [
-              T("KÂR YAZDILAR", 540, 300, 110, A, 0.2),
+              T("KÂR YAZDILAR", 540, 300, 110, A, 0.0),
               T("NET KÂRA KATKI", 540, 580, 64, B, 0.7),
               T("~6 MİLYAR ₺", 540, 760, 140, A, 0.9)]}})
 S.append({"konusma": "Alıcılar Türkiye Varlık Fonu ve Turkcell.", "pano": [P("tvf", 0.1), P("turkcell", 2.0)],
@@ -41,16 +41,18 @@ S.append({"konusma": "Muhalefet milletvekili Murat Emir'e göre", "pano": [P("em
           "fx": [FX("MURAT EMİR İDDİASI", "Murat", 270, 76)]})
 S.append({"konusma": "Togg son üç yılda 32,5 milyar lira zarar etti.",
           "cizim": {"zemin": "pano", "ogeler": [
-              T("SON 3 YIL", 540, 300, 90, B, 0.2), T("32,5 MİLYAR ₺", 540, 560, 140, K, 1.0),
-              T("ZARAR İDDİASI", 540, 800, 90, B, 1.8)]}})
+              T("SON 3 YIL", 540, 300, 90, B, 0.0), T("32,5 MİLYAR ₺", 540, 560, 140, K, 0.5),
+              T("ZARAR İDDİASI", 540, 800, 90, B, 1.2)]}})
 S.append({"konusma": "Almanya'da yılın ilk altı ayında sadece 197 araç satıldı.", "pano": [P("frankfurt")],
           "fx": [FX(["ALMANYA: 6 AYDA", "197 ARAÇ"], "ilk", 300, 84)]})
 S.append({"konusma": "Ama Türkiye'de satışlar büyüyor:", "pano": [P("aa")],
           "fx": [FX("TÜRKİYE'DE SATIŞ BÜYÜYOR", "Türkiye'de", 270, 62)]})
-S.append({"konusma": "2025'te 39 bin, 2026'nın ilk on bir ayında yaklaşık 51 bin adet.",
+S.append({"konusma": "2025'te 39 bin,",
           "cizim": {"zemin": "pano", "ogeler": [
-              T("2025", 270, 330, 80, B, 0.2), T("39 BİN", 270, 520, 130, A, 0.4),
-              T("2026 (11 AY)", 810, 330, 60, B, 2.2), T("~51 BİN", 810, 520, 130, A, 2.6)]}})
+              T("2025", 540, 420, 110, B, 0.0), T("39 BİN", 540, 700, 220, A, 0.2), T("ADET SATIŞ", 540, 960, 80, B, 0.5)]}})
+S.append({"konusma": "2026'nın ilk on bir ayında yaklaşık 51 bin adet.",
+          "cizim": {"zemin": "pano", "ogeler": [
+              T("2026 İLK 11 AY", 540, 420, 90, B, 0.0), T("~51 BİN", 540, 700, 220, A, 0.3), T("ADET SATIŞ", 540, 960, 80, B, 0.6)]}})
 S.append({"konusma": "Turkcell'in bilançosu da Togg'un yılın ilk çeyreğinde kâra geçmiş olabileceğini gösteriyor.",
           "pano": [P("turkcell", 0.1), P("grafik", 2.9)], "fx": [FX("KÂRA GEÇMİŞ Mİ?", "kâra", 270, 84)]})
 S.append({"konusma": "Finans dilinde buna exit denir: ortak, şirket büyümeden önce paraya geçer.", "pano": [P("exit")],
@@ -59,7 +61,7 @@ S.append({"konusma": "Yani ortada iflas açıklaması yok, ama ortaklar kapıdan
           "fx": [FX("İFLAS AÇIKLAMASI YOK", "iflas", 270, 76)]})
 S.append({"konusma": "Kimi batan gemiden kaçıyorlar diyor, kimi tepede sattılar diyor.",
           "cizim": {"zemin": "pano", "ogeler": [
-              T("BATAN GEMİDEN", 270, 330, 52, B, 0.3), T("KAÇTILAR", 270, 470, 88, K, 0.6),
+              T("BATAN GEMİDEN", 270, 330, 52, B, 0.0), T("KAÇTILAR", 270, 470, 88, K, 0.3),
               T("TEPEDE", 810, 330, 52, B, 2.5), T("SATTILAR", 810, 470, 88, A, 2.8)]}})
 S.append({"konusma": "Peki sizce Togg iflas eder mi, yoksa başarılı mı olur? Yorumlarda buluşalım!",
           "fx": [{"tip": "yorum", "satirlar": ["İFLAS Mİ?"], "an": "iflas", "ofs": -0.1, "y": 1000}],
@@ -77,6 +79,6 @@ d.append({"id": "togg", "kanal": "finans", "format": "v2", "muzik": "hareketli",
   "seri": "PARA HİKÂYESİ #21", "sahneler": S})
 json.dump(d, open("metinler.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 t = json.load(open("telaffuz.json", encoding="utf-8"))
-t.update({"exit": "eksit", "Turkcell'in": "Türksel'in", "Turkcell": "Türksel", "184'er": "yüz seksen dörder", "23'lük": "yirmi üçlük"})
+t.update({"exit": "eksit", "Togg": "Tog", "Turkcell'in": "Türksel'in", "Turkcell": "Türksel", "184'er": "yüz seksen dörder", "23'lük": "yirmi üçlük"})
 json.dump(t, open("telaffuz.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("ok", len(S), "sahne", sum(len(s["konusma"].split()) for s in S), "kelime")
