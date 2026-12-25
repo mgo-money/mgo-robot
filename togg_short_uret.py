@@ -8,7 +8,10 @@ KAYNAK = {"kapak": "8d0208d6-image.png", "konsept": "4bce4989-image.jpg", "t10x"
           "turkcell": "6028f84a-image.webp", "emir": "1f202899-image.webp", "frankfurt": "55dded88-image.webp",
           "aa": "3b13f1a6-image.jpg", "exit": "4bfbe5eb-image.webp", "grafik": "8bd05070-image.jpg"}
 for ad, dosya in KAYNAK.items():
-    im = ImageOps.exif_transpose(Image.open(U + dosya)).convert("RGB")
+    im = ImageOps.exif_transpose(Image.open(U + dosya))
+    if im.mode in ("RGBA", "LA", "P"):                      # seffaf arka plan beyaza oturtulur (siyah olmasin)
+        im = im.convert("RGBA"); zem = Image.new("RGBA", im.size, (255, 255, 255, 255)); zem.alpha_composite(im); im = zem
+    im = im.convert("RGB")
     if ad in ("kapak", "mavi"):
         im = im.resize((1080, 1920), Image.LANCZOS)
     im.save(f"ozel/togg_{ad}.jpg", quality=95)
@@ -47,11 +50,10 @@ S.append({"konusma": "Almanya'da yılın ilk altı ayında sadece 197 araç sat�
           "fx": [FX(["ALMANYA: 6 AYDA", "197 ARAÇ"], "ilk", 300, 84)]})
 S.append({"konusma": "Ama Türkiye'de satışlar büyüyor:", "pano": [P("aa")],
           "fx": [FX("TÜRKİYE'DE SATIŞ BÜYÜYOR", "Türkiye'de", 270, 62)]})
-S.append({"konusma": "2025'te 39 bin,",
-          "cizim": {"zemin": "pano", "ogeler": [
-              T("2025", 540, 420, 110, B, 0.0), T("39 BİN", 540, 700, 220, A, 0.2), T("ADET SATIŞ", 540, 960, 80, B, 0.5)]}})
-S.append({"konusma": "2026'nın ilk on bir ayında yaklaşık 51 bin adet.", "pano": [P("t10x")],
-          "fx": [FX(["2026 İLK 11 AY", "~51 BİN ADET"], "2026'nın", 300, 84)]})
+S.append({"konusma": "2025'te 39 bin,", "pano": [P("t10x")],
+          "fx": [FX(["2025", "39 BİN ADET"], "2025'te", 300, 84)]})
+S.append({"konusma": "2026'nın ilk on bir ayında yaklaşık 51 bin adet.", "ozel": ["ozel/togg_mavi.jpg"],
+          "fx": [FX(["2026 İLK 11 AY", "~51 BİN ADET"], "2026'nın", 330, 96)]})
 S.append({"konusma": "Turkcell'in bilançosu da Togg'un yılın ilk çeyreğinde kâra geçmiş olabileceğini gösteriyor.",
           "pano": [P("turkcell", 0.1), P("grafik", 2.9)], "fx": [FX("KÂRA GEÇMİŞ Mİ?", "kâra", 270, 84)]})
 S.append({"konusma": "Finans dilinde buna exit denir: ortak, şirket büyümeden önce paraya geçer.", "pano": [P("exit")],
