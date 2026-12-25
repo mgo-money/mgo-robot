@@ -72,7 +72,7 @@ S.append({"konusma": "Peki sizce Togg iflas eder mi, yoksa başarılı mı olur?
 d = json.load(open("metinler.json", encoding="utf-8"))
 d = [v for v in d if v.get("id") != "togg"]
 d.append({"id": "togg", "kanal": "finans", "format": "v2", "muzik": "hareketli", "muzik_carpan": 2.0, "yapildi": False, "uyari_kabul": True,
-  "baslik": "Togg İflas mı Ediyor? İki Ortak Paraya Geçip Çıktı! #shorts",
+  "baslik": "Togg İflas mı Ediyor? Anadolu Grubu ve Vestel 184'er Milyon € Alıp Çıktı! #shorts",
   "aciklama": "Togg'un iki kurucu ortağı Anadolu Grubu ve Vestel, yüzde 23'lük paylarını 184'er milyon euroya Türkiye Varlık Fonu ve Turkcell'e devretti (3 Aralık 2026). Muhalefet milletvekili Murat Emir, Togg'un son üç yılda 32,5 milyar lira zarar ettiğini iddia etti. Almanya'da 2026'nın ilk 6 ayında 197 araç satıldı; Türkiye'de 2025'te yaklaşık 39 bin, 2026'nın ilk 11 ayında yaklaşık 51 bin adet satış bildirildi. Turkcell'in ilk çeyrek raporu Togg'un kâra geçmiş olabileceğini gösteriyor. Togg için iflas açıklaması yoktur; soru bu kanalın tartışma sorusudur. Exit, ortağın şirketten çıkışı demektir. Genel bilgidir; yatırım tavsiyesi değildir.\n\nKapak görseli yapay zekâ ile üretilmiştir; videodaki marka görselleri ilgili kuruluşlara aittir.",
   "etiketler": ["togg", "togg iflas", "togg ortaklar", "togg zarar", "anadolu grubu togg", "vestel togg", "togg satış", "togg almanya", "yerli otomobil", "türkiye varlık fonu", "turkcell togg", "ekonomi"],
   "kaynaklar": ["KAP açıklamaları: Anadolu Grubu ve Vestel Togg pay devri (3 Aralık 2026); Murat Emir açıklaması (4 Aralık 2026); Togg Türkiye satış verileri (ODMD, Kasım 2026); Togg Almanya 2026 ilk yarı tescil verileri; Turkcell 2026 ilk çeyrek raporu"],
