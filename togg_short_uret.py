@@ -50,9 +50,8 @@ S.append({"konusma": "Ama Türkiye'de satışlar büyüyor:", "pano": [P("aa")],
 S.append({"konusma": "2025'te 39 bin,",
           "cizim": {"zemin": "pano", "ogeler": [
               T("2025", 540, 420, 110, B, 0.0), T("39 BİN", 540, 700, 220, A, 0.2), T("ADET SATIŞ", 540, 960, 80, B, 0.5)]}})
-S.append({"konusma": "2026'nın ilk on bir ayında yaklaşık 51 bin adet.",
-          "cizim": {"zemin": "pano", "ogeler": [
-              T("2026 İLK 11 AY", 540, 420, 90, B, 0.0), T("~51 BİN", 540, 700, 220, A, 0.3), T("ADET SATIŞ", 540, 960, 80, B, 0.6)]}})
+S.append({"konusma": "2026'nın ilk on bir ayında yaklaşık 51 bin adet.", "pano": [P("t10x")],
+          "fx": [FX(["2026 İLK 11 AY", "~51 BİN ADET"], "2026'nın", 300, 84)]})
 S.append({"konusma": "Turkcell'in bilançosu da Togg'un yılın ilk çeyreğinde kâra geçmiş olabileceğini gösteriyor.",
           "pano": [P("turkcell", 0.1), P("grafik", 2.9)], "fx": [FX("KÂRA GEÇMİŞ Mİ?", "kâra", 270, 84)]})
 S.append({"konusma": "Finans dilinde buna exit denir: ortak, şirket büyümeden önce paraya geçer.", "pano": [P("exit")],
