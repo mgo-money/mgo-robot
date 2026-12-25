@@ -21432,30 +21432,30 @@
       },
       {
        "n": "yazi",
-       "metin": "ANADOLU: +6 MİLYAR ₺",
+       "metin": "NET KÂRA KATKI",
        "x": 540,
-       "y": 620,
-       "boyut": 66,
+       "y": 580,
+       "boyut": 64,
        "renk": [
         255,
         255,
         255
        ],
-       "bas": 1.0,
+       "bas": 0.7,
        "giris": "fade"
       },
       {
        "n": "yazi",
-       "metin": "VESTEL: +6,3 MİLYAR ₺",
+       "metin": "~6 MİLYAR ₺",
        "x": 540,
-       "y": 800,
-       "boyut": 66,
+       "y": 760,
+       "boyut": 140,
        "renk": [
-        255,
-        255,
-        255
+        227,
+        179,
+        65
        ],
-       "bas": 1.6,
+       "bas": 0.9,
        "giris": "fade"
       }
      ]

@@ -33,8 +33,8 @@ S.append({"konusma": "184'er milyon euroya sattı.",
 S.append({"konusma": "İkisi de bunu kâr olarak yazdı.",
           "cizim": {"zemin": "pano", "ogeler": [
               T("KÂR YAZDILAR", 540, 300, 110, A, 0.2),
-              T("ANADOLU: +6 MİLYAR ₺", 540, 620, 66, B, 1.0),
-              T("VESTEL: +6,3 MİLYAR ₺", 540, 800, 66, B, 1.6)]}})
+              T("NET KÂRA KATKI", 540, 580, 64, B, 0.7),
+              T("~6 MİLYAR ₺", 540, 760, 140, A, 0.9)]}})
 S.append({"konusma": "Alıcılar Türkiye Varlık Fonu ve Turkcell.", "pano": [P("tvf", 0.1), P("turkcell", 2.0)],
           "fx": [FX("ALICILAR", "Alıcılar", 270, 90)]})
 S.append({"konusma": "Muhalefet milletvekili Murat Emir'e göre", "pano": [P("emir")],
