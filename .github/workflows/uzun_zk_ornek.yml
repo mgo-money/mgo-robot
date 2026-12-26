@@ -1,0 +1,48 @@
+name: Uzun video ornek (plan secmeli)
+# Kisa (40 sn) onizleme: yeni muzik/ses dengesini Telegram'a yollar. Ses onbellekten gelir, kredi harcamaz.
+on:
+  workflow_dispatch:
+    inputs:
+      plan:
+        default: "uzun_zkusagi.json"
+      bas:
+        default: "0"
+      sn:
+        default: "20"
+permissions:
+  contents: read
+concurrency: uzun-ornek
+jobs:
+  ornek:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ses onbellegi
+        uses: actions/cache/restore@v4
+        with:
+          path: ses_onbellek
+          key: ses-yok
+          restore-keys: ses-
+      - run: |
+          pip install -q requests pillow imageio-ffmpeg numpy opencv-python-headless
+          sudo apt-get install -y -q fonts-dejavu-core >/dev/null
+      - name: Anahtarlar
+        env:
+          ELEVENLABS_KEY: ${{ secrets.ELEVENLABS_KEY }}
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+        run: |
+          printf '%s' "$ELEVENLABS_KEY" > anahtar.txt
+          printf '%s' "$PIXABAY_KEY" > pixabay.txt
+      - name: Ornek uret ve gonder
+        env:
+          UZUN_KALITE: onizleme
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: |
+          python uzun_video.py ${{ github.event.inputs.plan }} --bas ${{ github.event.inputs.bas }} --sn ${{ github.event.inputs.sn }}
+          python -c "import telegram; import json,sys; pid=json.load(open('${{ github.event.inputs.plan }}'))['id']; print(telegram.gonder_video('Z kusagi deneme (${{ github.event.inputs.sn }} sn)', f'efekt_testi/cikti/uzun_{pid}.mp4', 1280, 720))"

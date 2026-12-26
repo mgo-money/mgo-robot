@@ -775,7 +775,7 @@ def planla_gorseller(plan, cizelge, sahte, hv_kayit):
             if not os.path.exists(c["klip"]):
                 raise SystemExit(f"klip yok: {c['klip']}")
             continue
-        if sh.get("yat") or sh.get("zoom") or sh.get("arama"):
+        if sh.get("yat") or sh.get("zoom") or sh.get("arama") or sh.get("tel"):
             c["foto"] = None
             continue
         if sh.get("hv") and not sahte:
@@ -896,6 +896,13 @@ def render(plan, kelimeler, cizelge, ses, toplam, sahne_baslari, cikis_mp4, bas_
     for c in cizelge:
         if c["spec"].get("arama"):
             sfx += _UZ.sfx_olaylari(c["spec"], c["bas"])
+    import uzun_v3 as _V3s
+    for c in cizelge:
+        if c["spec"].get("tel"):
+            sfx += _V3s.tel_sfx(c["spec"], c["bas"])
+    if plan.get("flas", False):
+        for si in range(1, len(plan["sahneler"])):
+            sfx.append((sahne_baslari[si] - 0.05, "whoosh", 0.8))
     for ab in abone_ler:
         sfx += [(ab + 0.2, "pop", 0.6), (ab + 1.8, "zil", 0.9)]
     dizi = E.sfx_izi([x for x in sfx if 0 <= x[0] < toplam], toplam)
@@ -959,6 +966,17 @@ def render(plan, kelimeler, cizelge, ses, toplam, sahne_baslari, cikis_mp4, bas_
             _AG = _IL.import_module(plan.get('grafik_modul', 'altin_grafik'))
             tl = max(0.0, t - c["bas"])
             fr = _AG.kare(sh["fgraf"], tl)
+            if cz:
+                import cizim_lib as _CL
+                lay = _CL.cizim_katman_yatay(cz, tl, c["bit"] + CROSS - c["bas"])
+                fr = fr.convert("RGBA")
+                fr.alpha_composite(lay)
+                fr = fr.convert("RGB")
+            return fr
+        if sh.get("tel"):
+            import uzun_v3 as _V3
+            tl = max(0.0, t - c["bas"])
+            fr = _V3.tel_kare(sh, tl, plan)
             if cz:
                 import cizim_lib as _CL
                 lay = _CL.cizim_katman_yatay(cz, tl, c["bit"] + CROSS - c["bas"])
@@ -1072,6 +1090,9 @@ def render(plan, kelimeler, cizelge, ses, toplam, sahne_baslari, cikis_mp4, bas_
                     f2 = shot_kare(i2, t)
                     fr = Image.blend(fr, f2, ease(alfa))
                 img = fr.copy()
+                if plan.get("flas", False):
+                    import uzun_v3 as _V3f
+                    img = _V3f.flas(img, t, sahne_baslari[1:], float(plan.get("flas_guc", 0.7)))
                 # grafik varsa arka plani karart
                 grf = None
                 for c in cizelge:

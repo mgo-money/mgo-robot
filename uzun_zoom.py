@@ -124,6 +124,17 @@ def _vurgu(fr, dur, tl, z, cx, cy, idx, p, hedefler):
     tur = h.get("vurgu", "sari")
     if tur == "yok":
         return fr
+    if tur == "buyutec":
+        import uzun_v3 as _V3
+        bx0, by0, bx1, by1 = dur[idx][4]
+        ax0, ay0 = (cx - W / (2 * z)), (cy - VH / (2 * z))
+        mx, my = ((bx0 + bx1) / 2 - ax0) * z, ((by0 + by1) / 2 - ay0) * z
+        tg = tl - dur[idx][0]
+        a = ease((tg - 0.5) / 0.4)
+        full = Image.new("RGB", (W, H), BANT)
+        full.paste(fr, (0, 0))
+        full = _V3.buyutec(full, (mx, my), 190, 1.8, a)
+        return full.crop((0, 0, W, VH))
     bx0, by0, bx1, by1 = dur[idx][4]
     # kamera koordinatindan ekrana
     ax0, ay0 = (cx - W / (2 * z)), (cy - VH / (2 * z))
