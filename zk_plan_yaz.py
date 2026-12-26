@@ -328,7 +328,7 @@ YENI = [
 [
     F("kanepe", "Önce şunu düzeltelim", "zi"),
     F("ilan", "İçinde iş arayıp", "sag", cz=[T("İŞ ARAYIP BULAMAYAN", 960, 300, 70, 0.3, SARI)], kr=0.4),
-    HV(["woman caring family home", "family kitchen home"], "evde bakım", "kanepe", cz=[T("BAKIM YÜKÜ", 960, 300, 80, 0.3, SARI)], kr=0.35),
+    F("kanepe", "evde bakım", "sag", cz=[T("BAKIM YÜKÜ", 960, 300, 80, 0.3, SARI)], kr=0.4),
     F("yagmur", "umudunu kaybedip", "zi", cz=[T("UMUT KAYBI", 960, 300, 90, 0.3, KIRMIZI)], kr=0.45),
     Z("neet_text", "Bir ipucu var", [B("Gençlerde işsizlik oranı,", "Gençlerde işsizlik"), B("Ne eğitimde ne istihdamda olan gençlerin oranı 2024", "evde duran genç")], ad="TÜİK · GENÇLİK 2025"),
     F("sokak", "Yani bir kısım", "zi"),
@@ -356,8 +356,8 @@ YENI = [
     HV(["door closed rejection office", "business people walking office"], "kapıdan çevriliyorsun", "ilan", cz=[T("DENEYİMİN YOK", 960, 320, 100, 0.4, KIRMIZI)], kr=0.4),
     F("diploma_oda", "Deneyim kazanmak için", "zo", cz=[T("DENEYİM AÇMAZI", 960, 330, 100, 0.5, SARI)], kr=0.5),
     F("sokak", "Peki gençler nereye", "zi", cz=[T("MEMUR %43", 520, 300, 92, 0.8, MAVI), T("KENDİ İŞİM %16", 1400, 300, 92, 1.8, SARI)], kr=0.5),
-    HV(["government office desk", "office building government"], "devlet memuru olmak", "sokak", cz=[T("MEMUR %43", 960, 320, 120, 0.4, MAVI)], kr=0.35),
-    HV(["small business owner shop", "startup office laptop"], "kendi işini kurmak", "kafe", cz=[T("KENDİ İŞİ %16", 960, 320, 110, 0.4, SARI)], kr=0.35),
+    F("ilan", "devlet memuru olmak", "sol", cz=[T("MEMUR %43", 960, 320, 120, 0.4, MAVI)], kr=0.45),
+    F("kafe", "kendi işini kurmak", "sag", cz=[T("KENDİ İŞİ %16", 960, 320, 110, 0.4, SARI)], kr=0.45),
     F("kanepe", "Finans dilinde buna", "sag", cz=[T("RİSK İŞTAHI", 960, 330, 104, 0.4, SARI)], kr=0.5),
     F("ilan", "Bu nesilde iştah", "zi", cz=[T("SABİT MAAŞ", 560, 330, 90, 0.5, MAVI), T("HER ŞEY", 1400, 330, 90, 1.6, SARI)], kr=0.5),
 ],
@@ -429,7 +429,7 @@ YENI = [
     F("emlak", "Türkiye bu listede", "sag", cz=[T("183 ÜLKEDE 136.", 960, 330, 100, 0.4, KIRMIZI)], kr=0.55),
     F("emlak", "Bir de şu var", "zi", cz=[T("%57,8", 560, 330, 130, 0.6, BEYAZ), T("%56,1", 1360, 330, 130, 3.0, KIRMIZI)], kr=0.55, ad="TÜİK · EV SAHİPLİĞİ"),
     F("diploma_oda", "O zaman genç ne", "zi"),
-    HV(["airplane takeoff window", "airport departure"], "kimi yurt dışını", "sokak", cz=[T("YURT DIŞI?", 960, 320, 110, 0.3, SARI)], kr=0.35),
+    F("sokak", "kimi yurt dışını", "sag", cz=[T("YURT DIŞI?", 960, 320, 110, 0.3, SARI)], kr=0.45),
     F("araba", "Şimdi ikincisi bile", "zo", cz=[T("İKİNCİSİ BİLE HAYAL", 960, 320, 90, 0.4, KIRMIZI)], kr=0.5),
 ],
 # ---- Bolum 7

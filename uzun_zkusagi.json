@@ -401,13 +401,9 @@
      "karart": 0.4
     },
     {
-     "hv": [
-      "woman caring family home",
-      "family kitchen home"
-     ],
+     "g": "kanepe",
      "an": "evde bakım",
-     "yedek": "kanepe",
-     "h": "zi",
+     "h": "sag",
      "cizim": {
       "ogeler": [
        {
@@ -426,7 +422,7 @@
        }
       ]
      },
-     "karart": 0.35
+     "karart": 0.4
     },
     {
      "g": "yagmur",
@@ -1060,13 +1056,9 @@
      "karart": 0.5
     },
     {
-     "hv": [
-      "government office desk",
-      "office building government"
-     ],
+     "g": "ilan",
      "an": "devlet memuru olmak",
-     "yedek": "sokak",
-     "h": "zi",
+     "h": "sol",
      "cizim": {
       "ogeler": [
        {
@@ -1085,16 +1077,12 @@
        }
       ]
      },
-     "karart": 0.35
+     "karart": 0.45
     },
     {
-     "hv": [
-      "small business owner shop",
-      "startup office laptop"
-     ],
+     "g": "kafe",
      "an": "kendi işini kurmak",
-     "yedek": "kafe",
-     "h": "zi",
+     "h": "sag",
      "cizim": {
       "ogeler": [
        {
@@ -1113,7 +1101,7 @@
        }
       ]
      },
-     "karart": 0.35
+     "karart": 0.45
     },
     {
      "g": "kanepe",
@@ -2684,13 +2672,9 @@
      "h": "zi"
     },
     {
-     "hv": [
-      "airplane takeoff window",
-      "airport departure"
-     ],
+     "g": "sokak",
      "an": "kimi yurt dışını",
-     "yedek": "sokak",
-     "h": "zi",
+     "h": "sag",
      "cizim": {
       "ogeler": [
        {
@@ -2709,7 +2693,7 @@
        }
       ]
      },
-     "karart": 0.35
+     "karart": 0.45
     },
     {
      "g": "araba",
