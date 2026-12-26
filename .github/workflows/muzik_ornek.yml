@@ -1,0 +1,32 @@
+name: Muzik ornekleri
+on:
+  workflow_dispatch:
+    inputs:
+      parcalar:
+        default: "merak/497499 merak/603152 merak/626965"
+permissions:
+  contents: read
+jobs:
+  ornek:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pillow imageio-ffmpeg numpy
+      - name: Kes ve gonder
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+        run: |
+          python - <<'PY'
+          import subprocess, imageio_ffmpeg, telegram
+          ff = imageio_ffmpeg.get_ffmpeg_exe()
+          for i, p in enumerate("${{ github.event.inputs.parcalar }}".split(), 1):
+              out = f"m{i}.mp4"
+              subprocess.run([ff, "-y", "-loglevel", "error", "-f", "lavfi", "-i", "color=c=0x101830:s=640x360:r=10", "-ss", "20", "-i", f"muzik/{p}.mp3",
+                              "-t", "20", "-shortest", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-c:a", "aac", out], check=True)
+              print(telegram.gonder_video(f"MUZIK {i}: {p}", out, 640, 360))
+          PY
