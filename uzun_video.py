@@ -775,7 +775,7 @@ def planla_gorseller(plan, cizelge, sahte, hv_kayit):
             if not os.path.exists(c["klip"]):
                 raise SystemExit(f"klip yok: {c['klip']}")
             continue
-        if sh.get("yat") or sh.get("zoom") or sh.get("arama") or sh.get("tel"):
+        if sh.get("yat") or sh.get("zoom") or sh.get("arama") or sh.get("tel") or sh.get("kanal"):
             c["foto"] = None
             continue
         if sh.get("hv") and not sahte:
@@ -900,6 +900,8 @@ def render(plan, kelimeler, cizelge, ses, toplam, sahne_baslari, cikis_mp4, bas_
     for c in cizelge:
         if c["spec"].get("tel"):
             sfx += _V3s.tel_sfx(c["spec"], c["bas"])
+        if c["spec"].get("kanal"):
+            sfx += _V3s.kanal_sfx(c["spec"], c["bas"])
     if plan.get("flas", False):
         for si in range(1, len(plan["sahneler"])):
             sfx.append((sahne_baslari[si] - 0.05, "whoosh", 0.8))
@@ -973,6 +975,9 @@ def render(plan, kelimeler, cizelge, ses, toplam, sahne_baslari, cikis_mp4, bas_
                 fr.alpha_composite(lay)
                 fr = fr.convert("RGB")
             return fr
+        if sh.get("kanal"):
+            import uzun_v3 as _V3k
+            return _V3k.kanal_kare(sh, max(0.0, t - c["bas"]), plan)
         if sh.get("tel"):
             import uzun_v3 as _V3
             tl = max(0.0, t - c["bas"])

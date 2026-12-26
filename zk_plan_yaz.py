@@ -47,6 +47,7 @@ sahneler = []
 sahneler.append({
     "etiket": "01 · AÇILIŞ", "bolum": "Açılış",
     "satirlar": [
+        "2,7 milyon genç. Ne okuyor, ne çalışıyor.",
         "Saat öğlen 1. Bir genç yeni uyanıyor. Elinde telefon, önünde boş bir gün.",
         "Annesi mutfaktan sesleniyor: Kaç gündür iş bakıyorsun? Cevap kısa: İş yok ki anne.",
         "Türkiye'de milyonlarca evde buna çok benzer bir sabah yaşanıyor.",
@@ -56,6 +57,9 @@ sahneler.append({
         "Finans dilinde bu bir kayıp sermaye hikâyesi. Çünkü bir ülkenin en değerli yatırımı gençleri, ve o yatırım evde bekliyor.",
     ],
     "plan": [
+        {"zoom": {"g": "neet_text", "hedefler": [H("ne okuyor", [0.10, 0.03, 0.92, 0.16])]},
+         "graf": {"tip": "sayac", "hedef": 2.7, "ondalik": 1, "son": " MİLYON GENÇ", "baslik": "NE OKUYOR, NE ÇALIŞIYOR", "kaynak": "TÜİK · Gençlik 2025", "an": "2,7 milyon"},
+         "ad_etiket": "TÜİK · 2025"},
         F("uyuyan", "Saat öğlen 1", "zi"),
         F("kanepe", "Annesi mutfaktan", "sol"),
         F("yagmur", "Cevap kısa", "zi"),
@@ -268,6 +272,7 @@ sahneler.append({
     ],
     "plan": [
         F("sokak", "Bir sonraki hazırlayacağımız", "zi", kr=0.35),
+        {"kanal": True, "an": "Kaçırmamak için"},
     ],
 })
 
@@ -279,7 +284,7 @@ plan = {
     "muzik": "merak", "sahne_bosluk": 0.3, "cumle_bosluk": 0.16, "soru_bosluk": 0.08,
     "whoosh": 0.0, "flas": True, "flas_guc": 0.7,
     "etiket_goster": False, "ilerleme_cubugu": False, "ses_kilit": False,
-    "outro_sn": 9, "abone": True, "abone_ifadesi": "MGO Finans'a abone", "min_plan": 1.3,
+    "outro_sn": 9, "abone": True, "abone_ifadesi": "xx yok xx", "min_plan": 1.3,
     "etiket_stil": "mavi", "abone_ilk": True,
     "yorum": "Sizce Z kuşağı mı yanlış, yoksa sistem mi? Yorumlara yazın.",
     "muzik_dosya": "merak/603152.mp3",
