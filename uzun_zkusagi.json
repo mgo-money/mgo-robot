@@ -17,7 +17,7 @@
   "z kuşağı çalışmak istemiyor mu",
   "tüik gençlik"
  ],
- "muzik": "gerilim",
+ "muzik": "merak",
  "sahne_bosluk": 0.3,
  "cumle_bosluk": 0.16,
  "soru_bosluk": 0.08,
@@ -34,7 +34,7 @@
  "etiket_stil": "mavi",
  "abone_ilk": true,
  "yorum": "Sizce Z kuşağı mı yanlış, yoksa sistem mi? Yorumlara yazın.",
- "muzik_dosya": "gerilim/503450.mp3",
+ "muzik_dosya": "merak/603152.mp3",
  "sahneler": [
   {
    "etiket": "01 · AÇILIŞ",
