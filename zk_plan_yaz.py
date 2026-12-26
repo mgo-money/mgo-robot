@@ -285,7 +285,7 @@ plan = {
     "whoosh": 0.0, "flas": True, "flas_guc": 0.7,
     "etiket_goster": False, "ilerleme_cubugu": False, "ses_kilit": False,
     "outro_sn": 9, "abone": True, "abone_ifadesi": "xx yok xx", "min_plan": 1.3,
-    "etiket_stil": "mavi", "abone_ilk": True,
+    "etiket_stil": "mavi", "kapak": "kapak_aday/uzun_zkusagi_kapak.jpg", "abone_ilk": True,
     "yorum": "Sizce Z kuşağı mı yanlış, yoksa sistem mi? Yorumlara yazın.",
     "muzik_dosya": "merak/603152.mp3",
     "sahneler": sahneler,
