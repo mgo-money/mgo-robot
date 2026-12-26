@@ -328,7 +328,12 @@ def klip_serbest(sorgular, kullanilan):
             hl = []
         hl = [h for h in hl if h["id"] not in kullanilan and h["id"] not in _KULL
               and not ({t.strip() for t in h.get("tags", "").lower().replace(",", " ").split()} & yasak)]
-        hl.sort(key=lambda h: -(h.get("downloads", 0) + 20 * h.get("likes", 0)))
+        kw = [w for w in q.lower().split() if len(w) >= 4]
+        def skor(h):
+            tg = h.get("tags", "").lower()
+            return sum(1 for w in kw if w in tg or w.rstrip("s") in tg)
+        hl = [h for h in hl if skor(h) >= max(1, min(2, len(kw)))]
+        hl.sort(key=lambda h: (-skor(h), -(h.get("downloads", 0) + 20 * h.get("likes", 0))))
         for h in hl[:5]:
             v = None
             for boy in ("large", "medium", "small"):
