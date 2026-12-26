@@ -70,10 +70,26 @@ def _cerceve(vp):
     return fr
 
 
+def gx_sw(rect):
+    return rect[2]
+
+
 def _kamera_durumlari(hedefler, rect, t0):
     """[(t_baslangic, z, cx, cy)] : kamera hedef anlarinda hedef kutuya gider. (ekran=1x koordinat)"""
     gx, gy, sw, sh_ = rect
     dur = [(0.0, 1.0, W / 2, VH / 2, None)]
+    if hedefler:
+        # okunabilirlik: acilista gorsel kucukse hemen makul bir yakinlikla basla (ilk hedefe dogru)
+        z0 = max(1.0, min(1.9, W * 0.74 / gx_sw(rect)))
+        if z0 > 1.12:
+            k0 = hedefler[0]["kutu"]
+            cx0 = gx + (k0[0] + k0[2]) / 2 * sw
+            cy0 = gy + (k0[1] + k0[3]) / 2 * sh_
+            cx0 = W / 2 + (cx0 - W / 2) * 0.6
+            cy0 = VH / 2 + (cy0 - VH / 2) * 0.6
+            cx0 = min(max(cx0, W / (2 * z0)), W - W / (2 * z0))
+            cy0 = min(max(cy0, VH / (2 * z0)), VH - VH / (2 * z0))
+            dur = [(0.0, z0, cx0, cy0, None)]
     for h in hedefler:
         k = h["kutu"]
         bx0, by0, bx1, by1 = gx + k[0] * sw, gy + k[1] * sh_, gx + k[2] * sw, gy + k[3] * sh_
@@ -94,7 +110,7 @@ GECIS = 0.95
 
 
 def _kamera(dur, tl):
-    z, cx, cy = 1.0, W / 2, VH / 2
+    z, cx, cy = dur[0][1], dur[0][2], dur[0][3]
     # yavas giris yakinlasmasi
     for i in range(1, len(dur)):
         t, z1, x1, y1, _ = dur[i]
@@ -288,7 +304,7 @@ def zoom_kare(sh, tl, plan):
     z, cx, cy, idx, p = _kamera(dur, tl)
     # yavas "nefes" yakinlasmasi: ilk hedefe kadar tam gorsel hafifce yaklasir
     if idx == 0:
-        z = 1.0 + 0.025 * ease((tl - t_intro) / 4.0)
+        z = dur[0][1] * (1.0 + 0.025 * ease((tl - t_intro) / 4.0))
     cw, ch = W / z, VH / z
     x0, y0 = cx - cw / 2, cy - ch / 2
     fr = tuval.resize((W, VH), Image.BICUBIC, box=(x0 * R, y0 * R, (x0 + cw) * R, (y0 + ch) * R))
