@@ -41,6 +41,32 @@ def H(an, kutu, vurgu="sari"):
     return {"an": an, "kutu": kutu, "vurgu": vurgu}
 
 
+def Q(n, x, y, bas=0.4, b=1.3, dongu="bob"):
+    return {"n": n, "x": x, "y": y, "b": b, "bas": bas, "giris": "pop", "dongu": dongu}
+
+
+def HV(sorgu, an, yedek, cz=None, kr=0.3, ad=None):
+    d = {"hv": sorgu, "an": an, "yedek": yedek, "h": "zi"}
+    if cz:
+        d["cizim"] = CZ(*cz)
+        d["karart"] = kr
+    if ad:
+        d["ad_etiket"] = ad
+    return d
+
+
+def A(sorgu, sonuc, an, hedefler, ad=None):
+    d = {"arama": {"sorgu": sorgu, "sonuc": sonuc, "hedefler": hedefler}, "an": an}
+    if ad:
+        d["ad_etiket"] = ad
+    return d
+
+
+def B(bul, an, vurgu="sari"):
+    """OCR ile bulunan ifadenin tam ustunu cizen hedef."""
+    return {"an": an, "bul": bul, "kutu": [0, 0, 1, 1], "vurgu": vurgu}
+
+
 sahneler = []
 
 # ---------------------------------------------------------------- AÇILIŞ
@@ -276,6 +302,161 @@ sahneler.append({
     ],
 })
 
+
+YENI = [
+# ---- Acilis
+[
+    {"zoom": {"g": "neet_text", "hedefler": [B("oranı %23,3", "ne okuyor")]},
+     "graf": {"tip": "sayac", "hedef": 2.7, "ondalik": 1, "son": " MİLYON GENÇ", "baslik": "NE OKUYOR, NE ÇALIŞIYOR", "kaynak": "TÜİK · Gençlik 2025", "an": "2,7 milyon"},
+     "ad_etiket": "TÜİK · 2025"},
+    F("uyuyan", "Saat öğlen 1", "zi"),
+    F("kanepe", "Elinde telefon", "zi", cz=[Q("telefon", 1500, 300, 0.4, 1.4)], kr=0.2),
+    F("kanepe", "Annesi mutfaktan", "sol"),
+    F("yagmur", "Cevap kısa", "zi", cz=[T("İŞ YOK Kİ ANNE", 960, 320, 90, 1.6, SARI)], kr=0.35),
+    HV(["city street people walking", "crowd walking city"], "milyonlarca evde", "sokak"),
+    HV(["apartment building windows night", "city apartments night"], "buna çok benzer", "kanepe"),
+    Z("neet_text", "Gerçek rakam şu", [B("oranı %23,3", "TÜİK'e göre"), B("%23,3 oldu.", "Yani yaklaşık")], ad="TÜİK · 2025"),
+    F("ilan", "Büyükler diyor ki", "zi", cz=[T("TEMBELLER!", 430, 300, 96, 0.5, KIRMIZI)], kr=0.4),
+    F("diploma_oda", "Gençler diyor ki", "zi", cz=[T("ÇALIŞMAK İSTERİZ,", 960, 280, 80, 0.4, SARI), T("AMA NEREDE?", 960, 380, 80, 1.3, BEYAZ)], kr=0.45),
+    F("sokak", "Bu videoda bu kavgayı", "zo"),
+    HV(["university graduation students", "graduation caps"], "Diploma neden", "diploma_oda", cz=[T("DİPLOMA?", 960, 320, 110, 0.4, SARI)], kr=0.3),
+    HV(["scrolling smartphone social media", "phone scrolling"], "Telefondaki hayat", "sosyal", cz=[T("TELEFON", 960, 320, 110, 0.4, SARI)], kr=0.3),
+    HV(["calendar new year", "calendar pages"], "Ve 2027'de", "sokak", cz=[T("2027", 960, 320, 150, 0.4, SARI)], kr=0.3),
+    F("kanepe", "Finans dilinde bu", "zi", cz=[T("KAYIP SERMAYE", 960, 330, 104, 0.4, SARI)], kr=0.5),
+],
+# ---- Bolum 1
+[
+    F("kanepe", "Önce şunu düzeltelim", "zi"),
+    F("ilan", "İçinde iş arayıp", "sag", cz=[T("İŞ ARAYIP BULAMAYAN", 960, 300, 70, 0.3, SARI)], kr=0.4),
+    HV(["woman caring family home", "family kitchen home"], "evde bakım", "kanepe", cz=[T("BAKIM YÜKÜ", 960, 300, 80, 0.3, SARI)], kr=0.35),
+    F("yagmur", "umudunu kaybedip", "zi", cz=[T("UMUT KAYBI", 960, 300, 90, 0.3, KIRMIZI)], kr=0.45),
+    Z("neet_text", "Bir ipucu var", [B("Gençlerde işsizlik oranı,", "Gençlerde işsizlik"), B("Ne eğitimde ne istihdamda olan gençlerin oranı 2024", "evde duran genç")], ad="TÜİK · GENÇLİK 2025"),
+    F("sokak", "Yani bir kısım", "zi"),
+    F("yagmur", "Bu tembellik değil", "zo", cz=[T("TEMBELLİK DEĞİL", 960, 300, 90, 0.4, KIRMIZI), T("UMUT KAYBI", 960, 420, 90, 1.2, SARI)], kr=0.5),
+    Z("neet_text", "İkinci ipucu daha", [B("%30,9 oldu.", "Genç kadınlarda"), B("%16,3,", "genç erkeklerde")]),
+    Z("neet_graf", "Neredeyse iki kat", [B("30,9", "Neredeyse iki kat", "sari")]),
+    F("kanepe", "Eğer sorun sadece", "sag", cz=[T("FARK BU KADAR", 960, 300, 80, 0.4, BEYAZ), T("BÜYÜK OLMAZDI", 960, 400, 80, 1.0, KIRMIZI)], kr=0.5),
+    F("ilan", "Peki gençler ne", "zi", cz=[T("%72", 960, 320, 170, 0.8, SARI)], kr=0.5),
+    HV(["family dinner table home", "parents and son home"], "Ve gençlerin en", "kanepe", cz=[T("AİLE DESTEĞİ", 960, 320, 90, 0.4, SARI)], kr=0.3),
+    Z("memnun", "TÜİK'in bir verisi", [B("%75,5'i", "Çalışan gençlerin"), B("elde ettiği kazançtan", "ama kazancından")], ad="TÜİK · YAŞAM MEMNUNİYETİ"),
+    F("yagmur", "Sorun işin kendisinden", "zi", cz=[T("SORUN: KAZANÇ", 960, 320, 100, 0.4, KIRMIZI)], kr=0.45),
+    F("kanepe", "Yani hikâye şu", "zo", cz=[T("KAPILAR DAR", 560, 330, 92, 0.4, KIRMIZI), T("MAAŞLAR DÜŞÜK", 1360, 330, 92, 1.6, SARI)], kr=0.45),
+],
+# ---- Bolum 2
+[
+    F("diploma_oda", "Bizim kuşağın hikâyesi", "zi", cz=[T("OKU", 560, 320, 110, 0.6, BEYAZ), T("DİPLOMAYI AL", 960, 320, 110, 1.6, BEYAZ), T("İŞE GİR", 1400, 320, 110, 2.6, SARI)], kr=0.5),
+    HV(["university campus students walking", "university building"], "Annelerimiz babalarımız", "ilan"),
+    F("ilan", "Bugün o cümle", "zo", cz=[T("5'TE 1", 960, 330, 190, 1.2, SARI)], kr=0.5),
+    HV(["job interview office", "office interview"], "kayıtlı bir işte", "ilan"),
+    A("mezun işsizliği", "tepav1", "Eurostat verilerine göre", [B("33 ülke arasında", "Türkiye, 2024'te"), B("tek ülke oldu", "aştığı tek ülke")], ad="EUROSTAT · TEPAV"),
+    Z("tepav2", "25-34 yaş arası", [B("(%49,2) yükseköğretim mezunu", "yani yüzde 49'u")], ad="TEPAV · TÜİK VERİSİ"),
+    F("ilan", "Bunu bir düşün", "sol", cz=[T("4 YIL OKUDUN", 960, 300, 90, 0.3, BEYAZ)], kr=0.45),
+    HV(["student studying library", "student laptop studying"], "Dört yıl okuyorsun", "diploma_oda"),
+    F("kanepe", "aile borçlanıyor", "zi", cz=[Q("para", 1500, 330, 0.3, 1.4)], kr=0.4),
+    HV(["door closed rejection office", "business people walking office"], "kapıdan çevriliyorsun", "ilan", cz=[T("DENEYİMİN YOK", 960, 320, 100, 0.4, KIRMIZI)], kr=0.4),
+    F("diploma_oda", "Deneyim kazanmak için", "zo", cz=[T("DENEYİM AÇMAZI", 960, 330, 100, 0.5, SARI)], kr=0.5),
+    F("sokak", "Peki gençler nereye", "zi", cz=[T("MEMUR %43", 520, 300, 92, 0.8, MAVI), T("KENDİ İŞİM %16", 1400, 300, 92, 1.8, SARI)], kr=0.5),
+    HV(["government office desk", "office building government"], "devlet memuru olmak", "sokak", cz=[T("MEMUR %43", 960, 320, 120, 0.4, MAVI)], kr=0.35),
+    HV(["small business owner shop", "startup office laptop"], "kendi işini kurmak", "kafe", cz=[T("KENDİ İŞİ %16", 960, 320, 110, 0.4, SARI)], kr=0.35),
+    F("kanepe", "Finans dilinde buna", "sag", cz=[T("RİSK İŞTAHI", 960, 330, 104, 0.4, SARI)], kr=0.5),
+    F("ilan", "Bu nesilde iştah", "zi", cz=[T("SABİT MAAŞ", 560, 330, 90, 0.5, MAVI), T("HER ŞEY", 1400, 330, 90, 1.6, SARI)], kr=0.5),
+],
+# ---- Bolum 3
+[
+    HV(["scrolling smartphone social media", "phone scrolling night"], "Gençler günü nerede", "sosyal"),
+    A("sosyal medya raporu", "yesilay", "Yeşilay'ın raporuna göre", [B("sosyal medya bağımlılığı", "haftalık sosyal medya")], ad="YEŞİLAY · SOSYAL MEDYA RAPORU"),
+    F("sosyal", "Dünya ortalaması 19", "sol", cz=[T("TÜRKİYE 25 SAAT", 560, 330, 84, 0.2, SARI), T("DÜNYA 19 SAAT", 1360, 330, 84, 1.3, BEYAZ)], kr=0.5),
+    HV(["old television living room", "tv remote"], "Televizyon ise gençler", "uyuyan", cz=[T("1 SA 40 DK", 560, 330, 92, 0.6, BEYAZ), T("40 DK", 1380, 330, 150, 2.4, KIRMIZI)], kr=0.5),
+    {"tel": {"sorgu": "para kazanma yolları", "sonuclar": ["Evden kolay para kazan", "3 ayda zengin ol", "Pasif gelir sırları"], "baslik": "KOLAY\nPARA?"}, "an": "Şimdi o ekrana"},
+    HV(["luxury villa pool", "luxury lifestyle"], "Yurt dışında villa", "emlak", cz=[T("VİLLA", 960, 320, 120, 0.3, SARI)], kr=0.2),
+    HV(["morning routine alarm", "sunrise morning routine"], "sabah beş rutini", "uyuyan", cz=[T("SABAH 5 RUTİNİ", 960, 320, 90, 0.3, SARI)], kr=0.3),
+    HV(["money passive income laptop", "laptop coffee cafe working"], "pasif gelir videoları", "kafe", cz=[T("PASİF GELİR", 960, 320, 100, 0.3, SARI)], kr=0.3),
+    F("sosyal", "üç ayda zengin", "zi", cz=[T("3 AYDA ZENGİN OL", 960, 320, 90, 0.3, SARI)], kr=0.4),
+    F("kafe", "Burada finansta önemli", "zi", cz=[T("HAYATTA KALAN", 960, 300, 100, 0.4, SARI), T("YANILGISI", 960, 420, 100, 0.7, SARI)], kr=0.52),
+    F("sosyal", "Sosyal medyada sadece", "sag", cz=[T("SADECE KAZANANLAR", 960, 320, 90, 0.4, SARI)], kr=0.5),
+    F("yagmur", "Kaybedenler video çekmez", "zi", cz=[T("KAYBEDENLER VİDEO ÇEKMEZ", 960, 320, 76, 0.4, KIRMIZI)], kr=0.5),
+    F("yagmur", "Haberlere göre", "sag", cz=[T("BAHİS", 380, 330, 76, 0.5, KIRMIZI), T("RİSKLİ KRİPTO", 960, 330, 76, 1.5, SARI), T("TEFECİ", 1540, 330, 76, 2.6, KIRMIZI)], kr=0.55),
+    HV(["empty wallet", "debt bills stress"], "Bir borç", "yagmur", cz=[T("BORÇ → RİSK → BORÇ", 960, 320, 80, 0.4, KIRMIZI)], kr=0.45),
+    F("yagmur", "Bu bir gençlik suçu", "zo"),
+],
+# ---- Bolum 4
+[
+    F("ilan", "Şöyle bir sahne", "zi"),
+    A("iş ilanı maaş yazmıyor", "ilan", "Bir genç bunu okuyor", [], ad=None) if False else F("ilan", "Bir genç bunu", "sag", cz=[T("MAAŞ YAZMIYOR = RED FLAG", 960, 300, 70, 0.5, KIRMIZI)], kr=0.3),
+    HV(["text message phone chat", "typing message smartphone"], "arkadaşına yazıyor", "sosyal"),
+    F("kafe", "Red flag, uzak", "zi", cz=[T("RED FLAG", 960, 300, 100, 0.2, KIRMIZI)], kr=0.5),
+    F("kafe", "Mid, ne iyi", "sag", cz=[T("MID", 960, 300, 110, 0.2, BEYAZ)], kr=0.5),
+    F("kafe", "Cringe, başkası adına", "zi", cz=[T("CRINGE", 960, 300, 100, 0.2, SARI)], kr=0.5),
+    F("kafe", "Slay, bir işi", "sol", cz=[T("SLAY", 960, 300, 110, 0.2, YESIL)], kr=0.5),
+    F("sosyal", "Ghostlamak, mesajı okuyup", "zi", cz=[T("GHOST", 960, 300, 100, 0.2, BEYAZ)], kr=0.5),
+    F("sosyal", "Gaslighting, birine", "sag", cz=[T("GASLIGHTING", 960, 300, 90, 0.2, KIRMIZI)], kr=0.5),
+    F("kafe", "Bir de delulu", "zi", cz=[T("DELULU · LOCKED IN · AURA", 960, 300, 70, 0.2, SARI)], kr=0.5),
+    F("kafe", "Bu sözlük sadece", "zo"),
+    HV(["friends talking cafe", "friends laughing together"], "Bizim kuşak da", "kafe"),
+    F("sokak", "Ama bu dilin", "zi", cz=[T("OLGUNLUK", 960, 320, 110, 0.4, SARI)], kr=0.5, ad="DELOITTE · 2026"),
+    F("sokak", "sadece yüzde 6'sı", "sol", cz=[T("%6", 960, 320, 220, 0.3, SARI), T("YÖNETİCİ OLMAK İSTİYOR", 960, 520, 60, 0.8, BEYAZ)], kr=0.55),
+    HV(["stress burnout office", "tired worker desk"], "Sebebi stres", "yagmur", cz=[T("STRES · TÜKENMİŞLİK", 960, 320, 76, 0.3, KIRMIZI)], kr=0.4),
+    F("sokak", "Yüzde 69'u ise", "sag", cz=[T("%69", 960, 320, 220, 0.3, MAVI), T("KONUT MALİYETİ KARARI ETKİLİYOR", 960, 520, 54, 0.8, BEYAZ)], kr=0.55),
+    F("kanepe", "Bu tavra büyükler", "sag", cz=[T("ÇALIŞMAK İSTEMİYOR", 560, 330, 62, 0.5, KIRMIZI), T("KENDİMİ YAKMAK İSTEMİYORUM", 1360, 330, 56, 2.4, SARI)], kr=0.55),
+],
+# ---- Bolum 5
+[
+    F("diploma_oda", "Bir genç düşünün", "zi"),
+    F("kafe", "Arkadaşlarıyla buluşmak", "zi", cz=[Q("kasa", 1500, 330, 0.3, 1.2)], kr=0.45),
+    HV(["watching tv series home sofa", "streaming series home"], "Kafe yerine evde", "kanepe", cz=[T("KAFE YERİNE DİZİ", 960, 320, 90, 0.3, SARI)], kr=0.35),
+    Z("bloom", "Deloitte raporuna göre", [B("Yeni neslin yarısı parasızlık", "Deloitte raporuna göre"), B("Z kuşağının yüzde 55'i", "Z kuşağının yüzde 55'i")], ad="BLOOMBERG HT · DELOITTE"),
+    F("diploma_oda", "evlilik, çocuk sahibi", "zi", cz=[T("EVLİLİK", 520, 320, 80, 0.3, SARI), T("ÇOCUK", 960, 320, 80, 1.0, SARI), T("İŞ KURMAK", 1400, 320, 80, 1.8, SARI)], kr=0.5),
+    F("yagmur", "Evden ayrılmak", "zi", cz=[T("KİRA = HAYAL", 960, 320, 100, 0.3, KIRMIZI)], kr=0.45),
+    F("kanepe", "Bunun ekonomiye iki", "zi"),
+    HV(["tax calculator money", "calculator coins"], "ödenmeyen vergi", "kafe", cz=[T("ÖDENMEYEN VERGİ VE PRİM", 960, 320, 72, 0.3, SARI)], kr=0.4),
+    F("kafe", "İkincisi bir tuzak", "sag", cz=[T("TÜKETİM", 560, 330, 100, 0.8, KIRMIZI), T("BİRİKİM", 1360, 330, 100, 2.6, YESIL)], kr=0.55),
+    HV(["online shopping package delivery", "courier delivery package"], "abonelik, oyun, kargo", "sosyal", cz=[T("ABONELİK · OYUN · KARGO", 960, 320, 76, 0.3, SARI)], kr=0.3),
+    F("diploma_oda", "Sorun çalışmak istememekten", "zo", cz=[T("MALİYET", 560, 330, 100, 0.6, KIRMIZI), T("GELİR", 1360, 330, 100, 1.6, YESIL)], kr=0.5),
+],
+# ---- Bolum 6
+[
+    F("kafe", "Şöyle bir hesap", "zi", odak=[0.85, 0.8], cz=[T("TELEFON?  ARABA?  EV?", 960, 330, 84, 1.2, SARI)], kr=0.45),
+    F("sosyal", "Önce bir telefon", "zi", cz=[Q("telefon", 960, 320, 0.2, 1.5)], kr=0.45),
+    HV(["car dealership showroom", "new car showroom"], "Sonra araba", "araba", cz=[Q("araba", 960, 320, 0.2, 1.5)], kr=0.4),
+    HV(["apartment building construction", "modern apartment building"], "Sonra ev", "emlak", cz=[Q("ev", 960, 320, 0.2, 1.5)], kr=0.4),
+    F("sosyal", "net asgari ücret 36", "zi", cz=[T("36.521 TL", 960, 320, 170, 0.3, SARI)], kr=0.55),
+    Z("telefon_haber", "Haberlerdeki hesaba göre", [B("bir aydan kısa sürede", "ortalama bir telefon")], ad="HABER · 2027 ASGARİ ÜCRET"),
+    Z("oto_haber", "Ama 1,5 milyon", [B("41 AY", "yaklaşık 41 ay"), B("41,07 aylık", "yani 3 yıl"), B("3 yıl 5 aya", "3 yıl 5 ay")]),
+    Z("ev_haber", "Ortalama bir ev", [B("12 YILDAN FAZLA", "Ortalama bir ev"), B("milyon 412 bin 500 lira", "12 yıl 4 ay")]),
+    Z("ay148", "Yani telefon bir", [B("148 ay boyunca", "Yani telefon bir"), B("12 yıl", "ev on iki yıl")]),
+    F("araba", "Ve bu hesapta", "zi", cz=[T("KİRA YOK. YEMEK YOK.", 960, 330, 82, 0.4, BEYAZ), T("FATURA YOK.", 960, 440, 82, 1.2, BEYAZ)], kr=0.5),
+    F("emlak", "Bu sadece asgari", "sol", cz=[T("12,6 YIL", 960, 330, 150, 0.6, SARI)], kr=0.55, ad="BM · KENTLER RAPORU"),
+    F("emlak", "Türkiye bu listede", "sag", cz=[T("183 ÜLKEDE 136.", 960, 330, 100, 0.4, KIRMIZI)], kr=0.55),
+    F("emlak", "Bir de şu var", "zi", cz=[T("%57,8", 560, 330, 130, 0.6, BEYAZ), T("%56,1", 1360, 330, 130, 3.0, KIRMIZI)], kr=0.55, ad="TÜİK · EV SAHİPLİĞİ"),
+    F("diploma_oda", "O zaman genç ne", "zi"),
+    HV(["airplane takeoff window", "airport departure"], "kimi yurt dışını", "sokak", cz=[T("YURT DIŞI?", 960, 320, 110, 0.3, SARI)], kr=0.35),
+    F("araba", "Şimdi ikincisi bile", "zo", cz=[T("İKİNCİSİ BİLE HAYAL", 960, 320, 90, 0.4, KIRMIZI)], kr=0.5),
+],
+# ---- Bolum 7
+[
+    F("sokak", "Şimdi yarına bakalım", "zi", cz=[T("2027", 960, 320, 200, 0.6, SARI)], kr=0.5),
+    F("kanepe", "Bunlar tahmin değil", "zi", cz=[Q("hedef", 960, 330, 0.3, 1.5)], kr=0.45),
+    F("yagmur", "Birinci yol, kırmızı", "zi", cz=[T("KIRMIZI YOL", 960, 330, 110, 0.3, KIRMIZI)], kr=0.5),
+    F("kanepe", "Aile desteği uzar", "sag", cz=[T("AİLE DESTEĞİ UZAR", 960, 330, 80, 0.3, KIRMIZI)], kr=0.5),
+    HV(["working remotely laptop home", "laptop work from home"], "İkinci yol, sarı", "kafe", cz=[T("SARI YOL", 960, 330, 110, 0.3, SARI)], kr=0.4),
+    F("kafe", "Ama diploma ile iş", "sag", cz=[T("UYUMSUZLUK SÜRER", 960, 330, 80, 0.3, SARI)], kr=0.5),
+    HV(["internship training workshop", "vocational training"], "Üçüncü yol, yeşil", "sokak", cz=[T("YEŞİL YOL", 960, 330, 110, 0.3, YESIL)], kr=0.4),
+    F("sokak", "Staj ve mesleki", "sol", cz=[T("STAJ · MESLEKİ EĞİTİM", 960, 330, 76, 0.3, YESIL)], kr=0.5),
+    F("ilan", "Hangisi olacak", "zo"),
+    F("kanepe", "O zaman baştaki", "zi"),
+    F("ilan", "Elimizdeki veriler bunu", "sag", cz=[T("İŞ AZ · MAAŞ DÜŞÜK", 960, 330, 80, 0.3, SARI)], kr=0.5),
+    F("diploma_oda", "Ama bir nesli", "zi", cz=[T("NESLİ SUÇLAMAK KOLAY", 960, 330, 76, 0.3, BEYAZ)], kr=0.5),
+    F("ilan", "Peki sizce Z", "zi", cz=[T("SİZCE SUÇLU KİM?", 960, 330, 110, 0.5, SARI)], kr=0.55),
+],
+# ---- Kapanis
+[
+    F("sokak", "Bir sonraki hazırlayacağımız", "zi", kr=0.35),
+    {"kanal": True, "an": "Kaçırmamak için"},
+],
+]
+for _s, _p in zip(sahneler, YENI):
+    _s["plan"] = _p
+
 plan = {
     "id": "zkusagi", "kanal": "finans", "foto_on": "zk_", "foto_zoom": 0.07,
     "baslik": "Z Kuşağı Neden Çalışmıyor? 2,7 Milyon Genç Ne Okuyor Ne Çalışıyor | 2027",
@@ -284,7 +465,7 @@ plan = {
     "muzik": "merak", "sahne_bosluk": 0.3, "cumle_bosluk": 0.16, "soru_bosluk": 0.08,
     "whoosh": 0.0, "flas": True, "flas_guc": 0.7,
     "etiket_goster": False, "ilerleme_cubugu": False, "ses_kilit": False,
-    "outro_sn": 9, "abone": True, "abone_ifadesi": "xx yok xx", "min_plan": 1.3,
+    "outro_sn": 9, "abone": True, "abone_ifadesi": "xx yok xx", "min_plan": 1.0,
     "etiket_stil": "mavi", "kapak": "kapak_aday/uzun_zkusagi_kapak.jpg", "abone_ilk": True,
     "yorum": "Sizce Z kuşağı mı yanlış, yoksa sistem mi? Yorumlara yazın.",
     "muzik_dosya": "merak/603152.mp3",

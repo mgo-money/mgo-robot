@@ -70,6 +70,47 @@ def _cerceve(vp):
     return fr
 
 
+def _nz(t):
+    t = t.replace("İ", "i").replace("I", "ı").lower()
+    t = t.translate(str.maketrans("çğıöşü", "cgiosu"))
+    return "".join(c for c in t if c.isalnum())
+
+
+_OCR = {}
+
+
+def bul(plan, ad, ifade):
+    """Gorselde ifadeyi OCR ile bul -> satir bazli kutular (kesir) listesi; yoksa None."""
+    import json as _j
+    import difflib
+    if ad not in _OCR:
+        yol = os.path.join(KLASOR, "ozel", f"ocr_{ad}.json")
+        _OCR[ad] = _j.load(open(yol, encoding="utf-8")) if os.path.exists(yol) else []
+    kel = _OCR[ad]
+    hedef = [_nz(x) for x in ifade.split() if _nz(x)]
+    n = len(hedef)
+    norm = [_nz(k["t"]) for k in kel]
+    for i in range(len(kel) - n + 1):
+        ok = True
+        for j in range(n):
+            a, b = norm[i + j], hedef[j]
+            if a != b and difflib.SequenceMatcher(None, a, b).ratio() < 0.78:
+                ok = False
+                break
+        if ok:
+            satirlar = {}
+            for j in range(n):
+                k = kel[i + j]
+                b = k["b"]
+                if k["s"] in satirlar:
+                    o = satirlar[k["s"]]
+                    satirlar[k["s"]] = [min(o[0], b[0]), min(o[1], b[1]), max(o[2], b[2]), max(o[3], b[3])]
+                else:
+                    satirlar[k["s"]] = list(b)
+            return list(satirlar.values())
+    return None
+
+
 def gx_sw(rect):
     return rect[2]
 
@@ -93,6 +134,7 @@ def _kamera_durumlari(hedefler, rect, t0):
     for h in hedefler:
         k = h["kutu"]
         bx0, by0, bx1, by1 = gx + k[0] * sw, gy + k[1] * sh_, gx + k[2] * sw, gy + k[3] * sh_
+        h["_kb"] = [(gx + q[0] * sw, gy + q[1] * sh_, gx + q[2] * sw, gy + q[3] * sh_) for q in (h.get("kutular") or [k])]
         bw, bh = max(8, bx1 - bx0), max(8, by1 - by0)
         z = h.get("z") or min(W * 0.78 / bw, VH * 0.42 / bh, 3.6)
         z = max(1.12, z)
@@ -151,26 +193,35 @@ def _vurgu(fr, dur, tl, z, cx, cy, idx, p, hedefler):
         full.paste(fr, (0, 0))
         full = _V3.buyutec(full, (mx, my), 190, 1.8, a)
         return full.crop((0, 0, W, VH))
-    bx0, by0, bx1, by1 = dur[idx][4]
-    # kamera koordinatindan ekrana
+    kb = h.get("_kb") or [dur[idx][4]]
     ax0, ay0 = (cx - W / (2 * z)), (cy - VH / (2 * z))
     def ek(x, y):
         return (x - ax0) * z, (y - ay0) * z
-    pad = 10 * z
-    x0, y0 = ek(bx0, by0)
-    x1, y1 = ek(bx1, by1)
-    x0, y0, x1, y1 = x0 - pad, y0 - pad * 0.6, x1 + pad, y1 + pad * 0.6
     tg = tl - dur[idx][0]
-    s = ease((tg - 0.55) / 0.55)          # kamera varinca isaretleyici soldan saga cizilir
+    n = len(kb)
+    sure = 0.5 + 0.45 * n
+    s = ease((tg - 0.7) / sure)          # kamera varinca isaretleyici kelime kelime soldan saga cizilir
     if s <= 0.01:
         return fr
     ov = Image.new("RGBA", (W, VH), (0, 0, 0, 0))
     d = ImageDraw.Draw(ov)
-    xs = x0 + (x1 - x0) * s
-    if tur == "cizgi":
-        d.rounded_rectangle([x0, y1 - 9, xs, y1 - 2], radius=4, fill=(255, 205, 40, 255))
-    else:
-        d.rounded_rectangle([x0, y0, xs, y1], radius=14, fill=(255, 214, 10, 78), outline=(255, 205, 40, 255), width=5)
+    pad = 6 * z
+    genis = [max(1.0, (b[2] - b[0])) for b in kb]
+    toplam = sum(genis)
+    kal = s * toplam
+    for b, gw in zip(kb, genis):
+        if kal <= 0:
+            break
+        x0, y0 = ek(b[0], b[1])
+        x1, y1 = ek(b[2], b[3])
+        x0, y0, x1, y1 = x0 - pad, y0 - pad * 0.5, x1 + pad, y1 + pad * 0.5
+        oran = min(1.0, kal / gw)
+        kal -= gw
+        xs = x0 + (x1 - x0) * oran
+        if tur == "cizgi":
+            d.rounded_rectangle([x0, y1 - 9, xs, y1 - 2], radius=4, fill=(255, 205, 40, 255))
+        else:
+            d.rounded_rectangle([x0, y0, xs, y1], radius=8, fill=(255, 214, 10, 105))
     fr = fr.convert("RGBA")
     fr.alpha_composite(ov)
     return fr.convert("RGB")
@@ -300,6 +351,15 @@ def zoom_kare(sh, tl, plan):
             return fr
     for h in hedefler:
         h.setdefault("t", 0.8)
+        if h.get("bul") and not h.get("kutular"):
+            bk = bul(plan, ad, h["bul"])
+            if bk:
+                pad = 0.004
+                h["kutular"] = [[b[0] - pad, b[1] - pad, b[2] + pad, b[3] + pad] for b in bk]
+                h["kutu"] = [min(b[0] for b in h["kutular"]), min(b[1] for b in h["kutular"]),
+                             max(b[2] for b in h["kutular"]), max(b[3] for b in h["kutular"])]
+            else:
+                print("UYARI: OCR ifadesi bulunamadi:", ad, h["bul"])
     dur = _kamera_durumlari([dict(h, t=max(h["t"], t_intro + 0.1)) for h in hedefler], rect, t_intro)
     z, cx, cy, idx, p = _kamera(dur, tl)
     # yavas "nefes" yakinlasmasi: ilk hedefe kadar tam gorsel hafifce yaklasir

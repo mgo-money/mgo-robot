@@ -215,103 +215,94 @@ def _zil(d, cx, cy, r, renk, aci=0.0):
 
 
 def kanal_kare(sh, tl, plan):
+    """Gercek kanal sayfasi ekran goruntusu uzerinde: imlec Abone ol'a tiklar, sonra zile."""
     from uzun_zoom import _imlec
-    ad = plan.get("kanal_ad", "MGO FİNANS").title().replace("Finans", "Finans")
-    ad = "MGO Finans"
-    fr = Image.new("RGB", (W, H), (15, 15, 20))
-    d = ImageDraw.Draw(fr, "RGBA")
-    # kapak bandi: koyu mavi gradyan + ince grafik cizgileri
-    for y in range(0, 300):
-        k = y / 300
-        d.line([(0, y), (W, y)], fill=(int(14 + 20 * k), int(30 + 30 * k), int(70 + 50 * k)))
-    import random
-    rnd = random.Random(7)
-    pts = []
-    v = 210
-    for i in range(0, W + 80, 80):
-        v += rnd.randint(-28, 22)
-        pts.append((i, max(60, min(270, v))))
-    d.line(pts, fill=(255, 205, 40, 150), width=6)
-    for p in pts[::2]:
-        d.ellipse([p[0] - 6, p[1] - 6, p[0] + 6, p[1] + 6], fill=(255, 205, 40, 190))
-    # avatar
-    ax, ay, ar = 330, 470, 130
-    d.ellipse([ax - ar, ay - ar, ax + ar, ay + ar], fill=(12, 26, 60), outline=(255, 205, 40), width=8)
-    d.text((ax, ay + 4), "MGO", font=_font("a", 92), fill=(255, 205, 40), anchor="mm")
-    # kanal adi
-    d.text((520, 400), ad, font=_font("a", 92), fill=(255, 255, 255), anchor="ls")
-    d.text((520, 470), "Finans ve ekonomi videoları", font=_font("k", 40), fill=(170, 175, 190), anchor="ls")
-    # butonlar
-    bx0, by0, bx1, by1 = 520, 580, 880, 676
-    t_k1 = 2.6      # abone ol tiklamasi
-    t_k2 = 4.9      # zil tiklamasi
+    if "kanal" not in _ON:
+        _ON["kanal"] = Image.open(os.path.join(KLASOR, "ozel", "zk_kanal.jpg")).convert("RGB")
+    pg = _ON["kanal"]
+    sc = 800 / pg.height
+    pw, ph = int(pg.width * sc), 800
+    ox, oy = (W - pw) // 2, 0
+    zoom = 1.0 + 0.04 * ease(tl / 6.0)
+    fr = Image.new("RGB", (W, H), (10, 14, 28))
+    gy = Image.new("RGB", (W, H))
+    gd = ImageDraw.Draw(gy)
+    for y in range(0, H, 4):
+        k = y / H
+        gd.rectangle([0, y, W, y + 4], fill=(int(10 + 14 * k), int(18 + 22 * k), int(44 + 40 * k)))
+    fr = gy
+    # sayfa golgesi
+    gol = Image.new("RGBA", (pw + 120, ph + 120), (0, 0, 0, 0))
+    ImageDraw.Draw(gol).rounded_rectangle([60, 70, 60 + pw, 70 + ph], radius=26, fill=(0, 0, 0, 170))
+    gol = gol.filter(ImageFilter.GaussianBlur(26))
+    fr = fr.convert("RGBA")
+    fr.alpha_composite(gol, (ox - 60, oy - 30))
+    sayfa = pg.resize((pw, ph), Image.LANCZOS).convert("RGBA")
+    d = ImageDraw.Draw(sayfa, "RGBA")
+    # buton alani (goruntu koordinati -> sayfa)
+    bx0, by0, bx1, by1 = int(48 * sc), int(800 * sc), int(1272 * sc), int(918 * sc)
+    t_k1, t_k2 = 2.6, 4.9
+    zx, zy = 0, 0
     abone = tl >= t_k1
-    p1 = ease((tl - t_k1) / 0.18)
-    if not abone:
-        d.rounded_rectangle([bx0, by0, bx1, by1], radius=48, fill=(255, 255, 255))
-        d.text(((bx0 + bx1) // 2, (by0 + by1) // 2 + 2), "Abone ol", font=_font("k", 44), fill=(15, 15, 20), anchor="mm")
-    else:
-        w = 460
-        d.rounded_rectangle([bx0, by0, bx0 + w, by1], radius=48, fill=(52, 52, 60))
-        d.text((bx0 + 70, (by0 + by1) // 2 + 2), "Abone olundu", font=_font("k", 42), fill=(235, 235, 240), anchor="lm")
-        bx1 = bx0 + w
-    # zil dugmesi (abone olunca belirir)
-    zx, zy = bx1 + 90, (by0 + by1) // 2
     if abone:
-        a = ease((tl - t_k1 - 0.2) / 0.4)
-        if a > 0:
-            d.ellipse([zx - 48, zy - 48, zx + 48, zy + 48], fill=(52, 52, 60, int(255 * a)))
-            zil_aci = 0.0
-            if tl >= t_k2:
-                zil_aci = 22 * math.sin((tl - t_k2) * 22) * max(0.0, 1 - (tl - t_k2) / 1.1)
-            ov, pos = _zil(d, zx, zy, 26, (240, 240, 245, int(255 * a)), zil_aci)
-            fr.paste(ov, pos, ov)
-            d = ImageDraw.Draw(fr, "RGBA")
-    # videolar seridi (kanal sayfasi hissi)
-    for i in range(4):
-        x = 330 + i * 360
-        y = 790
-        d.rounded_rectangle([x, y, x + 320, y + 180], radius=14, fill=(32, 36, 48))
-        d.rectangle([x + 20, y + 20, x + 180, y + 34], fill=(255, 205, 40, 160))
-        d.rectangle([x + 20, y + 52, x + 240, y + 64], fill=(110, 116, 132))
-    # bildirim menusu
+        d.rectangle([bx0 - 4, by0 - 4, bx1 + 4, by1 + 4], fill=(255, 255, 255, 255))
+        w = int((bx1 - bx0) * 0.80)
+        d.rounded_rectangle([bx0, by0, bx0 + w, by1], radius=(by1 - by0) // 2, fill=(236, 236, 240, 255))
+        d.text((bx0 + w // 2 - 20, (by0 + by1) // 2 + 2), "Abone olundu", font=_font("k", 40), fill=(20, 20, 24), anchor="mm")
+        zr = (by1 - by0) // 2
+        zx, zy = bx0 + w + 20 + zr, (by0 + by1) // 2
+        d.ellipse([zx - zr, zy - zr, zx + zr, zy + zr], fill=(236, 236, 240, 255))
+        aci = 0.0
+        if tl >= t_k2:
+            aci = 24 * math.sin((tl - t_k2) * 22) * max(0.0, 1 - (tl - t_k2) / 1.1)
+        ov, pos = _zil(d, zx, zy, 24, (20, 20, 24, 255), aci)
+        sayfa.alpha_composite(ov, (max(0, pos[0]), max(0, pos[1])))
+        d = ImageDraw.Draw(sayfa, "RGBA")
     if tl >= t_k2 + 0.15:
         m = ease((tl - t_k2 - 0.15) / 0.3)
-        mx, my = zx - 60, zy + 70 + int((1 - m) * -20)
-        d.rounded_rectangle([mx, my, mx + 440, my + 240], radius=24, fill=(40, 40, 48, int(250 * m)), outline=(80, 80, 92, int(255 * m)), width=2)
+        mx, my = zx - 390, zy - 330 + int((1 - m) * 20)
+        d.rounded_rectangle([mx, my, mx + 440, my + 230], radius=22, fill=(34, 34, 40, int(250 * m)))
         for i, (txt, sec) in enumerate((("Tümü", True), ("Kişiselleştirilmiş", False), ("Hiçbiri", False))):
-            yy = my + 45 + i * 70
+            yy = my + 42 + i * 70
             if sec:
-                d.ellipse([mx + 28, yy - 14, mx + 56, yy + 14], fill=(255, 205, 40, int(255 * m)))
-                d.line([(mx + 34, yy), (mx + 41, yy + 8), (mx + 52, yy - 8)], fill=(20, 20, 20, int(255 * m)), width=4)
-            d.text((mx + 86, yy), txt, font=_font("k", 36), fill=(240, 240, 245, int(255 * m)), anchor="lm")
-    # imlec
+                d.ellipse([mx + 26, yy - 14, mx + 54, yy + 14], fill=(214, 172, 72, int(255 * m)))
+            d.text((mx + 80, yy), txt, font=_font("k", 32), fill=(240, 240, 245, int(255 * m)), anchor="lm")
+    if zoom > 1.001:
+        sayfa = sayfa.resize((int(pw * zoom), int(ph * zoom)), Image.LANCZOS)
+    mask = Image.new("L", sayfa.size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, sayfa.width, sayfa.height], radius=26, fill=255)
+    px, py = (W - sayfa.width) // 2, oy
+    fr.paste(sayfa, (px, py), mask)
+    # imlec yolu (sayfa koordinatlarindan ekrana)
+    z = zoom
+    def ek(x, y):
+        return px + x * z, py + y * z
+    p0 = (W - 340, 940)
+    pa = ek((bx0 + bx1) / 2, (by0 + by1) / 2)
+    pb = ek(zx if zx else (bx0 + bx1) / 2, zy if zy else (by0 + by1) / 2)
     def yol(t):
-        # (baslangic) -> abone ol -> zil
-        p0 = (1500, 900)
-        pa = ((bx0 + 360 * 0.5), (by0 + by1) / 2 + 4)
-        pb = (zx + 6, zy + 6)
         if t < 0.8:
             return p0
         if t < 2.5:
             e = ease((t - 0.8) / 1.7)
             return (lerp(p0[0], pa[0], e), lerp(p0[1], pa[1], e))
         if t < 3.6:
-            return (pa[0] + 0, pa[1] + 0)
+            return pa
         if t < 4.8:
             e = ease((t - 3.6) / 1.2)
             return (lerp(pa[0], pb[0], e), lerp(pa[1], pb[1], e))
         return pb
     ix, iy = yol(tl)
+    ring = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    rd = ImageDraw.Draw(ring)
     for tk in (t_k1, t_k2):
         if tk <= tl < tk + 0.45:
             r = 14 + 60 * ((tl - tk) / 0.45)
-            d.ellipse([ix - r, iy - r, ix + r, iy + r], outline=(255, 255, 255, int(200 * (1 - (tl - tk) / 0.45))), width=5)
-    imm = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            rd.ellipse([ix - r, iy - r, ix + r, iy + r], outline=(214, 172, 72, int(230 * (1 - (tl - tk) / 0.45))), width=6)
     bas = 1.25 if min(abs(tl - t_k1), abs(tl - t_k2)) > 0.1 else 1.1
-    _imlec(ImageDraw.Draw(imm), ix, iy, bas)
-    fr = Image.alpha_composite(fr.convert("RGBA"), imm).convert("RGB")
-    return fr
+    _imlec(rd, ix, iy, bas)
+    fr.alpha_composite(ring)
+    return fr.convert("RGB")
 
 
 def kanal_sfx(sh, bas):
