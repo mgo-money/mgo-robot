@@ -24,10 +24,10 @@ jobs:
         with:
           python-version: "3.12"
       - name: Ses onbellegi
-        uses: actions/cache/restore@v4
+        uses: actions/cache@v4
         with:
           path: ses_onbellek
-          key: ses-yok
+          key: ses-${{ github.run_id }}
           restore-keys: ses-
       - run: |
           pip install -q requests pillow imageio-ffmpeg numpy opencv-python-headless
