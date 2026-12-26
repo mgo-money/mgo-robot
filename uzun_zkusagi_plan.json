@@ -1,0 +1,1349 @@
+{
+ "toplam": 575.6464625850342,
+ "ses_bitis": 566.6464625850342,
+ "klipler": [
+  {
+   "sorgu": [
+    "city street people walking",
+    "crowd walking city"
+   ],
+   "dosya": "3627.mp4"
+  },
+  {
+   "sorgu": [
+    "apartment building windows night",
+    "city apartments night"
+   ],
+   "dosya": "9400.mp4"
+  },
+  {
+   "sorgu": [
+    "university graduation students",
+    "graduation caps"
+   ],
+   "dosya": "147133.mp4"
+  },
+  {
+   "sorgu": [
+    "scrolling smartphone social media",
+    "phone scrolling"
+   ],
+   "dosya": "53701.mp4"
+  },
+  {
+   "sorgu": [
+    "calendar new year",
+    "calendar pages"
+   ],
+   "dosya": "141489.mp4"
+  },
+  {
+   "sorgu": [
+    "family dinner table home",
+    "parents and son home"
+   ],
+   "dosya": "363823.mp4"
+  },
+  {
+   "sorgu": [
+    "university campus students walking",
+    "university building"
+   ],
+   "dosya": "369787.mp4"
+  },
+  {
+   "sorgu": [
+    "job interview office",
+    "office interview"
+   ],
+   "dosya": "370571.mp4"
+  },
+  {
+   "sorgu": [
+    "student studying library",
+    "student laptop studying"
+   ],
+   "dosya": "69622.mp4"
+  },
+  {
+   "sorgu": [
+    "door closed rejection office",
+    "business people walking office"
+   ],
+   "dosya": "27092.mp4"
+  },
+  {
+   "sorgu": [
+    "scrolling smartphone social media",
+    "phone scrolling night"
+   ],
+   "dosya": "145609.mp4"
+  },
+  {
+   "sorgu": [
+    "old television living room",
+    "tv remote"
+   ],
+   "dosya": "64945.mp4"
+  },
+  {
+   "sorgu": [
+    "luxury villa pool",
+    "luxury lifestyle"
+   ],
+   "dosya": "211152.mp4"
+  },
+  {
+   "sorgu": [
+    "morning routine alarm",
+    "sunrise morning routine"
+   ],
+   "dosya": "31672.mp4"
+  },
+  {
+   "sorgu": [
+    "money passive income laptop",
+    "laptop coffee cafe working"
+   ],
+   "dosya": "50622.mp4"
+  },
+  {
+   "sorgu": [
+    "empty wallet",
+    "debt bills stress"
+   ],
+   "dosya": "272629.mp4"
+  },
+  {
+   "sorgu": [
+    "text message phone chat",
+    "typing message smartphone"
+   ],
+   "dosya": "169446.mp4"
+  },
+  {
+   "sorgu": [
+    "friends talking cafe",
+    "friends laughing together"
+   ],
+   "dosya": "6409.mp4"
+  },
+  {
+   "sorgu": [
+    "stress burnout office",
+    "tired worker desk"
+   ],
+   "dosya": "124255.mp4"
+  },
+  {
+   "sorgu": [
+    "watching tv series home sofa",
+    "streaming series home"
+   ],
+   "dosya": "61702.mp4"
+  },
+  {
+   "sorgu": [
+    "tax calculator money",
+    "calculator coins"
+   ],
+   "dosya": "40811.mp4"
+  },
+  {
+   "sorgu": [
+    "online shopping package delivery",
+    "courier delivery package"
+   ],
+   "dosya": "159457.mp4"
+  },
+  {
+   "sorgu": [
+    "car dealership showroom",
+    "new car showroom"
+   ],
+   "dosya": "174953.mp4"
+  },
+  {
+   "sorgu": [
+    "apartment building construction",
+    "modern apartment building"
+   ],
+   "dosya": "4150.mp4"
+  },
+  {
+   "sorgu": [
+    "working remotely laptop home",
+    "laptop work from home"
+   ],
+   "dosya": "86866.mp4"
+  },
+  {
+   "sorgu": [
+    "internship training workshop",
+    "vocational training"
+   ],
+   "dosya": "65574.mp4"
+  }
+ ],
+ "plan": [
+  {
+   "bas": 0.0,
+   "bit": 4.45,
+   "sahne": 1,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": "sayac"
+  },
+  {
+   "bas": 4.45,
+   "bit": 7.49,
+   "sahne": 1,
+   "g": "uyuyan",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 7.49,
+   "bit": 10.21,
+   "sahne": 1,
+   "g": "kanepe",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 10.21,
+   "bit": 13.49,
+   "sahne": 1,
+   "g": "kanepe",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 13.49,
+   "bit": 16.41,
+   "sahne": 1,
+   "g": "yagmur",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 16.41,
+   "bit": 17.65,
+   "sahne": 1,
+   "g": null,
+   "hv": [
+    "city street people walking",
+    "crowd walking city"
+   ],
+   "klip": "3627.mp4",
+   "graf": null
+  },
+  {
+   "bas": 17.65,
+   "bit": 19.82,
+   "sahne": 1,
+   "g": null,
+   "hv": [
+    "apartment building windows night",
+    "city apartments night"
+   ],
+   "klip": "9400.mp4",
+   "graf": null
+  },
+  {
+   "bas": 19.82,
+   "bit": 32.22,
+   "sahne": 1,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 32.22,
+   "bit": 35.82,
+   "sahne": 1,
+   "g": "ilan",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 35.82,
+   "bit": 39.34,
+   "sahne": 1,
+   "g": "diploma_oda",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 39.34,
+   "bit": 44.46,
+   "sahne": 1,
+   "g": "sokak",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 44.46,
+   "bit": 46.78,
+   "sahne": 1,
+   "g": null,
+   "hv": [
+    "university graduation students",
+    "graduation caps"
+   ],
+   "klip": "147133.mp4",
+   "graf": null
+  },
+  {
+   "bas": 46.78,
+   "bit": 49.26,
+   "sahne": 1,
+   "g": null,
+   "hv": [
+    "scrolling smartphone social media",
+    "phone scrolling"
+   ],
+   "klip": "53701.mp4",
+   "graf": null
+  },
+  {
+   "bas": 49.26,
+   "bit": 51.98,
+   "sahne": 1,
+   "g": null,
+   "hv": [
+    "calendar new year",
+    "calendar pages"
+   ],
+   "klip": "141489.mp4",
+   "graf": null
+  },
+  {
+   "bas": 51.98,
+   "bit": 59.59,
+   "sahne": 1,
+   "g": "kanepe",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 59.72,
+   "bit": 65.08,
+   "sahne": 2,
+   "g": "kanepe",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 65.08,
+   "bit": 67.16,
+   "sahne": 2,
+   "g": "ilan",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 67.16,
+   "bit": 68.84,
+   "sahne": 2,
+   "g": "kanepe",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 68.84,
+   "bit": 71.16,
+   "sahne": 2,
+   "g": "yagmur",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 71.16,
+   "bit": 76.84,
+   "sahne": 2,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 76.84,
+   "bit": 79.76,
+   "sahne": 2,
+   "g": "sokak",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 79.76,
+   "bit": 81.97,
+   "sahne": 2,
+   "g": "yagmur",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 81.97,
+   "bit": 88.73,
+   "sahne": 2,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 88.73,
+   "bit": 90.33,
+   "sahne": 2,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 90.33,
+   "bit": 94.85,
+   "sahne": 2,
+   "g": "kanepe",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 94.85,
+   "bit": 102.29,
+   "sahne": 2,
+   "g": "ilan",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 102.29,
+   "bit": 105.81,
+   "sahne": 2,
+   "g": null,
+   "hv": [
+    "family dinner table home",
+    "parents and son home"
+   ],
+   "klip": "363823.mp4",
+   "graf": null
+  },
+  {
+   "bas": 105.81,
+   "bit": 114.53,
+   "sahne": 2,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 114.53,
+   "bit": 117.85,
+   "sahne": 2,
+   "g": "yagmur",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 117.85,
+   "bit": 125.41,
+   "sahne": 2,
+   "g": "kanepe",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 125.53,
+   "bit": 130.41,
+   "sahne": 3,
+   "g": "diploma_oda",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 130.41,
+   "bit": 132.76,
+   "sahne": 3,
+   "g": null,
+   "hv": [
+    "university campus students walking",
+    "university building"
+   ],
+   "klip": "369787.mp4",
+   "graf": null
+  },
+  {
+   "bas": 132.76,
+   "bit": 138.68,
+   "sahne": 3,
+   "g": "ilan",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 138.68,
+   "bit": 140.44,
+   "sahne": 3,
+   "g": null,
+   "hv": [
+    "job interview office",
+    "office interview"
+   ],
+   "klip": "370571.mp4",
+   "graf": null
+  },
+  {
+   "bas": 140.44,
+   "bit": 149.36,
+   "sahne": 3,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 149.36,
+   "bit": 155.77,
+   "sahne": 3,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 155.77,
+   "bit": 156.97,
+   "sahne": 3,
+   "g": "ilan",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 156.97,
+   "bit": 158.17,
+   "sahne": 3,
+   "g": null,
+   "hv": [
+    "student studying library",
+    "student laptop studying"
+   ],
+   "klip": "69622.mp4",
+   "graf": null
+  },
+  {
+   "bas": 158.17,
+   "bit": 160.65,
+   "sahne": 3,
+   "g": "kanepe",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 160.65,
+   "bit": 162.09,
+   "sahne": 3,
+   "g": null,
+   "hv": [
+    "door closed rejection office",
+    "business people walking office"
+   ],
+   "klip": "27092.mp4",
+   "graf": null
+  },
+  {
+   "bas": 162.09,
+   "bit": 166.79,
+   "sahne": 3,
+   "g": "diploma_oda",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 166.79,
+   "bit": 171.51,
+   "sahne": 3,
+   "g": "sokak",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 171.51,
+   "bit": 173.31,
+   "sahne": 3,
+   "g": "ilan",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 173.31,
+   "bit": 187.57,
+   "sahne": 3,
+   "g": "kafe",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 187.57,
+   "bit": 190.37,
+   "sahne": 3,
+   "g": "kanepe",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 190.37,
+   "bit": 199.57,
+   "sahne": 3,
+   "g": "ilan",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 199.7,
+   "bit": 202.82,
+   "sahne": 4,
+   "g": null,
+   "hv": [
+    "scrolling smartphone social media",
+    "phone scrolling night"
+   ],
+   "klip": "145609.mp4",
+   "graf": null
+  },
+  {
+   "bas": 202.82,
+   "bit": 207.65,
+   "sahne": 4,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 207.65,
+   "bit": 209.66,
+   "sahne": 4,
+   "g": "sosyal",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 209.66,
+   "bit": 219.17,
+   "sahne": 4,
+   "g": null,
+   "hv": [
+    "old television living room",
+    "tv remote"
+   ],
+   "klip": "64945.mp4",
+   "graf": null
+  },
+  {
+   "bas": 219.17,
+   "bit": 220.93,
+   "sahne": 4,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 220.93,
+   "bit": 222.37,
+   "sahne": 4,
+   "g": null,
+   "hv": [
+    "luxury villa pool",
+    "luxury lifestyle"
+   ],
+   "klip": "211152.mp4",
+   "graf": null
+  },
+  {
+   "bas": 222.37,
+   "bit": 223.65,
+   "sahne": 4,
+   "g": null,
+   "hv": [
+    "morning routine alarm",
+    "sunrise morning routine"
+   ],
+   "klip": "31672.mp4",
+   "graf": null
+  },
+  {
+   "bas": 223.65,
+   "bit": 225.09,
+   "sahne": 4,
+   "g": null,
+   "hv": [
+    "money passive income laptop",
+    "laptop coffee cafe working"
+   ],
+   "klip": "50622.mp4",
+   "graf": null
+  },
+  {
+   "bas": 225.09,
+   "bit": 229.09,
+   "sahne": 4,
+   "g": "sosyal",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 229.09,
+   "bit": 233.09,
+   "sahne": 4,
+   "g": "kafe",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 233.09,
+   "bit": 235.89,
+   "sahne": 4,
+   "g": "sosyal",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 235.89,
+   "bit": 241.13,
+   "sahne": 4,
+   "g": "yagmur",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 241.13,
+   "bit": 256.53,
+   "sahne": 4,
+   "g": "yagmur",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 256.53,
+   "bit": 260.95,
+   "sahne": 4,
+   "g": null,
+   "hv": [
+    "empty wallet",
+    "debt bills stress"
+   ],
+   "klip": "272629.mp4",
+   "graf": null
+  },
+  {
+   "bas": 260.95,
+   "bit": 268.61,
+   "sahne": 4,
+   "g": "yagmur",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 268.74,
+   "bit": 275.22,
+   "sahne": 5,
+   "g": "ilan",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 275.22,
+   "bit": 276.5,
+   "sahne": 5,
+   "g": "ilan",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 276.5,
+   "bit": 279.81,
+   "sahne": 5,
+   "g": null,
+   "hv": [
+    "text message phone chat",
+    "typing message smartphone"
+   ],
+   "klip": "169446.mp4",
+   "graf": null
+  },
+  {
+   "bas": 279.81,
+   "bit": 283.01,
+   "sahne": 5,
+   "g": "kafe",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 283.01,
+   "bit": 285.89,
+   "sahne": 5,
+   "g": "kafe",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 285.89,
+   "bit": 288.61,
+   "sahne": 5,
+   "g": "kafe",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 288.61,
+   "bit": 291.17,
+   "sahne": 5,
+   "g": "kafe",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 291.17,
+   "bit": 294.05,
+   "sahne": 5,
+   "g": "sosyal",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 294.05,
+   "bit": 297.73,
+   "sahne": 5,
+   "g": "sosyal",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 297.73,
+   "bit": 304.5,
+   "sahne": 5,
+   "g": "kafe",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 304.5,
+   "bit": 308.9,
+   "sahne": 5,
+   "g": "kafe",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 308.9,
+   "bit": 311.19,
+   "sahne": 5,
+   "g": null,
+   "hv": [
+    "friends talking cafe",
+    "friends laughing together"
+   ],
+   "klip": "6409.mp4",
+   "graf": null
+  },
+  {
+   "bas": 311.19,
+   "bit": 319.83,
+   "sahne": 5,
+   "g": "sokak",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 319.83,
+   "bit": 323.67,
+   "sahne": 5,
+   "g": "sokak",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 323.67,
+   "bit": 326.07,
+   "sahne": 5,
+   "g": null,
+   "hv": [
+    "stress burnout office",
+    "tired worker desk"
+   ],
+   "klip": "124255.mp4",
+   "graf": null
+  },
+  {
+   "bas": 326.07,
+   "bit": 334.83,
+   "sahne": 5,
+   "g": "sokak",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 334.83,
+   "bit": 341.1,
+   "sahne": 5,
+   "g": "kanepe",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 341.23,
+   "bit": 346.11,
+   "sahne": 6,
+   "g": "diploma_oda",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 346.11,
+   "bit": 348.75,
+   "sahne": 6,
+   "g": "kafe",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 348.75,
+   "bit": 352.27,
+   "sahne": 6,
+   "g": null,
+   "hv": [
+    "watching tv series home sofa",
+    "streaming series home"
+   ],
+   "klip": "61702.mp4",
+   "graf": null
+  },
+  {
+   "bas": 352.27,
+   "bit": 355.31,
+   "sahne": 6,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 355.31,
+   "bit": 362.35,
+   "sahne": 6,
+   "g": "diploma_oda",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 362.35,
+   "bit": 365.5,
+   "sahne": 6,
+   "g": "yagmur",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 365.5,
+   "bit": 370.42,
+   "sahne": 6,
+   "g": "kanepe",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 370.42,
+   "bit": 375.02,
+   "sahne": 6,
+   "g": null,
+   "hv": [
+    "tax calculator money",
+    "calculator coins"
+   ],
+   "klip": "40811.mp4",
+   "graf": null
+  },
+  {
+   "bas": 375.02,
+   "bit": 377.26,
+   "sahne": 6,
+   "g": "kafe",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 377.26,
+   "bit": 387.39,
+   "sahne": 6,
+   "g": null,
+   "hv": [
+    "online shopping package delivery",
+    "courier delivery package"
+   ],
+   "klip": "159457.mp4",
+   "graf": null
+  },
+  {
+   "bas": 387.39,
+   "bit": 393.67,
+   "sahne": 6,
+   "g": "diploma_oda",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 393.8,
+   "bit": 398.2,
+   "sahne": 7,
+   "g": "kafe",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 398.2,
+   "bit": 401.0,
+   "sahne": 7,
+   "g": "sosyal",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 401.0,
+   "bit": 402.12,
+   "sahne": 7,
+   "g": null,
+   "hv": [
+    "car dealership showroom",
+    "new car showroom"
+   ],
+   "klip": "174953.mp4",
+   "graf": null
+  },
+  {
+   "bas": 402.12,
+   "bit": 404.12,
+   "sahne": 7,
+   "g": null,
+   "hv": [
+    "apartment building construction",
+    "modern apartment building"
+   ],
+   "klip": "4150.mp4",
+   "graf": null
+  },
+  {
+   "bas": 404.12,
+   "bit": 411.56,
+   "sahne": 7,
+   "g": "sosyal",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 411.56,
+   "bit": 416.0,
+   "sahne": 7,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 416.0,
+   "bit": 423.0,
+   "sahne": 7,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 423.0,
+   "bit": 425.9,
+   "sahne": 7,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 425.9,
+   "bit": 430.22,
+   "sahne": 7,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 430.22,
+   "bit": 435.96,
+   "sahne": 7,
+   "g": "araba",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 435.96,
+   "bit": 445.8,
+   "sahne": 7,
+   "g": "emlak",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 445.8,
+   "bit": 455.7,
+   "sahne": 7,
+   "g": "emlak",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 455.7,
+   "bit": 469.06,
+   "sahne": 7,
+   "g": "emlak",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 469.06,
+   "bit": 474.46,
+   "sahne": 7,
+   "g": "diploma_oda",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 474.46,
+   "bit": 479.74,
+   "sahne": 7,
+   "g": "sokak",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 479.74,
+   "bit": 482.22,
+   "sahne": 7,
+   "g": "araba",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 482.35,
+   "bit": 487.47,
+   "sahne": 8,
+   "g": "sokak",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 487.47,
+   "bit": 490.59,
+   "sahne": 8,
+   "g": "kanepe",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 490.59,
+   "bit": 496.51,
+   "sahne": 8,
+   "g": "yagmur",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 496.51,
+   "bit": 500.08,
+   "sahne": 8,
+   "g": "kanepe",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 500.08,
+   "bit": 506.16,
+   "sahne": 8,
+   "g": null,
+   "hv": [
+    "working remotely laptop home",
+    "laptop work from home"
+   ],
+   "klip": "86866.mp4",
+   "graf": null
+  },
+  {
+   "bas": 506.16,
+   "bit": 511.04,
+   "sahne": 8,
+   "g": "kafe",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 511.04,
+   "bit": 513.04,
+   "sahne": 8,
+   "g": null,
+   "hv": [
+    "internship training workshop",
+    "vocational training"
+   ],
+   "klip": "65574.mp4",
+   "graf": null
+  },
+  {
+   "bas": 513.04,
+   "bit": 520.02,
+   "sahne": 8,
+   "g": "sokak",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 520.02,
+   "bit": 527.86,
+   "sahne": 8,
+   "g": "ilan",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 527.86,
+   "bit": 531.94,
+   "sahne": 8,
+   "g": "kanepe",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 531.94,
+   "bit": 543.54,
+   "sahne": 8,
+   "g": "ilan",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 543.54,
+   "bit": 547.78,
+   "sahne": 8,
+   "g": "diploma_oda",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 547.78,
+   "bit": 554.34,
+   "sahne": 8,
+   "g": "ilan",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 554.47,
+   "bit": 561.83,
+   "sahne": 9,
+   "g": "sokak",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 561.83,
+   "bit": 575.65,
+   "sahne": 9,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  }
+ ],
+ "uyarilar": []
+}
