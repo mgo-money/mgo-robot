@@ -779,7 +779,11 @@ def planla_gorseller(plan, cizelge, sahte, hv_kayit):
             c["foto"] = None
             continue
         if sh.get("hv") and not sahte:
-            yol = klip_bul(sh["hv"], kullanilan)
+            if plan.get("klip_serbest"):
+                import uzun_v3 as _V3c
+                yol = _V3c.klip_serbest(sh["hv"], kullanilan)
+            else:
+                yol = klip_bul(sh["hv"], kullanilan)
             if yol:
                 c["klip"] = yol
                 hv_kayit.append({"sorgu": sh["hv"], "dosya": os.path.basename(yol)})

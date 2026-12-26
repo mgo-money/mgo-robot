@@ -463,7 +463,7 @@ plan = {
     "aciklama": "Z kuşağı gerçekten çalışmak istemiyor mu? TÜİK verilerine göre 15-24 yaş arası her dört gençten biri ne okuyor ne çalışıyor. Bu videoda NEET oranı, üniversite mezunu işsizliği, sosyal medya ve kolay para hayali, ertelenen evlilik ve ev, asgari ücretle araba ve ev hesabı ve 2027 için üç yolu anlatıyorum.\n\nBölümler:\n0:00 Açılış",
     "etiketler": ["z kuşağı", "genç işsizliği", "neet", "ne okuyor ne çalışıyor", "üniversite mezunu işsizliği", "2027", "asgari ücretle ev almak", "gençler neden çalışmıyor", "z kuşağı çalışmak istemiyor mu", "tüik gençlik"],
     "muzik": "merak", "sahne_bosluk": 0.3, "cumle_bosluk": 0.16, "soru_bosluk": 0.08,
-    "whoosh": 0.0, "flas": True, "flas_guc": 0.7,
+    "whoosh": 0.0, "klip_serbest": True, "flas": True, "flas_guc": 0.7,
     "etiket_goster": False, "ilerleme_cubugu": False, "ses_kilit": False,
     "outro_sn": 9, "abone": True, "abone_ifadesi": "xx yok xx", "min_plan": 1.0,
     "etiket_stil": "mavi", "kapak": "kapak_aday/uzun_zkusagi_kapak.jpg", "abone_ilk": True,

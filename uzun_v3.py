@@ -307,3 +307,48 @@ def kanal_kare(sh, tl, plan):
 
 def kanal_sfx(sh, bas):
     return [(bas + 2.6, "fare", 0.9), (bas + 2.75, "pop", 0.6), (bas + 4.9, "fare", 0.9), (bas + 5.0, "zil", 0.9)]
+
+
+# ------------------------------------------------------------------ SERBEST STOK KLIP (Pixabay, gevsek suzgec)
+_KULL = set()
+
+
+def klip_serbest(sorgular, kullanilan):
+    import robot as R
+    anahtar = R.pixabay_anahtari()
+    if not anahtar:
+        return None
+    onb = os.path.join(R.GECICI_KLASOR, "pixabay")
+    os.makedirs(onb, exist_ok=True)
+    yasak = {"kid", "kids", "child", "children", "baby", "toddler", "girl", "boy", "nude", "naked", "sexy", "bikini"}
+    for q in sorgular:
+        try:
+            hl = R._pixabay_ara("video", q, anahtar)
+        except Exception:
+            hl = []
+        hl = [h for h in hl if h["id"] not in kullanilan and h["id"] not in _KULL
+              and not ({t.strip() for t in h.get("tags", "").lower().replace(",", " ").split()} & yasak)]
+        hl.sort(key=lambda h: -(h.get("downloads", 0) + 20 * h.get("likes", 0)))
+        for h in hl[:5]:
+            v = None
+            for boy in ("large", "medium", "small"):
+                c = (h.get("videos") or {}).get(boy) or {}
+                if c.get("url") and 0 < c.get("size", 0) < 45_000_000:
+                    v = c
+                    break
+            if not v:
+                continue
+            yol = os.path.join(onb, f"{h['id']}.mp4")
+            try:
+                if not R._indir(v["url"], yol):
+                    continue
+                pk = R.video_parlakligi(yol)
+                if pk is not None and pk < 22:
+                    continue
+                kullanilan.add(h["id"])
+                _KULL.add(h["id"])
+                print(f"   serbest klip: {q!r} -> {h['id']} | {h.get('tags','')[:80]}", flush=True)
+                return yol
+            except Exception:
+                continue
+    return None

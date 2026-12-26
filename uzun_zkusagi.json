@@ -22,6 +22,7 @@
  "cumle_bosluk": 0.16,
  "soru_bosluk": 0.08,
  "whoosh": 0.0,
+ "klip_serbest": true,
  "flas": true,
  "flas_guc": 0.7,
  "etiket_goster": false,
