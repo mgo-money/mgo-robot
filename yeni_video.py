@@ -383,6 +383,9 @@ def an_bul(kelimeler, ifade, sonra=0.0):
 
 # ---------------------------------------------------------------- fx cizimi
 
+_KATMAN = {}
+
+
 def _fx_ciz(fx, e, t, sahne_son, fk):
     """Bir efekti o ana kadar gecen sureyle (yerel = t - e['bas']) cizer."""
     y = t - e["bas"]
@@ -416,6 +419,23 @@ def _fx_ciz(fx, e, t, sahne_son, fk):
         E.ciz_takvim(fx, y, e["yillar"], ay=e.get("ay", ""), merkez_y=e.get("y", 1000), simge=bool(e.get("simge", False)))
     elif tip == "kisi":
         E.ciz_kisi_karti(fx, y, e["ad"], e.get("rol", ""), e.get("buyuk", ""), sure=sure, merkez=(fk["G"] // 2, e.get("y", 860)))
+    elif tip == "vurgu":                              # sari fosforlu kalem: kutuyu soldan saga boyar (konusmadaki an'a baglanir)
+        b = e["kutu"]
+        g = E.yumusak(y / e.get("anim", 0.55))
+        x1 = b[0] + (b[2] - b[0]) * g
+        if x1 > b[0] + 2:
+            dd = ImageDraw.Draw(fx)
+            dd.rounded_rectangle((b[0], b[1], x1, b[3]), radius=12, fill=(255, 224, 0, 120))
+            dd.line((b[0], b[3] - 3, x1, b[3] - 3), fill=(255, 224, 0, 255), width=8)
+    elif tip == "katman":                             # hazir seffaf PNG katmani (grafik cizgisi vb.) soldan saga acilir
+        yol = os.path.join(KLASOR, e["dosya"])
+        if yol not in _KATMAN:
+            _KATMAN[yol] = Image.open(yol).convert("RGBA")
+        im = _KATMAN[yol]
+        g = E.yumusak(y / e.get("anim", 0.8))
+        w = int(im.width * g)
+        if w > 0:
+            fx.alpha_composite(im.crop((0, 0, w, im.height)), (0, 0))
     elif tip == "cember":
         m = e.get("merkez", [fk["G"] // 2, 795])
         E.ciz_cember(fx, y, tuple(m), tuple(e.get("yaricap", [400, 150])))
@@ -446,7 +466,7 @@ def _yorum_ciz(fx, y, e, fk):
 
 VARSAYILAN_SES = {"yazi": [("whoosh", 0.6)], "sayac": [("tik", 0.4)] * 0, "kaynak": [("pop", 0.8)], "balon": [("pop", 0.9)],
                   "kisi": [("pop", 0.9)], "cember": [("vurus", 0.7)], "ok": [], "konfeti": [("konfeti", 0.7), ("ding", 0.8)],
-                  "yorum": [("pop", 0.7), ("tik", 0.7)], "takvim": []}
+                  "yorum": [("pop", 0.7), ("tik", 0.7)], "takvim": [], "vurgu": [("tik", 0.6)], "katman": [("whoosh", 0.4)]}
 
 
 # ---------------------------------------------------------------- ana video

@@ -3458,5 +3458,603 @@
    226505
   ],
   "en_az_parlaklik": 85
+ },
+ {
+  "id": "altin_mert",
+  "kanal": "finans",
+  "format": "v2",
+  "muzik": "hareketli",
+  "muzik_carpan": 2.0,
+  "yapildi": false,
+  "uyari_kabul": true,
+  "baslik": "Ahmet Mert Başaran Altın İçin Haklı mı? Gram Altın 6.000 TL, Destek Direnç ve 2027 Analizi #shorts",
+  "aciklama": "Ahmet Mert Başaran'ın CNN Türk röportajındaki sözleri: altın düştüğünde sonraki yıllarda çok kazandırmış, 6 bin lira gram altın uzun süredir söylediği bir rakam. Bu videoda sözleri geçmiş fiyatlarla karşılaştırıyoruz. 2015'ten bugüne ons altında yüzde 15'ten fazla düşen dört dönemin ardından bir yıl içinde yükseliş yüzde 13 ile 22 arasında gerçekleşti. Ons altın 29 Ocak 2026'daki 5.318 dolardan 20 Kasım'da 3.515 dolara indi (yaklaşık yüzde 34). Gram altın 2026'da 256 günün 15'inde 6.000 TL'nin altına indi; yılın en düşük seviyesi 20 Kasım'da 5.715 TL. Destek ve direnç bölgeleri geçmiş fiyat hareketlerinden çıkarılmıştır. Gram altın fiyatı ons ve dolar/TL kurundan hesaplanmıştır. Genel bilgidir; yatırım tavsiyesi değildir.",
+  "etiketler": [
+   "altın",
+   "gram altın",
+   "ons altın",
+   "altın yorum",
+   "altın 2027",
+   "altın teknik analiz",
+   "altın destek direnç",
+   "ahmet mert başaran",
+   "mert başaran altın",
+   "altın alınır mı",
+   "gram altın 6000",
+   "altın ucuz mu",
+   "ekonomi"
+  ],
+  "kaynaklar": [
+   "CNN Türk röportajı (Ahmet Mert Başaran, kayıt)",
+   "Harem Altın güncel fiyat ekranı",
+   "Altın (GC=F) ve USD/TRY geçmiş fiyat verisi, Yahoo Finance; gram fiyatı hesaplanmıştır"
+  ],
+  "kapak": {
+   "satirlar": [
+    "MERT BAŞARAN",
+    "ALTIN İÇİN",
+    "HAKLI MI?"
+   ],
+   "foto": "ozel/mb_kapak.jpg",
+   "karisim": 0.0,
+   "yazi_merkez": 505,
+   "karartma": 30
+  },
+  "seri": "ALTIN ANALİZİ",
+  "klip_basi": {
+   "dosya": "ozel/mb_klip.mp4",
+   "sure": 29.9,
+   "w": 1000,
+   "h": 1240,
+   "merkez_y": 905,
+   "egim": 0.0,
+   "igne": false,
+   "baslik": "AHMET MERT BAŞARAN ANLATIYOR",
+   "baslik_y": 250,
+   "altyazi": [
+    {
+     "bas": 0.0,
+     "bit": 2.8,
+     "yazi": "Altın ne zaman böyle çok ciddi düşüş yaptı?",
+     "soru": true
+    },
+    {
+     "bas": 2.82,
+     "bit": 5.63,
+     "yazi": "Ondan sonraki yıllarda çok ciddi kazandırmış.",
+     "soru": false
+    },
+    {
+     "bas": 5.8,
+     "bit": 8.02,
+     "yazi": "Dolayısıyla bu kadar uzun vadede iyi kazandıran",
+     "soru": false
+    },
+    {
+     "bas": 8.04,
+     "bit": 10.42,
+     "yazi": "bir yatırımın böyle düşüş yaptığı zamanları",
+     "soru": false
+    },
+    {
+     "bas": 10.44,
+     "bit": 11.82,
+     "yazi": "üzülecek günler olarak değil,",
+     "soru": false
+    },
+    {
+     "bas": 11.84,
+     "bit": 13.98,
+     "yazi": "sevinecek günler olarak düşünüp indirim günleri",
+     "soru": false
+    },
+    {
+     "bas": 14.0,
+     "bit": 17.38,
+     "yazi": "var deyip indirimli altın alıyoruz diye fırsatları",
+     "soru": false
+    },
+    {
+     "bas": 17.4,
+     "bit": 18.32,
+     "yazi": "değerlendirmek lazım.",
+     "soru": false
+    },
+    {
+     "bas": 18.34,
+     "bit": 20.6,
+     "yazi": "Dolayısıyla da altı bin lira gram özellikle",
+     "soru": false
+    },
+    {
+     "bas": 20.62,
+     "bit": 22.52,
+     "yazi": "benim uzun zamandır söylediğim bir rakam.",
+     "soru": false
+    },
+    {
+     "bas": 22.54,
+     "bit": 23.54,
+     "yazi": "Kötü bir rakam değil.",
+     "soru": false
+    },
+    {
+     "bas": 23.56,
+     "bit": 24.93,
+     "yazi": "Bunun altına çok zorlanıyor.",
+     "soru": false
+    },
+    {
+     "bas": 25.08,
+     "bit": 26.02,
+     "yazi": "Kolay kolay gelmiyor.",
+     "soru": false
+    },
+    {
+     "bas": 26.04,
+     "bit": 28.5,
+     "yazi": "Hem doların artışından hem de yeteri kadar",
+     "soru": false
+    },
+    {
+     "bas": 28.52,
+     "bit": 29.97,
+     "yazi": "düşmüş olmasından dolayı",
+     "soru": false
+    }
+   ],
+   "kaynak": "Kaynak: CNN Türk",
+   "kaynak_boyut": 22,
+   "kaynak_aralik": 28,
+   "alt_y": 1745
+  },
+  "sahneler": [
+   {
+    "konusma": "Bu sözler Ahmet Mert Başaran'a ait. Peki altın için söyledikleri doğru mu? Rakamlara bakalım.",
+    "ozel": [
+     "ozel/altin_dikey.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "kisi",
+      "ad": "AHMET MERT BAŞARAN",
+      "rol": "ALTIN İÇİN SÖYLEDİKLERİ DOĞRU MU?",
+      "buyuk": "",
+      "an": "Ahmet",
+      "y": 900
+     }
+    ]
+   },
+   {
+    "konusma": "Harem'de gram altın alış 6 bin 23, satış 6 bin 117 lira.",
+    "ozel": [
+     "ozel/mb_hgram.mp4"
+    ],
+    "fx": [
+     {
+      "tip": "vurgu",
+      "an": "alış",
+      "ofs": 0.0,
+      "kutu": [
+       98,
+       910,
+       457,
+       1013
+      ]
+     },
+     {
+      "tip": "vurgu",
+      "an": "satış",
+      "ofs": 0.0,
+      "kutu": [
+       628,
+       910,
+       987,
+       1013
+      ]
+     }
+    ]
+   },
+   {
+    "konusma": "Ons ise 3 bin 638 dolar.",
+    "ozel": [
+     "ozel/mb_hons.mp4"
+    ],
+    "fx": [
+     {
+      "tip": "vurgu",
+      "an": "Ons",
+      "ofs": 0.1,
+      "kutu": [
+       144,
+       906,
+       460,
+       1011
+      ]
+     },
+     {
+      "tip": "vurgu",
+      "an": "ise",
+      "ofs": 0.1,
+      "kutu": [
+       675,
+       906,
+       987,
+       1011
+      ]
+     }
+    ]
+   },
+   {
+    "konusma": "Birinci iddia: altın düşünce sonra kazandırır. 2015'ten beri ons yüzde 15'ten fazla dört kez düştü. Dördünde de dipten bir yıl sonra yüzde 13 ile 22 arası yükseldi. Bu yönüyle haklı. Ama bugünkü düşüş yüzde 34, hepsinden büyük.",
+    "ozel": [
+     "ozel/mb_c1.mp4"
+    ],
+    "fx": [
+     {
+      "tip": "katman",
+      "an": "2015'ten",
+      "ofs": 0.0,
+      "dosya": "ozel/mb_c1_b1.png",
+      "anim": 0.8
+     },
+     {
+      "tip": "katman",
+      "an": "ons",
+      "ofs": 0.1,
+      "dosya": "ozel/mb_c1_b2.png",
+      "anim": 0.8
+     },
+     {
+      "tip": "katman",
+      "an": "yüzde",
+      "ofs": 0.1,
+      "dosya": "ozel/mb_c1_b3.png",
+      "anim": 0.8
+     },
+     {
+      "tip": "katman",
+      "an": "dört",
+      "ofs": 0.1,
+      "dosya": "ozel/mb_c1_b4.png",
+      "anim": 0.8
+     },
+     {
+      "tip": "katman",
+      "an": "Dördünde",
+      "ofs": 0.0,
+      "dosya": "ozel/mb_c1_o1.png",
+      "anim": 0.8
+     },
+     {
+      "tip": "katman",
+      "an": "dipten",
+      "ofs": 0.0,
+      "dosya": "ozel/mb_c1_o2.png",
+      "anim": 0.8
+     },
+     {
+      "tip": "katman",
+      "an": "yıl",
+      "ofs": 0.0,
+      "dosya": "ozel/mb_c1_o3.png",
+      "anim": 0.8
+     },
+     {
+      "tip": "katman",
+      "an": "yüzde",
+      "ofs": 0.0,
+      "dosya": "ozel/mb_c1_o4.png",
+      "anim": 0.8
+     },
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "BU YÖNÜYLE HAKLI"
+      ],
+      "an": "haklı",
+      "ofs": 0.0,
+      "y": 1760,
+      "boyut": 80,
+      "renkler": [
+       [
+        64,
+        201,
+        120
+       ],
+       [
+        64,
+        201,
+        120
+       ],
+       [
+        64,
+        201,
+        120
+       ],
+       [
+        64,
+        201,
+        120
+       ]
+      ],
+      "sure": 2.6
+     },
+     {
+      "tip": "katman",
+      "an": "bugünkü",
+      "ofs": 0.0,
+      "dosya": "ozel/mb_c1_k5.png",
+      "anim": 0.8
+     }
+    ]
+   },
+   {
+    "konusma": "İkinci iddia: gram altın 6 bin liranın altına zor iniyor. 2026'da 256 günün sadece 15'inde indi, ama geçen hafta yine indi. Destek 5 bin 700, direnç 6 bin 250 ile 6 bin 300, sonra 6 bin 700. 6 bin kesin zemin değil.",
+    "ozel": [
+     "ozel/mb_c2.mp4"
+    ],
+    "fx": [
+     {
+      "tip": "katman",
+      "an": "liranın",
+      "ofs": 0.0,
+      "dosya": "ozel/mb_c2_k1.png",
+      "anim": 0.8
+     },
+     {
+      "tip": "katman",
+      "an": "15'inde",
+      "ofs": 0.0,
+      "dosya": "ozel/mb_c2_k2.png",
+      "anim": 0.8
+     },
+     {
+      "tip": "katman",
+      "an": "Destek",
+      "ofs": 0.0,
+      "dosya": "ozel/mb_c2_k3.png",
+      "anim": 0.8
+     },
+     {
+      "tip": "katman",
+      "an": "direnç",
+      "ofs": 0.0,
+      "dosya": "ozel/mb_c2_k4.png",
+      "anim": 0.8
+     },
+     {
+      "tip": "katman",
+      "an": "sonra",
+      "ofs": 0.0,
+      "dosya": "ozel/mb_c2_k5.png",
+      "anim": 0.8
+     },
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "BURASI ZEMİN DEĞİL,",
+       "BÖLGE"
+      ],
+      "an": "kesin",
+      "ofs": 0.0,
+      "y": 1700,
+      "boyut": 70,
+      "renkler": [
+       [
+        227,
+        179,
+        65
+       ],
+       [
+        227,
+        179,
+        65
+       ],
+       [
+        227,
+        179,
+        65
+       ],
+       [
+        227,
+        179,
+        65
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "konusma": "Dolar tarafında ana destek 3 bin 500, direnç 4 bin 100 ve 4 bin 700.",
+    "ozel": [
+     "ozel/mb_c3.mp4"
+    ],
+    "fx": [
+     {
+      "tip": "katman",
+      "an": "Dolar",
+      "ofs": 0.0,
+      "dosya": "ozel/mb_c3_k1.png",
+      "anim": 0.8
+     },
+     {
+      "tip": "katman",
+      "an": "destek",
+      "ofs": 0.0,
+      "dosya": "ozel/mb_c3_k2.png",
+      "anim": 0.8
+     },
+     {
+      "tip": "katman",
+      "an": "direnç",
+      "ofs": 0.0,
+      "dosya": "ozel/mb_c3_k3.png",
+      "anim": 0.8
+     },
+     {
+      "tip": "katman",
+      "an": "ve",
+      "ofs": 0.0,
+      "dosya": "ozel/mb_c3_k4.png",
+      "anim": 0.8
+     }
+    ]
+   },
+   {
+    "konusma": "Sonuç: Başaran kısmen haklı. Zirveye göre altın yüzde 34 ucuz, ama dip olduğunu kimse bilmiyor. Bu yüzden kademeli alım, finans dilinde maliyet ortalaması, mantıklı olabilir.",
+    "ozel": [
+     "ozel/altin_sikke_kulce.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "KISMEN",
+       "HAKLI"
+      ],
+      "an": "kısmen",
+      "ofs": -0.1,
+      "y": 520,
+      "boyut": 190,
+      "renkler": [
+       [
+        227,
+        179,
+        65
+       ],
+       [
+        227,
+        179,
+        65
+       ],
+       [
+        227,
+        179,
+        65
+       ],
+       [
+        227,
+        179,
+        65
+       ]
+      ],
+      "sure": 4.6
+     },
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "MALİYET",
+       "ORTALAMASI"
+      ],
+      "an": "maliyet",
+      "ofs": 0.0,
+      "y": 520,
+      "boyut": 130,
+      "renkler": [
+       [
+        64,
+        201,
+        120
+       ],
+       [
+        64,
+        201,
+        120
+       ],
+       [
+        64,
+        201,
+        120
+       ],
+       [
+        64,
+        201,
+        120
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "konusma": "2027'de ons 4 bin 100 üstünde kalıcı olursa, 4 bin 500 ile 4 bin 700 gündemde. 3 bin 500 ile 4 bin 100 arasında yatay gidebilir. 3 bin 500 kırılırsa 3 bin 300 görülebilir.",
+    "ozel": [
+     "ozel/mb_c4.mp4"
+    ],
+    "fx": [
+     {
+      "tip": "katman",
+      "an": "kalıcı",
+      "ofs": 0.0,
+      "dosya": "ozel/mb_c4_k1.png",
+      "anim": 0.8
+     },
+     {
+      "tip": "katman",
+      "an": "yatay",
+      "ofs": -0.3,
+      "dosya": "ozel/mb_c4_k2.png",
+      "anim": 0.8
+     },
+     {
+      "tip": "katman",
+      "an": "kırılırsa",
+      "ofs": 0.0,
+      "dosya": "ozel/mb_c4_k3.png",
+      "anim": 0.8
+     }
+    ]
+   },
+   {
+    "konusma": "Sizce altın 2027'de toparlanır mı? Yorumlarda buluşalım!",
+    "ozel": [
+     "ozel/altin_dikey.jpg"
+    ],
+    "fx": [
+     {
+      "tip": "yorum",
+      "satirlar": [
+       "TOPARLAR MI?"
+      ],
+      "an": "toparlanır",
+      "ofs": -0.1,
+      "y": 1000
+     }
+    ],
+    "cizim": {
+     "zemin": "pano",
+     "ogeler": [
+      {
+       "n": "yazi",
+       "metin": "SİZCE",
+       "x": 540,
+       "y": 120,
+       "boyut": 100,
+       "renk": [
+        244,
+        241,
+        232
+       ],
+       "bas": 0.2,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "ALTIN 2027",
+       "x": 540,
+       "y": 270,
+       "boyut": 130,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 0.5,
+       "giris": "fade"
+      }
+     ]
+    }
+   }
+  ]
  }
 ]
