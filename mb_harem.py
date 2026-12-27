@@ -16,7 +16,7 @@ def yap(ad, cy, z=1.7, sure=25.0, fps=30):
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", "1080x1920", "-r", str(fps), "-i", "-",
                           "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "17", cikis], stdin=subprocess.PIPE)
     for i in range(int(sure * fps)):
-        t = i / fps; g = ease((t - 0.45) / 0.95)
+        t = i / fps; g = ease((t - 0.08) / 0.65)
         x0, y0, ww, hh = [FULL[j] + (hedef[j] - FULL[j]) * g for j in range(4)]
         M = np.float32([[1080 / ww, 0, -x0 * 1080 / ww], [0, 1920 / hh, -y0 * 1920 / hh]])
         p.stdin.write(cv2.warpAffine(src, M, (1080, 1920), flags=cv2.INTER_CUBIC).tobytes())

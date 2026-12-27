@@ -12,7 +12,7 @@ fm.fontManager.addfont(os.path.join(K, "fontlar", "Anton-Regular.ttf"))
 W, H = 1080, 1920
 BG = (9, 17, 38); ALTIN = (227, 179, 65); KREM = (244, 241, 232); SOLUK = (150, 160, 175)
 YESIL = (64, 201, 120); KIRMIZI = (226, 72, 61); TUR = (255, 170, 40)
-AX = (0.125, 0.14, 0.83, 0.60)                       # sol, alt, genislik, yukseklik (figur orani)
+AX = (0.125, 0.30, 0.83, 0.455)                       # sol, alt, genislik, yukseklik (figur orani)
 
 d = json.load(open(os.path.join(K, "mb/altin_uzun.json")))
 o = pd.Series(d["ons"]); k = pd.Series(d["kur"]); o.index = pd.to_datetime(o.index); k.index = pd.to_datetime(k.index)
@@ -39,8 +39,8 @@ class Grafik:
         ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(yfmt))
         ax.tick_params(colors=[c / 255 for c in SOLUK], labelsize=19, length=0, pad=8)
         for lb in ax.get_xticklabels() + ax.get_yticklabels(): lb.set_fontfamily("DejaVu Sans")
-        fig.text(0.5, 0.853, baslik, ha="center", va="center", color=[c / 255 for c in KREM], fontsize=56, fontfamily="Anton", linespacing=1.1)
-        fig.text(0.5, 0.771, alt, ha="center", va="center", color=[c / 255 for c in ALTIN], fontsize=24, fontfamily="Anton")
+        fig.text(0.5, 0.862, baslik, ha="center", va="center", color=[c / 255 for c in KREM], fontsize=50, fontfamily="Anton", linespacing=0.95)
+        fig.text(0.5, 0.795, alt, ha="center", va="center", color=[c / 255 for c in ALTIN], fontsize=24, fontfamily="Anton")
         fig.savefig(os.path.join(K, f"ozel/mb_{ad}_taban.png"), facecolor=fig.get_facecolor())
         plt.close(fig)
         s.n = 0
@@ -77,7 +77,7 @@ class Grafik:
         s.d.rectangle([s._p(a), s._p(b)], fill=renk + (alfa,))
 
     def etiket(s, xy, metin, renk, boyut=44, hiza="lm", zemin=True):
-        f = anton(boyut * 2); x, y = s._p(xy)
+        f = anton(int(boyut * 2.5)); x, y = s._p(xy)
         bb = s.d.textbbox((x, y), metin, font=f, anchor=hiza)
         if zemin: s.d.rounded_rectangle((bb[0] - 18, bb[1] - 12, bb[2] + 18, bb[3] + 16), radius=22, fill=(9, 17, 38, 235), outline=renk + (255,), width=4)
         s.d.text((x, y), metin, font=f, fill=renk + (255,), anchor=hiza)
@@ -98,7 +98,7 @@ class Grafik:
 
 def statik_mp4(ad, sure=45):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", os.path.join(K, f"ozel/mb_{ad}_taban.png"), "-t", str(sure), "-r", "30",
-                    "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", os.path.join(K, f"ozel/mb_{ad}.mp4")], check=True)
+                    "-vf", "eq=brightness=0.10:saturation=1.18:contrast=1.04", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", os.path.join(K, f"ozel/mb_{ad}.mp4")], check=True)
 
 
 bin_ = lambda v, p=None: f"{int(v):,}".replace(",", ".")
@@ -125,22 +125,24 @@ L = c1.katman(); pk = df.ons.idxmax(); lo = df.ons["2026-01-29":].idxmin()
 L.dikbant(pk, lo, KIRMIZI, 75); a = L.px(lo, df.ons[lo]); L.nokta(lo, df.ons[lo], KIRMIZI, 11)
 dd = round((df.ons[lo] / df.ons[pk] - 1) * 100); sonuc["c1_simdi"] = (str(pk.date()), float(df.ons[pk]), str(lo.date()), float(df.ons[lo]), dd)
 L.etiket(L.px("2018-06-01", 4600), f"ŞİMDİKİ DÜŞÜŞ %{abs(dd)}", KIRMIZI, 52, "mm"); L.kaydet("k5")
-statik_mp4("c1_taban".replace("_taban", ""))
+L = c1.katman(); L.etiket(L.px("2019-03-01", 3000), "BU YÖNÜYLE HAKLI", YESIL, 50, "mm"); L.kaydet("k6")
+statik_mp4("c1")
 
 # ---------------- C2: gram altin TL (2026)
 g26 = df.gram["2026-01-01":]
-c2 = Grafik("c2", g26, ("2026-01-01", "2026-12-31"), (5300, 7800), "GRAM ALTIN\n6.000 TL'YE TUTUNUYOR MU?", "GRAM ALTIN · GÜNLÜK · TL (HESAPLANAN)", bin_, xfmt="%b", xlocator=mdates.MonthLocator(interval=2), ytick=[5500, 6000, 6500, 7000, 7500])
+c2 = Grafik("c2", g26, ("2026-01-01", "2026-12-31"), (5000, 7800), "GRAM ALTIN\n6.000 TL'YE TUTUNUYOR MU?", "GRAM ALTIN · GÜNLÜK · TL (HESAPLANAN)", bin_, xfmt="%b", xlocator=mdates.MonthLocator(interval=2), ytick=[5500, 6000, 6500, 7000, 7500])
 L = c2.katman(); L.cizgi("2026-01-01", "2026-12-31", 6000, (255, 255, 255), 5, True); L.etiket((c2.px("2026-01-08", 6000)[0], c2.px("2026-01-08", 6000)[1] + 54), "6.000 TL", KREM, 44, "lm"); L.kaydet("k1")
 alti = g26[g26 < 6000]; sonuc["c2_alti"] = (int(len(alti)), int(len(g26)))
 L = c2.katman()
 for t, v in alti.items(): L.nokta(t, v, KIRMIZI, 8)
-L.etiket(c2.px("2026-08-20", 5470), f"2026'DA {len(alti)} GÜN ALTINA İNDİ", KIRMIZI, 42, "mm"); L.kaydet("k2")
+L.etiket(c2.px("2026-03-02", 5230), f"{len(alti)} GÜN ALTINA İNDİ", KIRMIZI, 42, "mm"); L.kaydet("k2")
 mn = g26.min(); mnd = g26.idxmin(); sonuc["c2_min"] = (float(mn), str(mnd.date()))
 L = c2.katman(); L.bant("2026-01-01", "2026-12-31", 5650, 5800, YESIL, 85); L.etiket((c2.px("2026-01-20", 5725)[0], c2.px("2026-01-20", 5725)[1] + 50), "DESTEK ~5.700", YESIL, 40, "lm"); L.nokta(mnd, mn, YESIL, 10); L.kaydet("k3")
 L = c2.katman(); L.bant("2026-01-01", "2026-12-31", 6240, 6320, KIRMIZI, 80); L.etiket((c2.px("2026-04-10", 6280)[0], c2.px("2026-04-10", 6280)[1] + 46), "DİRENÇ ~6.250-6.300", KIRMIZI, 38, "lm"); L.kaydet("k4")
 L = c2.katman(); L.bant("2026-01-01", "2026-12-31", 6600, 6700, KIRMIZI, 70); L.etiket((c2.px("2026-04-25", 6650)[0], c2.px("2026-04-25", 6650)[1] - 50), "DİRENÇ ~6.600-6.700", KIRMIZI, 38, "lm")
 pk2 = g26.idxmax(); L.cizgi("2026-01-01", "2026-12-31", float(g26.max()), TUR, 4, True); L.nokta(pk2, g26.max(), TUR, 10)
 L.etiket((c2.px("2026-05-20", g26.max())[0], c2.px("2026-05-20", g26.max())[1] - 52), f"ZİRVE {bin_(g26.max())}", TUR, 38, "lm"); L.kaydet("k5")
+L = c2.katman(); L.etiket(c2.px("2026-09-22", 5230), "ZEMİN DEĞİL, BÖLGE", TUR, 44, "mm"); L.kaydet("k6")
 statik_mp4("c2")
 
 # ---------------- C3: ons son 18 ay

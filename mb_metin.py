@@ -55,20 +55,20 @@ S.append({"konusma": "Bu sözler Ahmet Mert Başaran'a ait. Peki altın için s�
 S.append({"konusma": "Harem'de gram altın alış 6 bin 23, satış 6 bin 117 lira.", "ozel": ["ozel/mb_hgram.mp4"],
           "fx": [VG("alış", [98, 910, 457, 1013], 0.0), VG("satış", [628, 910, 987, 1013], 0.0)]})
 S.append({"konusma": "Ons ise 3 bin 638 dolar.", "ozel": ["ozel/mb_hons.mp4"],
-          "fx": [VG("Ons", [144, 906, 460, 1011], 0.1), VG("ise", [675, 906, 987, 1011], 0.1)]})
+          "fx": [VG("bin", [144, 906, 460, 1011], 0.0), VG("638", [675, 906, 987, 1011], 0.0)]})
 S.append({"konusma": "Birinci iddia: altın düşünce sonra kazandırır. 2015'ten beri ons yüzde 15'ten fazla dört kez düştü. "
                      "Dördünde de dipten bir yıl sonra yüzde 13 ile 22 arası yükseldi. Bu yönüyle haklı. Ama bugünkü düşüş yüzde 34, hepsinden büyük.",
           "ozel": ["ozel/mb_c1.mp4"],
           "fx": [KT("2015'ten", "ozel/mb_c1_b1.png"), KT("ons", "ozel/mb_c1_b2.png", 0.1), KT("yüzde", "ozel/mb_c1_b3.png", 0.1), KT("dört", "ozel/mb_c1_b4.png", 0.1),
                  KT("Dördünde", "ozel/mb_c1_o1.png"), KT("dipten", "ozel/mb_c1_o2.png"), KT("yıl", "ozel/mb_c1_o3.png"), KT("yüzde", "ozel/mb_c1_o4.png", 0.0),
-                 YZ(["BU YÖNÜYLE HAKLI"], "haklı", 1760, 80, YES, 2.6),
+                 KT("haklı", "ozel/mb_c1_k6.png"),
                  KT("bugünkü", "ozel/mb_c1_k5.png", 0.0)]})
 S.append({"konusma": "İkinci iddia: gram altın 6 bin liranın altına zor iniyor. 2026'da 256 günün sadece 15'inde indi, ama geçen hafta yine indi. "
                      "Destek 5 bin 700, direnç 6 bin 250 ile 6 bin 300, sonra 6 bin 700. 6 bin kesin zemin değil.",
           "ozel": ["ozel/mb_c2.mp4"],
           "fx": [KT("liranın", "ozel/mb_c2_k1.png"), KT("15'inde", "ozel/mb_c2_k2.png"), KT("Destek", "ozel/mb_c2_k3.png"),
                  KT("direnç", "ozel/mb_c2_k4.png"), KT("sonra", "ozel/mb_c2_k5.png"),
-                 YZ(["BURASI ZEMİN DEĞİL,", "BÖLGE"], "kesin", 1700, 70, AMB, None)]})
+                 KT("kesin", "ozel/mb_c2_k6.png")]})
 S.append({"konusma": "Dolar tarafında ana destek 3 bin 500, direnç 4 bin 100 ve 4 bin 700.", "ozel": ["ozel/mb_c3.mp4"],
           "fx": [KT("Dolar", "ozel/mb_c3_k1.png"), KT("destek", "ozel/mb_c3_k2.png"), KT("direnç", "ozel/mb_c3_k3.png"), KT("ve", "ozel/mb_c3_k4.png")]})
 S.append({"konusma": "Sonuç: Başaran kısmen haklı. Zirveye göre altın yüzde 34 ucuz, ama dip olduğunu kimse bilmiyor. "
@@ -94,8 +94,8 @@ d.append({"id": "altin_mert", "kanal": "finans", "format": "v2", "muzik": "harek
   "kaynaklar": ["CNN Türk röportajı (Ahmet Mert Başaran, kayıt)", "Harem Altın güncel fiyat ekranı", "Altın (GC=F) ve USD/TRY geçmiş fiyat verisi, Yahoo Finance; gram fiyatı hesaplanmıştır"],
   "kapak": {"satirlar": ["MERT BAŞARAN", "ALTIN İÇİN", "HAKLI MI?"], "foto": "ozel/mb_kapak.jpg", "karisim": 0.0, "yazi_merkez": 505, "karartma": 30},
   "seri": "ALTIN ANALİZİ",
-  "klip_basi": {"dosya": "ozel/mb_klip.mp4", "sure": 29.9, "w": 1000, "h": 1240, "merkez_y": 905, "egim": 0.0, "igne": False,
-                "baslik": "AHMET MERT BAŞARAN ANLATIYOR", "baslik_y": 250, "altyazi": altyazi, "kaynak": "Kaynak: CNN Türk", "kaynak_boyut": 22, "kaynak_aralik": 28, "alt_y": 1745},
+  "klip_basi": {"dosya": "ozel/mb_klip.mp4", "sure": 29.9, "w": 1000, "h": 1240, "merkez_y": 940, "egim": 0.0, "igne": False,
+                "baslik": "AHMET MERT BAŞARAN ANLATIYOR", "baslik_y": 262, "altyazi": altyazi, "kaynak": "Kaynak: CNN Türk", "kaynak_boyut": 22, "kaynak_aralik": 28, "alt_y": 1745},
   "sahneler": S})
 json.dump(d, open("yeni_metinler.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("ok", len(S), sum(len(s["konusma"].split()) for s in S), "kelime"); print(json.dumps(altyazi, ensure_ascii=False))

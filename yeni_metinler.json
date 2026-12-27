@@ -3506,11 +3506,11 @@
    "sure": 29.9,
    "w": 1000,
    "h": 1240,
-   "merkez_y": 905,
+   "merkez_y": 940,
    "egim": 0.0,
    "igne": false,
    "baslik": "AHMET MERT BAŞARAN ANLATIYOR",
-   "baslik_y": 250,
+   "baslik_y": 262,
    "altyazi": [
     {
      "bas": 0.0,
@@ -3663,8 +3663,8 @@
     "fx": [
      {
       "tip": "vurgu",
-      "an": "Ons",
-      "ofs": 0.1,
+      "an": "bin",
+      "ofs": 0.0,
       "kutu": [
        144,
        906,
@@ -3674,8 +3674,8 @@
      },
      {
       "tip": "vurgu",
-      "an": "ise",
-      "ofs": 0.1,
+      "an": "638",
+      "ofs": 0.0,
       "kutu": [
        675,
        906,
@@ -3748,37 +3748,11 @@
       "anim": 0.8
      },
      {
-      "tip": "yazi",
-      "satirlar": [
-       "BU YÖNÜYLE HAKLI"
-      ],
+      "tip": "katman",
       "an": "haklı",
       "ofs": 0.0,
-      "y": 1760,
-      "boyut": 80,
-      "renkler": [
-       [
-        64,
-        201,
-        120
-       ],
-       [
-        64,
-        201,
-        120
-       ],
-       [
-        64,
-        201,
-        120
-       ],
-       [
-        64,
-        201,
-        120
-       ]
-      ],
-      "sure": 2.6
+      "dosya": "ozel/mb_c1_k6.png",
+      "anim": 0.8
      },
      {
       "tip": "katman",
@@ -3831,37 +3805,11 @@
       "anim": 0.8
      },
      {
-      "tip": "yazi",
-      "satirlar": [
-       "BURASI ZEMİN DEĞİL,",
-       "BÖLGE"
-      ],
+      "tip": "katman",
       "an": "kesin",
       "ofs": 0.0,
-      "y": 1700,
-      "boyut": 70,
-      "renkler": [
-       [
-        227,
-        179,
-        65
-       ],
-       [
-        227,
-        179,
-        65
-       ],
-       [
-        227,
-        179,
-        65
-       ],
-       [
-        227,
-        179,
-        65
-       ]
-      ]
+      "dosya": "ozel/mb_c2_k6.png",
+      "anim": 0.8
      }
     ]
    },
