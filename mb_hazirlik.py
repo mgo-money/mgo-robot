@@ -10,7 +10,9 @@ for ad, sym in (("ons", "GC=F"), ("kur", "USDTRY=X")):
 json.dump(out, open("mb/altin_uzun.json", "w"))
 from faster_whisper import WhisperModel
 m = WhisperModel("small", device="cpu", compute_type="int8")
-seg, _ = m.transcribe("mb/ses.wav", language="tr", word_timestamps=True)
+import wave, numpy as np
+w = wave.open("mb/ses.wav"); a = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0
+seg, _ = m.transcribe(a, language="tr", word_timestamps=True)
 L = []
 for s in seg:
     print(round(s.start, 1), round(s.end, 1), s.text)
