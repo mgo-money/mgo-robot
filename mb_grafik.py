@@ -39,8 +39,8 @@ class Grafik:
         ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(yfmt))
         ax.tick_params(colors=[c / 255 for c in SOLUK], labelsize=19, length=0, pad=8)
         for lb in ax.get_xticklabels() + ax.get_yticklabels(): lb.set_fontfamily("DejaVu Sans")
-        fig.text(0.5, 0.862, baslik, ha="center", va="center", color=[c / 255 for c in KREM], fontsize=50, fontfamily="Anton", linespacing=0.95)
-        fig.text(0.5, 0.795, alt, ha="center", va="center", color=[c / 255 for c in ALTIN], fontsize=24, fontfamily="Anton")
+        fig.text(0.5, 0.842, baslik, ha="center", va="center", color=[c / 255 for c in KREM], fontsize=50, fontfamily="Anton", linespacing=0.95)
+        fig.text(0.5, 0.783, alt, ha="center", va="center", color=[c / 255 for c in ALTIN], fontsize=24, fontfamily="Anton")
         fig.savefig(os.path.join(K, f"ozel/mb_{ad}_taban.png"), facecolor=fig.get_facecolor())
         plt.close(fig)
         s.n = 0
