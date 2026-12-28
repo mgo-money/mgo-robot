@@ -4004,5 +4004,617 @@
     }
    }
   ]
+ },
+ {
+  "id": "kuba_saldiri",
+  "kanal": "finans",
+  "format": "v2",
+  "muzik": "hareketli",
+  "muzik_carpan": 2.0,
+  "yapildi": false,
+  "uyari_kabul": true,
+  "kapaksiz": true,
+  "baslik": "ABD Küba'yı Vurdu: Altın Neden Düştü? Dolar ve Petrol Ne Olur? #shorts",
+  "aciklama": "ABD'nin Havana Limanı'ndaki askeri tesis ve tersaneye yönelik saldırısı sonrası piyasalar: ons altın saldırı haberinin ardından yaklaşık yüzde bir geriledi, dolar endeksi yaklaşık yüzde 0,3 yükseldi. Trump'a göre hedef Küba'nın saldırgan insansız hava aracı ve füze programıydı; ABD'li yetkililer operasyonun sınırlı olduğunu ve yeni saldırı planlanmadığını söyledi. Trump, Küba'nın saldırgan bir hamlesi halinde çok daha güçlü bir saldırı olacağını belirtti. Mart'taki İran saldırısında ons altın ilk gün 5.434 dolara kadar çıkıp ertesi gün 5.124 dolara indi. Piyasa verileri 28 Aralık 2026 sabah işlemlerine aittir. Genel bilgidir; yatırım tavsiyesi değildir.",
+  "etiketler": [
+   "abd küba",
+   "küba saldırı",
+   "altın düştü",
+   "altın neden düştü",
+   "dolar",
+   "ons altın",
+   "gram altın",
+   "petrol",
+   "hürmüz boğazı",
+   "trump küba",
+   "havana",
+   "ekonomi",
+   "piyasalar",
+   "borsa",
+   "güvenli liman"
+  ],
+  "kaynaklar": [
+   "Reuters, Al Jazeera, Euronews (28 Aralık 2026 haberleri)",
+   "Compound.ie / Bloomberg piyasa verileri",
+   "Altın (GC=F), Dolar Endeksi (DX-Y.NYB) 15 dakikalık ve günlük veri, Yahoo Finance",
+   "Bloomberg HT (2 Mart 2026 piyasa haberi)",
+   "Medyascope (28 Şubat 2026)",
+   "Council on Foreign Relations, The Week, New Statesman (Küba krizi)"
+  ],
+  "kapak": {
+   "satirlar": [
+    "ABD KÜBA'YI VURDU",
+    "ALTIN NEDEN",
+    "DÜŞTÜ?"
+   ],
+   "foto": "ozel/kuba/kapak.jpg",
+   "karisim": 0.0,
+   "yazi_merkez": 505,
+   "karartma": 30
+  },
+  "seri": "PİYASA ANALİZİ",
+  "sahneler": [
+   {
+    "konusma": "ABD Küba'yı vurdu. Ama altın yükselmedi, düştü. Dolar ise güçlendi. Peki neden?",
+    "ozel": [
+     "ozel/kuba/s1.mp4"
+    ],
+    "fx": [
+     {
+      "tip": "sarsinti",
+      "an": "vurdu"
+     }
+    ]
+   },
+   {
+    "konusma": "Sabaha karşı ABD, Havana Limanı'nı vurdu. Küba, Florida'nın hemen karşısında, yaklaşık 145 kilometre ötede.",
+    "ozel": [
+     "ozel/kuba/harita.mp4"
+    ],
+    "fx": [
+     {
+      "tip": "kanim",
+      "ad": "bomba",
+      "an": "Sabaha",
+      "ofs": 0.0,
+      "bomba_bas": 0.7
+     },
+     {
+      "tip": "kanim",
+      "ad": "mesafe",
+      "an": "yaklaşık",
+      "ofs": 0.0
+     }
+    ]
+   },
+   {
+    "konusma": "Trump'a göre hedef; askeri tesis, tersane ve Küba'nın saldırgan insansız hava aracı ve füze programıydı.",
+    "ozel": [
+     "ozel/kuba/trump_a.mp4"
+    ],
+    "fx": [
+     {
+      "tip": "vurgu",
+      "an": "askeri",
+      "ofs": 0.0,
+      "kutu": [
+       542,
+       1057,
+       855,
+       1120
+      ]
+     },
+     {
+      "tip": "vurgu",
+      "an": "tersane",
+      "ofs": 0.0,
+      "kutu": [
+       98,
+       1149,
+       268,
+       1212
+      ]
+     },
+     {
+      "tip": "vurgu",
+      "an": "insansız",
+      "ofs": 0.0,
+      "kutu": [
+       904,
+       1149,
+       981,
+       1212
+      ]
+     },
+     {
+      "tip": "vurgu",
+      "an": "füze",
+      "ofs": 0.0,
+      "kutu": [
+       98,
+       1241,
+       451,
+       1304
+      ]
+     }
+    ]
+   },
+   {
+    "konusma": "ABD'li yetkililer ise operasyonun sınırlı olduğunu, yeni saldırı planlanmadığını söyledi. Ama Trump uyardı: Küba saldırgan bir hamle yaparsa, çok daha güçlü ve sert bir saldırı gelecek.",
+    "ozel": [
+     "ozel/kuba/trump_b.mp4"
+    ],
+    "fx": [
+     {
+      "tip": "vurgu",
+      "an": "sınırlı",
+      "ofs": 0.0,
+      "kutu": [
+       325,
+       1040,
+       456,
+       1100
+      ]
+     },
+     {
+      "tip": "katman",
+      "an": "uyardı",
+      "ofs": 0.0,
+      "dosya": "ozel/kuba/trump_b_uyari.png",
+      "anim": 0.8
+     },
+     {
+      "tip": "vurgu",
+      "an": "çok",
+      "ofs": 0.0,
+      "kutu": [
+       750,
+       1202,
+       935,
+       1262
+      ]
+     },
+     {
+      "tip": "vurgu",
+      "an": "güçlü",
+      "ofs": 0.0,
+      "kutu": [
+       98,
+       1288,
+       544,
+       1348
+      ]
+     }
+    ]
+   },
+   {
+    "konusma": "Peki Küba karşılık verirse? Florida çok yakın. Misilleme gelirse ABD'nin cevabı çok daha sert olabilir.",
+    "ozel": [
+     "ozel/kuba/harita.mp4"
+    ],
+    "fx": [
+     {
+      "tip": "kanim",
+      "ad": "misilleme",
+      "an": "Peki",
+      "ofs": 0.0
+     },
+     {
+      "tip": "kanim",
+      "ad": "karsi",
+      "an": "cevabı",
+      "ofs": -0.1
+     }
+    ]
+   },
+   {
+    "konusma": "Bu sürpriz değildi. İki ülke arasındaki gerilim aylardır tırmanıyordu.",
+    "pano": [
+     {
+      "dosya": "ozel/kuba/bayraklar.png",
+      "bas": 0.2
+     }
+    ]
+   },
+   {
+    "konusma": "Ocak'ta ABD, Venezuela lideri Maduro'yu yakaladı.",
+    "pano": [
+     {
+      "dosya": "ozel/kuba/maduro.png",
+      "bas": 0.2
+     }
+    ],
+    "fx": [
+     {
+      "tip": "kanim",
+      "ad": "etiket",
+      "an": "Venezuela",
+      "ofs": 0.0,
+      "isim": "NİCOLÁS MADURO",
+      "rol": "Venezuela lideri",
+      "xy": [
+       70,
+       1260
+      ]
+     }
+    ]
+   },
+   {
+    "konusma": "Hemen ardından Küba'ya giden petrol kesildi. Yakıt bitti, Havana'da elektrik kesintileri günde yirmi saate kadar çıktı.",
+    "pano": [
+     {
+      "dosya": "ozel/kuba/petrol.png",
+      "bas": 0.2
+     }
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "20 SAAT KESİNTİ"
+      ],
+      "an": "yirmi",
+      "ofs": -0.2,
+      "y": 1330,
+      "boyut": 80,
+      "renkler": [
+       [
+        226,
+        72,
+        61
+       ],
+       [
+        226,
+        72,
+        61
+       ],
+       [
+        226,
+        72,
+        61
+       ],
+       [
+        226,
+        72,
+        61
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "konusma": "Peki piyasa ne yaptı? Altın, saldırı haberinin ardından yaklaşık yüzde bir düştü.",
+    "ozel": [
+     "ozel/kuba/g_altin.mp4"
+    ],
+    "fx": [
+     {
+      "tip": "katman",
+      "an": "Altın",
+      "ofs": 0.0,
+      "dosya": "ozel/kuba/g_altin_cizgi.png",
+      "anim": 2.4
+     },
+     {
+      "tip": "katman",
+      "an": "saldırı",
+      "ofs": 0.0,
+      "dosya": "ozel/kuba/g_altin_saldiri.png",
+      "anim": 0.5
+     },
+     {
+      "tip": "katman",
+      "an": "yaklaşık",
+      "ofs": 0.0,
+      "dosya": "ozel/kuba/g_altin_notlar.png",
+      "anim": 0.8
+     },
+     {
+      "tip": "katman",
+      "an": "düştü",
+      "ofs": -0.1,
+      "dosya": "ozel/kuba/g_altin_damga.png",
+      "anim": 0.5
+     }
+    ]
+   },
+   {
+    "konusma": "Dolar endeksi ise yüzde 0,3 yükseldi. Yatırımcı bu kez güvenli limanı altında değil, dolarda aradı.",
+    "ozel": [
+     "ozel/kuba/g_dolar.mp4"
+    ],
+    "fx": [
+     {
+      "tip": "katman",
+      "an": "Dolar",
+      "ofs": 0.0,
+      "dosya": "ozel/kuba/g_dolar_cizgi.png",
+      "anim": 2.2
+     },
+     {
+      "tip": "katman",
+      "an": "ise",
+      "ofs": 0.0,
+      "dosya": "ozel/kuba/g_dolar_saldiri.png",
+      "anim": 0.5
+     },
+     {
+      "tip": "katman",
+      "an": "yüzde",
+      "ofs": 0.0,
+      "dosya": "ozel/kuba/g_dolar_notlar.png",
+      "anim": 0.8
+     },
+     {
+      "tip": "katman",
+      "an": "yükseldi",
+      "ofs": -0.1,
+      "dosya": "ozel/kuba/g_dolar_damga.png",
+      "anim": 0.5
+     }
+    ]
+   },
+   {
+    "konusma": "Peki neden? Çünkü Küba, petrol piyasasında küçük bir oyuncu. Bu saldırı petrol akışını tehdit etmiyor.",
+    "pano": [
+     {
+      "dosya": "ozel/kuba/altin_trump.png",
+      "bas": 0.2
+     }
+    ]
+   },
+   {
+    "konusma": "İran'da durum farklıydı. Orada mesele Hürmüz Boğazı'ydı.",
+    "pano": [
+     {
+      "dosya": "ozel/kuba/satranc.png",
+      "bas": 0.2
+     }
+    ]
+   },
+   {
+    "konusma": "Haritadaki her nokta bir gemi. Dünya petrolünün büyük bölümü bu dar geçitten geçiyor.",
+    "ozel": [
+     "ozel/kuba/gemiler.mp4"
+    ],
+    "fx": [
+     {
+      "tip": "kanim",
+      "ad": "gemiler",
+      "an": "Haritadaki",
+      "ofs": 0.0,
+      "daireler": [
+       [
+        731,
+        1085,
+        125,
+        150,
+        1.2
+       ],
+       [
+        117,
+        1163,
+        130,
+        100,
+        2.2
+       ],
+       [
+        590,
+        1265,
+        115,
+        70,
+        3.2
+       ],
+       [
+        606,
+        861,
+        165,
+        115,
+        4.2
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "konusma": "Hürmüz Boğazı, Basra Körfezi'ni açık denize bağlıyor. Burası kapanırsa petrol akışı durur. Şubatta uzmanlar petrolün 150 dolara çıkabileceğini söylemişti.",
+    "ozel": [
+     "ozel/kuba/hurmuz.mp4"
+    ],
+    "fx": [
+     {
+      "tip": "kanim",
+      "ad": "hurmuz",
+      "an": "Hürmüz",
+      "ofs": 0.0,
+      "kapanma_an": "kapanırsa",
+      "fiyat_an": "150"
+     }
+    ]
+   },
+   {
+    "konusma": "Mart'ta İran saldırısında altın ilk gün 5 bin 434 dolara kadar fırladı. Ertesi gün 5 bin 124 dolara geriledi.",
+    "ozel": [
+     "ozel/kuba/g_mart.mp4"
+    ],
+    "fx": [
+     {
+      "tip": "katman",
+      "an": "Mart'ta",
+      "ofs": 0.0,
+      "dosya": "ozel/kuba/g_mart_mumlar.png",
+      "anim": 2.4
+     },
+     {
+      "tip": "katman",
+      "an": "saldırısında",
+      "ofs": 0.0,
+      "dosya": "ozel/kuba/g_mart_baslik.png",
+      "anim": 0.5
+     },
+     {
+      "tip": "katman",
+      "an": "434",
+      "ofs": -0.3,
+      "dosya": "ozel/kuba/g_mart_zirve.png",
+      "anim": 0.6
+     },
+     {
+      "tip": "katman",
+      "an": "Ertesi",
+      "ofs": 0.0,
+      "dosya": "ozel/kuba/g_mart_dusus.png",
+      "anim": 0.8
+     }
+    ]
+   },
+   {
+    "konusma": "Yani her savaş haberi altın al demek değildir. Piyasa haberin kendisine değil, petrol akışına ve dolara bakar.",
+    "cizim": {
+     "zemin": "pano",
+     "ogeler": [
+      {
+       "n": "yazi",
+       "metin": "PİYASA NEYE",
+       "x": 540,
+       "y": 90,
+       "boyut": 100,
+       "renk": [
+        244,
+        241,
+        232
+       ],
+       "bas": 0.2,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "BAKIYOR?",
+       "x": 540,
+       "y": 215,
+       "boyut": 120,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 0.5,
+       "giris": "fade"
+      },
+      {
+       "n": "etiket",
+       "metin": "PETROL AKIŞI",
+       "x": 300,
+       "y": 560,
+       "b": 1.5,
+       "bas": 2.6,
+       "giris": "pop",
+       "dongu": "bob"
+      },
+      {
+       "n": "para",
+       "x": 800,
+       "y": 560,
+       "b": 1.2,
+       "bas": 3.6,
+       "giris": "pop",
+       "dongu": "bob"
+      },
+      {
+       "n": "yazi",
+       "metin": "DOLAR",
+       "x": 800,
+       "y": 740,
+       "boyut": 90,
+       "renk": [
+        64,
+        201,
+        120
+       ],
+       "bas": 3.8,
+       "giris": "fade"
+      },
+      {
+       "n": "ok",
+       "x": 540,
+       "y": 800,
+       "x2": 540,
+       "y2": 700,
+       "bas": 4.4
+      }
+     ]
+    }
+   },
+   {
+    "konusma": "Asıl risk Küba'nın cevabında.",
+    "pano": [
+     {
+      "dosya": "ozel/kuba/diaz_temiz.png",
+      "bas": 0.2
+     }
+    ]
+   },
+   {
+    "konusma": "Sizce Küba karşılık verir mi, yoksa olay burada mı biter? Yorumlarda buluşalım.",
+    "fx": [
+     {
+      "tip": "yorum",
+      "satirlar": [
+       "KARŞILIK VERİR Mİ?"
+      ],
+      "an": "Yorumlarda",
+      "ofs": -0.1,
+      "y": 1000
+     }
+    ],
+    "cizim": {
+     "zemin": "pano",
+     "ogeler": [
+      {
+       "n": "yazi",
+       "metin": "SİZCE",
+       "x": 540,
+       "y": 120,
+       "boyut": 100,
+       "renk": [
+        244,
+        241,
+        232
+       ],
+       "bas": 0.2,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "KÜBA KARŞILIK",
+       "x": 540,
+       "y": 270,
+       "boyut": 110,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 0.5,
+       "giris": "fade"
+      },
+      {
+       "n": "yazi",
+       "metin": "VERİR Mİ?",
+       "x": 540,
+       "y": 400,
+       "boyut": 110,
+       "renk": [
+        227,
+        179,
+        65
+       ],
+       "bas": 0.8,
+       "giris": "fade"
+      }
+     ]
+    }
+   }
+  ]
  }
 ]

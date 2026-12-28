@@ -436,6 +436,9 @@ def _fx_ciz(fx, e, t, sahne_son, fk):
         w = int(im.width * g)
         if w > 0:
             fx.alpha_composite(im.crop((0, 0, w, im.height)), (0, 0))
+    elif tip == "kanim":                              # Kuba Short'u: kodla cizilen harita/grafik animasyonlari (kuba_anim.py)
+        import kuba_anim
+        kuba_anim.ciz(fx, e, y, sure)
     elif tip == "cember":
         m = e.get("merkez", [fk["G"] // 2, 795])
         E.ciz_cember(fx, y, tuple(m), tuple(e.get("yaricap", [400, 150])))
@@ -466,7 +469,7 @@ def _yorum_ciz(fx, y, e, fk):
 
 VARSAYILAN_SES = {"yazi": [("whoosh", 0.6)], "sayac": [("tik", 0.4)] * 0, "kaynak": [("pop", 0.8)], "balon": [("pop", 0.9)],
                   "kisi": [("pop", 0.9)], "cember": [("vurus", 0.7)], "ok": [], "konfeti": [("konfeti", 0.7), ("ding", 0.8)],
-                  "yorum": [("pop", 0.7), ("tik", 0.7)], "takvim": [], "vurgu": [("tik", 0.6)], "katman": [("whoosh", 0.4)]}
+                  "yorum": [("pop", 0.7), ("tik", 0.7)], "takvim": [], "vurgu": [("tik", 0.6)], "katman": [("whoosh", 0.4)], "kanim": []}
 
 
 # ---------------------------------------------------------------- ana video
@@ -650,6 +653,14 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
                 bas = a
             bas = max(0.0, bas + fx.get("ofs", 0.0))
             e = dict(fx, bas=bas, sahne=i, sahne_son=bitisler[i])
+            for _k in [k for k in fx if k.endswith("_an") and k != "an"]:      # *_an: konusmadaki ifadeye bagli goreli sure (sn)
+                _a = an_bul(kelimeler, fx[_k], baslar[i])
+                if _a is not None:
+                    e[_k[:-3]] = max(0.0, _a - bas)
+            if fx["tip"] == "kanim":
+                import kuba_anim
+                for _r, _ad, _g in kuba_anim.sesler(e):
+                    sfx.append((bas + _r, _ad, _g))
             if fx["tip"] == "sarsinti":
                 sarsintilar.append(bas)
                 sfx += [(bas - 0.05, "vurus", 1.0)]
@@ -826,7 +837,7 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
         for e in efektler:
             if e["bas"] <= t < (e["bas"] + e["sure"] if e.get("sure") else e["sahne_son"]):
                 _fx_ciz(fx, e, t, e["sahne_son"], fk)
-        if 0.3 <= t <= 3.7 and not metin.get("klip_basi"):
+        if 0.3 <= t <= 3.7 and not metin.get("klip_basi") and not metin.get("kapaksiz"):
             E.ciz_abone(fx, t - 0.3, sure=3.4)
         if e_abone2 <= t <= e_abone2 + 3.4:
             E.ciz_abone(fx, t - e_abone2, sure=3.4)
@@ -850,7 +861,7 @@ def video_yap(R, kanal_kodu, metin, ses_yolu, hiza, video_yolu):
                 parca = p
         if parca:
             c._altyazi_ciz(ImageDraw.Draw(img), parca, t)
-        if t < 0.9 and not metin.get("klip_basi"):
+        if t < 0.9 and not metin.get("klip_basi") and not metin.get("kapaksiz"):
             a = 1.0 if t < 0.55 else max(0.0, 1 - (t - 0.55) / 0.35)
             kp = kapak.copy()
             kp.putalpha(kp.getchannel("A").point(lambda v: int(v * a)))
