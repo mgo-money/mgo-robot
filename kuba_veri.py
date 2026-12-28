@@ -1,3 +1,5 @@
+import os
+os.makedirs("kuba", exist_ok=True)
 import yfinance as yf, json, pandas as pd
 out = {}
 syms = {"altin":"GC=F","dxy":"DX-Y.NYB","brent":"BZ=F","wti":"CL=F","usdtry":"USDTRY=X","btc":"BTC-USD"}

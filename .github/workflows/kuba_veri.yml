@@ -13,6 +13,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Harita 50m
+        run: |
+          mkdir -p /tmp/h && cd /tmp/h && npm init -y >/dev/null && npm i world-atlas@2 topojson-client@3 --silent
+          cp $GITHUB_WORKSPACE/tools/kuba_harita.js /tmp/h/ && NODE_PATH=/tmp/h/node_modules node kuba_harita.js
+          mkdir -p $GITHUB_WORKSPACE/kuba && cp /tmp/h/harita50.json $GITHUB_WORKSPACE/kuba/harita50.json
       - run: pip install -q yfinance pandas
       - run: python kuba_veri.py
       - if: always()
