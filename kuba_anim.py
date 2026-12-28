@@ -403,7 +403,7 @@ def anim_hurmuz(fx, e, y, sure):
         etiket_cipi(fx, (540, 440), ["BOĞAZ KAPANIRSA?"], renk=O.KIRMIZI, boyut=58, alfa=_e((y - kapan) / 0.4))
     fg = float(e.get("fiyat", kapan + 2.0))
     if y >= fg:
-        etiket_cipi(fx, (540, 1440), ["PETROL 150 $'A ÇIKABİLİR?"], renk=(176, 30, 40), boyut=48, alfa=_e((y - fg) / 0.4))
+        etiket_cipi(fx, (540, 1345), ["PETROL 150 $'A ÇIKABİLİR?"], renk=(176, 30, 40), boyut=48, alfa=_e((y - fg) / 0.4))
 
 
 def anim_gemiler(fx, e, y, sure):

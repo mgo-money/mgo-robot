@@ -286,8 +286,8 @@ def grafik_dolar(h):
     katman_kaydet(g.kucult(im), "g_dolar_notlar")
     oran = (seri[zi] / seri[0] - 1) * 100
     im, d = g._tuval()
-    d.rounded_rectangle((S(110), S(730), S(560), S(870)), radius=S(26), fill=(24, 130, 74, 245), outline=(255, 255, 255, 255), width=S(4))
-    d.text((S(335), S(800)), "+%" + f"{oran:.1f}".replace(".", ","), font=E.anton(S(104)), fill=(255, 255, 255, 255), anchor="mm")
+    d.rounded_rectangle((S(220), S(730), S(670), S(870)), radius=S(26), fill=(24, 130, 74, 245), outline=(255, 255, 255, 255), width=S(4))
+    d.text((S(445), S(800)), "+%" + f"{oran:.1f}".replace(".", ","), font=E.anton(S(104)), fill=(255, 255, 255, 255), anchor="mm")
     katman_kaydet(g.kucult(im), "g_dolar_damga")
     return {"oran": oran, "zirve": seri[zi], "ilk": seri[0]}
 

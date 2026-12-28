@@ -4157,13 +4157,6 @@
       ]
      },
      {
-      "tip": "katman",
-      "an": "uyardı",
-      "ofs": 0.0,
-      "dosya": "ozel/kuba/trump_b_uyari.png",
-      "anim": 0.8
-     },
-     {
       "tip": "vurgu",
       "an": "çok",
       "ofs": 0.0,
@@ -4184,6 +4177,13 @@
        544,
        1348
       ]
+     },
+     {
+      "tip": "katman",
+      "an": "uyardı",
+      "ofs": 0.0,
+      "dosya": "ozel/kuba/trump_b_uyari.png",
+      "anim": 0.8
      }
     ]
    },
@@ -4214,6 +4214,40 @@
       "dosya": "ozel/kuba/bayraklar.png",
       "bas": 0.2
      }
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "AYLARDIR TIRMANIYOR"
+      ],
+      "an": "gerilim",
+      "ofs": -0.1,
+      "y": 440,
+      "boyut": 84,
+      "renkler": [
+       [
+        227,
+        179,
+        65
+       ],
+       [
+        227,
+        179,
+        65
+       ],
+       [
+        227,
+        179,
+        65
+       ],
+       [
+        227,
+        179,
+        65
+       ]
+      ]
+     }
     ]
    },
    {
@@ -4225,6 +4259,38 @@
      }
     ],
     "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "3 OCAK 2026"
+      ],
+      "an": "Ocak'ta",
+      "ofs": 0.0,
+      "y": 385,
+      "boyut": 104,
+      "renkler": [
+       [
+        227,
+        179,
+        65
+       ],
+       [
+        227,
+        179,
+        65
+       ],
+       [
+        227,
+        179,
+        65
+       ],
+       [
+        227,
+        179,
+        65
+       ]
+      ]
+     },
      {
       "tip": "kanim",
       "ad": "etiket",
@@ -4248,6 +4314,38 @@
      }
     ],
     "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "PETROL KESİLDİ"
+      ],
+      "an": "petrol",
+      "ofs": 0.0,
+      "y": 440,
+      "boyut": 96,
+      "renkler": [
+       [
+        226,
+        72,
+        61
+       ],
+       [
+        226,
+        72,
+        61
+       ],
+       [
+        226,
+        72,
+        61
+       ],
+       [
+        226,
+        72,
+        61
+       ]
+      ]
+     },
      {
       "tip": "yazi",
       "satirlar": [
@@ -4283,57 +4381,57 @@
     ]
    },
    {
-    "konusma": "Peki piyasa ne yaptı? Altın, saldırı haberinin ardından yaklaşık yüzde bir düştü.",
+    "konusma": "Peki piyasa ne yaptı? Önce altına bakalım. Saldırı haberinin ardından ons altın yaklaşık yüzde bir düştü.",
     "ozel": [
      "ozel/kuba/g_altin.mp4"
     ],
     "fx": [
      {
       "tip": "katman",
-      "an": "Altın",
-      "ofs": 0.0,
+      "an": "Peki",
+      "ofs": 0.3,
       "dosya": "ozel/kuba/g_altin_cizgi.png",
-      "anim": 2.4
+      "anim": 3.6
      },
      {
       "tip": "katman",
-      "an": "saldırı",
-      "ofs": 0.0,
+      "an": "Saldırı",
+      "ofs": -0.2,
       "dosya": "ozel/kuba/g_altin_saldiri.png",
       "anim": 0.5
      },
      {
       "tip": "katman",
-      "an": "yaklaşık",
+      "an": "ons",
       "ofs": 0.0,
       "dosya": "ozel/kuba/g_altin_notlar.png",
       "anim": 0.8
      },
      {
       "tip": "katman",
-      "an": "düştü",
-      "ofs": -0.1,
+      "an": "yaklaşık",
+      "ofs": 0.0,
       "dosya": "ozel/kuba/g_altin_damga.png",
       "anim": 0.5
      }
     ]
    },
    {
-    "konusma": "Dolar endeksi ise yüzde 0,3 yükseldi. Yatırımcı bu kez güvenli limanı altında değil, dolarda aradı.",
+    "konusma": "Şimdi dolara bakalım. Dolar endeksi ise yüzde 0,3 yükseldi. Yatırımcı bu kez güvenli limanı altında değil, dolarda aradı.",
     "ozel": [
      "ozel/kuba/g_dolar.mp4"
     ],
     "fx": [
      {
       "tip": "katman",
-      "an": "Dolar",
-      "ofs": 0.0,
+      "an": "Şimdi",
+      "ofs": 0.3,
       "dosya": "ozel/kuba/g_dolar_cizgi.png",
-      "anim": 2.2
+      "anim": 3.2
      },
      {
       "tip": "katman",
-      "an": "ise",
+      "an": "endeksi",
       "ofs": 0.0,
       "dosya": "ozel/kuba/g_dolar_saldiri.png",
       "anim": 0.5
@@ -4348,7 +4446,7 @@
      {
       "tip": "katman",
       "an": "yükseldi",
-      "ofs": -0.1,
+      "ofs": -0.2,
       "dosya": "ozel/kuba/g_dolar_damga.png",
       "anim": 0.5
      }
@@ -4361,6 +4459,40 @@
       "dosya": "ozel/kuba/altin_trump.png",
       "bas": 0.2
      }
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "KÜBA: KÜÇÜK OYUNCU"
+      ],
+      "an": "Çünkü",
+      "ofs": 0.0,
+      "y": 440,
+      "boyut": 88,
+      "renkler": [
+       [
+        227,
+        179,
+        65
+       ],
+       [
+        227,
+        179,
+        65
+       ],
+       [
+        227,
+        179,
+        65
+       ],
+       [
+        227,
+        179,
+        65
+       ]
+      ]
+     }
     ]
    },
    {
@@ -4369,6 +4501,40 @@
      {
       "dosya": "ozel/kuba/satranc.png",
       "bas": 0.2
+     }
+    ],
+    "fx": [
+     {
+      "tip": "yazi",
+      "satirlar": [
+       "İRAN FARKLI"
+      ],
+      "an": "farklıydı",
+      "ofs": -0.2,
+      "y": 440,
+      "boyut": 96,
+      "renkler": [
+       [
+        226,
+        72,
+        61
+       ],
+       [
+        226,
+        72,
+        61
+       ],
+       [
+        226,
+        72,
+        61
+       ],
+       [
+        226,
+        72,
+        61
+       ]
+      ]
      }
     ]
    },
@@ -4504,18 +4670,18 @@
       {
        "n": "etiket",
        "metin": "PETROL AKIŞI",
-       "x": 300,
+       "x": 280,
        "y": 560,
-       "b": 1.5,
+       "b": 1.1,
        "bas": 2.6,
        "giris": "pop",
        "dongu": "bob"
       },
       {
        "n": "para",
-       "x": 800,
-       "y": 560,
-       "b": 1.2,
+       "x": 810,
+       "y": 540,
+       "b": 0.9,
        "bas": 3.6,
        "giris": "pop",
        "dongu": "bob"
@@ -4523,8 +4689,8 @@
       {
        "n": "yazi",
        "metin": "DOLAR",
-       "x": 800,
-       "y": 740,
+       "x": 810,
+       "y": 720,
        "boyut": 90,
        "renk": [
         64,
@@ -4533,14 +4699,6 @@
        ],
        "bas": 3.8,
        "giris": "fade"
-      },
-      {
-       "n": "ok",
-       "x": 540,
-       "y": 800,
-       "x2": 540,
-       "y2": 700,
-       "bas": 4.4
       }
      ]
     }
@@ -4560,7 +4718,8 @@
      {
       "tip": "yorum",
       "satirlar": [
-       "KARŞILIK VERİR Mİ?"
+       "KÜBA KARŞILIK",
+       "VERİR Mİ?"
       ],
       "an": "Yorumlarda",
       "ofs": -0.1,
@@ -4575,7 +4734,7 @@
        "metin": "SİZCE",
        "x": 540,
        "y": 120,
-       "boyut": 100,
+       "boyut": 110,
        "renk": [
         244,
         241,
@@ -4586,30 +4745,16 @@
       },
       {
        "n": "yazi",
-       "metin": "KÜBA KARŞILIK",
+       "metin": "OLAY BURADA MI BİTER?",
        "x": 540,
-       "y": 270,
-       "boyut": 110,
+       "y": 260,
+       "boyut": 70,
        "renk": [
         227,
         179,
         65
        ],
-       "bas": 0.5,
-       "giris": "fade"
-      },
-      {
-       "n": "yazi",
-       "metin": "VERİR Mİ?",
-       "x": 540,
-       "y": 400,
-       "boyut": 110,
-       "renk": [
-        227,
-        179,
-        65
-       ],
-       "bas": 0.8,
+       "bas": 0.9,
        "giris": "fade"
       }
      ]
