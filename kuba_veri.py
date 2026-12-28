@@ -3,7 +3,7 @@ out = {}
 syms = {"altin":"GC=F","dxy":"DX-Y.NYB","brent":"BZ=F","wti":"CL=F","usdtry":"USDTRY=X","btc":"BTC-USD"}
 for k,s in syms.items():
     try:
-        d = yf.download(s, start="2026-11-20", interval="1d", progress=False, auto_adjust=False)
+        d = yf.download(s, start="2026-02-10", interval="1d", progress=False, auto_adjust=False)
         d.columns = [c[0] if isinstance(c, tuple) else c for c in d.columns]
         out[k+"_gun"] = [[str(i.date()), float(r["Close"])] for i, r in d.iterrows()]
     except Exception as e:
