@@ -25,7 +25,7 @@ sahneler=[]
 def SEC(etiket,satirlar,plan_,bolum):
     sahneler.append({"etiket":etiket,"satirlar":satirlar,"plan":plan_,"bolum":bolum})
 
-KUCUK=["kulce1","sikke1","kulce2","taki","kulce3","sikke2"]
+KUCUK=["kulce1","sikke1","kulce2","kulce3","sikke2"]
 
 # 1 ACILIS
 SEC("01 · AÇILIŞ",[
@@ -59,7 +59,7 @@ SEC("02 · 30 OCAK ÇÖKÜŞÜ",[
  GR("29 Ocak'ta gümüş, ons",(F_ZIRVE-0.15,F_ZIRVE),("zirve",),(),C(N(0,121,1250,330,150," $",0.5,1.6,SLV),Y("ONS BAŞINA",1250,445,50,W_,1.0),N(0,164,1250,540,110," TL",2.0,1.6,GOLD),Y("GRAM GÜMÜŞ",1250,640,46,W_,2.6))),
  Z("30 Ocak'ta Donald Trump","warsh_kart",[H("Kevin Warsh'ı Federal",[0.02,0.674,0.84,0.72]),H("başkanı olarak aday",[0.35,0.739,0.81,0.795]),H("memnuniyet duyuyorum",[0.32,0.804,0.89,0.86])],ad="Kevin Warsh · Fed Başkan Adayı"),
  IMG("Piyasa bunu şöyle",C(O("kisi",520,430,1.5,0.1),O("konusma",1250,340,1.4,0.6,metin="DOLAR GÜÇLENİR"),O("para",1500,590,1.0,1.3)),"fed",0.5),
- IMG("Üstüne borsa tarafı",C(O("terazi",520,420,1.4,0.1),Y("TEMİNAT ARTTI",1100,330,80,RED,0.6),O("uyari",1500,460,1.2,1.4,dg="pulse"),Y("KALDIRAÇLILAR SATIŞA ZORLANDI",1000,650,56,W_,2.0)),"veri1",0.55),
+ IMG("Üstüne borsa tarafı",C(O("terazi",520,420,1.4,0.1),Y("TEMİNAT ARTTI",1100,330,80,RED,0.6),O("uyari",1500,460,1.2,1.4,dg="pulse"),Y("KALDIRAÇLILAR SATIŞA ZORLANDI",1000,650,56,W_,2.0)),"kulce2",0.55),
  GR("Sonuç: gümüş tek günde",(F_ZIRVE,F_SUB),("zirve",),[("cokus",0.8)],C(Y("-%30",1500,360,190,RED,1.6,"pop"),Y("1980'DEN BERİ EN SERT GÜN",1300,560,56,W_,2.4))),
  IMG("Peki 1980'de ne",C(Y("1980'DE NE OLMUŞTU?",960,640,100,SLV,0.4,"pop")),"1980",0.3)],
  "30 Ocak")
@@ -73,7 +73,7 @@ SEC("03 · 1980 GÜMÜŞ KRİZİ",[
  "Bu hikâyenin finanstaki adı: kaldıraç ve kalabalık davranışı. Herkes aynı yöne koşarken, bir tek kapı var çıkış.",
  "2026'daki çöküş de benzer bir mantıkla çalıştı: Yükselen fiyat, kaldıraç, sonra tek bir haber."],[
  IMG("1970'lerin sonunda Texas'lı",C(Y("TEXAS'LI İKİ KARDEŞ",960,650,90,SLV,0.5,"pop")),"hunt",0.35,ad_etiket="Hunt kardeşler"),
- Z("Hunt kardeşler gümüşün","hunt",[H("Hunt",[0.10,0.0,0.9,0.42])],ad="Nelson Bunker Hunt · William Herbert Hunt",cizim=None) if False else IMG("Hunt kardeşler gümüşün",C(O("kisi",520,430,1.5,0.1),O("konusma",1250,340,1.4,0.6,metin="GÜMÜŞ UÇACAK!"),N(6,50,1450,590,130," $",1.2,2.0,SLV)),"hunt",0.55),
+ Z("Hunt kardeşler gümüşün","hunt",[H("Hunt",[0.10,0.0,0.9,0.42])],ad="Nelson Bunker Hunt · William Herbert Hunt",cizim=None) if False else IMG("Hunt kardeşler gümüşün",C(Y("GÜMÜŞ UÇACAK!",600,600,90,W_,0.2,"pop"),N(6,50,1400,600,160," $",1.0,2.0,SLV)),"hunt",0.55),
  IMG("Sonra borsa kuralları",C(O("terazi",520,420,1.4,0.1),Y("KURALLAR SERTLEŞTİ",1100,330,80,RED,0.6),O("grafik_asagi",1500,500,1.2,1.4,dg=None)),"hunt",0.6),
  IMG("27 Mart 1980'de fiyat",C(Y("27 MART 1980",960,300,120,W_,0.1,"pop"),Y("GÜMÜŞ PERŞEMBESİ",960,470,120,RED,0.9,"pop")),"1980",0.5),
  IMG("Bu hikâyenin finanstaki",C(O("tik",440,350,0.9,0.1),Y("KALDIRAÇ",1000,350,100,GOLD,0.5),O("tik",440,540,0.9,1.0),Y("KALABALIK DAVRANIŞI",1100,540,100,GOLD,1.2)),"kulce3",0.6),
@@ -91,11 +91,11 @@ SEC("04 · 4 SORU",[
  "Dört soru, dört değişken: faiz, altın, fabrikalar, arz."],[
  IMG("Peki bundan sonra gümüşü",C(Y("4 SORU",960,330,200,SLV,0.2,"pop"),Y("GÜMÜŞÜ NE BELİRLER?",960,600,80,W_,0.7)),"kulce2",0.5),
  IMG("Birinci soru: Faiz",C(T("1. SORU",460,260,BLU,0.1,1.4),O("banka",470,430,1.3,0.3),Y("FAİZ · DOLAR",1150,340,100,GOLD,0.7),O("grafik_asagi",1500,560,1.0,1.8,dg=None)),"fed",0.5),
- IMG("Faiz yüksek kalır ve",C(O("grafik_yukari",600,430,1.5,0.1,dg=None),Y("FAİZ ↑ DOLAR ↑",600,640,60,RED,0.5),O("grafik_asagi",1300,430,1.5,1.2,dg=None),Y("GÜMÜŞ BASKI ALTINDA",1300,640,52,RED,1.6)),"fed",0.6),
- IMG("Faiz düşerse ve dolar",C(O("grafik_asagi",600,430,1.5,0.1,dg=None),Y("FAİZ ↓ DOLAR ↓",600,640,60,GRN,0.5),O("grafik_yukari",1300,430,1.5,1.2,dg=None),Y("GÜMÜŞE NEFES",1300,640,52,GRN,1.6)),"kulce1",0.6),
+ IMG("Faiz yüksek kalır ve",C(O("grafik_yukari",600,430,1.5,0.1,dg=None),Y("FAİZ YÜKSEK · DOLAR GÜÇLÜ",600,640,40,RED,0.5),O("grafik_asagi",1300,430,1.5,1.2,dg=None),Y("GÜMÜŞ BASKI ALTINDA",1300,640,40,RED,1.6)),"fed",0.6),
+ IMG("Faiz düşerse ve dolar",C(O("grafik_asagi",600,430,1.5,0.1,dg=None),Y("FAİZ DÜŞÜK · DOLAR ZAYIF",600,640,40,GRN,0.5),O("grafik_yukari",1300,430,1.5,1.2,dg=None),Y("GÜMÜŞE NEFES",1300,640,52,GRN,1.6)),"kulce1",0.6),
  IMG("İkinci soru: Altın",C(T("2. SORU",460,260,BLU,0.1,1.4),O("altin",520,430,1.4,0.3),Y("ALTIN NE YAPACAK?",1150,360,90,GOLD,0.7)),"kulce3",0.5),
  IMG("Altın bu yıl zirveden",C(O("altin",560,420,1.4,0.1),N(0,35,560,610,170,"%",0.5,1.6,GOLD),Y("-",440,610,150,RED,0.3),O("para_yigini",1360,420,1.4,1.3),N(0,65,1360,610,170,"%",1.8,1.6,SLV),Y("-",1240,610,150,RED,1.7)),"kulce2",0.6),
- IMG("Bu yüzden şöyle diyorum",C(Y("ALTIN YÜRÜR",960,300,130,GOLD,0.2,"pop"),Y("GÜMÜŞ KOŞAR",960,500,130,SLV,1.4,"pop")),"sikke2",0.6),
+ VID("Bu yüzden şöyle diyorum",C(Y("ALTIN YÜRÜR",960,300,130,GOLD,0.2,"pop"),Y("GÜMÜŞ KOŞAR",960,500,130,SLV,1.4,"pop")),COIN,"sikke2",0.6),
  IMG("Üçüncü soru: Fabrikalar",C(T("3. SORU",460,260,BLU,0.1,1.4),O("fabrika",520,430,1.4,0.3),Y("FABRİKALAR İSTİYOR MU?",1150,360,80,W_,0.7)),"panel_fabrika",0.55),
  IMG("Gümüşün yarısından fazlası",C(Y("YARISINDAN FAZLASI SANAYİDE",960,300,70,W_,0.2),O("fabrika",520,500,1.0,0.8),O("laptop",960,500,1.0,1.3),O("telefon",1400,500,1.0,1.8)),"panel_cati",0.6),
  IMG("Silver Institute'e göre 2026'da",C(Y("TOPLAM TALEP 2026",960,300,70,W_,0.2),N(0,5,960,500,200,"%",0.5,1.4,RED),Y("AZALDI",960,650,80,RED,1.4,"pop")),"veri1",0.6,ad_etiket="Silver Institute"),
@@ -136,8 +136,8 @@ SEC("06 · 2027 TAHMİNLERİ",[
  IMG("Temkinli tarafta ING",C(T("TEMKİNLİ",470,250,BLU,0.1,1.4),O("kisi",470,440,1.3,0.2,duygu="dusunceli"),N(0,49,1100,330,180," $",0.8,1.4,SLV),Y("≈ 81 TL",1100,520,130,GOLD,1.8,"pop")),"kulce2",0.6,ad_etiket="ING"),
  IMG("Orta tarafta JPMorgan",C(T("ORTA",470,250,BLU,0.1,1.4),O("kisi",470,440,1.3,0.2),N(0,64,1100,330,180," $",0.8,1.4,SLV),Y("≈ 106 TL",1100,520,130,GOLD,1.8,"pop")),"kulce3",0.6,ad_etiket="JPMorgan"),
  IMG("Reuters'ın analist anketinde",C(T("ANKET",470,250,BLU,0.1,1.4),O("belge",470,440,1.3,0.2),N(0,67,1100,330,180," $",0.6,1.4,SLV),Y("≈ 111 TL",1100,520,130,GOLD,1.4,"pop")),"veri1",0.6,ad_etiket="Reuters anketi"),
- Z("İyimser tarafta UBS","ubs",[H("UBS",[0.0,0.0,1.0,1.0],"yok")],ad="UBS",cizim=C(T("İYİMSER",470,250,GRN,0.1,1.4),Y("80-90 $",1250,260,100,SLV,0.8),Y("≈ 133-150 TL",1250,400,100,GOLD,1.8))),
- GR("Gördüğün gibi aynı gümüş",(0.6,1.0),(),[("destek",0.3),("direnc",0.6),("direnc2",0.9)],C(Y("81 TL ↔ 150 TL",960,215,64,SLV,0.5,"pop")))],
+ IMG("İyimser tarafta UBS",C(T("İYİMSER",420,620,GRN,0.1,1.4),Y("80-90 $",960,620,110,SLV,0.8,"pop"),Y("≈ 133-150 TL",1450,620,100,GOLD,1.8,"pop")),"ubs",0.62,ad_etiket="UBS"),
+ GR("Gördüğün gibi aynı gümüş",(0.6,1.0),(),[("destek",0.3),("direnc",0.6),("direnc2",0.9)],C(Y("81 – 150 TL",960,215,64,SLV,0.5,"pop")))],
  "2027")
 
 # 7 NE YAPMALI
@@ -198,7 +198,7 @@ SEC("09 · KAPANIŞ",[
  "Şimdi sana soruyorum: Sen gümüşü kaç liradan aldın? Yorumlara yaz, Ahmet, Mehmet ya da Ayşe'den hangisine benziyorsun görelim.",
  "Videoyu beğendiysen abone ol, bildirim zilini aç. Bir sonraki videoda görüşmek üzere."],[
  IMG("Toparlayalım. Gümüş, Ocak'ta",C(O("grafik_yukari",480,420,1.4,0.1,dg=None),A(620,420,820,420,0.7,16,SLV),O("grafik_asagi",1000,420,1.4,1.0,dg=None),Y("-%30",1450,430,150,RED,1.6,"pop")),"kulce1",0.6),
- IMG("2027 için tahminler çok",C(Y("81 TL ↔ 150 TL",960,380,130,SLV,0.2,"pop"),Y("GARANTİ YOK · SENARYO VAR",960,620,64,W_,1.2)),"fed",0.6),
+ IMG("2027 için tahminler çok",C(Y("81 – 150 TL",960,380,130,SLV,0.2,"pop"),Y("GARANTİ YOK · SENARYO VAR",960,620,64,W_,1.2)),"fed",0.6),
  GR("Grafikte destek yaklaşık",(1.0,1.0),("destek","direnc","bugun"),()),
  IMG("Şimdi sana soruyorum",C(O("soru",960,330,1.7,0.1,dg="pulse"),Y("SEN GÜMÜŞÜ KAÇ LİRADAN ALDIN?",960,650,76,SLV,0.7,"pop")),"taki",0.55),
  {"kanal":True,"an":"Videoyu beğendiysen"}],

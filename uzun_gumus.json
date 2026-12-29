@@ -43,7 +43,6 @@
   "kulce1",
   "sikke1",
   "kulce2",
-  "taki",
   "kulce3",
   "sikke2"
  ],
@@ -650,7 +649,7 @@
        }
       ]
      },
-     "g": "veri1",
+     "g": "kulce2",
      "karart": 0.55,
      "h": "zi"
     },
@@ -773,34 +772,29 @@
      "cizim": {
       "ogeler": [
        {
-        "n": "kisi",
-        "x": 520,
-        "y": 430,
-        "b": 1.5,
-        "bas": 0.1,
+        "n": "yazi",
+        "metin": "GÜMÜŞ UÇACAK!",
+        "x": 600,
+        "y": 600,
+        "boyut": 90,
+        "bas": 0.2,
         "giris": "pop",
-        "dongu": "bob"
-       },
-       {
-        "n": "konusma",
-        "x": 1250,
-        "y": 340,
-        "b": 1.4,
-        "bas": 0.6,
-        "giris": "pop",
-        "dongu": "bob",
-        "metin": "GÜMÜŞ UÇACAK!"
+        "renk": [
+         244,
+         241,
+         232
+        ]
        },
        {
         "n": "sayi",
         "bas_deger": 6,
         "bit": 50,
         "son_ek": " $",
-        "x": 1450,
-        "y": 691.5,
-        "boyut": 130,
+        "x": 1400,
+        "y": 600,
+        "boyut": 160,
         "sayma": 2.0,
-        "bas": 1.2,
+        "bas": 1.0,
         "giris": "fade",
         "ondalik": 0,
         "renk": [
@@ -1129,16 +1123,16 @@
         "n": "grafik_yukari",
         "x": 600,
         "y": 430,
-        "b": 1.2789473684210526,
+        "b": 1.3368421052631578,
         "bas": 0.1,
         "giris": "pop"
        },
        {
         "n": "yazi",
-        "metin": "FAİZ ↑ DOLAR ↑",
+        "metin": "FAİZ YÜKSEK · DOLAR GÜÇLÜ",
         "x": 600,
         "y": 720,
-        "boyut": 60,
+        "boyut": 40,
         "bas": 0.5,
         "giris": "fade",
         "renk": [
@@ -1151,7 +1145,7 @@
         "n": "grafik_asagi",
         "x": 1300,
         "y": 430,
-        "b": 1.3021052631578947,
+        "b": 1.3368421052631578,
         "bas": 1.2,
         "giris": "pop"
        },
@@ -1160,7 +1154,7 @@
         "metin": "GÜMÜŞ BASKI ALTINDA",
         "x": 1300,
         "y": 720,
-        "boyut": 52,
+        "boyut": 40,
         "bas": 1.6,
         "giris": "fade",
         "renk": [
@@ -1183,16 +1177,16 @@
         "n": "grafik_asagi",
         "x": 600,
         "y": 430,
-        "b": 1.2789473684210526,
+        "b": 1.3368421052631578,
         "bas": 0.1,
         "giris": "pop"
        },
        {
         "n": "yazi",
-        "metin": "FAİZ ↓ DOLAR ↓",
+        "metin": "FAİZ DÜŞÜK · DOLAR ZAYIF",
         "x": 600,
         "y": 720,
-        "boyut": 60,
+        "boyut": 40,
         "bas": 0.5,
         "giris": "fade",
         "renk": [
@@ -1370,6 +1364,10 @@
     },
     {
      "an": "Bu yüzden şöyle diyorum",
+     "hv": [
+      "silver coins",
+      "silver coin"
+     ],
      "cizim": {
       "ogeler": [
        {
@@ -1403,8 +1401,7 @@
       ]
      },
      "g": "sikke2",
-     "karart": 0.6,
-     "h": "zi"
+     "karart": 0.6
     },
     {
      "an": "Üçüncü soru: Fabrikalar",
@@ -2545,30 +2542,14 @@
      "ad_etiket": "Reuters anketi"
     },
     {
-     "zoom": {
-      "g": "ubs",
-      "hedefler": [
-       {
-        "an": "UBS",
-        "kutu": [
-         0.0,
-         0.0,
-         1.0,
-         1.0
-        ],
-        "vurgu": "yok"
-       }
-      ]
-     },
      "an": "İyimser tarafta UBS",
-     "ad_etiket": "UBS",
      "cizim": {
       "ogeler": [
        {
         "n": "etiket",
         "metin": "İYİMSER",
-        "x": 470,
-        "y": 250,
+        "x": 420,
+        "y": 620,
         "b": 1.4,
         "renk": [
          64,
@@ -2581,11 +2562,11 @@
        {
         "n": "yazi",
         "metin": "80-90 $",
-        "x": 1250,
-        "y": 260,
-        "boyut": 100,
+        "x": 960,
+        "y": 620,
+        "boyut": 110,
         "bas": 0.8,
-        "giris": "fade",
+        "giris": "pop",
         "renk": [
          200,
          214,
@@ -2595,11 +2576,11 @@
        {
         "n": "yazi",
         "metin": "≈ 133-150 TL",
-        "x": 1250,
-        "y": 400,
+        "x": 1450,
+        "y": 620,
         "boyut": 100,
         "bas": 1.8,
-        "giris": "fade",
+        "giris": "pop",
         "renk": [
          255,
          196,
@@ -2607,7 +2588,11 @@
         ]
        }
       ]
-     }
+     },
+     "g": "ubs",
+     "karart": 0.62,
+     "h": "zi",
+     "ad_etiket": "UBS"
     },
     {
      "an": "Gördüğün gibi aynı gümüş",
@@ -2615,7 +2600,7 @@
       "ogeler": [
        {
         "n": "yazi",
-        "metin": "81 TL ↔ 150 TL",
+        "metin": "81 – 150 TL",
         "x": 960,
         "y": 215,
         "boyut": 64,
@@ -3469,7 +3454,7 @@
       "ogeler": [
        {
         "n": "yazi",
-        "metin": "81 TL ↔ 150 TL",
+        "metin": "81 – 150 TL",
         "x": 960,
         "y": 380,
         "boyut": 130,
