@@ -1,0 +1,3561 @@
+{
+ "id": "gumus",
+ "kanal": "finans",
+ "foto_on": "gumus_",
+ "foto_zoom": 0.05,
+ "grafik_modul": "gumus_grafik",
+ "baslik": "Gümüş Yarıdan Fazla Çakıldı! 2027'de Gümüşte Ne Olacak? Gümüşü Olan Ne Yapmalı?",
+ "aciklama": "Gümüş Ocak 2026'da tarihi rekor kırdı, ardından zirvesinin yarısından fazlasını kaybetti. Bu videoda gümüş neden düştü, 1980 Gümüş Perşembesi ile benzerliği, 2027 için ING, JPMorgan, UBS ve Reuters anketi tahminleri (dolar ve TL), gümüşü olanların kendine sorması gereken sorular ve gram gümüşün kendi hazırladığımız grafikte destek-direnç analizi var.\n\nBölümler:\n0:00 Giriş\n(bölüm zamanları video yayınlanırken eklenecek)\n\nBu içerik bilgilendirme amaçlıdır.",
+ "etiketler": [
+  "gümüş",
+  "gram gümüş",
+  "ons gümüş",
+  "gümüş düştü mü",
+  "gümüş neden düştü",
+  "2027 gümüş tahmini",
+  "gümüş yorum",
+  "gümüş teknik analiz",
+  "altın gümüş oranı",
+  "gümüş destek direnç",
+  "gümüş ne olacak",
+  "gümüş alınır mı",
+  "1980 gümüş krizi"
+ ],
+ "muzik": "merak",
+ "sahne_bosluk": 0.3,
+ "cumle_bosluk": 0.16,
+ "soru_bosluk": 0.08,
+ "whoosh": 0.0,
+ "klip_serbest": true,
+ "flas": true,
+ "flas_guc": 0.7,
+ "etiket_goster": false,
+ "ilerleme_cubugu": false,
+ "ses_kilit": false,
+ "outro_sn": 9,
+ "abone": true,
+ "abone_ifadesi": "xx yok xx",
+ "min_plan": 1.0,
+ "etiket_stil": "mavi",
+ "kapak": "kapak_aday/uzun_gumus_kapak.jpg",
+ "abone_ilk": true,
+ "kose": [
+  "kulce1",
+  "sikke1",
+  "kulce2",
+  "taki",
+  "kulce3",
+  "sikke2"
+ ],
+ "yorum": "Sen gümüşü kaç liradan aldın? Ahmet, Mehmet ya da Ayşe'den hangisine benziyorsun? Yorumlara yaz.",
+ "sahneler": [
+  {
+   "etiket": "01 · AÇILIŞ",
+   "satirlar": [
+    "Gümüşü olan mutlaka izlesin.",
+    "Gümüş Ocak'ta tarihi rekor kırdı. Bugün ise o zirvenin yarısının bile altında.",
+    "Bu videoda üç şeyi net olarak öğreneceksin.",
+    "Bir: Gümüş neden bu kadar sert düştü. İki: 2027'de büyük bankalar gümüş için ne bekliyor, hem dolar hem de TL olarak. Üç: Gümüşü olan biri hangi soruları kendine sormalı.",
+    "Ve videonun sonunda, kendi hazırladığımız grafikle gümüşün teknik analizini yapacağız. Destek nerede, direnç nerede, grafik hangi yolları gösteriyor, hepsini sade ve net göreceksin.",
+    "O yüzden videonun sonuna kadar kal. Çünkü en önemli kısım sonda."
+   ],
+   "plan": [
+    {
+     "hv": [
+      "silver coins",
+      "silver coin"
+     ],
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "GÜMÜŞÜ OLAN",
+        "x": 960,
+        "y": 250,
+        "boyut": 150,
+        "bas": 0.1,
+        "giris": "pop",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "MUTLAKA İZLESİN!",
+        "x": 960,
+        "y": 450,
+        "boyut": 150,
+        "bas": 0.5,
+        "giris": "pop",
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       }
+      ]
+     },
+     "g": "kulce1",
+     "karart": 0.45
+    },
+    {
+     "an": "Gümüş Ocak'ta tarihi",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "takvim",
+        "x": 470,
+        "y": 400,
+        "b": 1.1726315789473682,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "etiket",
+        "metin": "OCAK",
+        "x": 470,
+        "y": 720,
+        "b": 1.3,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.3,
+        "giris": "pop"
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 1000,
+        "y": 400,
+        "b": 1.3789473684210527,
+        "bas": 0.6,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "TARİHİ REKOR",
+        "x": 1450,
+        "y": 720,
+        "boyut": 80,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       }
+      ]
+     },
+     "g": "sikke1",
+     "karart": 0.45,
+     "h": "zi"
+    },
+    {
+     "an": "Bugün ise o zirvenin",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "grafik_asagi",
+        "x": 620,
+        "y": 420,
+        "b": 1.3026315789473686,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "ZİRVENİN YARISINDAN AZ",
+        "x": 1250,
+        "y": 720,
+        "boyut": 70,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "kulce2",
+     "karart": 0.45,
+     "h": "zi"
+    },
+    {
+     "an": "Bu videoda üç şeyi",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "3 ŞEY ÖĞRENECEKSİN",
+        "x": 960,
+        "y": 420,
+        "boyut": 120,
+        "bas": 0.2,
+        "giris": "pop",
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       }
+      ]
+     },
+     "g": "kulce3",
+     "karart": 0.45,
+     "h": "zi"
+    },
+    {
+     "an": "Bir: Gümüş neden",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "tik",
+        "x": 460,
+        "y": 330,
+        "b": 1.0,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "NEDEN DÜŞTÜ?",
+        "x": 1000,
+        "y": 330,
+        "boyut": 90,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 1450,
+        "y": 586.75,
+        "b": 1.0171052631578947,
+        "bas": 0.9,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "kulce1",
+     "karart": 0.45,
+     "h": "zi"
+    },
+    {
+     "an": "İki: 2027'de büyük",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "tik",
+        "x": 460,
+        "y": 330,
+        "b": 1.0,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "2027 TAHMİNLERİ",
+        "x": 1000,
+        "y": 330,
+        "boyut": 90,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "banka",
+        "x": 1450,
+        "y": 586.75,
+        "b": 1.0171052631578947,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "sikke2",
+     "karart": 0.45,
+     "h": "zi"
+    },
+    {
+     "an": "Üç: Gümüşü olan biri",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "tik",
+        "x": 460,
+        "y": 330,
+        "b": 1.0,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "KENDİNE SORACAĞIN SORULAR",
+        "x": 1060,
+        "y": 666.0,
+        "boyut": 80,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "soru",
+        "x": 1500,
+        "y": 380,
+        "b": 1.2,
+        "bas": 0.9,
+        "giris": "pop",
+        "dongu": "pulse"
+       }
+      ]
+     },
+     "g": "taki",
+     "karart": 0.45,
+     "h": "zi"
+    },
+    {
+     "an": "Ve videonun sonunda",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "TEKNİK ANALİZ",
+        "x": 960,
+        "y": 215,
+        "boyut": 70,
+        "bas": 0.2,
+        "giris": "pop",
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kulce1",
+      "ciz": [
+       0,
+       0.07777777777777778
+      ],
+      "goster": [],
+      "yeni": [
+       [
+        "destek",
+        1.2
+       ],
+       [
+        "direnc",
+        2.4
+       ]
+      ]
+     }
+    },
+    {
+     "an": "O yüzden videonun sonuna",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "uyari",
+        "x": 960,
+        "y": 380,
+        "b": 1.4552631578947368,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "EN ÖNEMLİ KISIM SONDA",
+        "x": 960,
+        "y": 720,
+        "boyut": 90,
+        "bas": 0.6,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "kulce3",
+     "karart": 0.45,
+     "h": "zi"
+    }
+   ],
+   "bolum": "Açılış"
+  },
+  {
+   "etiket": "02 · 30 OCAK ÇÖKÜŞÜ",
+   "satirlar": [
+    "Önce rekordan başlayalım.",
+    "29 Ocak'ta gümüş, ons başına yaklaşık 121 dolara kadar çıktı. Gram gümüş de yaklaşık 164 liraya ulaştı. Ve ertesi gün her şey değişti.",
+    "30 Ocak'ta Donald Trump, Kevin Warsh'ı Fed başkanı adayı olarak açıkladı. Açıklamasında şöyle dedi: Kevin Warsh'ı Federal Rezerv Sistemi Yönetim Kurulu başkanı olarak aday göstermekten memnuniyet duyuyorum.",
+    "Piyasa bunu şöyle okudu: Warsh faiz konusunda daha sert olabilir, dolar güçlenebilir. Dolar güçlenince gümüş gibi madenler satılır.",
+    "Üstüne borsa tarafı da müdahale etti: Gümüşte işlem yapmanın teminat şartları artırıldı. Bu da kaldıraçlı işlem yapanları zorla satışa itti.",
+    "Sonuç: gümüş tek günde yaklaşık yüzde 30 düştü. Haberlere göre bu, 1980'den beri görülen en sert tek günlük düşüştü.",
+    "Peki 1980'de ne olmuştu?"
+   ],
+   "plan": [
+    {
+     "fgraf": {
+      "arka": "kulce1",
+      "ciz": [
+       -0.012962962962962954,
+       0.13703703703703704
+      ],
+      "goster": [],
+      "yeni": [
+       [
+        "zirve",
+        1.0
+       ]
+      ]
+     }
+    },
+    {
+     "an": "29 Ocak'ta gümüş, ons",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 121,
+        "son_ek": " $",
+        "x": 1250,
+        "y": 330,
+        "boyut": 150,
+        "sayma": 1.6,
+        "bas": 0.5,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "ONS BAŞINA",
+        "x": 1250,
+        "y": 445,
+        "boyut": 50,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 164,
+        "son_ek": " TL",
+        "x": 1250,
+        "y": 540,
+        "boyut": 110,
+        "sayma": 1.6,
+        "bas": 2.0,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "GRAM GÜMÜŞ",
+        "x": 1250,
+        "y": 640,
+        "boyut": 46,
+        "bas": 2.6,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kulce1",
+      "ciz": [
+       -0.012962962962962954,
+       0.13703703703703704
+      ],
+      "goster": [
+       "zirve"
+      ],
+      "yeni": []
+     }
+    },
+    {
+     "zoom": {
+      "g": "warsh_kart",
+      "hedefler": [
+       {
+        "an": "Kevin Warsh'ı Federal",
+        "kutu": [
+         0.02,
+         0.674,
+         0.84,
+         0.72
+        ],
+        "vurgu": "sari"
+       },
+       {
+        "an": "başkanı olarak aday",
+        "kutu": [
+         0.35,
+         0.739,
+         0.81,
+         0.795
+        ],
+        "vurgu": "sari"
+       },
+       {
+        "an": "memnuniyet duyuyorum",
+        "kutu": [
+         0.32,
+         0.804,
+         0.89,
+         0.86
+        ],
+        "vurgu": "sari"
+       }
+      ]
+     },
+     "an": "30 Ocak'ta Donald Trump",
+     "ad_etiket": "Kevin Warsh · Fed Başkan Adayı"
+    },
+    {
+     "an": "Piyasa bunu şöyle",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 520,
+        "y": 430,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "konusma",
+        "x": 1250,
+        "y": 340,
+        "b": 1.4,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "DOLAR GÜÇLENİR"
+       },
+       {
+        "n": "para",
+        "x": 1500,
+        "y": 590,
+        "b": 1.0,
+        "bas": 1.3,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "fed",
+     "karart": 0.5,
+     "h": "zi"
+    },
+    {
+     "an": "Üstüne borsa tarafı",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "terazi",
+        "x": 520,
+        "y": 420,
+        "b": 1.3431578947368423,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "TEMİNAT ARTTI",
+        "x": 1100,
+        "y": 330,
+        "boyut": 80,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "uyari",
+        "x": 1500,
+        "y": 584.0,
+        "b": 0.5157894736842105,
+        "bas": 1.4,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "KALDIRAÇLILAR SATIŞA ZORLANDI",
+        "x": 1000,
+        "y": 720,
+        "boyut": 56,
+        "bas": 2.0,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "veri1",
+     "karart": 0.55,
+     "h": "zi"
+    },
+    {
+     "an": "Sonuç: gümüş tek günde",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "-%30",
+        "x": 1500,
+        "y": 360,
+        "boyut": 190,
+        "bas": 1.6,
+        "giris": "pop",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "1980'DEN BERİ EN SERT GÜN",
+        "x": 1300,
+        "y": 560,
+        "boyut": 56,
+        "bas": 2.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kulce1",
+      "ciz": [
+       0.13703703703703704,
+       0.15925925925925927
+      ],
+      "goster": [
+       "zirve"
+      ],
+      "yeni": [
+       [
+        "cokus",
+        0.8
+       ]
+      ]
+     }
+    },
+    {
+     "an": "Peki 1980'de ne",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "1980'DE NE OLMUŞTU?",
+        "x": 960,
+        "y": 640,
+        "boyut": 100,
+        "bas": 0.4,
+        "giris": "pop",
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       }
+      ]
+     },
+     "g": "1980",
+     "karart": 0.3,
+     "h": "zi"
+    }
+   ],
+   "bolum": "30 Ocak"
+  },
+  {
+   "etiket": "03 · 1980 GÜMÜŞ KRİZİ",
+   "satirlar": [
+    "1970'lerin sonunda Texas'lı iki milyarder kardeş vardı: Nelson Bunker Hunt ve William Herbert Hunt.",
+    "Hunt kardeşler gümüşün çok değer kazanacağına inanıyordu. Dev miktarda gümüş ve gümüş sözleşmesi topladılar. Fiyat, 1979'dan 1980'in başına kadar ons başına yaklaşık 6 dolardan yaklaşık 50 dolara fırladı.",
+    "Sonra borsa kuralları sertleşti, yeni alımlar zorlaştı ve kaldıraç tersine döndü.",
+    "27 Mart 1980'de fiyat çöktü. Tarihe Gümüş Perşembesi diye geçti. Hunt kardeşler büyük borçlara battı, yıllar sonra iflas ettiler.",
+    "Bu hikâyenin finanstaki adı: kaldıraç ve kalabalık davranışı. Herkes aynı yöne koşarken, bir tek kapı var çıkış.",
+    "2026'daki çöküş de benzer bir mantıkla çalıştı: Yükselen fiyat, kaldıraç, sonra tek bir haber."
+   ],
+   "plan": [
+    {
+     "an": "1970'lerin sonunda Texas'lı",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "TEXAS'LI İKİ KARDEŞ",
+        "x": 960,
+        "y": 650,
+        "boyut": 90,
+        "bas": 0.5,
+        "giris": "pop",
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       }
+      ]
+     },
+     "g": "hunt",
+     "karart": 0.35,
+     "h": "zi",
+     "ad_etiket": "Hunt kardeşler"
+    },
+    {
+     "an": "Hunt kardeşler gümüşün",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 520,
+        "y": 430,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "konusma",
+        "x": 1250,
+        "y": 340,
+        "b": 1.4,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "GÜMÜŞ UÇACAK!"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 6,
+        "bit": 50,
+        "son_ek": " $",
+        "x": 1450,
+        "y": 691.5,
+        "boyut": 130,
+        "sayma": 2.0,
+        "bas": 1.2,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       }
+      ]
+     },
+     "g": "hunt",
+     "karart": 0.55,
+     "h": "zi"
+    },
+    {
+     "an": "Sonra borsa kuralları",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "terazi",
+        "x": 520,
+        "y": 420,
+        "b": 1.4,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "KURALLAR SERTLEŞTİ",
+        "x": 1100,
+        "y": 330,
+        "boyut": 80,
+        "bas": 0.6,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 1500,
+        "y": 584.0,
+        "b": 1.031578947368421,
+        "bas": 1.4,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "hunt",
+     "karart": 0.6,
+     "h": "zi"
+    },
+    {
+     "an": "27 Mart 1980'de fiyat",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "27 MART 1980",
+        "x": 960,
+        "y": 300,
+        "boyut": 120,
+        "bas": 0.1,
+        "giris": "pop",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "GÜMÜŞ PERŞEMBESİ",
+        "x": 960,
+        "y": 470,
+        "boyut": 120,
+        "bas": 0.9,
+        "giris": "pop",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "1980",
+     "karart": 0.5,
+     "h": "zi"
+    },
+    {
+     "an": "Bu hikâyenin finanstaki",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "tik",
+        "x": 440,
+        "y": 350,
+        "b": 0.9,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "KALDIRAÇ",
+        "x": 1000,
+        "y": 350,
+        "boyut": 100,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "tik",
+        "x": 440,
+        "y": 540,
+        "b": 0.9,
+        "bas": 1.0,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "KALABALIK DAVRANIŞI",
+        "x": 1100,
+        "y": 540,
+        "boyut": 100,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "kulce3",
+     "karart": 0.6,
+     "h": "zi"
+    },
+    {
+     "an": "2026'daki çöküş de",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "grafik_yukari",
+        "x": 470,
+        "y": 420,
+        "b": 1.4,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "ok",
+        "x": 620,
+        "y": 420,
+        "x2": 820,
+        "y2": 420,
+        "bas": 0.8,
+        "kalinlik": 16,
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       },
+       {
+        "n": "para_yigini",
+        "x": 960,
+        "y": 430,
+        "b": 1.3,
+        "bas": 1.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "ok",
+        "x": 1100,
+        "y": 420,
+        "x2": 1300,
+        "y2": 420,
+        "bas": 1.7,
+        "kalinlik": 16,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 1480,
+        "y": 420,
+        "b": 1.4,
+        "bas": 2.2,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "kulce1",
+     "karart": 0.55,
+     "h": "zi"
+    }
+   ],
+   "bolum": "1980"
+  },
+  {
+   "etiket": "04 · 4 SORU",
+   "satirlar": [
+    "Peki bundan sonra gümüşü ne belirler? Dört soruya bakmak yeterli.",
+    "Birinci soru: Faiz ve dolar ne yapacak? Faiz yüksek kalır ve dolar güçlenirse, gümüş baskı altında kalır. Faiz düşerse ve dolar zayıflarsa, gümüşe nefes aldırır.",
+    "İkinci soru: Altın ne yapacak? Gümüş çoğu zaman altının peşinden gider, ama daha sert hareket eder. Altın bu yıl zirveden yaklaşık yüzde 35 düştü. Gümüş yaklaşık yüzde 65.",
+    "Bu yüzden şöyle diyorum: Altın yürür, gümüş koşar. İkisi de aynı yöne gider, ama gümüşün adımı iki kat uzundur. Yukarı giderken de aşağı inerken de.",
+    "Üçüncü soru: Fabrikalar gümüş istiyor mu? Gümüşün yarısından fazlası sanayide kullanılıyor: güneş panelleri, elektronik, veri merkezleri. Silver Institute'e göre 2026'da toplam talep yaklaşık yüzde 5 azaldı. Sanayi yavaşlarsa gümüş de yavaşlar.",
+    "Dördüncü soru: Arz yetiyor mu? Aynı kuruma göre gümüş piyasası 2026'da altıncı yıl üst üste arz açığı verecek. Yani üretim, talebi karşılamıyor. Bu, düşüşü durdurabilecek en güçlü argüman.",
+    "Dört soru, dört değişken: faiz, altın, fabrikalar, arz."
+   ],
+   "plan": [
+    {
+     "an": "Peki bundan sonra gümüşü",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "4 SORU",
+        "x": 960,
+        "y": 330,
+        "boyut": 200,
+        "bas": 0.2,
+        "giris": "pop",
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "GÜMÜŞÜ NE BELİRLER?",
+        "x": 960,
+        "y": 600,
+        "boyut": 80,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "kulce2",
+     "karart": 0.5,
+     "h": "zi"
+    },
+    {
+     "an": "Birinci soru: Faiz",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "1. SORU",
+        "x": 460,
+        "y": 260,
+        "b": 1.4,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "banka",
+        "x": 470,
+        "y": 571.8,
+        "b": 1.0957894736842104,
+        "bas": 0.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "FAİZ · DOLAR",
+        "x": 1150,
+        "y": 340,
+        "boyut": 100,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 1500,
+        "y": 594.5,
+        "b": 0.9763157894736842,
+        "bas": 1.8,
+        "giris": "pop"
+       }
+      ]
+     },
+     "g": "fed",
+     "karart": 0.5,
+     "h": "zi"
+    },
+    {
+     "an": "Faiz yüksek kalır ve",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "grafik_yukari",
+        "x": 600,
+        "y": 430,
+        "b": 1.2789473684210526,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "FAİZ ↑ DOLAR ↑",
+        "x": 600,
+        "y": 720,
+        "boyut": 60,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 1300,
+        "y": 430,
+        "b": 1.3021052631578947,
+        "bas": 1.2,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "GÜMÜŞ BASKI ALTINDA",
+        "x": 1300,
+        "y": 720,
+        "boyut": 52,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "fed",
+     "karart": 0.6,
+     "h": "zi"
+    },
+    {
+     "an": "Faiz düşerse ve dolar",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "grafik_asagi",
+        "x": 600,
+        "y": 430,
+        "b": 1.2789473684210526,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "FAİZ ↓ DOLAR ↓",
+        "x": 600,
+        "y": 720,
+        "boyut": 60,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "grafik_yukari",
+        "x": 1300,
+        "y": 430,
+        "b": 1.3021052631578947,
+        "bas": 1.2,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "GÜMÜŞE NEFES",
+        "x": 1300,
+        "y": 720,
+        "boyut": 52,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "g": "kulce1",
+     "karart": 0.6,
+     "h": "zi"
+    },
+    {
+     "an": "İkinci soru: Altın",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "2. SORU",
+        "x": 460,
+        "y": 260,
+        "b": 1.4,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "altin",
+        "x": 520,
+        "y": 571.8,
+        "b": 1.0957894736842104,
+        "bas": 0.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ALTIN NE YAPACAK?",
+        "x": 1150,
+        "y": 360,
+        "boyut": 90,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "kulce3",
+     "karart": 0.5,
+     "h": "zi"
+    },
+    {
+     "an": "Altın bu yıl zirveden",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "altin",
+        "x": 560,
+        "y": 420,
+        "b": 0.7751038781163434,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 35,
+        "son_ek": "%",
+        "x": 560,
+        "y": 720,
+        "boyut": 170,
+        "sayma": 1.6,
+        "bas": 0.5,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "-",
+        "x": 440,
+        "y": 720,
+        "boyut": 150,
+        "bas": 0.3,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "para_yigini",
+        "x": 1360,
+        "y": 420,
+        "b": 0.7751038781163434,
+        "bas": 1.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 65,
+        "son_ek": "%",
+        "x": 1360,
+        "y": 720,
+        "boyut": 170,
+        "sayma": 1.6,
+        "bas": 1.8,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "-",
+        "x": 1240,
+        "y": 720,
+        "boyut": 150,
+        "bas": 1.7,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "kulce2",
+     "karart": 0.6,
+     "h": "zi"
+    },
+    {
+     "an": "Bu yüzden şöyle diyorum",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "ALTIN YÜRÜR",
+        "x": 960,
+        "y": 300,
+        "boyut": 130,
+        "bas": 0.2,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "GÜMÜŞ KOŞAR",
+        "x": 960,
+        "y": 500,
+        "boyut": 130,
+        "bas": 1.4,
+        "giris": "pop",
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       }
+      ]
+     },
+     "g": "sikke2",
+     "karart": 0.6,
+     "h": "zi"
+    },
+    {
+     "an": "Üçüncü soru: Fabrikalar",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "3. SORU",
+        "x": 460,
+        "y": 260,
+        "b": 1.4,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "fabrika",
+        "x": 520,
+        "y": 571.8,
+        "b": 1.0957894736842104,
+        "bas": 0.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "FABRİKALAR İSTİYOR MU?",
+        "x": 1150,
+        "y": 360,
+        "boyut": 80,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "panel_fabrika",
+     "karart": 0.55,
+     "h": "zi"
+    },
+    {
+     "an": "Gümüşün yarısından fazlası",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "YARISINDAN FAZLASI SANAYİDE",
+        "x": 960,
+        "y": 300,
+        "boyut": 70,
+        "bas": 0.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "fabrika",
+        "x": 520,
+        "y": 542.5,
+        "b": 1.0,
+        "bas": 0.8,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "laptop",
+        "x": 960,
+        "y": 542.5,
+        "b": 1.0,
+        "bas": 1.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "telefon",
+        "x": 1400,
+        "y": 542.5,
+        "b": 1.0,
+        "bas": 1.8,
+        "giris": "pop",
+        "dongu": "bob"
+       }
+      ]
+     },
+     "g": "panel_cati",
+     "karart": 0.6,
+     "h": "zi"
+    },
+    {
+     "an": "Silver Institute'e göre 2026'da",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "TOPLAM TALEP 2026",
+        "x": 960,
+        "y": 300,
+        "boyut": 70,
+        "bas": 0.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 5,
+        "son_ek": "%",
+        "x": 960,
+        "y": 500,
+        "boyut": 200,
+        "sayma": 1.4,
+        "bas": 0.5,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "AZALDI",
+        "x": 960,
+        "y": 650,
+        "boyut": 80,
+        "bas": 1.4,
+        "giris": "pop",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "veri1",
+     "karart": 0.6,
+     "h": "zi",
+     "ad_etiket": "Silver Institute"
+    },
+    {
+     "an": "Dördüncü soru: Arz",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "4. SORU",
+        "x": 460,
+        "y": 260,
+        "b": 1.4,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "terazi",
+        "x": 520,
+        "y": 571.8,
+        "b": 1.0957894736842104,
+        "bas": 0.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "ARZ YETİYOR MU?",
+        "x": 1150,
+        "y": 360,
+        "boyut": 90,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "veri2",
+     "karart": 0.55,
+     "h": "zi"
+    },
+    {
+     "an": "Aynı kuruma göre gümüş",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 6,
+        "son_ek": ". YIL",
+        "x": 960,
+        "y": 420,
+        "boyut": 250,
+        "sayma": 1.6,
+        "bas": 0.4,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "ÜST ÜSTE ARZ AÇIĞI",
+        "x": 960,
+        "y": 640,
+        "boyut": 80,
+        "bas": 1.4,
+        "giris": "pop",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "kulce1",
+     "karart": 0.6,
+     "h": "zi",
+     "ad_etiket": "Silver Institute"
+    },
+    {
+     "an": "Dört soru, dört değişken",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "FAİZ · ALTIN · FABRİKA · ARZ",
+        "x": 960,
+        "y": 420,
+        "boyut": 76,
+        "bas": 0.2,
+        "giris": "pop",
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       }
+      ]
+     },
+     "g": "taki",
+     "karart": 0.6,
+     "h": "zi"
+    }
+   ],
+   "bolum": "4 soru"
+  },
+  {
+   "etiket": "05 · ÜÇ YATIRIMCI",
+   "satirlar": [
+    "Şimdi gelelim asıl sorunun cevabına: Gümüşü olan şu an kârda mı, zararda mı? Bu, ne zaman aldığına bağlı.",
+    "Diyelim ki Ahmet, bir yıl önce, gramını yaklaşık 33 liradan aldı. Bugün gram gümüş yaklaşık 71 lira. Ahmet hâlâ yaklaşık yüzde 115 kârda.",
+    "Mehmet 2025'in sonunda, gramı yaklaşık 100 liradan aldı. Mehmet yaklaşık yüzde 29 zararda.",
+    "Ayşe ise rekor günlerde, gramı 164 liradan aldı. Ayşe yaklaşık yüzde 57 zararda. Fiyatın yarısından fazlası gitti.",
+    "Aynı gümüş, aynı gün, üç farklı hikâye. Yani bu piyasada asıl belirleyici olan, kaç liradan aldığın.",
+    "Bir de şunu unutma: Kuyumcuda alış ve satış fiyatı arasında fark var. Bugün Harem'e göre gram gümüşte alış yaklaşık 69 lira, satış yaklaşık 76,6 lira. Aradaki fark yaklaşık yüzde 11."
+   ],
+   "plan": [
+    {
+     "an": "Şimdi gelelim asıl",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "KÂRDA MI? ZARARDA MI?",
+        "x": 960,
+        "y": 215,
+        "boyut": 64,
+        "bas": 0.2,
+        "giris": "pop",
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kulce1",
+      "ciz": [
+       -0.12222222222222223,
+       1.0
+      ],
+      "goster": [
+       "destek"
+      ],
+      "yeni": [
+       [
+        "bugun",
+        1.2
+       ]
+      ]
+     }
+    },
+    {
+     "an": "Diyelim ki Ahmet",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 520,
+        "y": 430,
+        "b": 0.9404878048780486,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "mutlu"
+       },
+       {
+        "n": "etiket",
+        "metin": "AHMET",
+        "x": 520,
+        "y": 720,
+        "b": 1.3,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.4,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "33 TL",
+        "x": 1100,
+        "y": 330,
+        "boyut": 120,
+        "bas": 0.9,
+        "giris": "pop",
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "ALIŞ",
+        "x": 1100,
+        "y": 230,
+        "boyut": 50,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "kulce1",
+     "karart": 0.55,
+     "h": "zi"
+    },
+    {
+     "an": "Bugün gram gümüş yaklaşık",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 520,
+        "y": 430,
+        "b": 0.9404878048780486,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "mutlu"
+       },
+       {
+        "n": "etiket",
+        "metin": "AHMET",
+        "x": 520,
+        "y": 720,
+        "b": 1.3,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.2,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "71 TL",
+        "x": 1000,
+        "y": 330,
+        "boyut": 120,
+        "bas": 0.3,
+        "giris": "pop",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 115,
+        "son_ek": "%",
+        "x": 1450,
+        "y": 500,
+        "boyut": 170,
+        "sayma": 1.6,
+        "bas": 1.0,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "+",
+        "x": 1250,
+        "y": 500,
+        "boyut": 150,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "g": "kulce1",
+     "karart": 0.6,
+     "h": "zi"
+    },
+    {
+     "an": "Mehmet 2025'in sonunda",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 520,
+        "y": 430,
+        "b": 0.9404878048780486,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "etiket",
+        "metin": "MEHMET",
+        "x": 520,
+        "y": 720,
+        "b": 1.3,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.4,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "100 TL",
+        "x": 1100,
+        "y": 330,
+        "boyut": 120,
+        "bas": 0.9,
+        "giris": "pop",
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "ALIŞ",
+        "x": 1100,
+        "y": 230,
+        "boyut": 50,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "kulce2",
+     "karart": 0.55,
+     "h": "zi"
+    },
+    {
+     "an": "Mehmet yaklaşık yüzde 29",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 520,
+        "y": 430,
+        "b": 0.9404878048780486,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "etiket",
+        "metin": "MEHMET",
+        "x": 520,
+        "y": 720,
+        "b": 1.3,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.2,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 29,
+        "son_ek": "%",
+        "x": 1300,
+        "y": 430,
+        "boyut": 200,
+        "sayma": 1.6,
+        "bas": 0.5,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "-",
+        "x": 1090,
+        "y": 430,
+        "boyut": 170,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "kulce2",
+     "karart": 0.6,
+     "h": "zi"
+    },
+    {
+     "an": "Ayşe ise rekor",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 520,
+        "y": 430,
+        "b": 0.9404878048780486,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "korkmus"
+       },
+       {
+        "n": "etiket",
+        "metin": "AYŞE",
+        "x": 520,
+        "y": 720,
+        "b": 1.3,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.4,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "164 TL",
+        "x": 1100,
+        "y": 330,
+        "boyut": 120,
+        "bas": 0.9,
+        "giris": "pop",
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "REKOR GÜNÜNDE ALIŞ",
+        "x": 1100,
+        "y": 230,
+        "boyut": 44,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "kulce3",
+     "karart": 0.55,
+     "h": "zi"
+    },
+    {
+     "an": "Ayşe yaklaşık yüzde 57",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 520,
+        "y": 430,
+        "b": 0.9404878048780486,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "uzgun"
+       },
+       {
+        "n": "etiket",
+        "metin": "AYŞE",
+        "x": 520,
+        "y": 720,
+        "b": 1.3,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.2,
+        "giris": "pop"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 57,
+        "son_ek": "%",
+        "x": 1300,
+        "y": 430,
+        "boyut": 200,
+        "sayma": 1.6,
+        "bas": 0.5,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "-",
+        "x": 1090,
+        "y": 430,
+        "boyut": 170,
+        "bas": 0.4,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "kulce3",
+     "karart": 0.6,
+     "h": "zi"
+    },
+    {
+     "an": "Aynı gümüş, aynı gün",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 420,
+        "y": 430,
+        "b": 1.0,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "mutlu"
+       },
+       {
+        "n": "kisi",
+        "x": 960,
+        "y": 430,
+        "b": 1.0,
+        "bas": 0.7,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "kisi",
+        "x": 1500,
+        "y": 430,
+        "b": 1.0,
+        "bas": 1.3,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "uzgun"
+       },
+       {
+        "n": "yazi",
+        "metin": "33",
+        "x": 420,
+        "y": 687.5,
+        "boyut": 70,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "100",
+        "x": 960,
+        "y": 687.5,
+        "boyut": 70,
+        "bas": 1.0,
+        "giris": "fade",
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "164",
+        "x": 1500,
+        "y": 687.5,
+        "boyut": 70,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       }
+      ]
+     },
+     "g": "sikke2",
+     "karart": 0.65,
+     "h": "zi"
+    },
+    {
+     "zoom": {
+      "g": "harem_gumus",
+      "hedefler": [
+       {
+        "an": "gram gümüşte alış",
+        "kutu": [
+         0.0,
+         0.4,
+         1.0,
+         0.49
+        ],
+        "vurgu": "sari"
+       },
+       {
+        "an": "yaklaşık 69 lira",
+        "kutu": [
+         0.45,
+         0.4,
+         0.68,
+         0.49
+        ],
+        "vurgu": "sari"
+       },
+       {
+        "an": "yaklaşık 76,6 lira",
+        "kutu": [
+         0.74,
+         0.4,
+         0.99,
+         0.49
+        ],
+        "vurgu": "sari"
+       },
+       {
+        "an": "Aradaki fark",
+        "kutu": [
+         0.0,
+         0.4,
+         1.0,
+         0.49
+        ],
+        "vurgu": "sari"
+       }
+      ]
+     },
+     "an": "Bir de şunu unutma",
+     "ad_etiket": "Harem · 29 Aralık 11:25"
+    }
+   ],
+   "bolum": "Üç yatırımcı"
+  },
+  {
+   "etiket": "06 · 2027 TAHMİNLERİ",
+   "satirlar": [
+    "Gelelim 2027'ye. Büyük kurumlar gümüş için ne diyor? Önce şunu söyleyeyim: Tahminler birbirinden çok farklı. Bu zaten belirsizliğin kanıtı.",
+    "Rakamları TL'ye çevirdim. Kur olarak bugünkü yaklaşık 51,6 lirayı sabit aldım. Kur değişirse TL karşılığı da değişir.",
+    "Temkinli tarafta ING var. ING'nin 2027 ortalama beklentisi ons başına yaklaşık 49 dolar. Bu, yaklaşık 81 lira demek.",
+    "Orta tarafta JPMorgan var. 2027 ortalaması yaklaşık 64 dolar, yani yaklaşık 106 lira. Reuters'ın analist anketinde de ortalama beklenti yaklaşık 67 dolar, yani yaklaşık 111 lira.",
+    "İyimser tarafta UBS var. UBS, 2027'nin sonlarına doğru 80 ile 90 dolar arası görüyor. Bu da yaklaşık 133 ile 150 lira.",
+    "Gördüğün gibi aynı gümüş için yaklaşık 81 lira ile 150 lira arası tahmin var. Bu tahminler garanti değil, bankaların kendi senaryoları."
+   ],
+   "plan": [
+    {
+     "an": "Gelelim 2027'ye",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "2027",
+        "x": 960,
+        "y": 330,
+        "boyut": 230,
+        "bas": 0.2,
+        "giris": "pop",
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "BANKALAR NE DİYOR?",
+        "x": 960,
+        "y": 600,
+        "boyut": 80,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "fed",
+     "karart": 0.55,
+     "h": "zi"
+    },
+    {
+     "an": "Rakamları TL'ye çevirdim",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "1 $ ≈ 51,6 TL",
+        "x": 960,
+        "y": 420,
+        "boyut": 130,
+        "bas": 0.3,
+        "giris": "pop",
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "KUR SABİT VARSAYILDI",
+        "x": 960,
+        "y": 620,
+        "boyut": 60,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "kulce1",
+     "karart": 0.6,
+     "h": "zi"
+    },
+    {
+     "an": "Temkinli tarafta ING",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "TEMKİNLİ",
+        "x": 470,
+        "y": 250,
+        "b": 1.4,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "kisi",
+        "x": 470,
+        "y": 566.8000000000001,
+        "b": 1.04,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "dusunceli"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 49,
+        "son_ek": " $",
+        "x": 1100,
+        "y": 330,
+        "boyut": 180,
+        "sayma": 1.4,
+        "bas": 0.8,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "≈ 81 TL",
+        "x": 1100,
+        "y": 520,
+        "boyut": 130,
+        "bas": 1.8,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "kulce2",
+     "karart": 0.6,
+     "h": "zi",
+     "ad_etiket": "ING"
+    },
+    {
+     "an": "Orta tarafta JPMorgan",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "ORTA",
+        "x": 470,
+        "y": 250,
+        "b": 1.4,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "kisi",
+        "x": 470,
+        "y": 566.8000000000001,
+        "b": 1.04,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 64,
+        "son_ek": " $",
+        "x": 1100,
+        "y": 330,
+        "boyut": 180,
+        "sayma": 1.4,
+        "bas": 0.8,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "≈ 106 TL",
+        "x": 1100,
+        "y": 520,
+        "boyut": 130,
+        "bas": 1.8,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "kulce3",
+     "karart": 0.6,
+     "h": "zi",
+     "ad_etiket": "JPMorgan"
+    },
+    {
+     "an": "Reuters'ın analist anketinde",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "ANKET",
+        "x": 470,
+        "y": 250,
+        "b": 1.4,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "belge",
+        "x": 470,
+        "y": 566.8,
+        "b": 1.1221052631578947,
+        "bas": 0.2,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "sayi",
+        "bas_deger": 0,
+        "bit": 67,
+        "son_ek": " $",
+        "x": 1100,
+        "y": 330,
+        "boyut": 180,
+        "sayma": 1.4,
+        "bas": 0.6,
+        "giris": "fade",
+        "ondalik": 0,
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "≈ 111 TL",
+        "x": 1100,
+        "y": 520,
+        "boyut": 130,
+        "bas": 1.4,
+        "giris": "pop",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "veri1",
+     "karart": 0.6,
+     "h": "zi",
+     "ad_etiket": "Reuters anketi"
+    },
+    {
+     "zoom": {
+      "g": "ubs",
+      "hedefler": [
+       {
+        "an": "UBS",
+        "kutu": [
+         0.0,
+         0.0,
+         1.0,
+         1.0
+        ],
+        "vurgu": "yok"
+       }
+      ]
+     },
+     "an": "İyimser tarafta UBS",
+     "ad_etiket": "UBS",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "İYİMSER",
+        "x": 470,
+        "y": 250,
+        "b": 1.4,
+        "renk": [
+         64,
+         160,
+         100
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "80-90 $",
+        "x": 1250,
+        "y": 260,
+        "boyut": 100,
+        "bas": 0.8,
+        "giris": "fade",
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "≈ 133-150 TL",
+        "x": 1250,
+        "y": 400,
+        "boyut": 100,
+        "bas": 1.8,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "an": "Gördüğün gibi aynı gümüş",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "81 TL ↔ 150 TL",
+        "x": 960,
+        "y": 215,
+        "boyut": 64,
+        "bas": 0.5,
+        "giris": "pop",
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kulce1",
+      "ciz": [
+       0.6,
+       1.0
+      ],
+      "goster": [],
+      "yeni": [
+       [
+        "destek",
+        0.3
+       ],
+       [
+        "direnc",
+        0.6
+       ],
+       [
+        "direnc2",
+        0.9
+       ]
+      ]
+     }
+    }
+   ],
+   "bolum": "2027"
+  },
+  {
+   "etiket": "07 · GÜMÜŞÜ OLAN NE YAPMALI",
+   "satirlar": [
+    "Peki gümüşü olan ne yapmalı? Sana al, sat demeyeceğim. Ama kendine sorman gereken üç soru var.",
+    "Birinci soru: Bu para ne için ayrıldı? Eğer bu para yakın zamanda lazım olacak bir paraysa, bir günde yüzde 30 düşebilen bir varlık o para için fazla oynak olabilir. Uzun vadeli bir paraysa, zaman senin lehine çalışabilir.",
+    "İkinci soru: Bu, toplam birikiminin ne kadarı? Tek bir varlığa çok büyük pay ayırmak, o varlık sert düştüğünde sonuçları da büyütür. Dağıtmak riski azaltır.",
+    "Üçüncü soru: Planın ne? Hep birlikte, tek seferde mi alıyorsun, yoksa parça parça mı? Ve hangi seviyede ne yapacağını önceden yazdın mı? Planı olmayan yatırımcı, haber geldiğinde duygusuyla karar verir.",
+    "Bir de altın ve gümüş arasındaki orana bak. Bugün Harem'e göre bir ons altın, yaklaşık 85 ons gümüşe denk. Tarihsel olarak bu oran yüksek sayılıyor. Yani gümüş, altına göre ucuz kalmış olabilir. Ama ucuz olması, hemen yükselecek demek değil."
+   ],
+   "plan": [
+    {
+     "an": "Peki gümüşü olan ne",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "soru",
+        "x": 960,
+        "y": 380,
+        "b": 1.3105263157894738,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "3 SORU",
+        "x": 960,
+        "y": 720,
+        "boyut": 140,
+        "bas": 0.6,
+        "giris": "pop",
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       }
+      ]
+     },
+     "g": "taki",
+     "karart": 0.55,
+     "h": "zi"
+    },
+    {
+     "an": "Birinci soru: Bu para",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "1. SORU",
+        "x": 460,
+        "y": 260,
+        "b": 1.4,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "takvim",
+        "x": 520,
+        "y": 571.8,
+        "b": 1.0957894736842104,
+        "bas": 0.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "BU PARA NE İÇİN?",
+        "x": 1150,
+        "y": 350,
+        "boyut": 90,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "kulce1",
+     "karart": 0.55,
+     "h": "zi"
+    },
+    {
+     "an": "Eğer bu para yakın",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 520,
+        "y": 430,
+        "b": 1.4,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "korkmus"
+       },
+       {
+        "n": "yazi",
+        "metin": "YAKIN VADE",
+        "x": 1200,
+        "y": 300,
+        "boyut": 80,
+        "bas": 0.5,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "-%30 BİR GÜNDE",
+        "x": 1200,
+        "y": 450,
+        "boyut": 80,
+        "bas": 1.4,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "UZUN VADE: ZAMAN LEHİNE",
+        "x": 1200,
+        "y": 600,
+        "boyut": 56,
+        "bas": 2.8,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "g": "kulce2",
+     "karart": 0.6,
+     "h": "zi"
+    },
+    {
+     "an": "İkinci soru: Bu, toplam",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "2. SORU",
+        "x": 460,
+        "y": 260,
+        "b": 1.4,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "pasta",
+        "x": 520,
+        "y": 571.8,
+        "b": 1.0957894736842104,
+        "bas": 0.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "TOPLAM BİRİKİMİN NE KADARI?",
+        "x": 1150,
+        "y": 350,
+        "boyut": 70,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "kulce3",
+     "karart": 0.55,
+     "h": "zi"
+    },
+    {
+     "an": "Tek bir varlığa çok",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "pasta",
+        "x": 520,
+        "y": 430,
+        "b": 1.4,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "TEK VARLIK = BÜYÜK RİSK",
+        "x": 1200,
+        "y": 330,
+        "boyut": 70,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "DAĞITMAK RİSKİ AZALTIR",
+        "x": 1200,
+        "y": 520,
+        "boyut": 60,
+        "bas": 2.2,
+        "giris": "fade",
+        "renk": [
+         64,
+         160,
+         100
+        ]
+       }
+      ]
+     },
+     "g": "sikke1",
+     "karart": 0.6,
+     "h": "zi"
+    },
+    {
+     "an": "Üçüncü soru: Planın",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "etiket",
+        "metin": "3. SORU",
+        "x": 460,
+        "y": 260,
+        "b": 1.4,
+        "renk": [
+         96,
+         140,
+         230
+        ],
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "hedef",
+        "x": 520,
+        "y": 571.8,
+        "b": 1.0957894736842104,
+        "bas": 0.3,
+        "giris": "pop",
+        "dongu": "bob"
+       },
+       {
+        "n": "yazi",
+        "metin": "PLANIN NE?",
+        "x": 1150,
+        "y": 350,
+        "boyut": 100,
+        "bas": 0.7,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "taki",
+     "karart": 0.55,
+     "h": "zi"
+    },
+    {
+     "an": "Planı olmayan yatırımcı",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "kisi",
+        "x": 520,
+        "y": 430,
+        "b": 1.5,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "bob",
+        "duygu": "korkmus"
+       },
+       {
+        "n": "konusma",
+        "x": 1250,
+        "y": 330,
+        "b": 1.4,
+        "bas": 0.6,
+        "giris": "pop",
+        "dongu": "bob",
+        "metin": "SATAYIM MI?!"
+       },
+       {
+        "n": "yazi",
+        "metin": "HABERE GÖRE DEĞİL, PLANA GÖRE",
+        "x": 1100,
+        "y": 650,
+        "boyut": 56,
+        "bas": 1.8,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "kulce2",
+     "karart": 0.6,
+     "h": "zi"
+    },
+    {
+     "zoom": {
+      "g": "harem_altin",
+      "hedefler": [
+       {
+        "an": "altın ve gümüş arasındaki",
+        "kutu": [
+         0.0,
+         0.67,
+         1.0,
+         0.76
+        ],
+        "vurgu": "sari"
+       },
+       {
+        "an": "ons altın",
+        "kutu": [
+         0.0,
+         0.26,
+         1.0,
+         0.35
+        ],
+        "vurgu": "sari"
+       }
+      ]
+     },
+     "an": "Bir de altın ve gümüş",
+     "ad_etiket": "Harem · 29 Aralık 11:25"
+    },
+    {
+     "an": "Tarihsel olarak bu oran",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "ALTIN / GÜMÜŞ ≈ 85",
+        "x": 960,
+        "y": 330,
+        "boyut": 100,
+        "bas": 0.2,
+        "giris": "pop",
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "UCUZ OLMASI = HEMEN YÜKSELİR DEMEK DEĞİL",
+        "x": 960,
+        "y": 600,
+        "boyut": 50,
+        "bas": 1.6,
+        "giris": "fade",
+        "renk": [
+         255,
+         196,
+         46
+        ]
+       }
+      ]
+     },
+     "g": "sikke2",
+     "karart": 0.6,
+     "h": "zi"
+    }
+   ],
+   "bolum": "Ne yapmalı"
+  },
+  {
+   "etiket": "08 · GRAFİKTE GÜMÜŞ",
+   "satirlar": [
+    "Şimdi söz verdiğimiz kısma geldik: grafikte gümüş.",
+    "Bu, gram gümüşün TL cinsinden günlük kapanış grafiği. Sol başta Aralık 2025'in sonu, en sağda bugün.",
+    "Önce hikâyeyi görelim. Aralık'tan Ocak'a gümüş çılgınca yükseldi. Dikey bir tırmanış.",
+    "Sonra zirve. Ocak'ın son haftası, grafiğin en tepesi.",
+    "Ve 30 Ocak. Grafikteki o dik düşüş çizgisi. Tek günde tüm kazançların bir kısmı gitti.",
+    "Zirveden sonra grafik ne yaptı? Yükselen dip ve tepeler değil, düşen tepeler. Şubat'ta, Mayıs'ta, Eylül'de her yeni tepe bir öncekinden daha düşük kaldı. Buna düşen trend denir.",
+    "Kasım sonunda gümüş yeni dibini yaptı. Burası grafikteki en kritik bölge. Çünkü fiyat bu bölgeye Aralık'ta bir kez daha geldi ve yine yukarı döndü. Teknik analizde buna destek denir.",
+    "Destek, fiyatın düşerken tutunduğu zemin gibidir. Bu grafikte destek yaklaşık 66 ile 68 lira arasında.",
+    "Yukarı bakalım. Fiyatın yükselirken zorlandığı yer ise direnç. Yaklaşık 82 ile 88 lira arası. Bu bölge daha önce destekti, kırılınca direnç olarak geri döndü.",
+    "Daha yukarıda ise yuvarlak bir seviye var: 100 lira. Birçok yatırımcı için psikolojik bir eşik.",
+    "Şimdi bugün: gram gümüş, destek ile direnç arasında, yani bir kanalın içinde.",
+    "İki yol var. Birincisi: Fiyat güçlenir, direnç bölgesini yukarı kırar ve üstünde kalırsa, grafik bir sonraki durak olarak 100 lirayı gösterir.",
+    "İkincisi: Fiyat desteği aşağı kırarsa, grafikte altında tutunabileceği net bir zemin görünmüyor. Bu da düşüşün hızlanabileceği anlamına gelir.",
+    "Yani grafik bize bir tahmin vermiyor, bir harita veriyor: aşağıda 66-68, yukarıda 82-88 ve 100. Kırılım hangi yöne olursa, yol haritası o yönde bellidir."
+   ],
+   "plan": [
+    {
+     "an": "Şimdi söz verdiğimiz",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "GRAFİKTE GÜMÜŞ",
+        "x": 960,
+        "y": 215,
+        "boyut": 70,
+        "bas": 0.2,
+        "giris": "pop",
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kulce1",
+      "ciz": [
+       0,
+       0.0
+      ],
+      "goster": [],
+      "yeni": []
+     }
+    },
+    {
+     "an": "Bu, gram gümüşün TL",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "GRAM GÜMÜŞ · TL",
+        "x": 960,
+        "y": 215,
+        "boyut": 50,
+        "bas": 0.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kulce1",
+      "ciz": [
+       0,
+       0.35
+      ],
+      "goster": [],
+      "yeni": []
+     }
+    },
+    {
+     "an": "Önce hikâyeyi görelim",
+     "fgraf": {
+      "arka": "kulce1",
+      "ciz": [
+       0.0,
+       0.11703703703703704
+      ],
+      "goster": [],
+      "yeni": [
+       [
+        "yukselis",
+        2.4
+       ]
+      ]
+     }
+    },
+    {
+     "an": "Sonra zirve",
+     "fgraf": {
+      "arka": "kulce1",
+      "ciz": [
+       0.11703703703703704,
+       0.14703703703703705
+      ],
+      "goster": [],
+      "yeni": [
+       [
+        "zirve",
+        0.6
+       ]
+      ]
+     }
+    },
+    {
+     "an": "Ve 30 Ocak",
+     "fgraf": {
+      "arka": "kulce1",
+      "ciz": [
+       0.14703703703703705,
+       0.15925925925925927
+      ],
+      "goster": [
+       "zirve"
+      ],
+      "yeni": [
+       [
+        "cokus",
+        0.6
+       ]
+      ]
+     }
+    },
+    {
+     "an": "Zirveden sonra grafik",
+     "fgraf": {
+      "arka": "kulce1",
+      "ciz": [
+       0.15925925925925927,
+       1.0
+      ],
+      "goster": [
+       "zirve",
+       "cokus"
+      ],
+      "yeni": [
+       [
+        "dusus",
+        3.5
+       ]
+      ]
+     }
+    },
+    {
+     "an": "Kasım sonunda gümüş",
+     "fgraf": {
+      "arka": "kulce1",
+      "ciz": [
+       1.0,
+       1.0
+      ],
+      "goster": [
+       "zirve",
+       "cokus"
+      ],
+      "yeni": [
+       [
+        "dip",
+        0.6
+       ]
+      ]
+     }
+    },
+    {
+     "an": "Destek, fiyatın düşerken",
+     "fgraf": {
+      "arka": "kulce1",
+      "ciz": [
+       1.0,
+       1.0
+      ],
+      "goster": [
+       "dip"
+      ],
+      "yeni": [
+       [
+        "destek",
+        0.6
+       ]
+      ]
+     }
+    },
+    {
+     "an": "Yukarı bakalım",
+     "fgraf": {
+      "arka": "kulce1",
+      "ciz": [
+       1.0,
+       1.0
+      ],
+      "goster": [
+       "dip",
+       "destek"
+      ],
+      "yeni": [
+       [
+        "direnc",
+        0.6
+       ]
+      ]
+     }
+    },
+    {
+     "an": "Daha yukarıda ise",
+     "fgraf": {
+      "arka": "kulce1",
+      "ciz": [
+       1.0,
+       1.0
+      ],
+      "goster": [
+       "destek",
+       "direnc"
+      ],
+      "yeni": [
+       [
+        "direnc2",
+        0.6
+       ]
+      ]
+     }
+    },
+    {
+     "an": "Şimdi bugün",
+     "fgraf": {
+      "arka": "kulce1",
+      "ciz": [
+       1.0,
+       1.0
+      ],
+      "goster": [
+       "destek",
+       "direnc",
+       "direnc2"
+      ],
+      "yeni": [
+       [
+        "bugun",
+        0.6
+       ]
+      ]
+     }
+    },
+    {
+     "an": "İki yol var",
+     "fgraf": {
+      "arka": "kulce1",
+      "ciz": [
+       1.0,
+       1.0
+      ],
+      "goster": [
+       "destek",
+       "direnc",
+       "direnc2",
+       "bugun"
+      ],
+      "yeni": [
+       [
+        "yol_yukari",
+        2.6
+       ]
+      ]
+     }
+    },
+    {
+     "an": "İkincisi: Fiyat desteği",
+     "fgraf": {
+      "arka": "kulce1",
+      "ciz": [
+       1.0,
+       1.0
+      ],
+      "goster": [
+       "destek",
+       "direnc",
+       "direnc2",
+       "bugun",
+       "yol_yukari"
+      ],
+      "yeni": [
+       [
+        "yol_asagi",
+        0.6
+       ]
+      ]
+     }
+    },
+    {
+     "an": "Yani grafik bize",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "TAHMİN DEĞİL · HARİTA",
+        "x": 960,
+        "y": 215,
+        "boyut": 56,
+        "bas": 0.5,
+        "giris": "pop",
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       }
+      ]
+     },
+     "fgraf": {
+      "arka": "kulce1",
+      "ciz": [
+       1.0,
+       1.0
+      ],
+      "goster": [
+       "destek",
+       "direnc",
+       "direnc2",
+       "bugun",
+       "yol_yukari",
+       "yol_asagi"
+      ],
+      "yeni": []
+     }
+    }
+   ],
+   "bolum": "Grafik"
+  },
+  {
+   "etiket": "09 · KAPANIŞ",
+   "satirlar": [
+    "Toparlayalım. Gümüş, Ocak'ta rekor kırdı ve bir günde yaklaşık yüzde 30 düştü. Bugün zirvenin yarısının altında.",
+    "2027 için tahminler çok farklı: yaklaşık 81 liradan 150 liraya kadar. Garanti yok, yalnızca senaryolar var.",
+    "Grafikte destek yaklaşık 66 ile 68 lira, direnç yaklaşık 82 ile 88 lira. Fiyatın hangi yöne kıracağı, sonraki yolu belirleyecek.",
+    "Şimdi sana soruyorum: Sen gümüşü kaç liradan aldın? Yorumlara yaz, Ahmet, Mehmet ya da Ayşe'den hangisine benziyorsun görelim.",
+    "Videoyu beğendiysen abone ol, bildirim zilini aç. Bir sonraki videoda görüşmek üzere."
+   ],
+   "plan": [
+    {
+     "an": "Toparlayalım. Gümüş, Ocak'ta",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "grafik_yukari",
+        "x": 480,
+        "y": 420,
+        "b": 1.4,
+        "bas": 0.1,
+        "giris": "pop"
+       },
+       {
+        "n": "ok",
+        "x": 620,
+        "y": 420,
+        "x2": 820,
+        "y2": 420,
+        "bas": 0.7,
+        "kalinlik": 16,
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       },
+       {
+        "n": "grafik_asagi",
+        "x": 1000,
+        "y": 420,
+        "b": 1.4,
+        "bas": 1.0,
+        "giris": "pop"
+       },
+       {
+        "n": "yazi",
+        "metin": "-%30",
+        "x": 1450,
+        "y": 430,
+        "boyut": 150,
+        "bas": 1.6,
+        "giris": "pop",
+        "renk": [
+         226,
+         72,
+         61
+        ]
+       }
+      ]
+     },
+     "g": "kulce1",
+     "karart": 0.6,
+     "h": "zi"
+    },
+    {
+     "an": "2027 için tahminler çok",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "yazi",
+        "metin": "81 TL ↔ 150 TL",
+        "x": 960,
+        "y": 380,
+        "boyut": 130,
+        "bas": 0.2,
+        "giris": "pop",
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       },
+       {
+        "n": "yazi",
+        "metin": "GARANTİ YOK · SENARYO VAR",
+        "x": 960,
+        "y": 620,
+        "boyut": 64,
+        "bas": 1.2,
+        "giris": "fade",
+        "renk": [
+         244,
+         241,
+         232
+        ]
+       }
+      ]
+     },
+     "g": "fed",
+     "karart": 0.6,
+     "h": "zi"
+    },
+    {
+     "an": "Grafikte destek yaklaşık",
+     "fgraf": {
+      "arka": "kulce1",
+      "ciz": [
+       1.0,
+       1.0
+      ],
+      "goster": [
+       "destek",
+       "direnc",
+       "bugun"
+      ],
+      "yeni": []
+     }
+    },
+    {
+     "an": "Şimdi sana soruyorum",
+     "cizim": {
+      "ogeler": [
+       {
+        "n": "soru",
+        "x": 960,
+        "y": 330,
+        "b": 1.7,
+        "bas": 0.1,
+        "giris": "pop",
+        "dongu": "pulse"
+       },
+       {
+        "n": "yazi",
+        "metin": "SEN GÜMÜŞÜ KAÇ LİRADAN ALDIN?",
+        "x": 960,
+        "y": 708.8,
+        "boyut": 76,
+        "bas": 0.7,
+        "giris": "pop",
+        "renk": [
+         200,
+         214,
+         234
+        ]
+       }
+      ]
+     },
+     "g": "taki",
+     "karart": 0.55,
+     "h": "zi"
+    },
+    {
+     "kanal": true,
+     "an": "Videoyu beğendiysen"
+    }
+   ],
+   "bolum": "Kapanış"
+  }
+ ]
+}

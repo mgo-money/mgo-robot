@@ -946,8 +946,39 @@ def render(plan, kelimeler, cizelge, ses, toplam, sahne_baslari, cikis_mp4, bas_
     def gorunur(t):
         return [i for i, c in enumerate(cizelge) if c["bas"] - 0.001 <= t < c["bit"] + CROSS]
 
+    _KOSE = {}
+
+    def kose_yapistir(fr, i, t):
+        lst = plan.get("kose")
+        sh = cizelge[i]["spec"]
+        if not lst or sh.get("kose") == "yok":
+            return fr
+        ad = sh.get("kose") or lst[i % len(lst)]
+        if ad not in _KOSE:
+            im = Image.open(os.path.join(KLASOR, "ozel", f"{plan.get('foto_on', '')}{ad}.jpg")).convert("RGB")
+            tw, th = 250, 170
+            o = max(tw / im.width, th / im.height)
+            im = im.resize((int(im.width * o) + 1, int(im.height * o) + 1), Image.LANCZOS)
+            im = im.crop(((im.width - tw) // 2, (im.height - th) // 2, (im.width - tw) // 2 + tw, (im.height - th) // 2 + th))
+            b = 7
+            k = Image.new("RGB", (tw + 2 * b, th + 2 * b), (226, 232, 244))
+            k.paste(im, (b, b))
+            k = k.convert("RGBA")
+            _KOSE[ad] = k
+        k = _KOSE[ad]
+        tl = t - cizelge[i]["bas"]
+        a = E.sinir(tl / 0.5) * E.sinir((cizelge[i]["bit"] + CROSS - t) / 0.4)
+        if a <= 0.02:
+            return fr
+        import math as _m
+        dy = int(5 * _m.sin(t * 1.6))
+        k2 = E.alfa_uygula(k.copy(), a)
+        fr = fr.copy()
+        fr.paste(k2, (1632, 128 + dy + int((1 - a) * -30)), k2)
+        return fr
+
     def shot_kare(i, t):
-        fr = _shot_kare_ic(i, t)
+        fr = kose_yapistir(_shot_kare_ic(i, t), i, t)
         et = cizelge[i]["spec"].get("ad_etiket")
         if et:
             tl = t - cizelge[i]["bas"]
