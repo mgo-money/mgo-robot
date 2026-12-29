@@ -30,7 +30,7 @@ jobs:
           key: ses-yok
           restore-keys: ses-
       - run: |
-          pip install -q requests pillow imageio-ffmpeg numpy
+          pip install -q requests pillow imageio-ffmpeg numpy opencv-python-headless
           sudo apt-get install -y -q fonts-dejavu-core >/dev/null
       - name: Anahtarlar
         env:
