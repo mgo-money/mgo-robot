@@ -1,0 +1,740 @@
+{
+ "toplam": 554.9617233560093,
+ "ses_bitis": 545.9617233560093,
+ "klipler": [
+  {
+   "sorgu": [
+    "silver coins",
+    "silver coin"
+   ],
+   "dosya": "12751.mp4"
+  },
+  {
+   "sorgu": [
+    "silver coins",
+    "silver coin"
+   ],
+   "dosya": "91679.mp4"
+  }
+ ],
+ "plan": [
+  {
+   "bas": 0.0,
+   "bit": 2.33,
+   "sahne": 1,
+   "g": "kulce1",
+   "hv": [
+    "silver coins",
+    "silver coin"
+   ],
+   "klip": "12751.mp4",
+   "graf": null
+  },
+  {
+   "bas": 2.33,
+   "bit": 4.77,
+   "sahne": 1,
+   "g": "sikke1",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 4.77,
+   "bit": 7.53,
+   "sahne": 1,
+   "g": "kulce2",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 7.53,
+   "bit": 10.37,
+   "sahne": 1,
+   "g": "kulce3",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 10.37,
+   "bit": 13.17,
+   "sahne": 1,
+   "g": "kulce1",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 13.17,
+   "bit": 19.09,
+   "sahne": 1,
+   "g": "sikke2",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 19.09,
+   "bit": 22.44,
+   "sahne": 1,
+   "g": "taki",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 22.44,
+   "bit": 33.76,
+   "sahne": 1,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 33.76,
+   "bit": 37.83,
+   "sahne": 1,
+   "g": "kulce3",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 37.83,
+   "bit": 39.69,
+   "sahne": 2,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 39.69,
+   "bit": 50.04,
+   "sahne": 2,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 50.04,
+   "bit": 62.03,
+   "sahne": 2,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 62.03,
+   "bit": 71.15,
+   "sahne": 2,
+   "g": "fed",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 71.15,
+   "bit": 79.87,
+   "sahne": 2,
+   "g": "kulce2",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 79.87,
+   "bit": 88.92,
+   "sahne": 2,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 88.92,
+   "bit": 91.64,
+   "sahne": 2,
+   "g": "1980",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 91.85,
+   "bit": 99.45,
+   "sahne": 3,
+   "g": "hunt",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 99.45,
+   "bit": 114.73,
+   "sahne": 3,
+   "g": "hunt",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 114.73,
+   "bit": 119.88,
+   "sahne": 3,
+   "g": "hunt",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 119.88,
+   "bit": 129.64,
+   "sahne": 3,
+   "g": "1980",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 129.64,
+   "bit": 137.16,
+   "sahne": 3,
+   "g": "kulce3",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 137.16,
+   "bit": 143.99,
+   "sahne": 3,
+   "g": "kulce1",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 144.12,
+   "bit": 148.6,
+   "sahne": 4,
+   "g": "kulce2",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 148.6,
+   "bit": 151.48,
+   "sahne": 4,
+   "g": "fed",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 151.48,
+   "bit": 155.72,
+   "sahne": 4,
+   "g": "fed",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 155.72,
+   "bit": 159.64,
+   "sahne": 4,
+   "g": "kulce1",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 159.64,
+   "bit": 166.2,
+   "sahne": 4,
+   "g": "kulce3",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 166.2,
+   "bit": 171.6,
+   "sahne": 4,
+   "g": "kulce2",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 171.6,
+   "bit": 182.16,
+   "sahne": 4,
+   "g": "sikke2",
+   "hv": [
+    "silver coins",
+    "silver coin"
+   ],
+   "klip": "91679.mp4",
+   "graf": null
+  },
+  {
+   "bas": 182.16,
+   "bit": 185.28,
+   "sahne": 4,
+   "g": "panel_fabrika",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 185.28,
+   "bit": 191.6,
+   "sahne": 4,
+   "g": "panel_cati",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 191.6,
+   "bit": 199.36,
+   "sahne": 4,
+   "g": "veri1",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 199.36,
+   "bit": 201.92,
+   "sahne": 4,
+   "g": "veri2",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 201.92,
+   "bit": 213.17,
+   "sahne": 4,
+   "g": "kulce1",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 213.17,
+   "bit": 218.16,
+   "sahne": 4,
+   "g": "taki",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 218.29,
+   "bit": 225.73,
+   "sahne": 5,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 225.73,
+   "bit": 230.05,
+   "sahne": 5,
+   "g": "kulce1",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 230.05,
+   "bit": 235.81,
+   "sahne": 5,
+   "g": "kulce1",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 235.81,
+   "bit": 239.89,
+   "sahne": 5,
+   "g": "kulce2",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 239.89,
+   "bit": 242.53,
+   "sahne": 5,
+   "g": "kulce2",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 242.53,
+   "bit": 246.45,
+   "sahne": 5,
+   "g": "kulce3",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 246.45,
+   "bit": 251.01,
+   "sahne": 5,
+   "g": "kulce3",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 251.01,
+   "bit": 257.73,
+   "sahne": 5,
+   "g": "sikke2",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 257.73,
+   "bit": 270.65,
+   "sahne": 5,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 270.78,
+   "bit": 280.54,
+   "sahne": 6,
+   "g": "fed",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 280.54,
+   "bit": 288.94,
+   "sahne": 6,
+   "g": "kulce1",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 288.94,
+   "bit": 298.81,
+   "sahne": 6,
+   "g": "kulce2",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 298.81,
+   "bit": 306.37,
+   "sahne": 6,
+   "g": "kulce3",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 306.37,
+   "bit": 312.92,
+   "sahne": 6,
+   "g": "veri1",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 312.92,
+   "bit": 322.57,
+   "sahne": 6,
+   "g": "ubs",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 322.57,
+   "bit": 331.52,
+   "sahne": 6,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 331.65,
+   "bit": 338.53,
+   "sahne": 7,
+   "g": "taki",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 338.53,
+   "bit": 341.41,
+   "sahne": 7,
+   "g": "kulce1",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 341.41,
+   "bit": 352.29,
+   "sahne": 7,
+   "g": "kulce2",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 352.29,
+   "bit": 356.05,
+   "sahne": 7,
+   "g": "kulce3",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 356.05,
+   "bit": 363.25,
+   "sahne": 7,
+   "g": "sikke1",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 363.25,
+   "bit": 372.29,
+   "sahne": 7,
+   "g": "taki",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 372.29,
+   "bit": 376.36,
+   "sahne": 7,
+   "g": "kulce2",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 376.36,
+   "bit": 383.96,
+   "sahne": 7,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 383.96,
+   "bit": 392.45,
+   "sahne": 7,
+   "g": "sikke2",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 392.58,
+   "bit": 396.5,
+   "sahne": 8,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 396.5,
+   "bit": 404.18,
+   "sahne": 8,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 404.18,
+   "bit": 410.26,
+   "sahne": 8,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 410.26,
+   "bit": 414.42,
+   "sahne": 8,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 414.42,
+   "bit": 420.62,
+   "sahne": 8,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 420.62,
+   "bit": 433.02,
+   "sahne": 8,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 433.02,
+   "bit": 444.33,
+   "sahne": 8,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 444.33,
+   "bit": 452.17,
+   "sahne": 8,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 452.17,
+   "bit": 463.61,
+   "sahne": 8,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 463.61,
+   "bit": 469.31,
+   "sahne": 8,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 469.31,
+   "bit": 475.23,
+   "sahne": 8,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 475.23,
+   "bit": 484.27,
+   "sahne": 8,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 484.27,
+   "bit": 493.13,
+   "sahne": 8,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 493.13,
+   "bit": 506.4,
+   "sahne": 8,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 506.49,
+   "bit": 514.49,
+   "sahne": 9,
+   "g": "kulce1",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 514.49,
+   "bit": 522.57,
+   "sahne": 9,
+   "g": "fed",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 522.57,
+   "bit": 532.11,
+   "sahne": 9,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 532.11,
+   "bit": 540.27,
+   "sahne": 9,
+   "g": "taki",
+   "hv": null,
+   "klip": null,
+   "graf": null
+  },
+  {
+   "bas": 540.27,
+   "bit": 554.96,
+   "sahne": 9,
+   "g": null,
+   "hv": null,
+   "klip": null,
+   "graf": null
+  }
+ ],
+ "uyarilar": []
+}
