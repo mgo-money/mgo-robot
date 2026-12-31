@@ -29,7 +29,7 @@ jobs:
           gh run download "$RUN" -n "$AD" -D indir
           ls -la indir
           f=$(ls indir/*.mp4 | head -1)
-          ffmpeg -y -loglevel error -i "$f" -c:v libx264 -preset veryfast -crf 27 -maxrate 2500k -bufsize 5000k -c:a aac -b:a 96k -movflags +faststart v.mp4
+          cp "$f" v.mp4
           ls -la v.mp4
           python - <<'PY'
           import os, time, requests, telegram
