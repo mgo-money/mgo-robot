@@ -1,0 +1,27 @@
+name: Telegrama foto gonder
+on:
+  workflow_dispatch:
+    inputs:
+      dosya:
+        description: "repodaki gorsel yolu"
+        default: "kapak_aday/uzun_gumus_kapak2.jpg"
+jobs:
+  gonder:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Gonder
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          DOSYA: ${{ inputs.dosya }}
+        run: |
+          python - <<'PY'
+          import os, requests, telegram
+          t, c = os.environ["TELEGRAM_TOKEN"].strip(), telegram._chat()
+          with open(os.environ["DOSYA"], "rb") as f:
+              r = requests.post(f"https://api.telegram.org/bot{t}/sendDocument",
+                  data={"chat_id": c, "caption": "Gumus kapak"}, files={"document": f}, timeout=60)
+          print("gonderildi:", r.ok)
+          PY
