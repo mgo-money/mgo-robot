@@ -1,0 +1,48 @@
+name: Telegrama hazir videoyu gonder
+on:
+  workflow_dispatch:
+    inputs:
+      calisma:
+        description: "hazirla calismasinin numarasi"
+        default: ""
+      artifact:
+        description: "artifact adi"
+        default: "hazir-2026-12-31-finans"
+permissions:
+  contents: read
+  actions: read
+jobs:
+  gonder:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Indir, kucult, gonder
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          RUN: ${{ inputs.calisma }}
+          AD: ${{ inputs.artifact }}
+        run: |
+          pip install requests -q
+          gh run download "$RUN" -n "$AD" -D indir
+          ls -la indir
+          f=$(ls indir/*.mp4 | head -1)
+          ffmpeg -y -loglevel error -i "$f" -c:v libx264 -preset veryfast -crf 27 -maxrate 2500k -bufsize 5000k -c:a aac -b:a 96k -movflags +faststart v.mp4
+          ls -la v.mp4
+          python - <<'PY'
+          import os, time, requests, telegram
+          t, c = os.environ["TELEGRAM_TOKEN"].strip(), telegram._chat()
+          for i in range(4):
+              try:
+                  with open("v.mp4", "rb") as f:
+                      r = requests.post(f"https://api.telegram.org/bot{t}/sendVideo",
+                          data={"chat_id": c, "caption": "Onizleme: Altin ve Gumus 13 yilin en kotu yili (Short)", "supports_streaming": "true", "width": 1080, "height": 1920},
+                          files={"video": f}, timeout=600)
+                  print("deneme", i, r.ok, r.text[:120])
+                  if r.ok: break
+              except Exception as e:
+                  print("hata", i, e)
+              time.sleep(10)
+          PY
