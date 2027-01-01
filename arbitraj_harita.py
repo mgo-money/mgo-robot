@@ -30,7 +30,7 @@ def taban():
     gr = Image.new("RGB", (1, Y))
     for y in range(Y):
         t = 1 - abs(y / Y - 0.5) * 2
-        gr.putpixel((0, y), (int(6 + 10 * t), int(14 + 24 * t), int(32 + 40 * t)))
+        gr.putpixel((0, y), (int(14 + 16 * t), int(30 + 36 * t), int(62 + 64 * t)))
     im = gr.resize((W, H), Image.BILINEAR).convert("RGBA")
     d = ImageDraw.Draw(im, "RGBA")
     for lon in range(24, 61, 4):
@@ -42,7 +42,7 @@ def taban():
     veri = ulkeler()
     vur = {"792": ((60, 88, 134), (227, 179, 65)), "784": ((60, 88, 134), (227, 179, 65))}
     for kod, u in veri.items():
-        dolgu, kenar = vur.get(kod, ((28, 43, 74), (70, 94, 138)))
+        dolgu, kenar = vur.get(kod, ((48, 70, 112), (104, 134, 188)))
         for poly in u["p"]:
             ring = poly[0]
             pts = [(proj(lo, la)[0] * SS, proj(lo, la)[1] * SS) for lo, la in ring]
