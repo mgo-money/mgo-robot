@@ -24353,7 +24353,7 @@
   "seri": "PİYASA ANALİZİ",
   "sahneler": [
    {
-    "konusma": "Yurt dışından altın getir, Türkiye'de sat, zengin ol. Arbitraj yapanlar böyle zengin oluyor, diyorlar.",
+    "konusma": "Yurt dışından altın getir, Türkiye'de sat, zengin ol. Arbitraj yapanlar zengin oluyor, diyorlar.",
     "ozel": [
      "ozel/altin_dikey.jpg"
     ],
@@ -24426,7 +24426,7 @@
     ]
    },
    {
-    "konusma": "Sosyal medyada sağda solda bu konuda yalan ve spekülasyon dolu içerikler görüyorum.",
+    "konusma": "Sosyal medyada sağda solda yalan ve spekülasyon dolu içerikler görüyorum.",
     "ozel": [
      "ozel/arbitraj/haber_iddia.mp4"
     ]
@@ -24524,7 +24524,8 @@
    {
     "konusma": "Şubatta Türkiye'de fark vardı. Gram altın piyasada 7 bin 100 liradayken Kapalıçarşı'da 7 bin 650 liraydı.",
     "ozel": [
-     "ozel/arbitraj/cubuk.mp4"
+     "ozel/arbitraj/cubuk.mp4",
+     "ozel/arbitraj/cubuk_son.mp4"
     ]
    },
    {
@@ -24534,7 +24535,7 @@
     ]
    },
    {
-    "konusma": "Peki neden herkes valizle altın getirip zengin olmadı?",
+    "konusma": "Peki neden herkes zengin olmadı?",
     "pano": [
      {
       "dosya": "ozel/altin_sikke_kulce.jpg",

@@ -77,7 +77,7 @@ def kadraj(katman, cx, cy, z):
     x0 = min(max(cx - cw / 2, 0), G - cw); y0 = min(max(cy - ch / 2, 0), Y - ch)
     return katman.crop((int(x0 * ss), int(y0 * ss), int((x0 + cw) * ss), int((y0 + ch) * ss))).resize((G, Y), Image.LANCZOS)
 
-def zoom_isaret(yol, katman, kutu, sure=7.0, fps=30, t_yak=0.8, t_var=2.0, t_isaret=3.6, zmax=1.55):
+def zoom_isaret(yol, katman, kutu, sure=7.0, fps=30, t_yak=0.8, t_var=2.0, t_isaret=3.6, zmax=1.18):
     cx, cy = (kutu[0] + kutu[2]) / 2, (kutu[1] + kutu[3]) / 2
     ss = katman.width // G
     def kare():
@@ -85,7 +85,7 @@ def zoom_isaret(yol, katman, kutu, sure=7.0, fps=30, t_yak=0.8, t_var=2.0, t_isa
             t = f / fps
             u = E.yumusak(min(1, max(0, (t - t_yak) / (t_var - t_yak))))
             z = 1 + (zmax - 1) * u
-            fx_, fy_ = G / 2 + (cx - G / 2) * u, Y / 2 + (cy - Y / 2) * u
+            fx_, fy_ = G / 2, Y / 2 + (cy - Y / 2) * u
             ov = katman.copy()
             p = E.yumusak(min(1, max(0, (t - t_var) / (t_isaret - t_var))))
             if p > 0:
@@ -100,11 +100,11 @@ def zoom_isaret(yol, katman, kutu, sure=7.0, fps=30, t_yak=0.8, t_var=2.0, t_isa
             yield kadraj(ov, fx_, fy_, z)
     video(kare(), yol, fps)
 
-def cubuk_grafik(yol, sure=10.0, fps=30):
+def cubuk_grafik(yol, sure=10.0, fps=30, son=False):
     fa = E.anton(54)
     def kare():
         for f in range(int(sure * fps)):
-            t = f / fps
+            t = f / fps + (20 if son else 0)
             im = O.koyu_zemin(); d = ImageDraw.Draw(im)
             d.rounded_rectangle((60, 330, 1020, 1300), radius=30, fill=(12, 24, 52, 240), outline=ALTIN + (255,), width=4)
             d.text((540, 395), "ŞUBAT 2026 · GRAM ALTIN", font=E.anton(58), fill=ALTIN + (255,), anchor="mm")
@@ -114,9 +114,9 @@ def cubuk_grafik(yol, sure=10.0, fps=30):
                 hh = int(ymax * (val - 5500) / (7650 - 5500) * u)
                 hh = max(hh, 2) if u > 0 else 0
                 if hh: d.rounded_rectangle((cx - 130, base - hh, cx + 130, base), radius=16, fill=renk + (255,))
-                d.text((cx, base + 46), ad, font=E.anton(44), fill=(235, 238, 248, 255), anchor="mm")
+                d.text((cx, base + 46), ad, font=E.anton(54), fill=(235, 238, 248, 255), anchor="mm")
                 if t > bas + 1.2:
-                    d.text((cx, base - hh - 40), f"{val:,}".replace(",", ".") + " TL", font=E.anton(54), fill=(255, 255, 255, 255), anchor="mm")
+                    d.text((cx, base - hh - 40), f"{val:,}".replace(",", ".") + " TL", font=E.anton(66), fill=(255, 255, 255, 255), anchor="mm")
             if t > 4.6:
                 d.rounded_rectangle((90, 480, 520, 570), radius=18, fill=(226, 72, 61, 255))
                 d.text((305, 525), "FARK: ~550 TL", font=E.anton(58), fill=(255, 255, 255, 255), anchor="mm")
@@ -136,20 +136,20 @@ def kart_metin(yol, ust, ust_renk, satirlar, sure=8.0, ikon=None, renkler=None):
         y = 900
     for i, s in enumerate(satirlar):
         col = (renkler[i] if renkler else (255, 255, 255))
-        d.text((540, y), s, font=E.anton(92), fill=col + (255,), anchor="mm", stroke_width=3, stroke_fill=(5, 10, 24, 255))
-        y += 120
+        d.text((540, y), s, font=E.anton(150 if len(satirlar) == 1 else 128), fill=col + (255,), anchor="mm", stroke_width=3, stroke_fill=(5, 10, 24, 255))
+        y += 160
     statik(im, yol, sure)
 
 def iddia_kartlari(yol, sure=9.0, fps=30):
     """Uc iddia karti (sosyal medya gonderisi tadinda), sirayla belirir; yazilar sabit."""
-    iddialar = [("Valizle altın getirenler köşeyi dönüyor!", 0.2), ("Dubai'den al, İstanbul'da sat: garanti kazanç!", 0.9), ("Herkes yapıyor, sen hâlâ yapmadın mı?", 1.6)]
+    iddialar = [("Valizle altın getirenler köşeyi dönüyor!", 0.0), ("Dubai'den al, İstanbul'da sat: garanti kazanç!", 0.6), ("Herkes yapıyor, sen hâlâ yapmadın mı?", 1.2)]
     fb = ImageFont.truetype(INT, 52)
     def kare():
         for f in range(int(sure * fps)):
             t = f / fps
             im = O.koyu_zemin(); d = ImageDraw.Draw(im)
             for i, (m, bas) in enumerate(iddialar):
-                u = E.yumusak(min(1, max(0, (t - bas) / 0.5)))
+                u = E.yumusak(min(1, max(0, (t - bas) / 0.3)))
                 if u <= 0: continue
                 y0 = 330 + i * 330 + int((1 - u) * 60)
                 lay = Image.new("RGBA", (G, Y), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
@@ -179,9 +179,10 @@ if __name__ == "__main__":
     zoom_isaret(f"{OUT}/haber_iddia.mp4", kt, kb, sure=8.0)
     kt, kb = haber_karti("EKONOMİ GAZETESİ", MAVI, "Altında makas tersine döndü", "Kilogramda fark eksi 300 dolara, gram altında 28 liraya ulaştı.", "makas tersine")
     print("kutu2", kb)
-    zoom_isaret(f"{OUT}/haber_kapandi.mp4", kt, kb, sure=8.0, t_yak=0.6, t_var=1.6, t_isaret=3.0, zmax=1.4)
+    zoom_isaret(f"{OUT}/haber_kapandi.mp4", kt, kb, sure=8.0, t_yak=0.6, t_var=1.6, t_isaret=3.0, zmax=1.15)
     iddia_kartlari(f"{OUT}/iddia_kartlari.mp4")
     cubuk_grafik(f"{OUT}/cubuk.mp4")
+    cubuk_grafik(f"{OUT}/cubuk_son.mp4", sure=6.0, son=True)
     kart_metin(f"{OUT}/kart_fark.mp4", "ASIL FARK NEREDE?", (28, 52, 110), ["VERGİ", "+ MASRAF"], 9.0, None, [(227, 179, 65), (255, 255, 255)])
     kart_metin(f"{OUT}/kart_kg.mp4", "KİLOGRAMDA FARK", (196, 38, 46), ["~12.000 $"], 8.0, None, [(227, 179, 65)])
     kart_metin(f"{OUT}/kart_beyan.mp4", "BEYAN ETMEDEN", (196, 38, 46), ["KAÇAKÇILIK", "RİSKİ"], 8.0, "uyari", [(255, 196, 0), (255, 255, 255)])
