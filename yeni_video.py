@@ -301,7 +301,7 @@ def kapak_ciz(R, metin, gecici):
         y0 = 1290 - yuk // 2             # ekranin ortasinin biraz altinda; alt 300 px YouTube arayuzune birakilir
     else:
         y0 = int(ayar["yazi_y"]) if ayar.get("yazi_y") is not None else 1010 - yuk // 2 + 40
-    renkler = [E.YAZI, E.ALTIN, E.YAZI, E.ALTIN]
+    renkler = [tuple(c) for c in ayar.get("renkler")] if ayar.get("renkler") else [E.YAZI, E.ALTIN, E.YAZI, E.ALTIN]
     for i, (s, (f, bb)) in enumerate(zip(satirlar, olcu)):
         h = bb[3] - bb[1]
         d.text((G // 2, y0 - bb[1] + h // 2 - h // 2), s, font=f, fill=renkler[i % 4], anchor="ma",

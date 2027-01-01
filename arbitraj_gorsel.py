@@ -120,6 +120,9 @@ def cubuk_grafik(yol, sure=10.0, fps=30, son=False):
             if t > 4.6:
                 d.rounded_rectangle((90, 480, 520, 570), radius=18, fill=(226, 72, 61, 255))
                 d.text((305, 525), "FARK: ~550 TL", font=E.anton(58), fill=(255, 255, 255, 255), anchor="mm")
+                if son:
+                    d.rounded_rectangle((90, 590, 520, 690), radius=18, fill=(227, 179, 65, 255))
+                    d.text((305, 640), "KİLOGRAMDA ~12.000 $", font=E.anton(46), fill=(20, 24, 40, 255), anchor="mm")
             yield im
     video(kare(), yol, fps)
 
