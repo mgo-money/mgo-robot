@@ -1,0 +1,25 @@
+name: Arbitraj gorsel getir
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  getir:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests pillow imageio-ffmpeg numpy
+      - env:
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
+        run: |
+          printf '%s' "$PIXABAY_KEY" > pixabay.txt
+          python arbitraj_getir.py
+          rm -f pixabay.txt
+      - run: |
+          git config user.name robot; git config user.email r@x
+          git add ozel/arbitraj/aday
+          git commit -qm "arbitraj adaylar" || true
+          git pull -q --rebase; git push -q
